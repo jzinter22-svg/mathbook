@@ -45,10 +45,42 @@
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong>① ميل المماس</strong>
           <p style="margin:.5rem 0 0;color:var(--text-secondary)">حساب ميل المماس عند نقطة $P(x,y)$ تنتمي إلى منحني الدالة $y=f(x)$ — وهذه مسألة <b>الاشتقاق</b>.</p>
+          <div class="mindmap-wrap">
+            <svg viewBox="0 0 320 210" width="320" height="210" role="img" aria-label="الشكل 4-1: منحني دالة y=f(x) ومستقيم مماس له عند النقطة P(x,y)">
+              <path d="M30 180 H305 M298 175 L305 180 L298 185" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
+              <path d="M40 195 V15 M35 22 L40 15 L45 22" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
+              <path d="M50 25 Q90 150 280 160" stroke="var(--accent-blue)" stroke-width="3" fill="none"/>
+              <line x1="60" y1="81.6" x2="210" y2="169.7" stroke="var(--accent-pink)" stroke-width="2.5"/>
+              <path d="M127.5 121.25 V180 M40 121.25 H127.5" stroke="var(--text-secondary)" stroke-dasharray="4 4" fill="none"/>
+              <circle cx="127.5" cy="121.25" r="5" fill="var(--accent-purple)"/>
+              <text x="160" y="112" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">P(x, y)</text>
+              <text x="268" y="148" direction="ltr" text-anchor="middle" font-size="13" font-family="Cairo,sans-serif" font-weight="700" fill="var(--accent-blue)">y = f(x)</text>
+              <text x="314" y="185" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">x</text>
+              <text x="52" y="22" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">y</text>
+            </svg>
+          </div>
+          <p style="text-align:center;margin:0;color:var(--text-secondary)">الشكل 4-1</p>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong>② المساحة تحت المنحني</strong>
           <p style="margin:.5rem 0 0;color:var(--text-secondary)">حساب المساحة $A$ أسفل المنحني $y=f(x)$ بين نقطتين — وهذه مسألة <b>التكامل</b>.</p>
+          <div class="mindmap-wrap">
+            <svg viewBox="0 0 320 210" width="320" height="210" role="img" aria-label="الشكل 4-2: المساحة A المظللة أسفل منحني الدالة y=f(x) بين النقطتين a و b">
+              <defs><clipPath id="clip-fig42"><rect x="90" y="0" width="160" height="180"/></clipPath></defs>
+              <path d="M40 80 C100 40 150 130 210 110 S270 75 295 70 V180 H40 Z" fill="var(--accent-blue)" opacity=".25" clip-path="url(#clip-fig42)"/>
+              <path d="M30 180 H305 M298 175 L305 180 L298 185" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
+              <path d="M40 195 V15 M35 22 L40 15 L45 22" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
+              <path d="M40 80 C100 40 150 130 210 110 S270 75 295 70" stroke="var(--accent-blue)" stroke-width="3" fill="none"/>
+              <path d="M90 180 V69 M250 180 V94" stroke="var(--text-secondary)" stroke-dasharray="4 4" fill="none"/>
+              <text x="170" y="150" direction="ltr" text-anchor="middle" font-size="20" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">A</text>
+              <text x="90" y="198" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">a</text>
+              <text x="250" y="198" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">b</text>
+              <text x="268" y="60" direction="ltr" text-anchor="middle" font-size="13" font-family="Cairo,sans-serif" font-weight="700" fill="var(--accent-blue)">f(x)</text>
+              <text x="314" y="185" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">x</text>
+              <text x="52" y="22" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">y</text>
+            </svg>
+          </div>
+          <p style="text-align:center;margin:0;color:var(--text-secondary)">الشكل 4-2</p>
         </div>
       </div>
       <p>مشتقة الدالة عند نقطة تصف سلوكها الهندسي هناك: ميل المماس. والنظرية الأساسية في حساب التفاضل والتكامل تنص على أن <b>التفاضل والتكامل عمليتان عكسيتان</b>، تماماً كما أن القسمة عكس الضرب، والطرح عكس الجمع.</p>
@@ -56,7 +88,7 @@
         <span class="icon">💬</span>
         <span>بصيغة أبسط للطالب المبتدئ: إن كانت المشتقة تُجيب عن سؤال «ما ميل هذا المنحني؟»، فإن التكامل يُجيب عن السؤال المعاكس: «أية دالة أعطتني هذا الميل؟».</span>
       </div>
-      <p style="margin-top:1rem">تُعرَّف عملية التكامل بأنها تعميم لحساب كميات قابلة للتجزئة كالمساحة والحجم والكتلة. وتنص المبرهنة الأساسية في التكامل على أن مشتق تابع المساحة تحت منحني الدالة هو الدالة نفسها. وقد قدّم عالم الرياضيات <b>غوتفريد لايبنتز</b> أول عملية تكامل لحساب المساحة تحت منحنى دالة، وهناك طرق عدة للتكامل سيتعرف عليها الطالب لاحقاً كالتكامل بالتجزئة والتعويض والكسور الجزئية.</p>
+      <p style="margin-top:1rem">تُعرَّف عملية التكامل بأنها تعميم لحساب كميات قابلة للتجزئة كالمساحة والحجم والكتلة. وتنص المبرهنة الأساسية في التكامل على أن مشتق تابع المساحة تحت منحني الدالة هو الدالة نفسها. وقد قدّم عالم الرياضيات <b>غوتفريد لايبنتز</b>، في 13 نوفمبر 1675، أول عملية تكامل لحساب المساحة تحت منحنى دالة، وهناك طرق عدة للتكامل سيتعرف عليها الطالب لاحقاً كالتكامل بالتجزئة والتعويض والكسور الجزئية.</p>
     </div>
   </section>
 
