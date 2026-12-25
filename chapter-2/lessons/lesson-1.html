@@ -43,7 +43,10 @@
     <div class="card neu">
       <h2>💡 2-1 القطوع المخروطية (مراجعة)</h2>
       <div class="sol-split"><div class="sol-main">
-      <p>يتولد <b>المخروط الدائري القائم</b> من دوران المثلث القائم الزاوية $ABC$ في $B$ دورة كاملة حول أحد الضلعين القائمين كمحور للدوران. وبطريقة مكافئة، ينتج المخروط أيضاً عن دوران مستقيم حول محور ثابت بزاوية ثابتة بينهما، بحيث يتقاطع مولدا المخروط عند الرأس $C$.</p>
+      <p>يتولد <b>المخروط الدائري القائم</b> من دوران المثلث القائم الزاوية $ABC$ في $B$ دورة كاملة حول أحد الضلعين القائمين كمحور للدوران.</p>
+      </div><div class="sol-fig" id="coneTurnFig"></div></div>
+      <div class="sol-split" style="margin-top:1rem"><div class="sol-main">
+      <p>وبطريقة مكافئة، ينتج المخروط أيضاً عن دوران مستقيم حول محور ثابت بزاوية ثابتة بينهما، بحيث يتقاطع مولدا المخروط عند الرأس $C$.</p>
       <p>يسمى المستقيم $\overleftrightarrow{L}$ <b>محور المخروط</b>، ويمكن تعريفه بأنه قطعة المستقيم المحددة برأس المخروط ومركز قاعدته. ويسمى $\overline{AB}$ <b>مولد المخروط</b>، ويمكن تعريفه بأنه قطعة المستقيم المحددة برأس المخروط وإحدى نقاط قاعدته.</p>
       </div><div class="sol-fig" id="coneAxisFig"></div></div>
     </div>
@@ -126,12 +129,20 @@
     for(i=0; i<=n; i++) rim.push(on(h, i*LAPS/n));
     s.line(rim, color, 1.8);
   }
-  Scene3D("coneAxisFig", {view:[-.5,.25], label:"المخروط الدائري القائم: المحور L يمر بالرأس C ومركز القاعدة B، والمولد يصل الرأس بنقطة A من محيط القاعدة", build:function(s){
-    s.step(800, function(){ nappe(s, 1.25, BLUE, .3); });
-    s.step(500, function(){ s.dash([0,-.35,0], [0,1.7,0], INK).text([0,1.7,0], "L", INK); });
-    s.step(600, function(){ s.face([[0,0,0],[0,1.25,0],[1.25,1.25,0]], ORANGE, .45).line([[0,0,0],[0,1.25,0],[1.25,1.25,0]], ORANGE, 2, {bias:.1}); });
-    s.step(600, function(){ s.line([[0,0,0],[1.25,1.25,0]], GREEN, 4, {bias:.15}).text([.62,.62,0], "المولد", GREEN, 10, 12); });
-    s.step(400, function(){ s.dot([0,0,0], RED, "C (الرأس)", 10, 12).dot([1.25,1.25,0], GREEN, "A", 9, -4).dot([0,1.25,0], BLUE, "B (مركز القاعدة)", -9, -6); });
+  /* the letters are those of figures 2-1 and 2-2 of the textbook */
+  Scene3D("coneTurnFig", {view:[-.5,.25], caption:"الشكل 2-1", label:"مخروط دائري قائم رأسه A يتولد من دوران المثلث ABC القائم الزاوية في B حول المحور L", build:function(s){
+    var A=[0,0,0], B=[0,-1.5,0], C=[1.5,-1.5,0];
+    s.step(500, function(){ s.dash([0,.45,0], [0,-1.9,0], INK).text([0,.45,0], "L", INK); });
+    s.step(600, function(){ s.face([A,B,C], ORANGE, .55).line([A,B,C,A], ORANGE, 2.4, {bias:.1}); });
+    s.step(400, function(){ s.dot(A, RED, "A (الرأس)", 10, -4).dot(B, BLUE, "B", -9, 14).dot(C, GREEN, "C", 9, 10).line([[0,-1.32,0],[.18,-1.32,0],[.18,-1.5,0]], RED, 2, {bias:.15}); });
+    s.step(1200, function(){ nappe(s, -1.5, BLUE, .28); });
+    s.step(500, function(){ s.line([A,C], GREEN, 4, {bias:.15}).text([.75,-.75,0], "المولد", GREEN, 10, 0); });
+  }});
+  Scene3D("coneAxisFig", {view:[-.5,.25], caption:"الشكل 2-2", label:"مخروطان رأسهما المشترك C ينتجان من دوران المستقيم AB حول المحور L بزاوية ثابتة بينهما", build:function(s){
+    var A=[1.25,1.25,0], B=[-1.25,-1.25,0];
+    s.step(500, function(){ s.dash([0,-1.5,0], [0,1.6,0], INK).text([0,1.6,0], "L", INK); });
+    s.step(600, function(){ s.line([B,A], GREEN, 4, {bias:.15}).dot(A, GREEN, "A", 9, -4).dot(B, GREEN, "B", -9, 10).dot([0,0,0], RED, "C (الرأس)", 12, 5); });
+    s.step(1200, function(){ nappe(s, 1.25, BLUE, .3); nappe(s, -1.25, BLUE, .3); });
   }});
 
   /* o.plane: the cutting plane's four corners; o.curves: the section itself */
