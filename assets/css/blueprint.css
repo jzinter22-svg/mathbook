@@ -133,7 +133,7 @@ svg text:not([direction]){direction:ltr}
 .sol-split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.25rem;align-items:start}
 .sol-fig{position:sticky;top:calc(var(--header-h) + 12px);border:1.5px solid var(--ink);border-radius:4px;background:var(--surface);min-width:0;overflow:hidden}
 /* the result and the notes on it wait for "show solution" */
-.steps.hidden-steps:not(.shown)~:is(.exercise-final,.callout){display:none}
+.example .steps.hidden-steps:not(.shown)~:is(.exercise-final,.callout){display:none}
 /* tall vector arrows made each note a tiny vertical scroller with a grey bar */
 .step-body,.step-body p{overflow-y:hidden}
 .step-body p{padding-block:.3em}
@@ -152,9 +152,10 @@ svg text:not([direction]){direction:ltr}
 .fig3d-cap{font-size:.82rem;color:var(--text-secondary)}
 .fig3d-hint{flex:1 0 100%;margin:0;text-align:center;color:var(--text-secondary);font-size:.78rem;line-height:1.4}
 /* phones: question, figure, solution; vertical swipes still scroll the page */
-@media (max-width:699.98px){
+@media (max-width:859.98px){
   .sol-split{grid-template-columns:minmax(0,1fr);gap:.8rem}
   .sol-fig{position:static;order:-1}
-  .fig3d canvas{height:260px}
+  .fig3d canvas{height:320px}
   .fig3d.on canvas{touch-action:pan-y}
 }
+@media (max-width:699.98px){.fig3d canvas{height:260px}}
