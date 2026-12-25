@@ -163,7 +163,7 @@ body{
   border-bottom:1px solid rgba(0,0,0,.03);
 }
 .site-header .container{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%}
-.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;font-size:1.05rem;text-decoration:none;color:var(--text-primary)}
+.brand{display:flex;align-items:center;gap:.7rem;min-height:44px;font-weight:800;font-size:1.05rem;text-decoration:none;color:var(--text-primary)}
 .brand-badge{
   width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;
   background:linear-gradient(135deg,var(--accent-purple),var(--accent-blue));color:#fff;font-weight:900;
@@ -362,11 +362,11 @@ input[type=text].neu-input,input[type=number].neu-input{
 .sidebar-inner{height:100%;overflow-y:auto;overflow-x:hidden;padding:1.35rem 1.6rem 2.5rem 1.1rem;display:flex;flex-direction:column}
 .sidebar-topbar{display:none}
 .sidebar-brand{
-  display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--text-primary);font-weight:800;
+  min-height:44px;display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--text-primary);font-weight:800;
   font-size:1rem;margin-bottom:.15rem;min-width:0;white-space:nowrap;
 }
 .sidebar-subtitle{color:var(--text-secondary);font-weight:600;font-size:.74rem;margin:0 0 1.1rem 52px;white-space:nowrap}
-.sidebar-close-btn{width:38px;height:38px;flex:0 0 auto}
+.sidebar-close-btn{width:44px;height:44px;flex:0 0 auto}
 .sidebar-progress{margin-bottom:1.2rem}
 .sidebar-progress .progress-label{text-align:center;color:var(--text-secondary);font-size:.8rem;margin-top:.5rem}
 
@@ -388,7 +388,7 @@ input[type=text].neu-input,input[type=number].neu-input{
 .sidebar-sublist{list-style:none;margin:.15rem 0 .5rem;padding-inline-end:1rem;display:grid;gap:.15rem;
   border-inline-end:2px solid rgba(124,111,238,.25)}
 .sidebar-sublink{
-  display:block;text-decoration:none;color:var(--text-secondary);padding:.42rem .8rem;border-radius:10px;
+  display:block;text-decoration:none;color:var(--text-secondary);padding:.65rem .8rem;border-radius:10px;
   font-size:.8rem;font-weight:600;transition:color .15s ease,background .15s ease;
 }
 .sidebar-sublink:hover{color:var(--text-primary)}
