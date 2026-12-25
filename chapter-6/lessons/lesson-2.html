@@ -93,10 +93,28 @@
         <span class="def-label">📌 تعريف 6-5 — المحاولات والحوادث البسيطة <span style="font-weight:600;font-size:.8rem;color:var(--text-faint)">Trials &amp; Simple Events</span></span>
         <p style="margin:.3rem 0">إذا كانت هناك تجربة يمكن تكرارها تحت نفس الظروف المحددة لها، وكان هناك عدد ممكن لهذه التجربة، فإن كل مرة تُجرى فيها هذه التجربة وتنتهي بإحدى النتائج تُسمى <b>محاولة (Trial)</b>، والنتائج الممكنة لهذه التجربة تُسمى <b>حوادث (events)</b>.</p>
       </div>
-      <div class="callout tip fade-up">
-        <span class="icon">💬</span>
-        <span>مثال: عند رمي قطعة نقود وملاحظة الوجه الذي سيظهر نحو الأعلى بعد استقرار القطعة، فإن رمي القطعة مرة واحدة يُسمى <b>محاولة</b>، والنتيجة التي تظهر (صورة أو كتابة) تُسمى <b>حادثة بسيطة</b> لأنها تحتوي عنصراً واحداً فقط من $S$.</span>
+    </div>
+
+    <div class="example fade-up">
+      <div class="example-head">
+        <div class="example-title"><span class="example-badge">4</span> مثال 4</div>
+        <button class="neu-btn" data-reveal-steps="steps-ex4">إظهار خطوات الحل</button>
       </div>
+      <div class="example-problem">عند رمي قطعة نقود وملاحظة الوجه الذي سيظهر نحو الأعلى بعد استقرار القطعة، بيّن ما الذي يُسمّى (محاولة) وما الذي يُسمّى (حادثة بسيطة).</div>
+      <ol class="steps hidden-steps" id="steps-ex4">
+        <li class="step"><span class="step-dot">1</span><div class="step-body">
+          <p class="calc-note">فضاء العيّنة: صورة $H$ أو كتابة $T$</p>
+          <div class="calc-flow"><div class="calc-line calc-box">\( S=\{H,T\}\,,\quad n(S)=2 \)</div></div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">رمي القطعة مرة واحدة يُسمّى <b>محاولة</b>، لأنه إجراء التجربة مرة واحدة</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">والنتيجة التي تظهر تُسمّى <b>حادثة بسيطة</b>، لأنها تحتوي عنصراً واحداً فقط من $S$</p>
+          <div class="calc-flow"><div class="calc-line calc-box">\( \{H\} \)</div><div class="calc-line calc-box">\( \{T\} \)</div></div>
+        </div></li>
+      </ol>
+      <div class="exercise-final">✓ رمي القطعة مرة واحدة = محاولة، والوجه الظاهر ($\{H\}$ أو $\{T\}$) = حادثة بسيطة. ∎</div>
     </div>
 
     <div class="example fade-up">
@@ -204,15 +222,15 @@
       <ol class="steps hidden-steps" id="steps-ex7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نسرد كل الاحتمالات الممكنة للونَي الوردتين المسحوبتين (بغض النظر عن ترتيب السحب)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(S=\)&nbsp;<span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء، حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء، حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">حدث كون الوردتين بنفس اللون هو المجموعة الجزئية التي يتكرر فيها اللون</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(E_1=\)&nbsp;<span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(E_1\) = <span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">حدث كون الوردتين مختلفتين اللون هو باقي عناصر $S$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(E_2=\)&nbsp;<span class="ar-safe">{ حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">لاحظ أن $E_1\cap E_2=\varnothing$ لأن تقاطعهما مجموعة خالية — فهما حدثان منفصلان (متنافيان)</p>
@@ -241,15 +259,15 @@
       <ol class="steps hidden-steps" id="steps-ex8">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الطلاب الثلاثة المختارون كلهم من بلد واحد فقط — ثلاث حالات ممكنة</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(E_1=\)&nbsp;<span class="ar-safe">{ ثلاثة جزائريون، ثلاثة مصريون، ثلاثة سوريون }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(E_1\) = <span class="ar-safe">{ ثلاثة جزائريون، ثلاثة مصريون، ثلاثة سوريون }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">«مصري واحد على الأقل» يشمل كل تركيبة فيها مصري واحد أو أكثر ضمن الثلاثة</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(E_2=\)&nbsp;<span class="ar-safe">{ جزائري وسوري ومصري، سوريان ومصري، جزائريان ومصري، ثلاثة مصريين }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ جزائري وسوري ومصري، سوريان ومصري، جزائريان ومصري، ثلاثة مصريين }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">«سوري واحد على الأكثر» يشمل صفر سوريين أو سوري واحد فقط ضمن الثلاثة</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(E_3=\)&nbsp;<span class="ar-safe">{ جزائري وسوري ومصري، مصريان وسوري، جزائريان وسوري، ثلاثة مصريين، ثلاثة جزائريين }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(E_3\) = <span class="ar-safe">{ جزائري وسوري ومصري، مصريان وسوري، جزائريان وسوري، ثلاثة مصريين، ثلاثة جزائريين }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">اختيار أربعة طلاب مستحيل أصلاً لأن المطلوب اختيار ثلاثة فقط — لا توجد أي مجموعة تمثّله</p>
@@ -368,14 +386,14 @@
       <ol class="steps hidden-steps" id="steps-q1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نصف فضاء العيّنة حسب نوعَي القطعتين المختارتين (دون تكرار الترتيب)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(S=\)&nbsp;<span class="ar-safe">{ صص، كك، مم، صك، صم، كم }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ صص، كك، مم، صك، صم، كم }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $S$</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(S)=6 \)</div></div>
         </div></li>
       </ol>
-      <div class="exercise-final">✓ \(S=\)&nbsp;<span class="ar-safe">{ صص، كك، مم، صك، صم، كم }</span>, $n(S)=6$. ∎</div>
+      <div class="exercise-final">✓ \(S\) = <span class="ar-safe">{ صص، كك، مم، صك، صم، كم }</span>, $n(S)=6$. ∎</div>
     </div>
 
     <div class="qpart-card fade-up">
@@ -387,14 +405,14 @@
       <ol class="steps hidden-steps" id="steps-q1e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">كل شخص مختار إما رجل (ر) أو امرأة (ن)؛ نصف تركيبة الثلاثة حسب عدد كل جنس فيها</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(S=\)&nbsp;<span class="ar-safe">{ ررر، ررن، رنن، ننن }</span></div></div>
+          <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ ررر، ررن، رنن، ننن }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $S$</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(S)=4 \)</div></div>
         </div></li>
       </ol>
-      <div class="exercise-final">✓ \(S=\)&nbsp;<span class="ar-safe">{ ررر، ررن، رنن، ننن }</span>, $n(S)=4$. ∎</div>
+      <div class="exercise-final">✓ \(S\) = <span class="ar-safe">{ ررر، ررن، رنن، ننن }</span>, $n(S)=4$. ∎</div>
     </div>
 
     <h3 style="margin:1.8rem 0 .3rem">السؤال 2 — ألقينا ثلاث قطع نقدية معدنية مرة واحدة</h3>
@@ -607,122 +625,12 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>1.</span><span>الحدث $E$ يُعرَّف دائماً بأنه:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>عدد محاولات التجربة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>مجموعة جزئية من فضاء العيّنة $S$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نفس فضاء العيّنة دائماً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>عدد أكبر من $n(S)$</span></label>
-        </div>
-        <div class="quiz-explain">تعريف 6-4: الحدث مجموعة جزئية من $S$، أي $E\subseteq S$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>2.</span><span>حدثان $E_1,E_2$ متنافيان إذا كان:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$E_1\cup E_2=S$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$E_1=E_2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$E_1\cap E_2=\varnothing$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$n(E_1)=n(E_2)$</span></label>
-        </div>
-        <div class="quiz-explain">تعريف 6-7: الحوادث المتنافية تقاطعها مجموعة خالية — لا يمكن أن تقع معاً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>في تجربة إلقاء عملتين معاً، $n(S)$ يساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>4</span></label>
-          <label class="quiz-opt"><input type="radio"><span>2</span></label>
-          <label class="quiz-opt"><input type="radio"><span>8</span></label>
-          <label class="quiz-opt"><input type="radio"><span>6</span></label>
-        </div>
-        <div class="quiz-explain">$n(S)=n(S_1)\times n(S_2)=2\times2=4$؛ والعناصر هي $HH,HT,TH,TT$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>في تجربة إلقاء حجرَي نرد معاً، عدد عناصر فضاء العيّنة هو:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>6</span></label>
-          <label class="quiz-opt"><input type="radio"><span>12</span></label>
-          <label class="quiz-opt"><input type="radio"><span>18</span></label>
-          <label class="quiz-opt"><input type="radio"><span>36</span></label>
-        </div>
-        <div class="quiz-explain">$n(S)=6\times6=36$ زوجاً مرتباً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>لماذا يُعتبر الحدث «ظهور 4 أوجه كتابة عند رمي 3 قطع نقود» حدثاً مستحيلاً؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>لأن احتماله صفر بالحساب فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأنه لا توجد أي مجموعة جزئية من $S$ تمثّله (3 قطع فقط، لا 4)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن الكتابة لا تظهر أبداً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأنه يحتاج حجر نرد لا قطع نقود</span></label>
-        </div>
-        <div class="quiz-explain">التجربة فيها 3 قطع فقط، فأقصى عدد أوجه كتابة ممكن هو 3 — أي أن $E=\varnothing$ منطقياً (مثال 8، الفقرة 4).</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>الحدث $E$ مجموعة جزئية من فضاء العيّنة: $E\subseteq S$.</span></li>
-        <li><span>المحاولة: تكرار واحد للتجربة تحت نفس الشروط؛ الحادثة البسيطة: نتيجة واحدة (عنصر واحد من $S$).</span></li>
-        <li><span>الحوادث متساوية الفرص: لا تفضيل لنتيجة على أخرى. الحوادث المتنافية: $E_1\cap E_2=\varnothing$.</span></li>
-        <li><span>التجربة المركّبة: $n(S)=n(S_1)\times n(S_2)\times\cdots$ (الضرب الديكارتي).</span></li>
-        <li><span>الحدث المستحيل $E=\varnothing$ يقع عندما لا تحقق أي محاولة شروط الحدث المطلوب.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l2">إظهار الخريطة</button>
-      </div>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l2">
-        <svg viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الثاني">
-          <line x1="410" y1="150" x2="170" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="650" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="170" y2="230" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="650" y2="230" stroke="#b3bdcc" stroke-width="2"/>
-          <g><circle cx="410" cy="150" r="56" fill="#7c6fee"/>
-            <text x="410" y="146" text-anchor="middle" fill="#fff" font-weight="800" font-size="14" font-family="Cairo,sans-serif">الحدث</text>
-            <text x="410" y="163" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">E ⊆ S</text></g>
-          <g><circle cx="170" cy="70" r="46" fill="#3fa9f5"/>
-            <text x="170" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">محاولة</text>
-            <text x="170" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">حادثة بسيطة</text></g>
-          <g><circle cx="650" cy="70" r="46" fill="#2fd18f"/>
-            <text x="650" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">فرص</text>
-            <text x="650" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">متساوية</text></g>
-          <g><circle cx="170" cy="230" r="46" fill="#ffab5e"/>
-            <text x="170" y="223" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">E₁∩E₂=∅</text>
-            <text x="170" y="240" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">متنافيان</text></g>
-          <g><circle cx="650" cy="230" r="46" fill="#ff6b9d"/>
-            <text x="650" y="223" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">n(S)=n(S₁)×n(S₂)</text>
-            <text x="650" y="240" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">تجربة مركّبة</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل السادس · نظرية الاحتمال — الدرس 2: الحدث والحوادث المتنافية</footer>
 
 <script src="../../assets/js/probability-widgets.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch6.js"></script>
 <script>
 (function(){
