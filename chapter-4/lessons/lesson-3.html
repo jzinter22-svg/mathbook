@@ -1711,6 +1711,24 @@
     </div>
   </section>
 
+  <section class="section fade-up" id="mistakes" data-navlabel="⚠️ الأخطاء الشائعة">
+    <div class="card neu">
+      <h2>⚠️ الأخطاء الشائعة</h2>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> توزيع التكامل على حاصل الضرب.<br><b>مثال:</b> كتابة $\displaystyle\int (x-2)(2x+3)\,dx=\left(\dfrac{x^2}{2}-2x\right)(x^2+3x)+c$.<br><b>الصواب:</b> نفك القوسين أولاً: $\displaystyle\int (2x^2-x-6)\,dx=\dfrac{2x^3}{3}-\dfrac{x^2}{2}-6x+c$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> إكمال مشتقة الداخل دون تعويضها خارج التكامل.<br><b>مثال:</b> كتابة $\displaystyle\int x^2\sqrt{x^3+8}\,dx=\dfrac23\sqrt{(x^3+8)^3}+c$.<br><b>الصواب:</b> نضرب في $3$ داخل التكامل ونقسم على $3$ خارجه: $\dfrac29\sqrt{(x^3+8)^3}+c$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> إخراج المتغيّر خارج التكامل.<br><b>مثال:</b> كتابة $\displaystyle\int x\sqrt{x}\,dx=x\int\sqrt{x}\,dx$.<br><b>الصواب:</b> يخرج العدد الثابت فقط. هنا نجمع الأسين: $\displaystyle\int x^{\frac32}\,dx=\dfrac25x^{\frac52}+c$.</span>
+      </div>
+    </div>
+  </section>
+
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
