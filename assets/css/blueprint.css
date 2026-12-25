@@ -1,0 +1,80 @@
+/* "Engineering drawing notebook" look (design B). Loaded after theme.css;
+   it only restyles the shared components, the page markup is unchanged.
+   Pilot: chapter 4, lesson 3. */
+:root{
+  --bg:#f7fafc; --surface:#ffffff; --grid-line:#e3eef7;
+  --text-primary:#0f2e4d; --text-secondary:#46627f; --text-faint:#6b829c;
+  --ink:#0f2e4d; --on-ink:#ffffff; --line:#0d6eab; --mark:#ff7a1a; --mark-text:#b34d00; --mark-soft:#fff0dc;
+  --shadow-light:transparent; --shadow-dark:#c3d5e6;
+  --accent-purple:#0d6eab; --accent-purple-2:#0d6eab; --accent-blue:#0d6eab; --accent-blue-2:#0d6eab;
+  --radius-lg:4px; --radius-md:4px; --radius-sm:3px;
+}
+:root[data-theme="dark"]{
+  --bg:#0b2a48; --surface:#103459; --grid-line:#14395e;
+  --text-primary:#eef6ff; --text-secondary:#b3cbe3; --text-faint:#8fabc7;
+  --ink:#cfe4fa; --on-ink:#0b2a48; --line:#6cc4f5; --mark:#ff9442; --mark-text:#ffb071; --mark-soft:#4a3526;
+  --shadow-dark:#2c5680;
+  --accent-purple:#6cc4f5; --accent-purple-2:#6cc4f5; --accent-blue:#6cc4f5; --accent-blue-2:#6cc4f5;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b2a48; --surface:#103459; --grid-line:#14395e;
+    --text-primary:#eef6ff; --text-secondary:#b3cbe3; --text-faint:#8fabc7;
+    --ink:#cfe4fa; --on-ink:#0b2a48; --line:#6cc4f5; --mark:#ff9442; --mark-text:#ffb071; --mark-soft:#4a3526;
+    --shadow-dark:#2c5680;
+    --accent-purple:#6cc4f5; --accent-purple-2:#6cc4f5; --accent-blue:#6cc4f5; --accent-blue-2:#6cc4f5;
+  }
+}
+
+/* Grid paper; cards stay solid so graphs and formulas read cleanly on top. */
+body{
+  background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+.math-bg{display:none}
+.site-header{border-bottom:2px solid var(--ink)}
+.sidebar{background:var(--surface);border-left:2px solid var(--ink);box-shadow:none}
+
+/* Flat drawn boxes instead of soft shadows */
+.neu,.neu-sm,.example,.callout,.def-box,.rule-box,.diagram-card,.quiz-opt{box-shadow:none;border:1px solid var(--shadow-dark)}
+.card.neu,.neu.quiz{background:var(--surface);border:2px solid var(--ink)}
+.neu-inset,.example-problem{background:var(--surface);box-shadow:none;border:1px solid var(--shadow-dark)}
+.neu-btn,.neu-icon-btn,.tag{box-shadow:3px 3px 0 var(--shadow-dark);border:1.5px solid var(--ink)}
+.neu-btn{border-radius:4px}
+.neu-btn:active,.neu-btn.active,.neu-icon-btn:active{box-shadow:none}
+.neu-btn.primary{background:var(--ink);color:var(--on-ink);box-shadow:3px 3px 0 var(--mark)}
+
+/* Title block */
+.hero .container,.hero{position:relative}
+.hero{background:var(--surface);border:2px solid var(--ink);padding:1rem 1.25rem;margin-top:1.5rem}
+.hero .eyebrow{display:block;border-bottom:2px solid var(--ink);padding-bottom:.5rem;margin-bottom:.5rem;color:var(--mark-text)}
+.card h2{border-bottom:2px solid var(--line);padding-bottom:.5rem}
+
+/* Worked examples */
+.example{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--mark);background:var(--surface)}
+.example-title{color:var(--mark-text)}
+.example-badge,.obj-num{background:var(--ink);color:var(--on-ink);border-radius:50%}
+.example-badge{width:auto;min-width:36px;padding:0 .4rem;border-radius:4px}
+
+/* Steps along a dimension line */
+.step .step-dot{background:var(--ink);color:var(--on-ink);box-shadow:none}
+.step:not(:last-child) .step-dot::after{width:0;border-right:2px dashed var(--line);background:none;opacity:1}
+.calc-note{color:var(--line);font-size:.9rem}
+.calc-arrow{opacity:.8}
+.calc-box{box-shadow:none;border:1.5px solid var(--line);background:var(--surface)}
+.exercise-final,:root[data-theme] .exercise-final{background:var(--mark-soft);border:2px solid var(--mark);border-radius:3px;color:var(--text-primary)}
+
+.sidebar-link:hover{box-shadow:none;background:var(--grid-line)}
+.sidebar-link.current{background:var(--ink);color:var(--on-ink);box-shadow:none}
+.progress-fill{background:var(--line)}
+.brand-badge{background:var(--ink);color:var(--on-ink);box-shadow:none;border-radius:4px}
+
+/* Phones: the step column is 26px wide, so the dot must match it, and boxed
+   chains get less padding so they fit without sideways scrolling. */
+@media (max-width:480px){
+  .step .step-dot{width:26px;height:26px;font-size:.78rem}
+  .step:not(:last-child) .step-dot::after{top:26px}
+  .example{padding:1rem .6rem;box-shadow:4px 4px 0 var(--mark)}
+  .calc-line{font-size:.8rem}
+  .calc-box{padding:.35rem .3rem}
+}
