@@ -43,46 +43,18 @@
     <div class="card neu">
       <h2>💡 4-1 مفاهيم عامة</h2>
       <p>يدرس علم التفاضل والتكامل مسألتين أساسيتين وما يتفرع عنهما:</p>
-      <div class="grid grid-2" style="margin:1rem 0">
+      <div class="grid" style="margin:1rem 0">
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong>① ميل المماس</strong>
+          <div class="sol-split"><div class="sol-main">
           <p style="margin:.5rem 0 0;color:var(--text-secondary)">حساب ميل المماس عند نقطة $P(x,y)$ تنتمي إلى منحني الدالة $y=f(x)$ — وهذه مسألة <b>الاشتقاق</b>.</p>
-          <div class="mindmap-wrap">
-            <svg viewBox="0 0 320 210" width="320" height="210" role="img" aria-label="الشكل 4-1: منحني دالة y=f(x) ومستقيم مماس له عند النقطة P(x,y)">
-              <path d="M30 180 H305 M298 175 L305 180 L298 185" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
-              <path d="M40 195 V15 M35 22 L40 15 L45 22" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
-              <path d="M50 25 Q90 150 280 160" stroke="var(--accent-blue)" stroke-width="3" fill="none"/>
-              <line x1="60" y1="81.6" x2="210" y2="169.7" stroke="var(--accent-pink)" stroke-width="2.5"/>
-              <path d="M127.5 121.25 V180 M40 121.25 H127.5" stroke="var(--text-secondary)" stroke-dasharray="4 4" fill="none"/>
-              <circle cx="127.5" cy="121.25" r="5" fill="var(--accent-purple)"/>
-              <text x="160" y="112" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">P(x, y)</text>
-              <text x="268" y="148" direction="ltr" text-anchor="middle" font-size="13" font-family="Cairo,sans-serif" font-weight="700" fill="var(--accent-blue)">y = f(x)</text>
-              <text x="314" y="185" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">x</text>
-              <text x="52" y="22" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">y</text>
-            </svg>
-          </div>
-          <p style="text-align:center;margin:0;color:var(--text-secondary)">الشكل 4-1</p>
+          </div><div class="sol-fig" id="figTangent"></div></div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong>② المساحة تحت المنحني</strong>
+          <div class="sol-split"><div class="sol-main">
           <p style="margin:.5rem 0 0;color:var(--text-secondary)">حساب المساحة $A$ أسفل المنحني $y=f(x)$ بين نقطتين — وهذه مسألة <b>التكامل</b>.</p>
-          <div class="mindmap-wrap">
-            <svg viewBox="0 0 320 210" width="320" height="210" role="img" aria-label="الشكل 4-2: المساحة A المظللة أسفل منحني الدالة y=f(x) بين النقطتين a و b">
-              <defs><clipPath id="clip-fig42"><rect x="90" y="0" width="160" height="180"/></clipPath></defs>
-              <path d="M40 80 C100 40 150 130 210 110 S270 75 295 70 V180 H40 Z" fill="var(--accent-blue)" opacity=".25" clip-path="url(#clip-fig42)"/>
-              <path d="M30 180 H305 M298 175 L305 180 L298 185" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
-              <path d="M40 195 V15 M35 22 L40 15 L45 22" stroke="var(--text-secondary)" stroke-width="1.5" fill="none"/>
-              <path d="M40 80 C100 40 150 130 210 110 S270 75 295 70" stroke="var(--accent-blue)" stroke-width="3" fill="none"/>
-              <path d="M90 180 V69 M250 180 V94" stroke="var(--text-secondary)" stroke-dasharray="4 4" fill="none"/>
-              <text x="170" y="150" direction="ltr" text-anchor="middle" font-size="20" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">A</text>
-              <text x="90" y="198" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">a</text>
-              <text x="250" y="198" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">b</text>
-              <text x="268" y="60" direction="ltr" text-anchor="middle" font-size="13" font-family="Cairo,sans-serif" font-weight="700" fill="var(--accent-blue)">f(x)</text>
-              <text x="314" y="185" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">x</text>
-              <text x="52" y="22" direction="ltr" text-anchor="middle" font-size="14" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">y</text>
-            </svg>
-          </div>
-          <p style="text-align:center;margin:0;color:var(--text-secondary)">الشكل 4-2</p>
+          </div><div class="sol-fig" id="figArea"></div></div>
         </div>
       </div>
       <p>مشتقة الدالة عند نقطة تصف سلوكها الهندسي هناك: ميل المماس، وهي تمثل أفضل تقريب خطي للدالة عند هذه النقطة. والنظرية الأساسية في حساب التفاضل والتكامل تنص على أن <b>التفاضل والتكامل عمليتان عكسيتان</b>، تماماً كما أن القسمة عكس الضرب، والطرح عكس الجمع.</p>
@@ -329,11 +301,42 @@
     </div>
   </section>
 
+  <section class="section fade-up" id="mistakes" data-navlabel="⚠️ الأخطاء الشائعة">
+    <div class="card neu">
+      <h2>⚠️ الأخطاء الشائعة</h2>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> نسيان الثابت $c$.<br><b>مثال:</b> كتابة الدالة المقابلة للدالة $5x^4$ على أنها $x^5$ فقط.<br><b>الصواب:</b> الدوال المقابلة كثيرة وتختلف بثابت: $F(x)=x^5+c$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> عكس العلاقة بين الدالة والدالة المقابلة.<br><b>مثال:</b> للدالة $f(x)=5x^4$ يُكتب $F(x)=20x^3$.<br><b>الصواب:</b> $20x^3$ هي مشتقة $f$. الدالة المقابلة تحقق $F^{\prime}(x)=f(x)$، أي $F(x)=x^5+c$.</span>
+      </div>
+    </div>
+  </section>
+
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الرابع · التكامل — الدرس 1: مفاهيم عامة والدالة المقابلة</footer>
 
+<script src="../../assets/js/scene3d.js"></script>
+<script src="../../assets/js/graphs3d.js"></script>
 <script src="../../assets/js/site.js"></script>
+<script>
+(function(){
+  var LINE="--line", GREEN="--accent-green", PINK="--accent-pink", GREY="--text-secondary";
+  Scene3D("figTangent", {x:[-1,7], y:[-1,6], nums:false, caption:"الشكل 4-1", label:"منحني دالة y=f(x) ومستقيم مماس له عند النقطة P(x,y)", build:function(s){
+    var f=function(x){ return 6/(x+.8); }, a=1.6, m=-6/(a+.8)/(a+.8);
+    s.step(1500, function(){ s.curve(function(x){ return [x,f(x)]; }, .3, 6.4, LINE); }).step(300, function(){ s.text([5,f(5)], "y = f(x)", LINE, 0, -14); });
+    s.step(400, function(){ s.dash([a,0], [a,f(a)], GREY).dash([0,f(a)], [a,f(a)], GREY).dot([a,f(a)], "--mark-text", "P(x,y)", 10, -8); });
+    s.step(700, function(){ s.line([[a-1.5,f(a)-1.5*m],[a+2.2,f(a)+2.2*m]], PINK, 3); }).step(300, function(){ s.text([a-1.1,f(a)-1.1*m], "المماس", PINK, 0, 30); });
+  }});
+  var wave=function(x){ return 3.2+.9*Math.sin(1.1*x+.6); };
+  Graph3D("figArea", {x:[-1,7], y:[-1,6], nums:false, caption:"الشكل 4-2", label:"المساحة A المظللة أسفل منحني الدالة y=f(x) بين النقطتين a وb",
+    points:[[1.2,0,"--mark-text","a",0,18],[5,0,"--mark-text","b",0,18]], curves:[[wave,LINE,0,6.5]],
+    areas:[[wave,function(){ return 0; },1.2,5,GREEN,"A",3.1,1.5]]});
+})();
+</script>
 </body>
 </html>
