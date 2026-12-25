@@ -73,7 +73,8 @@ Scene.prototype={
     var g=cv.getContext("2d");g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,h);g.lineCap=g.lineJoin="round";
     function col(v){return pal[v]||(pal[v]=rgb(v));}
     function seg(a,b,c,d,k,l){g.strokeStyle=k;g.lineWidth=l;g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke();}
-    function label(t,x,y,c,size,align){g.font="700 "+size+"px Cairo, sans-serif";g.direction=/[\u0600-\u06ff]/.test(t)?"rtl":"ltr";g.textAlign=align;g.lineWidth=4;g.strokeStyle=css(col("--surface"),.92);
+    function label(t,x,y,c,size,align){/* keep (0,-4) in its own order inside an Arabic label */if(/[\u0600-\u06ff]/.test(t))t=t.replace(/\([^()\u0600-\u06ff]*\)/g,"\u2066$&\u2069");
+      g.font="700 "+size+"px Cairo, sans-serif";g.direction=/[\u0600-\u06ff]/.test(t)?"rtl":"ltr";g.textAlign=align;g.lineWidth=4;g.strokeStyle=css(col("--surface"),.92);
       var m=t.indexOf("\u0304"),bar;if(m>0){bar=t[m-1];t=t.replace("\u0304","");}
       g.strokeText(t,x,y);g.fillStyle=c;g.fillText(t,x,y);
       /* conjugate bar: fonts place the combining macron badly, so draw it */
@@ -131,7 +132,7 @@ window.Scene3D=function(id,o){var h=document.getElementById(id);if(!h)return nul
 /* The figure appears together with the solution, or at once where there is none. */
 function bind(s){
   var card=s.host.closest(".example"),st=card&&card.querySelector(".hidden-steps");
-  if(!st)return s.show();
+  if(!st||s.o.now)return s.show();  /* now: the figure belongs to the question itself */
   function sync(){if(st.classList.contains("shown"))s.show();else s.blank();}
   new MutationObserver(sync).observe(st,{attributes:true,attributeFilter:["class"]});sync();
 }
