@@ -42,9 +42,10 @@
   <section class="section fade-up" id="content" data-navlabel="💡 التعريف">
     <div class="def-box">
       <span class="def-label">📌 تعريف — القطع المكافئ (Parabola)</span>
+      <div class="sol-split"><div class="sol-main">
       <p style="margin:.3rem 0">هو مجموعة كل النقاط في المستوي التي يكون بعدها عن نقطة معلومة ثابتة تساوي بعدها عن مستقيم معلوم. النقطة المعلومة تسمى <b>البؤرة</b> (Focus)، والمستقيم المعلوم يسمى <b>الدليل</b> (Directrix).</p>
       <p style="margin:.3rem 0">ليكن $\overleftrightarrow{L}$ دليلاً، ولتكن $F(a,0)$ بؤرة لقطع مكافئ. المستقيم $\overline{AF}$ المرسوم عمودياً من $F$ على $\overleftrightarrow{L}$ يسمى <b>محور القطع المكافئ</b>. ولتكن $V$ النقطة المنصّفة لـ $\overline{AF}$؛ بما أن بعد $V$ عن $\overleftrightarrow{L}$ يساوي بعدها عن $F$، فإن $V$ تقع على القطع المكافئ وتسمى <b>رأس القطع المكافئ</b> (Vertex). البؤرة تقع دوماً داخل القطع المكافئ، وأي قطع مكافئ يقع بأكمله على الجهة التي تقع البؤرة فيها من دليله.</p>
-      <div class="mindmap-wrap"><svg id="defFigParabola" width="420" height="320" viewBox="0 0 420 320" role="img" aria-label="القطع المكافئ: البؤرة F والدليل L والرأس في نقطة الأصل ونقطة P متساوية البعد عن البؤرة والدليل"></svg></div>
+      </div><div class="sol-fig" id="defFigParabola"></div></div>
     </div>
   </section>
 
@@ -55,6 +56,7 @@
       <button class="neu-btn" data-reveal-steps="deriv-y">إظهار الاشتقاق خطوة بخطوة</button>
     </div>
 
+    <div class="sol-split"><div class="sol-main">
     <ol class="steps hidden-steps" id="deriv-y" style="margin-top:1rem">
       <li class="step"><span class="step-dot">1</span><div class="step-body">
         <p class="calc-note">نطبّق قانون المسافة بين نقطتين على $\overline{PM}=\overline{PF}$</p>
@@ -82,10 +84,7 @@
       <span class="icon">⚠️</span>
       <span>أما إذا أخذنا العدد الحقيقي $a$ سالباً، فإن كل خطوات اشتقاق المعادلة (1-2) تبقى ذاتها، ونحصل على المعادلة: <b>$y^2=-4ax$ … (2-2)</b>، وهي معادلة القطع المكافئ الذي بؤرته $F(-a,0)$ ودليله $x=a$ حيث $a<0$، ورأسه نقطة الأصل وتقع بؤرته على الجزء السالب من المحور $X$.</span>
     </div>
-
-    <div class="neu" style="padding:1.25rem 1.5rem;margin-top:1.2rem">
-      <div class="mindmap-wrap"><svg id="yDirectrixFig" width="460" height="300" viewBox="0 0 460 300" role="img" aria-label="القطع المكافئ الذي دليله يوازي المحور Y، فرعان يفتحان يميناً ويساراً"></svg></div>
-    </div>
+    </div><div class="sol-fig" id="yDirectrixFig"></div></div>
   </section>
 
   <section class="section fade-up">
@@ -95,6 +94,7 @@
       <button class="neu-btn" data-reveal-steps="deriv-x">إظهار الاشتقاق خطوة بخطوة</button>
     </div>
 
+    <div class="sol-split"><div class="sol-main">
     <ol class="steps hidden-steps" id="deriv-x" style="margin-top:1rem">
       <li class="step"><span class="step-dot">1</span><div class="step-body">
         <p class="calc-note">نطبّق قانون المسافة بين نقطتين على $\overline{PM}=\overline{PF}$</p>
@@ -122,9 +122,24 @@
       <span class="icon">⚠️</span>
       <span>وإذا أخذنا $a$ سالباً فإن خطوات الاشتقاق تبقى ذاتها، ونحصل على: <b>$x^2=-4ay$ … (4-2)</b>، وهي معادلة القطع المكافئ الذي بؤرته $F(0,-a)$ ودليله $y=a$ حيث $a<0$، ورأسه نقطة الأصل ومحوره منطبق على المحور $Y$ وتكون فتحته نحو الأسفل.</span>
     </div>
+    </div><div class="sol-fig" id="xDirectrixFig"></div></div>
+  </section>
 
-    <div class="neu" style="padding:1.25rem 1.5rem;margin-top:1.2rem">
-      <div class="mindmap-wrap"><svg id="xDirectrixFig" width="460" height="300" viewBox="0 0 460 300" role="img" aria-label="القطع المكافئ الذي دليله يوازي المحور X، فرعان يفتحان أعلى وأسفل"></svg></div>
+  <section class="section fade-up" id="mistakes" data-navlabel="⚠️ الأخطاء الشائعة">
+    <div class="card neu">
+      <h2>⚠️ الأخطاء الشائعة</h2>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> وضع الدليل في جهة البؤرة نفسها.<br><b>مثال:</b> بؤرة القطع $F(3,0)$ فيُكتب الدليل $x=3$.<br><b>الصواب:</b> الرأس في منتصف المسافة بين البؤرة والدليل، فالدليل في الجهة الأخرى: $x=-3$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> اختيار الصورة الخطأ للمعادلة.<br><b>مثال:</b> بؤرة القطع على المحور $X$ فيُكتب $x^2=4ay$.<br><b>الصواب:</b> المتغيّر غير المربّع هو متغيّر المحور الذي تقع عليه البؤرة: $y^2=4ax$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> أخذ بعد النقطة $P$ عن الرأس بدل بعدها عن الدليل.<br><b>مثال:</b> كتابة $\overline{PF}=\overline{PV}$.<br><b>الصواب:</b> التعريف يساوي بين البعد عن البؤرة والبعد العمودي عن الدليل: $\overline{PF}=\overline{PM}$.</span>
+      </div>
     </div>
   </section>
 
@@ -133,89 +148,14 @@
 
 <footer class="site-footer">الفصل الثاني · القطوع المخروطية — الدرس 2: تعريف القطع المكافئ ومعادلته</footer>
 
-<script src="../../assets/js/plot.js"></script>
+<script src="../../assets/js/scene3d.js"></script>
+<script src="../../assets/js/conics3d.js"></script>
 <script src="../../assets/js/site-ch2.js"></script>
 <script>
 (function(){
-  var ns = "http://www.w3.org/2000/svg";
-  function el(svg, tag, attrs){
-    var e = document.createElementNS(ns, tag);
-    for(var k in attrs) e.setAttribute(k, attrs[k]);
-    svg.appendChild(e);
-    return e;
-  }
-
-  Ch4Plot.parabola("defFigParabola", {axis:"x", a:1, F:"F(a,0)", dir:"L"});
-
-  /* ---- static figure: directrix parallel to Y axis, both orientations ---- */
-  (function(){
-    var svg = document.getElementById("yDirectrixFig");
-    svg.setAttribute("direction", "ltr"); /* labels are placed by their left edge */
-    var W = 460, H = 300, ox = W/2, oy = H/2, scale = 26, a = 2;
-    function toPx(x,y){ return [ox + x*scale, oy - y*scale]; }
-
-    el(svg,"line",{x1:10,y1:oy,x2:W-10,y2:oy,stroke:"var(--text-faint)","stroke-width":1.2});
-    el(svg,"line",{x1:ox,y1:10,x2:ox,y2:H-10,stroke:"var(--text-faint)","stroke-width":1.2});
-
-    function curve(aVal, color, dash){
-      var d = "";
-      for(var yy=-6; yy<=6; yy+=0.25){
-        var xx = (yy*yy)/(4*aVal);
-        var p = toPx(xx,yy);
-        d += (yy===-6 ? "M " : "L ") + p[0].toFixed(1) + " " + p[1].toFixed(1) + " ";
-      }
-      var path = document.createElementNS(ns,"path");
-      path.setAttribute("d", d.trim()); path.setAttribute("fill","none");
-      path.setAttribute("stroke",color); path.setAttribute("stroke-width","3");
-      if(dash) path.setAttribute("stroke-dasharray", dash);
-      svg.appendChild(path);
-    }
-    curve(a, "#7c6fee", null);   /* opens right: y^2=4ax */
-    curve(-a, "#ff6b9d", "7 4"); /* opens left: y^2=-4ax */
-
-    var fR = toPx(a,0), fL = toPx(-a,0);
-    el(svg,"circle",{cx:fR[0],cy:fR[1],r:4.5,fill:"#7c6fee"});
-    el(svg,"circle",{cx:fL[0],cy:fL[1],r:4.5,fill:"#ff6b9d"});
-    el(svg,"text",{x:fR[0]+6,y:fR[1]-10,"font-size":12,"font-weight":700,fill:"#7c6fee","font-family":"Cairo,sans-serif"}).textContent = "F(a,0)";
-    el(svg,"text",{x:fL[0]-46,y:fL[1]-10,"font-size":12,"font-weight":700,fill:"#ff6b9d","font-family":"Cairo,sans-serif"}).textContent = "F(-a,0)";
-    el(svg,"text",{x:fR[0]+30,y:30,"font-size":13,"font-weight":800,fill:"#7c6fee","font-family":"Cairo,sans-serif"}).textContent = "y²=4ax (a>0)";
-    el(svg,"text",{x:fL[0]-100,y:30,"font-size":13,"font-weight":800,fill:"#ff6b9d","font-family":"Cairo,sans-serif"}).textContent = "y²=-4ax (a<0)";
-  })();
-
-  /* ---- static figure: directrix parallel to X axis, both orientations ---- */
-  (function(){
-    var svg = document.getElementById("xDirectrixFig");
-    svg.setAttribute("direction", "ltr"); /* labels are placed by their left edge */
-    var W = 460, H = 300, ox = W/2, oy = H/2, scale = 26, a = 2;
-    function toPx(x,y){ return [ox + x*scale, oy - y*scale]; }
-
-    el(svg,"line",{x1:10,y1:oy,x2:W-10,y2:oy,stroke:"var(--text-faint)","stroke-width":1.2});
-    el(svg,"line",{x1:ox,y1:10,x2:ox,y2:H-10,stroke:"var(--text-faint)","stroke-width":1.2});
-
-    function curve(aVal, color, dash){
-      var d = "";
-      for(var xx=-6; xx<=6; xx+=0.25){
-        var yy = (xx*xx)/(4*aVal);
-        var p = toPx(xx,yy);
-        d += (xx===-6 ? "M " : "L ") + p[0].toFixed(1) + " " + p[1].toFixed(1) + " ";
-      }
-      var path = document.createElementNS(ns,"path");
-      path.setAttribute("d", d.trim()); path.setAttribute("fill","none");
-      path.setAttribute("stroke",color); path.setAttribute("stroke-width","3");
-      if(dash) path.setAttribute("stroke-dasharray", dash);
-      svg.appendChild(path);
-    }
-    curve(a, "#2fd18f", null);   /* opens up: x^2=4ay */
-    curve(-a, "#ffab5e", "7 4"); /* opens down: x^2=-4ay */
-
-    var fU = toPx(0,a), fD = toPx(0,-a);
-    el(svg,"circle",{cx:fU[0],cy:fU[1],r:4.5,fill:"#2fd18f"});
-    el(svg,"circle",{cx:fD[0],cy:fD[1],r:4.5,fill:"#ffab5e"});
-    el(svg,"text",{x:fU[0]+8,y:fU[1]-4,"font-size":12,"font-weight":700,fill:"#2fd18f","font-family":"Cairo,sans-serif"}).textContent = "F(0,a)";
-    el(svg,"text",{x:fD[0]+8,y:fD[1]+16,"font-size":12,"font-weight":700,fill:"#ffab5e","font-family":"Cairo,sans-serif"}).textContent = "F(0,-a)";
-    el(svg,"text",{x:fU[0]+30,y:fU[1]-30,"font-size":13,"font-weight":800,fill:"#2fd18f","font-family":"Cairo,sans-serif"}).textContent = "x²=4ay (a>0)";
-    el(svg,"text",{x:fD[0]+30,y:fD[1]+40,"font-size":13,"font-weight":800,fill:"#ffab5e","font-family":"Cairo,sans-serif"}).textContent = "x²=-4ay (a<0)";
-  })();
+  Conics.parabola("defFigParabola", {axis:"x", a:1, F:"F(a,0)", dir:"L", P:"P(x,y)", nums:false, label:"القطع المكافئ: البؤرة F والدليل L والرأس في نقطة الأصل ونقطة P متساوية البعد عن البؤرة والدليل"});
+  Conics.twins("yDirectrixFig", {axis:"x", F:["F(a,0)","F(-a,0)"], eqs:["y²=4ax","y²=-4ax"], nums:false, label:"قطعان مكافئان دليلاهما يوازيان المحور Y: الأول يفتح يميناً والثاني يساراً"});
+  Conics.twins("xDirectrixFig", {axis:"y", F:["F(0,a)","F(0,-a)"], eqs:["x²=4ay","x²=-4ay"], nums:false, label:"قطعان مكافئان دليلاهما يوازيان المحور X: الأول يفتح إلى الأعلى والثاني إلى الأسفل"});
 })();
 </script>
 </body>
