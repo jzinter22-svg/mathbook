@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 4: المرافق والقسمة والتحليل وتساوي عددين مركبين — الفصل الأول</title>
-<meta name="description" content="مرافق العدد المركب وخواصه، قسمة الأعداد المركبة، تحليل العدد الحقيقي إلى عاملين مركبين، وتساوي عددين مركبين، مع أمثلة محلولة وتمارين تطبيقية واختبار ذاتي.">
+<meta name="description" content="مرافق العدد المركب وخواصه، قسمة الأعداد المركبة، تحليل العدد الحقيقي إلى عاملين مركبين، وتساوي عددين مركبين، مع أمثلة محلولة وتمارين تطبيقية.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
@@ -65,7 +65,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">1</span> مثال 1</div>
+        <div class="example-title"><span class="example-badge">16</span> مثال 16 — أ</div>
         <button class="neu-btn" data-reveal-steps="steps-ex1">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $z_1=2+3i,\; z_2=3-5i$، فتحقق من صحة الخاصية $\overline{z_1+z_2}=\bar z_1+\bar z_2$.</div>
@@ -92,7 +92,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">2</span> مثال 2</div>
+        <div class="example-title"><span class="example-badge">16</span> مثال 16 — ب</div>
         <button class="neu-btn" data-reveal-steps="steps-ex2">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $z_1=2+3i,\; z_2=3-5i$، فتحقق من صحة الخاصية $\overline{z_1-z_2}=\bar z_1-\bar z_2$.</div>
@@ -119,7 +119,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">3</span> مثال 3</div>
+        <div class="example-title"><span class="example-badge">17</span> مثال 17</div>
         <button class="neu-btn" data-reveal-steps="steps-ex3">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن $(1-i)(1-i^2)(1-i^3)=4$.</div>
@@ -142,7 +142,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">4</span> مثال 4</div>
+        <div class="example-title"><span class="example-badge">18</span> مثال 18</div>
         <button class="neu-btn" data-reveal-steps="steps-ex4-inv">إظهار الحل</button>
       </div>
       <div class="example-problem">جد النظير الضربي للعدد المركب $z=1+2i$ بالصيغة الاعتيادية، ثم تحقق من صحة الحل.</div>
@@ -190,7 +190,7 @@
   <section class="section fade-up">
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">5</span> مثال 5</div>
+        <div class="example-title"><span class="example-badge">19</span> مثال 19 — أ</div>
         <button class="neu-btn" data-reveal-steps="steps-ex5">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $\dfrac{5}{2-i}$ بالصيغة الجبرية الاعتيادية.</div>
@@ -213,7 +213,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">6</span> مثال 6</div>
+        <div class="example-title"><span class="example-badge">19</span> مثال 19 — ب</div>
         <button class="neu-btn" data-reveal-steps="steps-ex6">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $\dfrac{2i}{1+i}$ بالصيغة الجبرية الاعتيادية.</div>
@@ -232,7 +232,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">7</span> مثال 7</div>
+        <div class="example-title"><span class="example-badge">19</span> مثال 19 — ج</div>
         <button class="neu-btn" data-reveal-steps="steps-ex7">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $\dfrac{2-4i}{3+5i}$ بالصيغة الجبرية الاعتيادية.</div>
@@ -250,30 +250,6 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ آلة القسمة">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: آلة قسمة الأعداد المركبة</h2>
-      <p>أدخل $a,b,c,d$ للعددين $z_1=a+bi$ و $z_2=c+di$ ($z_2\neq0$)، وشاهد خطوة «الضرب بمرافق المقام» تُنجز أمامك تلقائياً.</p>
-      <div class="io-panel">
-        <div class="io-row">
-          <label>$z_1=$</label>
-          <input type="number" id="dA" class="neu-input" value="2" style="max-width:5.5rem">
-          <span>+</span>
-          <input type="number" id="dB" class="neu-input" value="-4" style="max-width:5.5rem">
-          <span>i</span>
-        </div>
-        <div class="io-row">
-          <label>$z_2=$</label>
-          <input type="number" id="dC" class="neu-input" value="3" style="max-width:5.5rem">
-          <span>+</span>
-          <input type="number" id="dD" class="neu-input" value="5" style="max-width:5.5rem">
-          <span>i</span>
-        </div>
-        <div class="rule-box" id="divFormula">$$\dfrac{z_1}{z_2} = \dots$$</div>
-      </div>
-    </div>
-  </section>
-
   <section class="section fade-up">
     <div class="card neu">
       <h2>💡 1-4-6 تحليل العدد الحقيقي إلى عاملين مركبين</h2>
@@ -285,7 +261,7 @@
   <section class="section fade-up">
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">8</span> مثال 8</div>
+        <div class="example-title"><span class="example-badge">20</span> مثال 20</div>
         <button class="neu-btn" data-reveal-steps="steps-ex8">إظهار الحل</button>
       </div>
       <div class="example-problem">حلل العدد الحقيقي $50$ إلى عاملين بالصورة $(a+bi)$ حيث $a,b\in\mathbb{R}$.</div>
@@ -330,7 +306,7 @@
   <section class="section fade-up">
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">9</span> مثال 9</div>
+        <div class="example-title"><span class="example-badge">21</span> مثال 21</div>
         <button class="neu-btn" data-reveal-steps="steps-ex9">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين اللتين تحققان: $(3x+2)+6i = 8+(y-1)i$.</div>
@@ -357,7 +333,7 @@
 
     <div class="example fade-up">
       <div class="example-head">
-        <div class="example-title"><span class="example-badge">10</span> مثال 10</div>
+        <div class="example-title"><span class="example-badge">22</span> مثال 22</div>
         <button class="neu-btn" data-reveal-steps="steps-ex10">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين اللتين تحققان: $y+20i = (3x+i)(x+3i)$.</div>
@@ -905,154 +881,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>1.</span><span>مرافق العدد المركب $z=4-7i$ هو:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$-4+7i$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$4+7i$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$-4-7i$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$7-4i$</span></label>
-        </div>
-        <div class="quiz-explain">نغيّر إشارة الجزء التخيلي فقط: $\bar z=4+7i$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>2.</span><span>لتبسيط القسمة $\dfrac{z_1}{z_2}$ إلى الصيغة الاعتيادية، نضرب البسط والمقام في:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>مرافق البسط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نظير $z_2$ الجمعي</span></label>
-          <label class="quiz-opt"><input type="radio"><span>مرافق المقام</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$i$</span></label>
-        </div>
-        <div class="quiz-explain">الضرب في مرافق المقام $\bar z_2$ يحوّل المقام إلى عدد حقيقي بحت ($z_2\bar z_2=c^2+d^2$).</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>حاصل ضرب عدد مركب بمرافقه $z\cdot\bar z$ يساوي دائماً:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>عدداً حقيقياً غير سالب</span></label>
-          <label class="quiz-opt"><input type="radio"><span>عدداً تخيلياً بحتاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>صفراً دائماً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$1$ دائماً</span></label>
-        </div>
-        <div class="quiz-explain">$z\bar z=a^2+b^2\ge0$، وهو عدد حقيقي غير سالب دائماً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>تحليل العدد $13$ إلى عاملين مركبين مترافقين هو:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$(13)(1)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$(6+i)(6-i)$ لأن $6^2+1^2=37$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$(2+3i)(3-2i)$ — ليسا عددين مترافقين</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$(3+2i)(3-2i)$ لأن $3^2+2^2=13$</span></label>
-        </div>
-        <div class="quiz-explain">$13=9+4=3^2+2^2$، إذن $13=(3+2i)(3-2i)$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>إذا كان $a+bi=5-2i$، فإن:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$a=-2,\,b=5$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$a=5,\,b=-2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$a=5,\,b=2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يمكن تحديدهما</span></label>
-        </div>
-        <div class="quiz-explain">بحسب تعريف تساوي عددين مركبين، يتساوى الجزء الحقيقي مع الحقيقي والتخيلي مع التخيلي مباشرة.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>مرافق $z=a+bi$ هو $\bar z=a-bi$، ويحقق $z\bar z=a^2+b^2$ وخمس خواص أخرى.</span></li>
-        <li><span>القسمة: نضرب البسط والمقام في مرافق المقام لنحوّل المقام إلى عدد حقيقي.</span></li>
-        <li><span>التحليل: $a^2+b^2=(a+bi)(a-bi)$ — عدد حقيقي موجب كمجموع مربعين يتحلل لعاملين مترافقين.</span></li>
-        <li><span>تساوي عددين مركبين: $a+bi=c+di \iff a=c$ و $b=d$ — أداة أساسية لحل معادلات بمجهولين حقيقيين.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l4" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع يربط بين مفاهيم الدرس — مثالي للمراجعة قبل الاختبار.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l4">
-        <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الرابع">
-          <line x1="410" y1="180" x2="150" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="150" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="180" r="58" fill="#7c6fee"/>
-            <text x="410" y="176" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">المرافق</text>
-            <text x="410" y="195" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">والقسمة والتساوي</text></g>
-
-          <g><circle cx="150" cy="80" r="48" fill="#3fa9f5"/>
-            <text x="150" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">z̄=a-bi</text>
-            <text x="150" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">المرافق</text></g>
-
-          <g><circle cx="670" cy="80" r="48" fill="#2fd18f"/>
-            <text x="670" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">×مرافق المقام</text>
-            <text x="670" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">القسمة</text></g>
-
-          <g><circle cx="150" cy="280" r="48" fill="#ffab5e"/>
-            <text x="150" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">a²+b²=(a+bi)(a-bi)</text>
-            <text x="150" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">التحليل</text></g>
-
-          <g><circle cx="670" cy="280" r="48" fill="#ff6b9d"/>
-            <text x="670" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">a=c,b=d</text>
-            <text x="670" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">التساوي</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الأول · الأعداد المركبة — الدرس 4: المرافق والقسمة والتحليل وتساوي عددين مركبين</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch1.js"></script>
-<script>
-(function(){
-  var a = document.getElementById("dA"), b = document.getElementById("dB");
-  var c = document.getElementById("dC"), d = document.getElementById("dD");
-  var out = document.getElementById("divFormula");
-  function render(){
-    var A = parseFloat(a.value)||0, B = parseFloat(b.value)||0;
-    var C = parseFloat(c.value)||0, D = parseFloat(d.value)||0;
-    var denom = C*C + D*D;
-    if(denom === 0){
-      out.innerHTML = "غير معرّف: $z_2=0$";
-    } else {
-      var reNum = A*C + B*D;
-      var imNum = B*C - A*D;
-      function fmt(v){ return (Math.round(v*1000)/1000).toString(); }
-      var reStr = fmt(reNum/denom);
-      var imStr = fmt(Math.abs(imNum/denom));
-      var sign = (imNum/denom) >= 0 ? "+" : "-";
-      var dSign = D>=0 ? "+" : "-";
-      out.innerHTML = "$$\\dfrac{"+A+(B>=0?"+":"")+B+"i}{"+C+dSign+Math.abs(D)+"i}\\times\\dfrac{"+C+(-D>=0?"+":"")+(-D)+"i}{"+C+(-D>=0?"+":"")+(-D)+"i} = "+reStr+" "+sign+" "+imStr+"i$$";
-    }
-    Ch4.typeset([out]);
-  }
-  [a,b,c,d].forEach(function(inp){ inp.addEventListener("input", render); });
-  render();
-})();
-</script>
 </body>
 </html>
