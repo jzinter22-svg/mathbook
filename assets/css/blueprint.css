@@ -78,3 +78,9 @@ body{
   .calc-line{font-size:.8rem}
   .calc-box{padding:.35rem .3rem}
 }
+
+/* Previous / next links and exercise badges follow the same ink colours. */
+.lesson-nav a{color:var(--text-primary)}
+.example.exercise-card .example-badge{background:var(--line);color:var(--surface)}
+.example.exercise-card .example-title{color:var(--line)}
+.example.exercise-card{border-inline-start:6px solid var(--line)}
