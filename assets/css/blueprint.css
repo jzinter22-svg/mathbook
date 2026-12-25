@@ -1,6 +1,6 @@
 /* "Engineering drawing notebook" look (design B). Loaded after theme.css;
    it only restyles the shared components, the page markup is unchanged.
-   Pilot: chapter 4, lesson 3. */
+   Load it after every other stylesheet. */
 :root{
   --bg:#f7fafc; --surface:#ffffff; --grid-line:#e3eef7;
   --text-primary:#0f2e4d; --text-secondary:#46627f; --text-faint:#6b829c;
@@ -84,3 +84,25 @@ body{
 .example.exercise-card .example-badge{background:var(--line);color:var(--surface)}
 .example.exercise-card .example-title{color:var(--line)}
 .example.exercise-card{border-inline-start:6px solid var(--line)}
+
+/* Chapter 6 pieces (sample-space tables, outcome chips, question parts) */
+table.ss-table td,.outcome-chip{box-shadow:none;border:1px solid var(--shadow-dark);border-radius:3px}
+table.ss-table td.hl{box-shadow:0 0 0 2px var(--mark) inset;background:var(--mark-soft)}
+.qpart-card{box-shadow:none;border:1px solid var(--shadow-dark);border-inline-start:6px solid var(--line)}
+.qpart-card .qpart-badge{background:var(--ink);color:var(--on-ink);border-radius:4px}
+
+/* Geometry figures are drawn in dark ink with fixed colours, so in dark mode
+   they sit on a light sheet, with the theme colours they use reset to match. */
+:root[data-theme="dark"] svg:has([fill="#17324a"],[stroke="#17324a"]){
+  background:#f7fafc;border-radius:3px;
+  --surface:#ffffff;--text-primary:#0f2e4d;--text-secondary:#46627f;--text-faint:#6b829c;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) svg:has([fill="#17324a"],[stroke="#17324a"]){
+    background:#f7fafc;border-radius:3px;
+    --surface:#ffffff;--text-primary:#0f2e4d;--text-secondary:#46627f;--text-faint:#6b829c;
+  }
+}
+@media (max-width:480px){
+  .diagram-wrap svg{max-width:100%}
+}

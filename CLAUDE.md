@@ -36,7 +36,7 @@ Keep the same:
 - Layout
 - Responsive behavior
 
-The approved visual style is the "engineering drawing notebook" in `assets/css/blueprint.css`, loaded after `theme.css`. It replaces the look of Chapter 4; Chapter 4 stays the reference for structure, teaching style and interactions. Rollout: pilot (chapter 4, lesson 3), then chapter 4, then the other chapters.
+The approved visual style is the "engineering drawing notebook" in `assets/css/blueprint.css`, loaded after `theme.css`. It replaces the look of Chapter 4; Chapter 4 stays the reference for structure, teaching style and interactions. It is applied to all six chapters; the cover (`index.html`) and `home.html` do not use it yet.
 
 Never introduce any other visual style.
 
