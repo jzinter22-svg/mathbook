@@ -35,6 +35,10 @@
 | `mathbook-tablet.html` | الكتاب كله في ملف واحد للجهاز اللوحي. يبنيه `tools/build-tablet.py` |
 | `mathbook-release.zip` | نسخة الحاسوب: الغلاف والفهرس والفصول و`assets` |
 
+## الموقع المنشور
+
+`https://jzinter22-svg.github.io/mathbook/` يُنشر تلقائياً من فرع `main` (إعدادات المستودع ← Pages). الفرع `book-rebuild-v1` نسخة قديمة، ولا يُنشر منه.
+
 ## المصادر والوثائق
 
 | المسار | الدور |
