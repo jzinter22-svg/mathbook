@@ -43,6 +43,11 @@ Never introduce any other visual style.
 
 The book holds only what is in the ministry textbook, with every textbook example and exercise solved and numbered as in the textbook. The owner removed the interactive widgets, self-test quizzes, lesson summaries and mind maps on 2026-12-25; do not add them back, even though older versions of Chapter 4 have them.
 
+Two things are kept, by the owner's decision of the same day:
+
+- **Common mistakes:** every lesson has a section `id="mistakes"` («⚠️ الأخطاء الشائعة»), before the exercises, with cases taken from the lesson's own examples.
+- **Turnable 3D figures:** the figures of Chapters 1 to 5 sit on the left with the solution on the right (`.sol-split` > `.sol-main` + `.sol-fig`). The figure fills its card, the graph paper behind stays fixed, and the whole coordinate plane or solid turns as one rigid body under the finger. The figure appears together with the solution; in Chapter 5 it is part of the question, so it is visible from the start. Draw them with `assets/js/scene3d.js` and its helpers `conics3d.js`, `graphs3d.js` and `geometry3d.js`. Keep them true to scale.
+
 ---
 
 ## Workflow
