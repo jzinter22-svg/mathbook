@@ -57,80 +57,34 @@
       <h2>📐 5-2 الزاوية الزوجية</h2>
       <p>لنتخيّل كتاباً نصف مفتوح: كل صفحة من صفحتيه تمثّل نصف مستوٍ، وحافة التجليد المشتركة بينهما تمثّل حرفاً مشتركاً. هذا بالضبط شكل الزاوية الزوجية.</p>
 
-      <div class="diagram-card">
-        <div class="diagram-wrap">
-          <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="زاوية زوجية بوجهين X و Y وحافة مشتركة AB">
-            <polygon points="230,60 75,40 75,210 230,230" fill="#ffe066" stroke="#2ec4e6" stroke-width="2.5"/>
-            <polygon points="230,60 385,40 385,210 230,230" fill="#ff8fc7" stroke="#2ec4e6" stroke-width="2.5"/>
-            <line x1="230" y1="60" x2="230" y2="230" stroke="#17324a" stroke-width="3.5"/>
-            <circle cx="230" cy="60" r="5" fill="#e6394a"/>
-            <text x="238" y="50" class="geo-label" font-size="17" fill="#e6394a">A</text>
-            <circle cx="230" cy="230" r="5" fill="#e6394a"/>
-            <text x="238" y="252" class="geo-label" font-size="17" fill="#e6394a">B</text>
-            <text x="82" y="34" class="geo-label" font-size="17" fill="#8a5a00">X</text>
-            <text x="368" y="34" class="geo-label" font-size="17" fill="#8a1450">Y</text>
-            <text x="130" y="135" class="geo-label" font-size="16" fill="#8a5a00" opacity=".75">(X)</text>
-            <text x="320" y="135" class="geo-label" font-size="16" fill="#8a1450" opacity=".75">(Y)</text>
-          </svg>
-          <span class="diagram-caption">الشكل 1-5 — زاوية زوجية حرفها $\overleftrightarrow{AB}$ ووجهاها (X) و(Y)</span>
-        </div>
-      </div>
-
+      <div class="sol-split"><div class="sol-main">
+      <p class="diagram-caption" style="margin-top:0">الشكل 1-5 — زاوية زوجية حرفها $\overleftrightarrow{AB}$ ووجهاها (X) و(Y)</p>
       <div class="def-box">
         <span class="def-label">📌 تعريف 5-1 — الزاوية الزوجية</span>
         <p style="margin:.3rem 0">الزاوية الزوجية: هي اتحاد نصفَي مستويين لهما حافة مشتركة.</p>
       </div>
       <p style="margin-top:1rem">تُسمّى الحافة المشتركة <b>حرف الزاوية الزوجية</b>، ويُسمّى كل من نصفَي المستويين <b>وجه الزاوية الزوجية</b>.</p>
+      </div><div class="sol-fig" id="figDihedral"></div></div>
 
       <h3 style="margin:1.4rem 0 .4rem">✏️ الترميز</h3>
       <p>حيث $\overleftrightarrow{AB}$ هو حرف الزاوية الزوجية، <span class="ar-safe">و</span> $(X),(Y)$ هما وجهاها، نعبّر عن الزاوية الزوجية بالصيغة:</p>
       <div class="rule-box">$$(Y) - \overleftrightarrow{AB} - (X)$$</div>
 
-      <div class="diagram-card">
-        <div class="diagram-wrap">
-          <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ثلاثة أوجه تتفرع من حافة مشتركة AB لتوضيح تعدد الزوايا الزوجية">
-            <polygon points="230,240 70,190 70,60 230,110" fill="#ffe066" stroke="#2ec4e6" stroke-width="2.5"/>
-            <polygon points="230,240 230,50 285,45 285,225" fill="#ff8fc7" stroke="#2ec4e6" stroke-width="2.5"/>
-            <polygon points="230,240 400,220 400,175 230,190" fill="#c9b6ff" stroke="#2ec4e6" stroke-width="2.5"/>
-            <line x1="230" y1="50" x2="230" y2="240" stroke="#17324a" stroke-width="3.5"/>
-            <circle cx="230" cy="50" r="5" fill="#e6394a"/>
-            <text x="240" y="42" class="geo-label" font-size="16" fill="#e6394a">A</text>
-            <circle cx="230" cy="240" r="5" fill="#e6394a"/>
-            <text x="240" y="262" class="geo-label" font-size="16" fill="#e6394a">B</text>
-            <text x="78" y="52" class="geo-label" font-size="16" fill="#8a5a00">X</text>
-            <text x="292" y="40" class="geo-label" font-size="16" fill="#8a1450">Y</text>
-            <text x="405" y="172" class="geo-label" font-size="16" fill="#5a3a99">Z</text>
-          </svg>
-          <span class="diagram-caption">الشكل 2-5 — ثلاثة أوجه X، Y، Z تتفرّع من الحافة المشتركة نفسها $\overleftrightarrow{AB}$</span>
-        </div>
-      </div>
-
+      <div class="sol-split"><div class="sol-main">
+      <p class="diagram-caption" style="margin-top:0">الشكل 2-5 — ثلاثة أوجه X، Y، Z تتفرّع من الحافة المشتركة نفسها $\overleftrightarrow{AB}$</p>
       <p>وقد يُعبَّر عنها بحرف الزاوية الزوجية فقط إن لم يكن مشتركاً مع زاوية زوجية أخرى. ففي الشكل 2-5 المجاور توجد الزوايا الزوجية الآتية جميعها على الحرف نفسه:</p>
       <div class="mj-scroll">$$(X) - \overleftrightarrow{AB} - (Z)\;,\qquad (X) - \overleftrightarrow{AB} - (Y)\;,\qquad (Y) - \overleftrightarrow{AB} - (Z)$$</div>
       <div class="callout warn fade-up">
         <span class="icon">⚠️</span>
         <span>لا يجوز أن نكتب الزاوية الزوجية بالصيغة $\overleftrightarrow{AB}$ فقط، لأن الحرف $\overleftrightarrow{AB}$ هنا مشترك في أكثر من زاوية زوجية واحدة — فلا بد من تسمية الوجهين لرفع الالتباس.</span>
       </div>
+      </div><div class="sol-fig" id="figThreeFaces"></div></div>
 
-      <div class="diagram-card">
-        <div class="diagram-wrap">
-          <svg viewBox="0 0 340 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مثلثان يشتركان بالضلع BC يمثلان الزاوية الزوجية A-BC-D">
-            <polygon points="170,55 60,235 170,205" fill="#ffe066" stroke="#2ec4e6" stroke-width="2.5"/>
-            <polygon points="170,55 280,235 170,205" fill="#ff8fc7" stroke="#2ec4e6" stroke-width="2.5"/>
-            <line x1="170" y1="55" x2="170" y2="205" stroke="#17324a" stroke-width="3"/>
-            <circle cx="170" cy="55" r="5" fill="#e6394a"/>
-            <text x="178" y="46" class="geo-label" font-size="16" fill="#e6394a">B</text>
-            <circle cx="170" cy="205" r="5" fill="#e6394a"/>
-            <text x="178" y="226" class="geo-label" font-size="16" fill="#e6394a">C</text>
-            <circle cx="60" cy="235" r="4.5" fill="#8a5a00"/>
-            <text x="38" y="252" class="geo-label" font-size="16" fill="#8a5a00">A</text>
-            <circle cx="280" cy="235" r="4.5" fill="#8a1450"/>
-            <text x="286" y="252" class="geo-label" font-size="16" fill="#8a1450">D</text>
-          </svg>
-          <span class="diagram-caption">الشكل 3-5 — عند وجود 4 نقاط غير مستوية نكتب الزاوية الزوجية $D-\overleftrightarrow{BC}-A$</span>
-        </div>
-      </div>
+      <div class="sol-split"><div class="sol-main">
+      <p class="diagram-caption" style="margin-top:0">الشكل 3-5 — عند وجود 4 نقاط غير مستوية نكتب الزاوية الزوجية $D-\overleftrightarrow{BC}-A$</p>
       <p>ملاحظة: عندما يكون لدينا أربع نقاط ليست في مستوٍ واحد، نكتب الزاوية الزوجية بالصيغة $D-\overleftrightarrow{BC}-A$، أو نقول: الزاوية الزوجية بين المستويين $(ABC),(DBC)$.</p>
+      </div><div class="sol-fig" id="figFourPoints"></div></div>
+
     </div>
   </section>
 
@@ -139,31 +93,8 @@
       <h2>📏 قياس الزاوية الزوجية والزاوية المستوية العائدة لها</h2>
       <p>وتُقاس الزاوية الزوجية كالآتي: نأخذ نقطة $D$ على الحافة المشتركة $\overleftrightarrow{AB}$، ومنها نرسم العمود $\overrightarrow{DC}$ في $(X)$، والعمود $\overrightarrow{DE}$ في $(Y)$ على الحرف $\overleftrightarrow{AB}$، فيكون قياس الزاوية الزوجية بين المستويين $(Y)-\overleftrightarrow{AB}-(X)$ هو قياس الزاوية $CDE$، وتُسمّى الزاوية $CDE$ <b>الزاوية المستوية العائدة</b> للزاوية الزوجية.</p>
 
-      <div class="diagram-card">
-        <div class="diagram-wrap">
-          <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="بناء الزاوية المستوية العائدة CDE عند نقطة D على حرف الزاوية الزوجية">
-            <polygon points="230,60 75,40 75,210 230,230" fill="#ffe066" stroke="#2ec4e6" stroke-width="2.5"/>
-            <polygon points="230,60 385,40 385,210 230,230" fill="#d7e86b" stroke="#2ec4e6" stroke-width="2.5"/>
-            <line x1="230" y1="60" x2="230" y2="230" stroke="#17324a" stroke-width="3.5"/>
-            <circle cx="230" cy="60" r="5" fill="#e6394a"/>
-            <text x="238" y="50" class="geo-label" font-size="16" fill="#e6394a">A</text>
-            <circle cx="230" cy="230" r="5" fill="#e6394a"/>
-            <text x="238" y="252" class="geo-label" font-size="16" fill="#e6394a">B</text>
-            <circle cx="230" cy="145" r="4.5" fill="#17324a"/>
-            <text x="205" y="140" class="geo-label" font-size="15" fill="#17324a">D</text>
-            <line x1="230" y1="145" x2="140" y2="118" stroke="#7c6fee" stroke-width="2.6" marker-end="url(#ar1)"/>
-            <text x="118" y="110" class="geo-label" font-size="15" fill="#7c6fee">C</text>
-            <line x1="230" y1="145" x2="320" y2="118" stroke="#7c6fee" stroke-width="2.6" marker-end="url(#ar1)"/>
-            <text x="326" y="110" class="geo-label" font-size="15" fill="#7c6fee">E</text>
-            <path d="M 200 135 A 34 34 0 0 1 260 135" fill="none" stroke="#ff6b9d" stroke-width="2.4"/>
-            <text x="82" y="34" class="geo-label" font-size="16" fill="#8a5a00">X</text>
-            <text x="368" y="34" class="geo-label" font-size="16" fill="#5a6a10">Y</text>
-            <defs><marker id="ar1" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#7c6fee"/></marker></defs>
-          </svg>
-          <span class="diagram-caption">الشكل 4-5 — $\overrightarrow{DC}\perp\overleftrightarrow{AB}$ في $(X)$، $\overrightarrow{DE}\perp\overleftrightarrow{AB}$ في $(Y)$، فالزاوية $CDE$ هي الزاوية المستوية العائدة</span>
-        </div>
-      </div>
-
+      <div class="sol-split"><div class="sol-main">
+      <p class="diagram-caption" style="margin-top:0">الشكل 4-5 — $\overrightarrow{DC}\perp\overleftrightarrow{AB}$ في $(X)$، $\overrightarrow{DE}\perp\overleftrightarrow{AB}$ في $(Y)$، فالزاوية $CDE$ هي الزاوية المستوية العائدة</p>
       <p>بعبارة أخرى، لدينا الزاوية الزوجية $(Y)-\overleftrightarrow{AB}-(X)$، ولدينا:</p>
       <div class="mj-scroll">$$\overrightarrow{DC}\subseteq(X)\,,\ \overrightarrow{DE}\subseteq(Y)\,,\qquad \overrightarrow{DC}\perp\overleftrightarrow{AB}\,,\ \overrightarrow{DE}\perp\overleftrightarrow{AB}$$</div>
       <p style="text-align:center;font-weight:800">$\angle CDE$ هي الزاوية العائدة للزاوية الزوجية $(Y)-\overleftrightarrow{AB}-(X)$</p>
@@ -172,6 +103,7 @@
         <span class="def-label">📌 تعريف 5-2 — الزاوية المستوية العائدة لزاوية زوجية</span>
         <p style="margin:.3rem 0">هي الزاوية التي ضلعاها عموديان على حرف الزاوية الزوجية من نقطة تنتمي إليه، وكل منهما في أحد وجهَي الزاوية الزوجية.</p>
       </div>
+      </div><div class="sol-fig" id="figPlaneAngle"></div></div>
 
       <p style="margin-top:1rem">ومن تعريفَي الزاويتين (المستوية العائدة) و(الزوجية) نستنتج الآتي:</p>
       <ol class="obj-list">
@@ -184,25 +116,25 @@
         <p style="margin:.3rem 0">إذا كانت الزاوية الزوجية قائمة فإن المستويين متعامدان، والعكس صحيح.</p>
       </div>
 
-      <div class="diagram-card">
-        <div class="diagram-wrap">
-          <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مستوٍ رأسي X قائم فوق مستوٍ أفقي Y بحافة مشتركة AB وزاوية زوجية قائمة">
-            <polygon points="60,230 300,230 340,270 100,270" fill="#ff8fc7" stroke="#2ec4e6" stroke-width="2.5"/>
-            <polygon points="170,230 170,45 230,45 230,230" fill="#ffe066" stroke="#2ec4e6" stroke-width="2.5"/>
-            <line x1="170" y1="230" x2="170" y2="45" stroke="#17324a" stroke-width="3.5"/>
-            <circle cx="170" cy="45" r="5" fill="#e6394a"/>
-            <text x="178" y="38" class="geo-label" font-size="16" fill="#e6394a">A</text>
-            <circle cx="170" cy="230" r="5" fill="#e6394a"/>
-            <text x="150" y="250" class="geo-label" font-size="16" fill="#e6394a">B</text>
-            <rect x="170" y="212" width="16" height="16" fill="none" stroke="#e6394a" stroke-width="2.4"/>
-            <text x="182" y="70" class="geo-label" font-size="16" fill="#8a5a00">X</text>
-            <text x="315" y="252" class="geo-label" font-size="16" fill="#8a1450">Y</text>
-            <text x="240" y="120" font-size="14" fill="var(--text-secondary)" font-family="Cairo,sans-serif">90°</text>
-          </svg>
-          <span class="diagram-caption">الشكل 5-5 — قياس الزاوية الزوجية $(Y)-\overleftrightarrow{AB}-(X)$ يساوي 90° لذلك $(X)\perp(Y)$</span>
-        </div>
-      </div>
+      <div class="sol-split"><div class="sol-main">
+      <p class="diagram-caption" style="margin-top:0">الشكل 5-5 — قياس الزاوية الزوجية $(Y)-\overleftrightarrow{AB}-(X)$ يساوي 90° لذلك $(X)\perp(Y)$</p>
       <p>لاحظ الشكل 5-5: قياس الزاوية الزوجية $(Y)-\overleftrightarrow{AB}-(X)$ يساوي 90°، لذلك يكون: $(X)\perp(Y)$.</p>
+      </div><div class="sol-fig" id="figRightDihedral"></div></div>
+
+    </div>
+  </section>
+
+  <section class="section fade-up" id="mistakes" data-navlabel="⚠️ الأخطاء الشائعة">
+    <div class="card neu">
+      <h2>⚠️ الأخطاء الشائعة</h2>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> تسمية الزاوية الزوجية بحرفها فقط مع أن الحرف مشترك في أكثر من زاوية.<br><b>مثال:</b> ثلاثة أوجه $(X),(Y),(Z)$ حرفها $\overleftrightarrow{AB}$ فتُكتب الزاوية $\overleftrightarrow{AB}$.<br><b>الصواب:</b> نذكر الوجهين: $(X)-\overleftrightarrow{AB}-(Y)$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> أخذ أي زاوية بين الوجهين على أنها الزاوية العائدة.<br><b>مثال:</b> ضلعان في $(X)$ و $(Y)$ من نقطة $D$ على الحرف، وأحدهما غير عمودي على الحرف.<br><b>الصواب:</b> يجب أن يكون الضلعان عموديين على الحرف $\overleftrightarrow{AB}$ من النقطة نفسها: $\overrightarrow{DC}$ في $(X)$ و $\overrightarrow{DE}$ في $(Y)$.</span>
+      </div>
     </div>
   </section>
 
@@ -211,6 +143,39 @@
 
 <footer class="site-footer">الفصل الخامس · الهندسة الفراغية — الدرس 1: الزاوية الزوجية وتعامد المستويات</footer>
 
+<script src="../../assets/js/scene3d.js"></script>
+<script src="../../assets/js/geometry3d.js"></script>
 <script src="../../assets/js/site-ch5.js"></script>
+<script>
+(function(){
+  var X="--mark", Y="--accent-blue", Z="--accent-green", PINK="--accent-pink", LINE="--line", HELP="--accent-purple", O=[0,0,0];
+  Geo3D("figDihedral", {view:[.25,.3], caption:"الشكل 1-5", label:"زاوية زوجية بوجهين X و Y وحافة مشتركة AB", build:function(g){
+    var A=[0,1.9,0], B=O;
+    g.plane([A,B,[-1.6,0,.8],[-1.6,1.9,.8]],X,"(X)",[-.9,.95,.45]).plane([A,B,[1.6,0,.8],[1.6,1.9,.8]],Y,"(Y)",[.9,.95,.45]);
+    g.seg(A,B,"--ink",4).pt(A,"A",0,-12).pt(B,"B",0,22);
+  }});
+  Geo3D("figThreeFaces", {view:[.25,.42], caption:"الشكل 2-5", label:"ثلاثة أوجه تتفرع من حافة مشتركة AB لتوضيح تعدد الزوايا الزوجية", build:function(g){
+    var A=[0,1.9,0], B=O;
+    g.plane([A,B,[-1.6,0,.5],[-1.6,1.9,.5]],X,"(X)",[-1,.95,.31]).plane([A,B,[.95,0,-1.25],[.95,1.9,-1.25]],Y,"(Y)",[.72,1.6,-.95]).plane([A,B,[1.4,0,.9],[1.4,1.9,.9]],Z,"(Z)",[.9,.8,.58]);
+    g.seg(A,B,"--ink",4).pt(A,"A",-10,-8).pt(B,"B",0,22);
+  }});
+  Geo3D("figFourPoints", {view:[.2,.35], caption:"الشكل 3-5", label:"مثلثان يشتركان بالضلع BC يمثلان الزاوية الزوجية A-BC-D", build:function(g){
+    var A=[-1.3,-.2,.8], B=[0,1.7,0], C=O, D=[1.3,-.2,.8];
+    g.plane([A,B,C],X).plane([D,B,C],Y).seg(B,C,"--ink",4);
+    g.pt(B,"B",0,-12).pt(C,"C",0,22).pt(A,"A",-10,16).pt(D,"D",10,16);
+  }});
+  Geo3D("figPlaneAngle", {view:[.2,.45], caption:"الشكل 4-5", label:"بناء الزاوية المستوية العائدة CDE عند نقطة D على حرف الزاوية الزوجية", build:function(g){
+    var A=[0,1.9,0], B=O, D=[0,.95,0], C=[-1.25,.95,.625], E=[1.25,.95,.625];
+    g.plane([A,B,[-1.6,0,.8],[-1.6,1.9,.8]],X,"(X)",[-1.2,.35,.6]).plane([A,B,[1.6,0,.8],[1.6,1.9,.8]],Y,"(Y)",[1.2,.35,.6]);
+    g.seg(A,B,"--ink",4).pt(A,"A",0,-12).pt(B,"B",0,22).pt(D,"D",0,-12);
+    g.seg(D,C,HELP).seg(D,E,HELP).pt(C,"C",-10,-6).pt(E,"E",10,-6).right(D,A,C).right(D,A,E).angle(D,C,E);
+  }});
+  Geo3D("figRightDihedral", {view:[.5,.35], caption:"الشكل 5-5", label:"مستوٍ رأسي X قائم فوق مستوٍ أفقي Y بحافة مشتركة AB وزاوية زوجية قائمة", build:function(g){
+    var A=[-1.3,0,0], B=[1.3,0,0], D=O, C=[0,1.3,0], E=[0,0,1.2];
+    g.plane([A,B,[1.3,0,1.6],[-1.3,0,1.6]],Y,"(Y)",[.85,0,1.2]).plane([A,B,[1.3,1.8,0],[-1.3,1.8,0]],X,"(X)",[.85,1.4,0]);
+    g.seg(A,B,"--ink",4).pt(A,"A",-10,6).pt(B,"B",10,6).seg(D,C,HELP).seg(D,E,HELP).right(D,C,E,.22).text([0,.4,.42],"90°",PINK);
+  }});
+})();
+</script>
 </body>
 </html>
