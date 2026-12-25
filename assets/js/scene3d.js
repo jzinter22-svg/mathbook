@@ -17,7 +17,6 @@ function Scene(host,o){
   host.classList.add("fig3d");
   var box=el("div","fig3d-box","",host),cv=s.cv=el("canvas","","",box);
   cv.setAttribute("role","img");cv.setAttribute("aria-label",o.label+". يمكن تحريكه بالسحب أو بأسهم لوحة المفاتيح");cv.tabIndex=0;
-  s.wait=el("div","fig3d-wait","",box);s.msg=el("p","","يظهر الرسم مع الحل",s.wait);
   var bar=el("div","fig3d-bar","",host);el("p","fig3d-hint","👆 اسحب بإصبعك لتدوير الرسم",bar);
   function btn(t,f){var b=el("button","neu-btn",t,bar);b.type="button";b.onclick=f;}
   btn("إعادة الرسم",function(){s.v=s.home.slice();s.zoom=1;s.play();});
@@ -46,11 +45,13 @@ Scene.prototype={
     if(!s.flat)a[0]=((a[0]-to[0]+P)%(2*P)+2*P)%(2*P)-P+to[0];
     if(calm.matches){s.v=to.slice();return s.draw();}
     (function f(t){var k=lim((t-t0)/400,0,1);k=k*k*(3-2*k);s.v=[a[0]+(to[0]-a[0])*k,a[1]+(to[1]-a[1])*k];s.draw();if(k<1)s.tr=requestAnimationFrame(f);})(t0);},
-  play:function(){var s=this,t0=performance.now(),total=0;cancelAnimationFrame(s.pl);s.wait.hidden=true;s.host.classList.add("on");s.steps.forEach(function(q){total+=q;});
+  play:function(){var s=this,t0=performance.now(),total=0;cancelAnimationFrame(s.pl);s.steps.forEach(function(q){total+=q;});
     if(calm.matches){s.T=1e9;return s.draw();}
     (function f(t){var e=Math.max(0,t-t0);s.T=e;s.draw();if(e<total)s.pl=requestAnimationFrame(f);else{s.T=1e9;s.draw();}})(t0);},
-  show:function(){var s=this;cancelAnimationFrame(s.pl);s.T=1e9;s.wait.hidden=true;s.host.classList.add("on");s.draw();},
-  blank:function(){var s=this;cancelAnimationFrame(s.pl);s.T=0;s.zoom=1;s.v=s.home.slice();s.host.classList.remove("on");s.wait.hidden=false;s.draw();},
+  show:function(){var s=this;cancelAnimationFrame(s.pl);s.T=1e9;s.seen(true);s.draw();},
+  /* while the solution is closed the figure takes no room at all: no empty card */
+  hide:function(){var s=this;cancelAnimationFrame(s.pl);s.zoom=1;s.v=s.home.slice();s.seen(false);},
+  seen:function(on){this.host.classList.toggle("on",on);var p=this.host.closest(".sol-split");if(p)p.classList.toggle("no-fig",!on);},
   /* one drawing step; spread: its parts appear one after another */
   step:function(ms,fn,spread){var s=this,t=0,a=s.items.length,n;s.steps.forEach(function(q){t+=q;});fn();n=s.items.length-a;
     for(var i=a;i<a+n;i++){var it=s.items[i],k=it.at!=null?it.at:spread?(i-a)/n:0,l=it.at!=null?it.len:spread?1/n:1;it.t0=t+k*ms;it.t1=t+(k+l)*ms;}
@@ -133,7 +134,7 @@ window.Scene3D=function(id,o){var h=document.getElementById(id);if(!h)return nul
 function bind(s){
   var card=s.host.closest(".example"),st=card&&card.querySelector(".hidden-steps");
   if(!st||s.o.now)return s.show();  /* now: the figure belongs to the question itself */
-  function sync(){if(st.classList.contains("shown"))s.show();else s.blank();}
+  function sync(){if(st.classList.contains("shown"))s.show();else s.hide();}
   new MutationObserver(sync).observe(st,{attributes:true,attributeFilter:["class"]});sync();
 }
 function all(){scenes.forEach(function(s){s.draw();});}
