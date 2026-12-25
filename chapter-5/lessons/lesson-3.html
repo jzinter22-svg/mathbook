@@ -64,10 +64,10 @@
             <text x="350" y="65" class="geo-label" font-size="16" fill="#7c6fee">D</text>
             <line x1="340" y1="205" x2="340" y2="70" stroke="#17324a" stroke-width="2.8"/>
             <rect x="326" y="188" width="14" height="14" fill="none" stroke="#e6394a" stroke-width="2"/>
-            <text x="356" y="145" font-size="13" fill="var(--text-secondary)" font-family="Cairo,sans-serif">5 cm</text>
-            <text x="205" y="188" font-size="13" fill="var(--text-secondary)" font-family="Cairo,sans-serif">10 cm</text>
+            <text x="356" y="145" font-size="13" fill="var(--text-secondary)" font-family="Cairo,sans-serif" direction="ltr">5 cm</text>
+            <text x="205" y="188" font-size="13" fill="var(--text-secondary)" font-family="Cairo,sans-serif" direction="ltr">10 cm</text>
             <path d="M 118 190 A 30 30 0 0 1 128 208" fill="none" stroke="#ff6b9d" stroke-width="2"/>
-            <text x="122" y="220" font-size="12" fill="#ff6b9d" font-family="Cairo,sans-serif">30°</text>
+            <text x="122" y="220" text-anchor="end" font-size="12" fill="#ff6b9d" font-family="Cairo,sans-serif">30°</text>
             <circle cx="140" cy="222" r="4" fill="#17324a"/>
             <text x="120" y="238" class="geo-label" font-size="14" fill="#17324a">E</text>
             <line x1="140" y1="222" x2="340" y2="205" stroke="#7c6fee" stroke-width="1.8" stroke-dasharray="4 3"/>
@@ -555,128 +555,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>1.</span><span>في المثال 1، لماذا نرسم $\overrightarrow{BE}\perp\overleftrightarrow{AC}$ أولاً قبل استخدام مبرهنة الأعمدة الثلاثة؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>لأن $B$ نقطة عشوائية لا علاقة لها بالحل</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لتحديد طول $AB$ فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن $BE$ مسقط $DE$ على المستوي، ومبرهنة الأعمدة الثلاثة تربط عمودية المسقط بعمودية المائل</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأنها خطوة اختيارية يمكن حذفها</span></label>
-        </div>
-        <div class="quiz-explain">مبرهنة الأعمدة الثلاثة تحتاج أولاً مسقطاً عمودياً على المستقيم (هنا $BE$) لنستنتج أن المائل $DE$ عمودي عليه أيضاً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>2.</span><span>في المثال 2، الاستنتاج $\overrightarrow{ED}\perp\overleftrightarrow{CF}$ اعتمد بشكل أساسي على:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>حساب طول $ED$ مباشرة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نتيجة مبرهنة الأعمدة الثلاثة: بما أن $E$ مسقط $B$ على $(CAF)$ <span class="ar-safe">و</span> المائل $\overrightarrow{BD}\perp\overleftrightarrow{CF}$، فإن مسقطه $\overrightarrow{ED}$ عمودي على $\overleftrightarrow{CF}$ أيضاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>حساب زاوية $CAB$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>استخدام تطابق مثلثات</span></label>
-        </div>
-        <div class="quiz-explain">من الجزء الأول $\overrightarrow{BE}\perp(CAF)$، أي أن $E$ هو مسقط $B$ العمودي على $(CAF)$. وبما أن $\overrightarrow{BD}\perp\overleftrightarrow{CF}$ (معطى) <span class="ar-safe">و</span> $\overleftrightarrow{CF}\subseteq(CAF)$، فبنتيجة مبرهنة الأعمدة الثلاثة يكون مسقطها $\overrightarrow{ED}$ عمودياً على $\overleftrightarrow{CF}$ أيضاً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>في المثال 3، المستوي المساعد $(Z)$ عُرِّف كـ:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>مستوي المستقيمين المتقاطعين $\overrightarrow{BC},\overrightarrow{BD}$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>مستوي النقطة $A$ فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نفس المستوي $(Y)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>مستوي عمودي على $\overleftrightarrow{CD}$ فقط</span></label>
-        </div>
-        <div class="quiz-explain">$(Z)$ هو المستوي الوحيد الذي يحتوي المستقيمين المتقاطعين $BC,BD$، وقد استُخدم لإثبات $(X)\perp(Z)$ أولاً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>في تمرين السؤال 4، لإثبات $BD=CD$ استخدمنا في النهاية:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>نظرية فيثاغورس فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>حساب المثلثات (الجيب وجيب التمام)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>تعريف الزاوية الزوجية فقط دون تطابق مثلثات</span></label>
-          <label class="quiz-opt"><input type="radio"><span>تطابق المثلثين $DEB$ <span class="ar-safe">و</span> $DEC$ (ض.ز.ض)</span></label>
-        </div>
-        <div class="quiz-explain">بعد إثبات $BE=CE$ وأن الزاويتين عند $E$ قائمتان <span class="ar-safe">و</span> $DE$ ضلع مشترك، تطابق المثلثين بحالة (ض.ز.ض) يعطي $BD=CD$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>في السؤال 6، الخطوة الحاسمة التي مكّنتنا من إثبات $(CDA)\perp(CDB)$ هي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>حساب طول القطر $AB$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>إثبات أن $\overrightarrow{DB}$ عمودي على مستوي $(ACD)$ بأكمله</span></label>
-          <label class="quiz-opt"><input type="radio"><span>افتراض أن $D$ منتصف القطر</span></label>
-          <label class="quiz-opt"><input type="radio"><span>إثبات توازي $AC$ مع $DB$</span></label>
-        </div>
-        <div class="quiz-explain">بمجرد إثبات $\overrightarrow{DB}\perp(ACD)$، ينطبق مباشرة نص مبرهنة 8 لإثبات تعامد المستويين لأن $(CDB)$ يحوي $DB$.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>لإيجاد قياس زاوية زوجية عددياً: أنشئ الزاوية المستوية العائدة أولاً (غالباً بمساعدة مبرهنة الأعمدة الثلاثة)، ثم استخدم حساب المثلثات.</span></li>
-        <li><span>لإثبات تعامد مستقيم مع مستوٍ: ابحث عن مستقيمين متقاطعين في ذلك المستوي كلاهما عمودي على المستقيم المطلوب.</span></li>
-        <li><span>لإثبات تعامد مستويين: ابحث عن مستقيم في أحدهما عمودي على الآخر (مبرهنة 8)، أو استخدم الزاوية الزوجية القائمة مباشرة.</span></li>
-        <li><span>المستوي المساعد (مستوي مستقيمين متقاطعين) أداة أساسية في براهين تعامد المستويات المركّبة.</span></li>
-        <li><span>الزاوية المحيطية على القطر قائمة دائماً — أداة مفيدة عند ظهور دائرة في مسألة فراغية.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l3" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع لاستراتيجيات حل مسائل تعامد المستويات.</p>
-      <div class="mindmap-wrap diagram-wrap hidden-steps" id="mindmap-l3">
-        <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الثالث">
-          <line x1="410" y1="180" x2="150" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="150" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="180" r="58" fill="#7c6fee"/>
-            <text x="410" y="176" text-anchor="middle" fill="#fff" font-weight="800" font-size="14" font-family="Cairo,sans-serif">استراتيجيات</text>
-            <text x="410" y="195" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">الحل</text></g>
-
-          <g><circle cx="150" cy="80" r="48" fill="#3fa9f5"/>
-            <text x="150" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="12" font-family="Cairo,sans-serif">قياس عددي</text>
-            <text x="150" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">⟵ عائدة</text></g>
-
-          <g><circle cx="670" cy="80" r="48" fill="#2fd18f"/>
-            <text x="670" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="12" font-family="Cairo,sans-serif">مستوٍ ⊥</text>
-            <text x="670" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">مستقيمين متقاطعين</text></g>
-
-          <g><circle cx="150" cy="280" r="48" fill="#ffab5e"/>
-            <text x="150" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="12" font-family="Cairo,sans-serif">مستوٍ مساعد</text>
-            <text x="150" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">Z</text></g>
-
-          <g><circle cx="670" cy="280" r="48" fill="#ff6b9d"/>
-            <text x="670" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="12" font-family="Cairo,sans-serif">زاوية محيطية</text>
-            <text x="670" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">على القطر = 90°</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الخامس · الهندسة الفراغية — الدرس 3: تطبيقات على تعامد المستويات</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch5.js"></script>
 </body>
 </html>
