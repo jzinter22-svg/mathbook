@@ -12,6 +12,7 @@
     chtml: { scale: 1.02 }
   };
 </script>
+<script src="../../assets/js/mathjax-arabic.js"></script>
 <script src="../../assets/mathjax/tex-mml-chtml.js" id="MathJax-script" async></script>
 </head>
 <body data-page="lessons/lesson-5.html">
@@ -457,26 +458,34 @@
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-purple)">① الثابت يخرج من التكامل</strong>
           <div class="mj-scroll">$$\int_a^b kf(x)\,dx=k\int_a^b f(x)\,dx$$</div>
+          <p style="margin:.6rem 0 0;color:var(--text-secondary)">مثال:</p>
+          <div class="mj-scroll">$$\begin{aligned}&\int_2^4 2x\,dx=\big[x^2\big]_2^4=16-4=12\\ &2\int_2^4 x\,dx=2\left[\frac{x^2}{2}\right]_2^4\\ &=2(8-2)=12\end{aligned}$$</div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-purple)">② الحدّان متساويان ⇒ صفر</strong>
           <div class="mj-scroll">$$\int_a^a f(x)\,dx=0$$</div>
+          <p style="margin:.6rem 0 0;color:var(--text-secondary)">مثال:</p>
+          <div class="mj-scroll">$$\int_2^2 2x\,dx=\big[x^2\big]_2^2=4-4=0$$</div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-purple)">③ عكس الحدين يعكس الإشارة</strong>
           <div class="mj-scroll">$$\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx$$</div>
+          <p style="margin:.6rem 0 0;color:var(--text-secondary)">مثال:</p>
+          <div class="mj-scroll">$$\begin{aligned}&\int_2^4 2x\,dx=\big[x^2\big]_2^4=16-4=12\\ &\int_4^2 2x\,dx=\big[x^2\big]_4^2=4-16=-12\end{aligned}$$</div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-purple)">④ تجزئة الفترة</strong>
           <div class="mj-scroll">$$\int_a^b f=\int_a^c f+\int_c^b f\;,\;\; c\in[a,b]$$</div>
+          <p style="margin:.6rem 0 0;color:var(--text-secondary)">مثال:</p>
+          <div class="mj-scroll">$$\begin{aligned}&\int_2^4 2x\,dx=12\\ &\int_2^3 2x\,dx+\int_3^4 2x\,dx\\ &=(9-4)+(16-9)=5+7=12\end{aligned}$$</div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-pink)">⑤ الدالة الفردية على فترة متناظرة</strong>
-          <div class="mj-scroll">$$\int_{-a}^{a} f(x)\,dx=0 \quad\text{إذا } f(-x)=-f(x)$$</div>
+          <div class="mj-scroll">$$\int_{-a}^{a} f(x)\,dx=0 \quad f(-x)=-f(x)\ \text{إذا}$$</div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-pink)">⑥ الدالة الزوجية على فترة متناظرة</strong>
-          <div class="mj-scroll">$$\int_{-a}^{a} f(x)\,dx=2\int_0^a f(x)\,dx \quad\text{إذا } f(-x)=f(x)$$</div>
+          <div class="mj-scroll">$$\int_{-a}^{a} f(x)\,dx=2\int_0^a f(x)\,dx \quad f(-x)=f(x)\ \text{إذا}$$</div>
         </div>
         <div class="neu-inset" style="padding:1.1rem 1.2rem">
           <strong style="color:var(--accent-blue)">⑦ تكامل المجموع والفرق</strong>
