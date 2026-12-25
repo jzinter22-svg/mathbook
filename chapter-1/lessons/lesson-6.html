@@ -53,28 +53,29 @@
   <section class="section fade-up">
     <div class="card neu">
       <h3 style="margin-top:0">📐 الشكل 1-1: تمثيل نقطة على المستوي المركب</h3>
-      <div class="mindmap-wrap"><svg id="figPoint" width="420" height="320" viewBox="0 0 420 320" role="img" aria-label="تمثيل نقطة P على المستوي المركب"></svg></div>
+      <div class="sol-split"><div class="sol-main">
       <p style="color:var(--text-secondary);text-align:center;margin-top:.3rem">العدد $z=x+yi$ يقابل النقطة $P(x,y)$ والمتجه $\overrightarrow{OP}$.</p>
+      </div><div class="sol-fig" id="figPoint"></div></div>
     </div>
   </section>
 
   <section class="section fade-up">
     <div class="def-box">
       <span class="def-label">📌 التمثيل الهندسي للجمع (قاعدة متوازي الأضلاع)</span>
+      <div class="sol-split"><div class="sol-main">
       <p style="margin:.3rem 0">إذا كان $z_1=a_1+b_1i,\; z_2=a_2+b_2i$ ممثَّلين بالنقطتين $P_1(a_1,b_1),\,P_2(a_2,b_2)$، فإن ناتج الجمع $z_1+z_2$ يُمثَّل بالنقطة $P_3(a_1+a_2,\,b_1+b_2)$، حيث:</p>
       <div class="mj-scroll">$$\overrightarrow{OP_1}+\overrightarrow{OP_2}=\overrightarrow{OP_3}$$</div>
       <p style="margin:.3rem 0">وهذا يعني هندسياً: إذا أكملنا متوازي أضلاع ضلعاه $\overrightarrow{OP_1}$ و $\overrightarrow{OP_2}$، فإن قطره الخارج من $O$ يمثّل $z_1+z_2$.</p>
-      <div class="mindmap-wrap"><svg id="figSum" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="جمع عددين مركبين بمتوازي الأضلاع: OP3 هو قطر متوازي الأضلاع الذي ضلعاه OP1 وOP2"></svg></div>
-      <p style="color:var(--text-secondary);text-align:center;margin:.3rem 0 0">الشكل 1-2</p>
+      </div><div class="sol-fig" id="figSum"></div></div>
     </div>
   </section>
 
   <section class="section fade-up">
     <div class="def-box">
       <span class="def-label">📌 التمثيل الهندسي للطرح</span>
+      <div class="sol-split"><div class="sol-main">
       <p style="margin:.3rem 0">بما أن $z_1-z_2=z_1+(-z_2)$، فإن المتجه $-z_2$ يُحصل عليه بيانياً بتدوير $\overrightarrow{OP_2}$ حول نقطة الأصل بزاوية مقدارها $180°$، ثم نطبّق قاعدة متوازي الأضلاع على $\overrightarrow{OP_1}$ و $\overrightarrow{OP_2}(-)$ كما في الجمع.</p>
-      <div class="mindmap-wrap"><svg id="figDiff" width="420" height="320" viewBox="0 0 420 320" role="img" aria-label="طرح عددين مركبين: تدوير OP2 بزاوية 180 درجة ثم إكمال متوازي الأضلاع مع OP1"></svg></div>
-      <p style="color:var(--text-secondary);text-align:center;margin:.3rem 0 0">الشكل 1-3</p>
+      </div><div class="sol-fig" id="figDiff"></div></div>
     </div>
   </section>
 
@@ -87,6 +88,7 @@
         <button class="neu-btn" data-reveal-steps="steps-ex1g">إظهار الحل</button>
       </div>
       <div class="example-problem">مثّل العملية الآتية هندسياً بشكل أرجاند: $(1+2i)+(3-4i)$.</div>
+      <div class="sol-split"><div class="sol-main">
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجمع جبرياً أولاً، ثم نمثّل الجمع هندسياً بقاعدة متوازي الأضلاع (جمع المتجهات)</p>
       </div>
@@ -108,10 +110,8 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( P_3(4,-2) \quad\Leftrightarrow\quad 4-2i \quad ✓ \)</div></div>
         </div></li>
       </ol>
-      <div class="neu-inset" style="padding:1rem;margin-top:.5rem">
-        <div class="mindmap-wrap"><svg id="figEx1a" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="شكل أرجاند يمثل جمع العددين المركبين بقاعدة متوازي الأضلاع"></svg></div>
-      </div>
       <div class="exercise-final">✓ القطر $\overrightarrow{OP_3}$ يصل إلى النقطة $(4,-2)$، أي $(1+2i)+(3-4i)=4-2i$. ∎</div>
+      </div><div class="sol-fig" id="figEx1a"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -120,6 +120,7 @@
         <button class="neu-btn" data-reveal-steps="steps-ex2g">إظهار الحل</button>
       </div>
       <div class="example-problem">مثّل العملية الآتية هندسياً بشكل أرجاند: $(5-2i)-(2-3i)$.</div>
+      <div class="sol-split"><div class="sol-main">
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $z_1-z_2=z_1+(-z_2)$، فنمثّل الطرح كجمع مع النظير الجمعي (المتجه المدوَّر $180°$)</p>
       </div>
@@ -141,10 +142,26 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( P_3(3,1) \quad\Leftrightarrow\quad 3+i \quad ✓ \)</div></div>
         </div></li>
       </ol>
-      <div class="neu-inset" style="padding:1rem;margin-top:.5rem">
-        <div class="mindmap-wrap"><svg id="figEx1b" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="شكل أرجاند يمثل طرح العددين المركبين بقاعدة متوازي الأضلاع"></svg></div>
-      </div>
       <div class="exercise-final">✓ الفرق يصل إلى النقطة $(3,1)$، أي $(5-2i)-(2-3i)=3+i$. ∎</div>
+      </div><div class="sol-fig" id="figEx1b"></div></div>
+    </div>
+  </section>
+
+  <section class="section fade-up" id="mistakes" data-navlabel="⚠️ الأخطاء الشائعة">
+    <div class="card neu">
+      <h2>⚠️ الأخطاء الشائعة</h2>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> تبديل الإحداثيين عند تمثيل العدد.<br><b>مثال:</b> تمثيل $3-4i$ بالنقطة $(-4,3)$.<br><b>الصواب:</b> الجزء الحقيقي على المحور الأفقي والتخيلي على العمودي: $(3,-4)$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> الخلط بين المرافق والنظير الجمعي في الرسم.<br><b>مثال:</b> للعدد $z=6-2i$ يُرسم $-z$ عند $(6,2)$.<br><b>الصواب:</b> $\bar z=6+2i$ انعكاس حول المحور الحقيقي، أما $-z=-6+2i$ فهو دوران $180°$ حول نقطة الأصل.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> رسم متوازي أضلاع الطرح على $P_1$ و $P_2$ نفسيهما.<br><b>مثال:</b> في $(5-2i)-(2-3i)$ يُستخدم المتجه إلى $(2,-3)$، فينتج الجمع لا الطرح.<br><b>الصواب:</b> نستخدم النظير الجمعي للعدد الثاني، أي المتجه إلى $(-2,3)$.</span>
+      </div>
     </div>
   </section>
 
@@ -158,14 +175,15 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1a">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب النظير الجمعي للعدد المركب $z_1=1+4i$، ثم مثّله مع نظيره في شكل أرجاند.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">النظير الجمعي (نغيّر إشارة الجزءين معاً)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -z_1=-1-4i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ1a" width="360" height="320" viewBox="0 0 360 320" role="img" aria-label="شكل أرجاند يمثل z1 ونظيره الجمعي"></svg></div>
       <div class="exercise-final">✓ $-z_1=-1-4i$؛ العدد ونظيره متماثلان بالانعكاس حول نقطة الأصل $O$ (دوران $180°$). ∎</div>
+      </div><div class="sol-fig" id="figPQ1a"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -174,14 +192,15 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1b">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب النظير الجمعي للعدد المركب $z_2=-2+2i$، ثم مثّله مع نظيره في شكل أرجاند.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">النظير الجمعي</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -z_2=2-2i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ1b" width="360" height="320" viewBox="0 0 360 320" role="img" aria-label="شكل أرجاند يمثل z2 ونظيره الجمعي"></svg></div>
       <div class="exercise-final">✓ $-z_2=2-2i$. ∎</div>
+      </div><div class="sol-fig" id="figPQ1b"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -190,14 +209,15 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1c">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب النظير الجمعي للعدد المركب $z_3=-3i$، ثم مثّله مع نظيره في شكل أرجاند.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">النظير الجمعي</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -z_3=3i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ1c" width="360" height="320" viewBox="0 0 360 320" role="img" aria-label="شكل أرجاند يمثل z3 ونظيره الجمعي"></svg></div>
       <div class="exercise-final">✓ $-z_3=3i$. ∎</div>
+      </div><div class="sol-fig" id="figPQ1c"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -206,14 +226,15 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2a">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب مرافق العدد المركب $z_1=3+5i$، ثم مثّله مع مرافقه في شكل أرجاند.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المرافق (نغيّر إشارة الجزء التخيلي فقط)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z_1=3-5i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ2a" width="360" height="320" viewBox="0 0 360 320" role="img" aria-label="شكل أرجاند يمثل z1 ومرافقه"></svg></div>
       <div class="exercise-final">✓ $\bar z_1=3-5i$؛ العدد ومرافقه متماثلان بالانعكاس حول المحور الحقيقي. ∎</div>
+      </div><div class="sol-fig" id="figPQ2a"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -222,14 +243,15 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2b">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب مرافق العدد المركب $z_2=-4+3i$، ثم مثّله مع مرافقه في شكل أرجاند.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المرافق</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z_2=-4-3i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ2b" width="360" height="320" viewBox="0 0 360 320" role="img" aria-label="شكل أرجاند يمثل z2 ومرافقه"></svg></div>
       <div class="exercise-final">✓ $\bar z_2=-4-3i$. ∎</div>
+      </div><div class="sol-fig" id="figPQ2b"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -238,14 +260,15 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2c">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب مرافق العدد المركب $z_3=i$، ثم مثّله مع مرافقه في شكل أرجاند.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المرافق</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z_3=-i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ2c" width="360" height="320" viewBox="0 0 360 320" role="img" aria-label="شكل أرجاند يمثل z3 ومرافقه"></svg></div>
       <div class="exercise-final">✓ $\bar z_3=-i$. ∎</div>
+      </div><div class="sol-fig" id="figPQ2c"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -254,18 +277,19 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $z=6-2i$، فمثّل على المستوي المركب بشكل أرجاند: $z,\; \bar z,\; (-z)$.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحسب المرافق والنظير الجمعي</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z=6+2i\,,\qquad -z=-6+2i \)</div></div>
         </div></li>
       </ol>
-      <div class="mindmap-wrap"><svg id="figPQ3" width="420" height="360" viewBox="0 0 420 360" role="img" aria-label="شكل أرجاند يمثل العدد z ومرافقه ونظيره الجمعي معاً"></svg></div>
       <div class="callout tip" style="margin-top:.8rem">
         <span class="icon">💡</span>
         <span>لاحظ أن $\bar z$ هو انعكاس $z$ حول المحور الحقيقي، بينما $-z$ هو انعكاس $z$ حول نقطة الأصل (دوران $180°$) — و $-\bar z$ (غير مطلوب هنا) سيكون انعكاساً حول المحور التخيلي.</span>
       </div>
       <div class="exercise-final">✓ $\bar z=6+2i$، $-z=-6+2i$. ∎</div>
+      </div><div class="sol-fig" id="figPQ3"></div></div>
     </div>
   </section>
 
@@ -274,165 +298,61 @@
 
 <footer class="site-footer">الفصل الأول · الأعداد المركبة — الدرس 6: التمثيل الهندسي للأعداد المركبة</footer>
 
-<script src="../../assets/js/plot.js"></script>
+<script src="../../assets/js/scene3d.js"></script>
 <script src="../../assets/js/site-ch1.js"></script>
 <script>
 (function(){
-  var ns = "http://www.w3.org/2000/svg";
-  var PALETTE = ["#7c6fee","#3fa9f5","#ff6b9d","#2fd18f","#ffab5e"];
+  var BLUE="--line", ORANGE="--mark", RED="--mark-text", GREEN="--accent-green", FAINT="--text-faint";
 
-  function vec(svg, mapper, x, y, color, label, opts){
-    opts = opts || {};
-    var p0 = mapper.toPx(0,0);
-    var p1 = mapper.toPx(x,y);
-    var line = document.createElementNS(ns,"line");
-    line.setAttribute("x1",p0[0]); line.setAttribute("y1",p0[1]);
-    line.setAttribute("x2",p1[0]); line.setAttribute("y2",p1[1]);
-    line.setAttribute("stroke",color); line.setAttribute("stroke-width", opts.width||3);
-    line.setAttribute("stroke-linecap","round");
-    if(opts.dashed) line.setAttribute("stroke-dasharray","5 4");
-    svg.appendChild(line);
-    var dot = document.createElementNS(ns,"circle");
-    dot.setAttribute("cx",p1[0]); dot.setAttribute("cy",p1[1]); dot.setAttribute("r","5");
-    dot.setAttribute("fill",color);
-    svg.appendChild(dot);
-    if(label){
-      var t = document.createElementNS(ns,"text");
-      t.setAttribute("x", p1[0] + (x>=0?8:-8));
-      t.setAttribute("y", p1[1] - 8);
-      if(x<0) t.setAttribute("text-anchor","end");
-      t.setAttribute("font-size","13"); t.setAttribute("font-weight","800");
-      t.setAttribute("font-family","Cairo,sans-serif"); t.setAttribute("fill",color);
-      t.setAttribute("direction","ltr");
-      t.setAttribute("style","unicode-bidi:bidi-override;direction:ltr");
-      if(label.indexOf("̄") !== -1){
-        // combining macron (used for the conjugate bar, e.g. "z̄₁") doesn't
-        // shape reliably in SVG <text>; render the barred letter as an overlined tspan instead.
-        label.split("").forEach(function(ch, i){
-          var nextIsMacron = label[i+1] === "̄";
-          if(ch === "̄") return;
-          var span = document.createElementNS(ns, "tspan");
-          if(nextIsMacron) span.setAttribute("style", "text-decoration:overline");
-          span.textContent = ch;
-          t.appendChild(span);
-        });
-      } else {
-        t.textContent = label;
-      }
-      svg.appendChild(t);
-    }
+  /* arrow from O with its end point; the label sits on the outer side */
+  function vec(s, x, y, color, label, w){
+    s.step(600, function(){ s.arrow([0,0], [x,y], color, w); });
+    s.step(300, function(){ s.dot([x,y], color, label, x<0?-9:9, y<0?18:-9); });
   }
-  function dashedFrom(svg, mapper, x1, y1, x2, y2, color){
-    var p1 = mapper.toPx(x1,y1), p2 = mapper.toPx(x2,y2);
-    var l = document.createElementNS(ns,"line");
-    l.setAttribute("x1",p1[0]); l.setAttribute("y1",p1[1]);
-    l.setAttribute("x2",p2[0]); l.setAttribute("y2",p2[1]);
-    l.setAttribute("stroke",color); l.setAttribute("stroke-width","1.6");
-    l.setAttribute("stroke-dasharray","4 4"); l.setAttribute("opacity",".6");
-    svg.appendChild(l);
+  /* parallelogram on OA and OB, then its diagonal */
+  function sum(s, a, b, label){
+    var c = [a[0]+b[0], a[1]+b[1]];
+    s.step(700, function(){ s.dash(a, c, GREEN).dash(b, c, BLUE); });
+    s.step(500, function(){ s.solid([[0,0], a, c, b], ORANGE, .5); });
+    vec(s, c[0], c[1], RED, label, 4);
+  }
+  function argand(id, x, y, label, build, caption, tick){
+    Scene3D(id, {x:x, y:y, equal:1, nx:"Re", ny:"Im", tx:tick, ty:tick, label:label, caption:caption, build:build});
   }
 
-  // Figure: single point representation
-  (function(){
-    var svg = document.getElementById("figPoint");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-5,xmax:5,ymin:-4,ymax:5,step:1,w:420,h:320});
-    vec(svg, mapper, 3, 3, "#7c6fee", "P(3,3) = 3+3i");
-    dashedFrom(svg, mapper, 3,0,3,3,"#7c6fee");
-    dashedFrom(svg, mapper, 0,3,3,3,"#7c6fee");
-  })();
-
-  // Textbook figures 1-2 (sum) and 1-3 (difference)
-  (function(){
-    var svg = document.getElementById("figSum");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-1,xmax:9,ymin:-1,ymax:6,step:1,w:420,h:300});
-    vec(svg, mapper, 5, 1, "#3fa9f5", "P₁(a₁,b₁)");
-    vec(svg, mapper, 1.5, 3, "#ff6b9d", "P₂(a₂,b₂)");
-    vec(svg, mapper, 6.5, 4, "#2fd18f", "P₃", {width:3.5});
-    dashedFrom(svg, mapper, 5,1,6.5,4,"#3fa9f5");
-    dashedFrom(svg, mapper, 1.5,3,6.5,4,"#ff6b9d");
-  })();
-  (function(){
-    var svg = document.getElementById("figDiff");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-5,xmax:7,ymin:-5,ymax:5,step:1,w:420,h:320});
-    vec(svg, mapper, 4, 1, "#3fa9f5", "P₁(a₁,b₁)");
-    vec(svg, mapper, 2, 3, "#ff6b9d", "P₂(a₂,b₂)");
-    vec(svg, mapper, -2, -3, "#ff6b9d", "-P₂", {dashed:true});
-    vec(svg, mapper, 2, -2, "#2fd18f", "P₃", {width:3.5});
-    dashedFrom(svg, mapper, 4,1,2,-2,"#3fa9f5");
-    dashedFrom(svg, mapper, -2,-3,2,-2,"#ff6b9d");
-  })();
-
-  // Example 1: (1+2i)+(3-4i)=4-2i
-  (function(){
-    var svg = document.getElementById("figEx1a");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-2,xmax:6,ymin:-6,ymax:4,step:1,w:420,h:340});
-    vec(svg, mapper, 1, 2, "#3fa9f5", "P₁(1,2)");
-    vec(svg, mapper, 3, -4, "#ff6b9d", "P₂(3,-4)");
-    vec(svg, mapper, 4, -2, "#7c6fee", "P₃(4,-2)", {width:3.5});
-    dashedFrom(svg, mapper, 1,2,4,-2,"#3fa9f5");
-    dashedFrom(svg, mapper, 3,-4,4,-2,"#ff6b9d");
-  })();
-
-  // Example 2: (5-2i)-(2-3i)=3+i
-  (function(){
-    var svg = document.getElementById("figEx1b");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-3,xmax:6,ymin:-4,ymax:4,step:1,w:420,h:340});
-    vec(svg, mapper, 5, -2, "#3fa9f5", "P₁(5,-2)");
-    vec(svg, mapper, 2, -3, "#ff6b9d", "P₂(2,-3)");
-    vec(svg, mapper, -2, 3, "#ff6b9d", "-P₂(-2,3)", {dashed:true});
-    vec(svg, mapper, 3, 1, "#2fd18f", "P₃(3,1)", {width:3.5});
-    dashedFrom(svg, mapper, 5,-2,3,1,"#3fa9f5");
-    dashedFrom(svg, mapper, -2,3,3,1,"#ff6b9d");
-  })();
-
-  // Practice Q1 (a/b/c): each number's additive inverse, plotted independently
-  (function(){
-    var svg = document.getElementById("figPQ1a");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-3,xmax:3,ymin:-5,ymax:5,step:1,w:360,h:320});
-    vec(svg, mapper, 1, 4, "#7c6fee", "z₁(1,4)");
-    vec(svg, mapper, -1, -4, "#ff6b9d", "-z₁(-1,-4)", {dashed:true});
-  })();
-  (function(){
-    var svg = document.getElementById("figPQ1b");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-3,xmax:3,ymin:-3,ymax:3,step:1,w:360,h:320});
-    vec(svg, mapper, -2, 2, "#7c6fee", "z₂(-2,2)");
-    vec(svg, mapper, 2, -2, "#ff6b9d", "-z₂(2,-2)", {dashed:true});
-  })();
-  (function(){
-    var svg = document.getElementById("figPQ1c");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-2,xmax:2,ymin:-4,ymax:4,step:1,w:360,h:320});
-    vec(svg, mapper, 0, -3, "#7c6fee", "z₃(0,-3)");
-    vec(svg, mapper, 0, 3, "#ff6b9d", "-z₃(0,3)", {dashed:true});
-  })();
-
-  // Practice Q2 (a/b/c): each number's conjugate, plotted independently
-  (function(){
-    var svg = document.getElementById("figPQ2a");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-2,xmax:5,ymin:-6,ymax:6,step:1,w:360,h:320});
-    vec(svg, mapper, 3, 5, "#7c6fee", "z₁(3,5)");
-    vec(svg, mapper, 3, -5, "#ff6b9d", "z̄₁(3,-5)", {dashed:true});
-  })();
-  (function(){
-    var svg = document.getElementById("figPQ2b");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-5,xmax:2,ymin:-4,ymax:4,step:1,w:360,h:320});
-    vec(svg, mapper, -4, 3, "#7c6fee", "z₂(-4,3)");
-    vec(svg, mapper, -4, -3, "#ff6b9d", "z̄₂(-4,-3)", {dashed:true});
-  })();
-  (function(){
-    var svg = document.getElementById("figPQ2c");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-2,xmax:2,ymin:-2,ymax:2,step:1,w:360,h:320});
-    vec(svg, mapper, 0, 1, "#7c6fee", "z₃(0,1)");
-    vec(svg, mapper, 0, -1, "#ff6b9d", "z̄₃(0,-1)", {dashed:true});
-  })();
-
-  // Practice Q3: z, zbar, -z for z=6-2i
-  (function(){
-    var svg = document.getElementById("figPQ3");
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-8,xmax:8,ymin:-4,ymax:4,step:1,w:420,h:360});
-    vec(svg, mapper, 6, -2, "#7c6fee", "z=6-2i");
-    vec(svg, mapper, 6, 2, "#3fa9f5", "z̄=6+2i", {dashed:true});
-    vec(svg, mapper, -6, 2, "#ff6b9d", "-z=-6+2i", {dashed:true});
-  })();
+  argand("figPoint", [-2,5], [-2,5], "النقطة P(3,3) تمثل العدد المركب 3+3i على المستوي المركب", function(s){
+    s.step(600, function(){ s.dash([3,0],[3,3],BLUE).dash([0,3],[3,3],BLUE); });
+    vec(s, 3, 3, BLUE, "P(3,3) = 3+3i");
+  }, "الشكل 1-1");
+  argand("figSum", [-1,9], [-1.5,6], "جمع عددين مركبين بمتوازي الأضلاع: OP3 هو قطر متوازي الأضلاع الذي ضلعاه OP1 وOP2", function(s){
+    vec(s, 5, 1, BLUE, "P₁(a₁,b₁)"); vec(s, 1.5, 3, GREEN, "P₂(a₂,b₂)"); sum(s, [5,1], [1.5,3], "P₃");
+  }, "الشكل 1-2");
+  argand("figDiff", [-4,7], [-5,5], "طرح عددين مركبين: تدوير OP2 بزاوية 180 درجة ثم إكمال متوازي الأضلاع مع OP1", function(s){
+    vec(s, 4, 1, BLUE, "P₁(a₁,b₁)"); vec(s, 2, 3, FAINT, "P₂(a₂,b₂)"); vec(s, -2, -3, GREEN, "-P₂"); sum(s, [4,1], [-2,-3], "P₃");
+  }, "الشكل 1-3");
+  argand("figEx1a", [-1.5,5.5], [-5,3], "شكل أرجاند: جمع 1+2i و3−4i بقاعدة متوازي الأضلاع والناتج 4−2i", function(s){
+    vec(s, 1, 2, BLUE, "P₁(1,2)"); vec(s, 3, -4, GREEN, "P₂(3,-4)"); sum(s, [1,2], [3,-4], "P₃(4,-2)");
+  });
+  argand("figEx1b", [-3.5,6.5], [-4,4], "شكل أرجاند: طرح 2−3i من 5−2i بجمع النظير الجمعي والناتج 3+i", function(s){
+    vec(s, 5, -2, BLUE, "P₁(5,-2)"); vec(s, 2, -3, FAINT, "P₂(2,-3)"); vec(s, -2, 3, GREEN, "-P₂(-2,3)"); sum(s, [5,-2], [-2,3], "P₃(3,1)");
+  });
+  /* تمرين (3-1): each number with its additive inverse or conjugate */
+  [["figPQ1a", 1, 4, -1, -4, "z₁(1,4)", "-z₁(-1,-4)", "z1=1+4i ونظيره الجمعي −1−4i متناظران حول نقطة الأصل"],
+   ["figPQ1b", -2, 2, 2, -2, "z₂(-2,2)", "-z₂(2,-2)", "z2=−2+2i ونظيره الجمعي 2−2i متناظران حول نقطة الأصل"],
+   ["figPQ1c", 0, -3, 0, 3, "z₃(0,-3)", "-z₃(0,3)", "z3=−3i ونظيره الجمعي 3i متناظران حول نقطة الأصل"],
+   ["figPQ2a", 3, 5, 3, -5, "z₁(3,5)", "z̄₁(3,-5)", "z1=3+5i ومرافقه 3−5i متناظران حول المحور الحقيقي"],
+   ["figPQ2b", -4, 3, -4, -3, "z₂(-4,3)", "z̄₂(-4,-3)", "z2=−4+3i ومرافقه −4−3i متناظران حول المحور الحقيقي"],
+   ["figPQ2c", 0, 1, 0, -1, "z₃(0,1)", "z̄₃(0,-1)", "z3=i ومرافقه −i متناظران حول المحور الحقيقي"]
+  ].forEach(function(q){
+    var m = Math.max(Math.abs(q[1]), Math.abs(q[2])) + 1;
+    argand(q[0], [-m,m], [-m,m], "شكل أرجاند: "+q[7], function(s){
+      vec(s, q[1], q[2], BLUE, q[5]); vec(s, q[3], q[4], RED, q[6]);
+      s.step(500, function(){ s.dash([q[1],q[2]], [q[3],q[4]], FAINT); });
+    });
+  });
+  argand("figPQ3", [-8,8], [-4,4], "شكل أرجاند: z=6−2i ومرافقه 6+2i ونظيره الجمعي −6+2i", function(s){
+    vec(s, 6, -2, BLUE, "z=6-2i"); vec(s, 6, 2, GREEN, "z̄=6+2i"); vec(s, -6, 2, RED, "-z=-6+2i");
+  }, null, 2);
 })();
 </script>
 </body>

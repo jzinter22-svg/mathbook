@@ -127,3 +127,34 @@ table.ss-table td.hl{box-shadow:0 0 0 2px var(--mark) inset;background:var(--mar
 
 /* figure labels are positioned by their left edge; inheriting the page's rtl flips "(-2,0)" into "(2,0-)" */
 svg text:not([direction]){direction:ltr}
+
+/* ===== Worked solution beside its 3D figure (assets/js/scene3d.js) ===== */
+/* Question on top; worked solution on the right, its figure on the left (page is rtl). */
+.sol-split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.25rem;align-items:start}
+.sol-fig{position:sticky;top:calc(var(--header-h) + 12px);border:1.5px solid var(--ink);border-radius:4px;background:var(--surface);min-width:0;overflow:hidden}
+/* the result and the notes on it wait for "show solution" */
+.steps.hidden-steps:not(.shown)~:is(.exercise-final,.callout){display:none}
+/* tall vector arrows made each note a tiny vertical scroller with a grey bar */
+.step-body,.step-body p{overflow-y:hidden}
+.step-body p{padding-block:.3em}
+.fig3d-box{position:relative}
+.fig3d canvas{display:block;width:100%;height:clamp(230px,58vh,340px)}
+.fig3d.on canvas{touch-action:none;cursor:grab}
+.fig3d.on canvas:active{cursor:grabbing}
+.fig3d canvas:focus-visible{outline:3px solid var(--line);outline-offset:-3px}
+.fig3d-wait{position:absolute;inset:0;display:flex;flex-direction:column;gap:.7rem;align-items:center;justify-content:center;text-align:center;padding:1rem}
+.fig3d-wait[hidden]{display:none}
+.fig3d-wait p{margin:0;padding:.35rem .9rem;background:var(--surface);border:1.5px dashed var(--line);border-radius:4px;color:var(--text-secondary);font-weight:700;font-size:.9rem}
+.fig3d-wait p:empty{display:none}
+.fig3d .neu-btn{min-height:44px;min-width:44px;padding:.2rem .7rem;font-size:.82rem}
+.fig3d-bar{display:flex;gap:.45rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:.4rem .3rem .5rem;border-top:1.5px solid var(--ink)}
+.fig3d:not(.on) .fig3d-bar :is(.neu-btn,.fig3d-hint){visibility:hidden}
+.fig3d-cap{font-size:.82rem;color:var(--text-secondary)}
+.fig3d-hint{flex:1 0 100%;margin:0;text-align:center;color:var(--text-secondary);font-size:.78rem;line-height:1.4}
+/* phones: question, figure, solution; vertical swipes still scroll the page */
+@media (max-width:699.98px){
+  .sol-split{grid-template-columns:minmax(0,1fr);gap:.8rem}
+  .sol-fig{position:static;order:-1}
+  .fig3d canvas{height:260px}
+  .fig3d.on canvas{touch-action:pan-y}
+}
