@@ -106,3 +106,11 @@ table.ss-table td.hl{box-shadow:0 0 0 2px var(--mark) inset;background:var(--mar
 @media (max-width:480px){
   .diagram-wrap svg{max-width:100%}
 }
+
+/* Numbered chapter and lesson cards (the pages set old gradients inline). */
+.lesson-idx{background:var(--ink)!important;color:var(--on-ink);border-radius:4px;box-shadow:none}
+.lesson-card:hover{border-color:var(--line);box-shadow:4px 4px 0 var(--mark)}
+
+/* theme.css strokes this with a gradient that only chapter 4 defines, which
+   left the curve invisible on the other chapter pages. */
+.hero-curve{stroke:var(--line)}
