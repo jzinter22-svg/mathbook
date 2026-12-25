@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 1: مفاهيم عامة والدالة المقابلة — الفصل الرابع</title>
-<meta name="description" content="مفهوم التكامل كعملية عكسية للاشتقاق، والدالة المقابلة، مع أمثلة محلولة خطوة بخطوة وتمرين تفاعلي واختبار ذاتي.">
+<meta name="description" content="مفهوم التكامل كعملية عكسية للاشتقاق، والدالة المقابلة، مع أمثلة محلولة خطوة بخطوة.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
@@ -96,7 +96,7 @@
 
   <section class="section fade-up">
     <div class="card neu">
-      <h2>🧩 لماذا نحتاج ثابتاً $c$؟ — لعبة الدوال المتوازية</h2>
+      <h2>🧩 لماذا نحتاج ثابتاً $c$؟</h2>
       <p>لاحظ الدوال التالية؛ فكلها مختلفة، لكن مشتقتها الأولى واحدة:</p>
       <div class="mj-scroll">
       $$y=x^2 \;,\quad y=x^2+2\;,\quad y=x^2-\sqrt{2}\;,\quad y=x^2-\tfrac{2}{5} \quad\Longrightarrow\quad \dfrac{dy}{dx}=2x \text{ في كل الحالات!}$$
@@ -329,176 +329,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مثال تفاعلي">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: عائلة الدوال المقابلة</h2>
-      <p>حرّك المزلاج لتغيير قيمة ثابت التكامل $c$ في الدالة $F(x)=x^2+c$، ولاحظ كيف تنزلق القطعة المكافئة لأعلى ولأسفل دون أن يتغيّر شكلها أو ميلها عند أي نقطة (لأن المشتقة $F'(x)=2x$ لا تتأثر بـ $c$ إطلاقاً).</p>
-      <div class="io-panel">
-        <div class="mindmap-wrap"><svg id="famPlot" width="520" height="360"></svg></div>
-        <div class="io-row">
-          <label for="cSlider" style="min-width:8rem">ثابت التكامل <b>c</b> = <span id="cVal">0</span></label>
-          <input type="range" id="cSlider" class="neu-range" min="-5" max="5" step="0.5" value="0">
-        </div>
-        <div class="rule-box" id="famFormula">$$F(x) = x^2 + 0$$</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>1.</span><span>الدالة المقابلة $F(x)$ للدالة $f(x)$ يجب أن تحقق:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$F(x) = f(x)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$F(x) = f'(x)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$F'(x) = f(x)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$F''(x) = f(x)$</span></label>
-        </div>
-        <div class="quiz-explain">حسب تعريف 4-1، الدالة المقابلة $F(x)$ تحقق $F'(x)=f(x)$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>2.</span><span>إذا كانت $f(x)=6x^5$، فأي دالة مقابلة للدالة $f$؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$F(x)=6x^6+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$F(x)=x^6+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$F(x)=30x^4+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$F(x)=x^5+c$</span></label>
-        </div>
-        <div class="quiz-explain">اشتقاق $x^6+c$ يعطي $6x^5$، وهو يطابق $f(x)$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>الفرق بين أي دالتين مقابلتين لنفس الدالة $f(x)$ يساوي دائماً:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>عدداً ثابتاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>صفراً دائماً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>دالة خطية في $x$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يمكن تحديده</span></label>
-        </div>
-        <div class="quiz-explain">لأن مشتقتيهما متساويتان دائماً ($f(x)$)، فإن الفرق بينهما ثابت لا يتغير مع $x$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>إذا كانت $F(x)$ الدالة المقابلة لـ $f(x)=ax+b$، وكان $F''(2)=5$، فإن قيمة $a$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$7$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$-3$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$5$</span></label>
-        </div>
-        <div class="quiz-explain">$F'(x)=ax+b \Rightarrow F''(x)=a$، وبما أن $F''(2)=5$ (ثابتة بغض النظر عن $x$) فإن $a=5$ (راجع مثال 4).</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>لماذا لا نستطيع القول إن $F(x)=x^2$ هي الدالة المقابلة الوحيدة لـ $f(x)=2x$؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>لأن $x^2$ غير مستمرة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن إضافة أي ثابت $c$ لا يغيّر المشتقة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن $2x$ ليست مشتقة $x^2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن $x$ يجب أن يكون موجباً فقط</span></label>
-        </div>
-        <div class="quiz-explain">كل دالة من الصيغة $x^2+c$ لها نفس المشتقة $2x$، لذا يوجد عدد لا نهائي من الدوال المقابلة.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>التفاضل والتكامل عمليتان عكسيتان.</span></li>
-        <li><span>الدالة المقابلة $F(x)$ لدالة $f(x)$ تحقق $F'(x)=f(x)$ على فترة معينة.</span></li>
-        <li><span>لكل دالة مستمرة عدد لا نهائي من الدوال المقابلة، تختلف فيما بينها بثابت جمع $c$ فقط.</span></li>
-        <li><span>يُرمز لمجموعة الدوال المقابلة لاحقاً برمز التكامل $\int f(x)\,dx$.</span></li>
-        <li><span>الاشتقاق المتكرر ($F',F''$) يساعد على إيجاد ثوابت مجهولة في الدالة الأصلية.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l1" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع يربط بين مفاهيم الدرس — مثالي للمراجعة قبل الاختبار.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l1">
-        <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الأول">
-          <line x1="410" y1="180" x2="150" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="150" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="180" r="58" fill="#7c6fee"/>
-            <text x="410" y="176" text-anchor="middle" fill="#fff" font-weight="800" font-size="15" font-family="Cairo,sans-serif">الدالة</text>
-            <text x="410" y="195" text-anchor="middle" fill="#fff" font-weight="800" font-size="15" font-family="Cairo,sans-serif">المقابلة</text></g>
-
-          <g><circle cx="150" cy="80" r="48" fill="#3fa9f5"/>
-            <text x="150" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">F'(x)=f(x)</text>
-            <text x="150" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">التعريف</text></g>
-
-          <g><circle cx="670" cy="80" r="48" fill="#2fd18f"/>
-            <text x="670" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">عملية</text>
-            <text x="670" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">عكسية للاشتقاق</text></g>
-
-          <g><circle cx="150" cy="280" r="48" fill="#ffab5e"/>
-            <text x="150" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">+c ثابت</text>
-            <text x="150" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">عدد لا نهائي</text></g>
-
-          <g><circle cx="670" cy="280" r="48" fill="#ff6b9d"/>
-            <text x="670" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">∫f(x)dx</text>
-            <text x="670" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">الرمز</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الرابع · التكامل — الدرس 1: مفاهيم عامة والدالة المقابلة</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site.js"></script>
-<script>
-(function(){
-  var svg = document.getElementById("famPlot");
-  var slider = document.getElementById("cSlider");
-  var cVal = document.getElementById("cVal");
-  var formula = document.getElementById("famFormula");
-  function render(){
-    var c = parseFloat(slider.value);
-    cVal.textContent = c;
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-5,xmax:5,ymin:-6,ymax:10,step:1,w:520,h:360});
-    var ns = "http://www.w3.org/2000/svg";
-    // ghost curves for context
-    [-4,-2,0,2,4].forEach(function(g){
-      if(g===c) return;
-      var d = Ch4Plot.pathD(function(x){return x*x+g;}, -5,5, mapper);
-      var p = document.createElementNS(ns,"path");
-      p.setAttribute("d",d); p.setAttribute("fill","none"); p.setAttribute("stroke","#b3bdcc");
-      p.setAttribute("stroke-width","1.5"); p.setAttribute("opacity","0.35");
-      svg.appendChild(p);
-    });
-    var dMain = Ch4Plot.pathD(function(x){return x*x+c;}, -5,5, mapper);
-    var main = document.createElementNS(ns,"path");
-    main.setAttribute("d",dMain); main.setAttribute("fill","none"); main.setAttribute("stroke","#7c6fee");
-    main.setAttribute("stroke-width","3.5"); main.setAttribute("stroke-linecap","round");
-    svg.appendChild(main);
-    formula.innerHTML = "$$F(x) = x^2 " + (c>=0? "+ "+c : "- "+Math.abs(c)) + "$$";
-    if(window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([formula]);
-  }
-  slider.addEventListener("input", render);
-  document.addEventListener("DOMContentLoaded", render);
-  if(document.readyState !== "loading") render();
-})();
-</script>
 </body>
 </html>
