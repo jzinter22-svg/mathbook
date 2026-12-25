@@ -3,7 +3,7 @@
   "use strict";
 
   var LESSONS = [
-    {href:"index.html",            title:"الصفحة الرئيسية",              root:true},
+    {href:"index.html",            title:"صفحة الفصل",              root:true},
     {href:"lessons/lesson-1.html", title:"1) مفاهيم عامة والدالة المقابلة"},
     {href:"lessons/lesson-2.html", title:"2) قواعد وخواص التكامل غير المحدد"},
     {href:"lessons/lesson-3.html", title:"3) مهارات استخراج قيمة التكامل"},
@@ -52,6 +52,19 @@
     });
   }
 
+  /* A lesson counts as done once the student scrolls down to its closing navigation. */
+  function completeAtLessonEnd(){
+    var nav = document.querySelector(".lesson-nav[data-auto]");
+    var page = document.body.getAttribute("data-page");
+    if(!nav || !LESSONS.some(function(l){ return !l.root && l.href === page; })) return;
+    function check(){
+      if(nav.getBoundingClientRect().top > window.innerHeight) return;
+      window.removeEventListener("scroll", check);
+      window.Ch4.markComplete(page);
+    }
+    window.addEventListener("scroll", check, {passive:true});
+  }
+
   function applyTheme(){
     var t = localStorage.getItem(THEME_KEY);
     if(t) document.documentElement.setAttribute("data-theme", t);
@@ -84,6 +97,12 @@
     actions.className = "header-actions";
     actions.innerHTML = '<button class="neu-icon-btn" id="themeToggle" title="تبديل المظهر" aria-label="تبديل المظهر">🌓</button>';
     actions.insertBefore(toggleBtn, actions.firstChild);
+
+    var homeLink = document.createElement("a");
+    homeLink.className = "neu-btn home-link";
+    homeLink.href = base + "../home.html";
+    homeLink.textContent = "عودة إلى الصفحة الرئيسية";
+    actions.insertBefore(homeLink, actions.firstChild);
 
     header.innerHTML = "";
     var container = document.createElement("div");
@@ -296,8 +315,7 @@
     updateProgressUI();
     revealOnScroll();
     setupStepReveals();
-    if(window.Ch4Quiz) window.Ch4Quiz.init();
-    if(window.Ch4Interactive) window.Ch4Interactive.init();
+    completeAtLessonEnd();
     if(window.MathJax && window.MathJax.typesetPromise){ window.MathJax.typesetPromise(); }
   }
 
