@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رياضيات الثالث المهني</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0a2744;color:#fff;font-family:sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+p{padding:2rem;font-size:1.25rem;line-height:2;text-align:center}
+</style>
+</head>
+<body>
+<noscript><p>هذا العارض لا يشغّل الكتاب. افتح الملف بمتصفح Chrome.</p></noscript>
+<script id="book" type="application/json">@@DATA@@</script>
+<script>
+(function(){
+  "use strict";
+  var BOOK = JSON.parse(document.getElementById("book").textContent);
+  var STORE_KEY = "mathbook_tablet_v1";
+  var store = {}, scrolls = {}, frame = null, current = "", clicked = false;
+  try{ store = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; }catch(e){}
+
+  /* Runs inside each page, before the page's own scripts. */
+  function bridge(saved, startY, anchor){
+    function send(m){ parent.postMessage(m, "*"); }
+    /* Android may refuse localStorage to a local file, so pages use a copy held by the outer page. */
+    Object.defineProperty(window, "localStorage", {configurable:true, value:{
+      getItem:function(k){ return Object.prototype.hasOwnProperty.call(saved, k) ? saved[k] : null; },
+      setItem:function(k, v){ saved[k] = String(v); send({store:saved}); },
+      removeItem:function(k){ delete saved[k]; send({store:saved}); }
+    }});
+    document.addEventListener("click", function(e){
+      var a = e.target.closest && e.target.closest("a[href]");
+      if(!a || e.defaultPrevented) return;
+      e.preventDefault();
+      var href = a.getAttribute("href");
+      if(href.charAt(0) === "#") jump(href.slice(1)); else send({go:href});
+    });
+    function jump(id){
+      var el = document.getElementById(id);
+      if(el) el.scrollIntoView({behavior:"smooth"});
+    }
+    var touched = false, timer;
+    ["touchstart","wheel","keydown","mousedown"].forEach(function(t){
+      window.addEventListener(t, function(){ touched = true; }, {passive:true});
+    });
+    window.addEventListener("scroll", function(){
+      clearTimeout(timer);
+      timer = setTimeout(function(){ send({y:window.scrollY}); }, 120);
+    }, {passive:true});
+    /* Equations change the page's height, so repeat until the old place is reached. */
+    window.addEventListener("load", function(){
+      if(anchor) jump(anchor);
+      if(!startY) return;
+      var tries = 0, t = setInterval(function(){
+        if(touched || ++tries > 30) return clearInterval(t);
+        window.scrollTo({top:startY, behavior:"instant"});
+      }, 100);
+    });
+  }
+
+  function compose(key, startY, anchor){
+    var html = BOOK.pages[key].replace(/\x01([^\x01]+)\x01/g, function(_, path){
+      var text = BOOK.assets[path];
+      return /\.css$/.test(path) ? "<style>" + text + "</style>" : "<script>" + text + "<\/script>";
+    });
+    var args = [store, startY, anchor].map(function(v){ return JSON.stringify(v).replace(/</g, "\\u003c"); }).join(",");
+    var boot = "<script>(" + bridge + ")(" + args + ")<\/script>";
+    return html.replace(/<head>/, function(h){ return h + boot; });
+  }
+
+  function show(){
+    var route = decodeURIComponent(location.hash.slice(1)).split("~");
+    var key = Object.prototype.hasOwnProperty.call(BOOK.pages, route[0]) ? route[0] : "index.html";
+    var startY = clicked ? 0 : (scrolls[key] || 0);
+    clicked = false;
+    current = key;
+    /* A new frame each time: reusing one would add an extra step to the Back button. */
+    var next = document.createElement("iframe");
+    next.title = "صفحة الكتاب";
+    next.srcdoc = compose(key, startY, route[1] || "");
+    if(frame) frame.remove();
+    frame = next;
+    document.body.appendChild(next);
+    document.title = (BOOK.pages[key].match(/<title>([^<]*)/) || [])[1] || document.title;
+  }
+
+  window.addEventListener("message", function(e){
+    if(!frame || e.source !== frame.contentWindow || !e.data) return;
+    var m = e.data;
+    if(m.store){
+      store = m.store;
+      try{ localStorage.setItem(STORE_KEY, JSON.stringify(store)); }catch(err){}
+    }
+    if(typeof m.y === "number") scrolls[current] = m.y;
+    if(m.go){
+      var url = new URL(m.go, "http://book/" + current);
+      var hash = "#" + url.pathname.slice(1) + (url.hash ? "~" + url.hash.slice(1) : "");
+      if(hash === location.hash) return;
+      clicked = true;
+      location.hash = hash;
+    }
+  });
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
+</body>
+</html>

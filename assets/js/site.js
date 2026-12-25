@@ -316,7 +316,7 @@
     revealOnScroll();
     setupStepReveals();
     completeAtLessonEnd();
-    if(window.MathJax && window.MathJax.typesetPromise){ window.MathJax.typesetPromise(); }
+    /* MathJax typesets these pages by itself; a second call here could draw every equation twice. */
   }
 
   if(document.readyState === "loading"){

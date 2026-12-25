@@ -32,4 +32,15 @@
     if(previousReady) previousReady();
     else MathJax.startup.defaultReady();
   };
+
+  /* MathJax scales equations to the height of the surrounding letters. Measuring
+     before Cairo has loaded gives the wrong size, so wait for it (3 s at most). */
+  var previousPageReady = startup.pageReady;
+  startup.pageReady = function(){
+    var fonts = document.fonts ? document.fonts.load("1em Cairo", "xع").catch(function(){}) : null;
+    var limit = new Promise(function(done){ setTimeout(done, 3000); });
+    return Promise.race([fonts, limit]).then(function(){
+      return previousPageReady ? previousPageReady() : MathJax.startup.defaultPageReady();
+    });
+  };
 })();
