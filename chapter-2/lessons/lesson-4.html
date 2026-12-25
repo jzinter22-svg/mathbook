@@ -43,11 +43,12 @@
   <section class="section fade-up" id="content" data-navlabel="💡 التعريف">
     <div class="def-box">
       <span class="def-label">📌 تعريف — القطع الناقص (Ellipse)</span>
+      <div class="sol-split"><div class="sol-main">
       <p style="margin:.3rem 0">هو مجموعة كل النقاط في المستوي التي يكون مجموع بعدي كل منها عن نقطتين معلومتين ثابتتين عدداً ثابتاً. كل من النقطتين المعلومتين تسمى <b>بؤرة</b> (Focus)، والنقطة المنصّفة للمسافة بينهما تسمى <b>مركز القطع الناقص</b> (Center).</p>
       <p style="margin:.3rem 0">إذا كانت $F_1,F_2$ بؤرتي القطع الناقص، فالتعريف ينصّ على أن لأي نقطة $P(x,y)$ على المنحني:</p>
       <div class="mj-scroll">$$\overline{PF_1}+\overline{PF_2} = 2a \qquad \text{أي} \qquad d_1+d_2=2a$$</div>
       <p style="margin:.3rem 0">حيث $2a$ عدد ثابت يمثّل <b>طول المحور الكبير</b> $\overline{V_1V_2}$. والنقطة $C$ منتصف المسافة بين البؤرتين هي المركز، والنقطتان $V_1,V_2$ رأسا القطع الناقص، والنقطتان $B_1,B_2$ قطبا القطع الناقص وتقع عليهما القطعة $\overline{B_1B_2}$ الممثّلة <b>للمحور الصغير</b>.</p>
-      <div class="mindmap-wrap"><svg id="defFigEllipse" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="القطع الناقص: المركز C والبؤرتان F1 وF2 والرأسان V1 وV2 والقطبان B1 وB2، ونقطة P بعداها عن البؤرتين d1 وd2"></svg></div>
+      </div><div class="sol-fig" id="defFigEllipse"></div></div>
     </div>
   </section>
 
@@ -144,6 +145,7 @@
         <button class="neu-btn" data-reveal-steps="steps-ex18">إظهار الحل</button>
       </div>
       <div class="example-problem">قطع ناقص معادلته $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. جد إحداثيي رأسيه وبؤرتيه وقطبيه، وطول كل من محوريه والمسافة بين بؤرتيه، ومقدار اختلافه المركزي، ثم استخرج مساحته ومحيطه، وارسمه.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex18">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بالمقارنة مع $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ (البؤرتان على $X$ لأن $25>16$)</p>
@@ -183,12 +185,10 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
-          <div class="neu" style="padding:1rem;margin-top:.5rem">
-            <div class="mindmap-wrap"><svg id="fig-ex18" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="الرسم البياني للقطع الناقص x^2/25+y^2/16=1"></svg></div>
-          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $C(0,0)$، $V_1(5,0),V_2(-5,0)$، $B_1(0,4),B_2(0,-4)$، $F_1(3,0),F_2(-3,0)$؛ $2a=10,\,2b=8,\,2c=6$؛ $e=0.6$؛ $A=20\pi$، $P=2\sqrt{\tfrac{41}{2}}\,\pi$. ∎</div>
+      </div><div class="sol-fig" id="fig-ex18"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -197,6 +197,7 @@
         <button class="neu-btn" data-reveal-steps="steps-ex19">إظهار الحل</button>
       </div>
       <div class="example-problem">قطع ناقص معادلته $25x^2+9y^2=225$. جد إحداثيي رأسيه وبؤرتيه وقطبيه، وطول كل من محوريه والمسافة بين بؤرتيه، ومقدار اختلافه المركزي، ثم استخرج مساحته ومحيطه، وارسمه.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex19">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $225$: $\dfrac{x^2}{9}+\dfrac{y^2}{25}=1$. بالمقارنة مع $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$ (البؤرتان على $Y$ لأن $25>9$)</p>
@@ -236,12 +237,10 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
-          <div class="neu" style="padding:1rem;margin-top:.5rem">
-            <div class="mindmap-wrap"><svg id="fig-ex19" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="الرسم البياني للقطع الناقص x^2/9+y^2/25=1"></svg></div>
-          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $C(0,0)$، $V_1(0,5),V_2(0,-5)$، $B_1(3,0),B_2(-3,0)$، $F_1(0,4),F_2(0,-4)$؛ $2a=10,\,2b=6,\,2c=8$؛ $e=0.8$؛ $A=15\pi$، $P=2\sqrt{17}\,\pi$. ∎</div>
+      </div><div class="sol-fig" id="fig-ex19"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -372,6 +371,7 @@
   <section class="section fade-up" id="drawing" data-navlabel="🖊️ رسم القطع الناقص">
     <div class="card neu">
       <h2>🖊️ 2-3-3 رسم القطع الناقص</h2>
+      <div class="sol-split"><div class="sol-main">
       <p>لرسم القطع الناقص على الورق البياني لا بد من اتباع الخطوات الآتية:</p>
       <ol class="obj-list">
         <li><span class="obj-num">1</span><span>نعيّن على المستوي الإحداثي موقع الرأسين $V_1(a,0),V_2(-a,0)$ أو $V_1(0,a),V_2(0,-a)$ حسب الحالة.</span></li>
@@ -383,8 +383,24 @@
         <span class="icon">📌</span>
         <span>كما يمكن رسم القطع الناقص عملياً بأخذ خيط طوله أكبر من $\overline{F_1F_2}$، نثبّت طرفيه على بؤرتي القطع $F_1,F_2$ بدبوسين، ثم نشدّ الخيط برأس قلم ونحرّكه على الورقة بحيث يكون الخيط مشدوداً دوماً فينتج شكل القطع الناقص — لأن مجموع بعدي القلم عن الدبوسين (طول الخيط) يبقى ثابتاً في كل موضع.</span>
       </div>
-      <div class="neu" style="padding:1.25rem 1.5rem;margin-top:1rem">
-        <div class="mindmap-wrap"><svg id="pinStringFig" width="460" height="260" viewBox="0 0 460 260" role="img" aria-label="توضيح طريقة رسم القطع الناقص بالخيط والدبوسين"></svg></div>
+      </div><div class="sol-fig" id="pinStringFig"></div></div>
+    </div>
+  </section>
+
+  <section class="section fade-up" id="mistakes" data-navlabel="⚠️ الأخطاء الشائعة">
+    <div class="card neu">
+      <h2>⚠️ الأخطاء الشائعة</h2>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> عدّ المقام الذي تحت $x^2$ هو $a^2$ دائماً.<br><b>مثال:</b> من $\dfrac{x^2}{8}+\dfrac{y^2}{12}=1$ يُكتب $a^2=8$ والبؤرتان على $X$.<br><b>الصواب:</b> $a^2$ هو المقام <b>الأكبر</b>: $a^2=12$، والبؤرتان على المحور $Y$ لأنه تحت $y^2$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> استخدام علاقة القطع الزائد $c^2=a^2+b^2$.<br><b>مثال:</b> للقطع $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$ يُكتب $c^2=25+16=41$.<br><b>الصواب:</b> في القطع الناقص $c^2=a^2-b^2=25-16=9$، ومنها $c=3$.</span>
+      </div>
+      <div class="callout warn" style="margin-top:.8rem">
+        <span class="icon">⚠️</span>
+        <span><b>الخطأ:</b> قراءة $a$ و $b$ قبل جعل الطرف الأيمن يساوي $1$.<br><b>مثال:</b> من $4x^2+36y^2=144$ يُكتب $a^2=36,\;b^2=4$ والبؤرتان على $Y$.<br><b>الصواب:</b> نقسم على $144$ أولاً: $\dfrac{x^2}{36}+\dfrac{y^2}{4}=1$، فالبؤرتان على المحور $X$.</span>
       </div>
     </div>
   </section>
@@ -518,6 +534,7 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل ويمر بنقطتي تقاطع المستقيم الذي معادلته $8x+4y=16$ مع المحورين الإحداثيين، وارسمه.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">تقاطع المستقيم مع المحور $X$ (عند $y=0$) ومع المحور $Y$ (عند $x=0$)</p>
@@ -533,12 +550,10 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=4,\,b=2$، بؤرتان على $Y$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
-          <div class="neu" style="padding:1rem;margin-top:.5rem">
-            <div class="mindmap-wrap"><svg id="fig-pq2" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="الرسم البياني للقطع الناقص x^2/4+y^2/16=1"></svg></div>
-          </div>
         </div></li>
       </ol>
-      <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{4}+\dfrac{y^2}{16}=1$؛ راجع الرسم أعلاه. ∎</div>
+      <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{4}+\dfrac{y^2}{16}=1$؛ راجع الرسم المجاور. ∎</div>
+      </div><div class="sol-fig" id="fig-pq2"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -547,6 +562,7 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وبؤرتاه تنتميان إلى المحور $X$، والمسافة بين بؤرتيه تساوي $6$ وحدات ومجموع طولي محوريه يساوي $18$ وحدة، ثم ارسمه.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$2c=6 \Rightarrow c=3$، و $2a+2b=18 \Rightarrow a+b=9$</p>
@@ -562,12 +578,10 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=5,\,b=4$، بؤرتان على $X$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
-          <div class="neu" style="padding:1rem;margin-top:.5rem">
-            <div class="mindmap-wrap"><svg id="fig-pq3" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="الرسم البياني للقطع الناقص x²/25 + y²/16 = 1"></svg></div>
-          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. ∎</div>
+      </div><div class="sol-fig" id="fig-pq3"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -599,6 +613,7 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وطول محوره الصغير المنطبق على المحور $Y$ يساوي $6$ وحدات ويمر بالنقطة $(5,0)$، وارسمه.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المحور الصغير منطبق على $Y$ ⟵ المحور الكبير على $X$ (بؤرتاه على $X$)؛ $2b=6 \Rightarrow b=3$</p>
@@ -614,12 +629,10 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=5,\,b=3$، بؤرتان على $X$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
-          <div class="neu" style="padding:1rem;margin-top:.5rem">
-            <div class="mindmap-wrap"><svg id="fig-pq5" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="الرسم البياني للقطع الناقص x^2/25+y^2/9=1"></svg></div>
-          </div>
         </div></li>
       </ol>
-      <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$؛ راجع الرسم أعلاه. ∎</div>
+      <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$؛ راجع الرسم المجاور. ∎</div>
+      </div><div class="sol-fig" id="fig-pq5"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -628,6 +641,7 @@
         <button class="neu-btn" data-reveal-steps="steps-pq6">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وإحدى بؤرتيه هي بؤرة القطع المكافئ الذي معادلته $x^2=8y$، وطول محوره الكبير يساوي $16$ وحدة، ثم ارسمه.</div>
+      <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بؤرة القطع المكافئ $x^2=8y$: نقارن مع $x^2=4ay$</p>
@@ -643,12 +657,10 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=8,\,b=2\sqrt{15}\approx7.75$، بؤرتان على $Y$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
-          <div class="neu" style="padding:1rem;margin-top:.5rem">
-            <div class="mindmap-wrap"><svg id="fig-pq6" width="420" height="340" viewBox="0 0 420 340" role="img" aria-label="الرسم البياني للقطع الناقص x²/60 + y²/64 = 1"></svg></div>
-          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{60}+\dfrac{y^2}{64}=1$. ∎</div>
+      </div><div class="sol-fig" id="fig-pq6"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -688,106 +700,31 @@
 
 <footer class="site-footer">الفصل الثاني · القطوع المخروطية — الدرس 4: القطع الناقص</footer>
 
+<script src="../../assets/js/scene3d.js"></script>
+<script src="../../assets/js/conics3d.js"></script>
 <script src="../../assets/js/site-ch2.js"></script>
 <script>
 (function(){
-  var ns = "http://www.w3.org/2000/svg";
-  function el(svg, tag, attrs){
-    var e = document.createElementNS(ns, tag);
-    for(var k in attrs) e.setAttribute(k, attrs[k]);
-    svg.appendChild(e);
-    return e;
-  }
+  var PINK="--accent-pink";
+  Conics.ellipse("defFigEllipse", {a:5, b:4, P:2.6, nums:false, label:"القطع الناقص: المركز C والبؤرتان F1 وF2 والرأسان V1 وV2 والقطبان B1 وB2، ونقطة P بعداها عن البؤرتين d1 وd2"});
+  Conics.ellipse("fig-ex18", {a:5, b:4, eq:"x²/25 + y²/16 = 1"});
+  Conics.ellipse("fig-ex19", {a:5, b:3, onY:1, eq:"x²/9 + y²/25 = 1"});
+  Conics.ellipse("fig-pq2", {a:4, b:2, onY:1, eq:"x²/4 + y²/16 = 1"});
+  Conics.ellipse("fig-pq3", {a:5, b:4, eq:"x²/25 + y²/16 = 1"});
+  Conics.ellipse("fig-pq5", {a:5, b:3, eq:"x²/25 + y²/9 = 1"});
+  Conics.ellipse("fig-pq6", {a:8, b:Math.sqrt(60), onY:1, eq:"x²/60 + y²/64 = 1"});
 
-  /* ---- static figure: pin-and-string drawing method ---- */
-  (function(){
-    var svg = document.getElementById("pinStringFig");
-    svg.setAttribute("direction", "ltr"); /* labels are placed by their left edge */
-    var W = 460, H = 260, cx = 230, cy = 140, a = 190, b = 90;
-
-    var ellipse = el(svg,"ellipse",{cx:cx,cy:cy,rx:a,ry:b,fill:"none",stroke:"#7c6fee","stroke-width":3});
-    var c = Math.sqrt(a*a-b*b);
-    var f1x = cx+c, f2x = cx-c;
-    el(svg,"circle",{cx:f1x,cy:cy,r:5,fill:"#ff6b9d"});
-    el(svg,"circle",{cx:f2x,cy:cy,r:5,fill:"#ffab5e"});
-    el(svg,"text",{x:f1x-10,y:cy+24,"font-size":13,"font-weight":700,fill:"#ff6b9d","font-family":"Cairo,sans-serif"}).textContent = "F1";
-    el(svg,"text",{x:f2x-10,y:cy+24,"font-size":13,"font-weight":700,fill:"#ffab5e","font-family":"Cairo,sans-serif"}).textContent = "F2";
-
-    var penX = cx + 40, penY = cy - b - 4;
-    el(svg,"line",{x1:f1x,y1:cy,x2:penX,y2:penY,stroke:"#3fa9f5","stroke-width":2});
-    el(svg,"line",{x1:f2x,y1:cy,x2:penX,y2:penY,stroke:"#3fa9f5","stroke-width":2});
-    el(svg,"circle",{cx:penX,cy:penY,r:5,fill:"#2fd18f"});
-    el(svg,"text",{x:penX+8,y:penY,"font-size":13,"font-weight":700,fill:"#2fd18f","font-family":"Cairo,sans-serif"}).textContent = "القلم";
-  })();
-
-  /* ---- reusable full ellipse figure: center, axes, vertices, co-vertices, foci, equation label ----
-     A = semi-major axis, B = semi-minor axis, majorOnY = true if major axis lies on Y */
-  function drawEllipseFull(svgId, A, B, majorOnY, eqLabel){
-    var svg = document.getElementById(svgId);
-    if(!svg) return;
-    svg.setAttribute("direction", "ltr"); /* labels are placed by their left edge */
-    while(svg.firstChild) svg.removeChild(svg.firstChild);
-    var W = 420, H = 340, ox = W/2, oy = H/2;
-    var big = Math.max(A,B);
-    var scale = Math.min((W/2-45)/big, (H/2-45)/big);
-    function toPx(x,y){ return [ox + x*scale, oy - y*scale]; }
-    var c = Math.sqrt(Math.abs(A*A - B*B));
-
-    el(svg,"line",{x1:8,y1:oy,x2:W-8,y2:oy,stroke:"var(--text-faint)","stroke-width":1.2});
-    el(svg,"line",{x1:ox,y1:8,x2:ox,y2:H-8,stroke:"var(--text-faint)","stroke-width":1.2});
-    el(svg,"text",{x:W-22,y:oy-8,"font-size":13,fill:"var(--text-faint)","font-family":"Cairo,sans-serif"}).textContent = "X";
-    el(svg,"text",{x:ox+8,y:20,"font-size":13,fill:"var(--text-faint)","font-family":"Cairo,sans-serif"}).textContent = "Y";
-
-    var rx = (majorOnY ? B : A) * scale, ry = (majorOnY ? A : B) * scale;
-    el(svg,"ellipse",{cx:ox,cy:oy,rx:rx,ry:ry,fill:"none",stroke:"#7c6fee","stroke-width":3});
-
-    el(svg,"circle",{cx:ox,cy:oy,r:4,fill:"#2fd18f"});
-    el(svg,"text",{x:ox+8,y:oy+18,"font-size":12,"font-weight":700,fill:"#2fd18f","font-family":"Cairo,sans-serif"}).textContent = "C";
-
-    var vx = majorOnY?0:A, vy = majorOnY?A:0;
-    var v1 = toPx(vx,vy), v2 = toPx(-vx,-vy);
-    el(svg,"circle",{cx:v1[0],cy:v1[1],r:5,fill:"#ff6b9d"});
-    el(svg,"circle",{cx:v2[0],cy:v2[1],r:5,fill:"#ff6b9d"});
-    el(svg,"text",{x:v1[0]+8,y:v1[1]-8,"font-size":12,"font-weight":700,fill:"#ff6b9d","font-family":"Cairo,sans-serif"}).textContent = "V1";
-    el(svg,"text",{x:v2[0]-26,y:v2[1]-8,"font-size":12,"font-weight":700,fill:"#ff6b9d","font-family":"Cairo,sans-serif"}).textContent = "V2";
-
-    var bx = majorOnY?B:0, by = majorOnY?0:B;
-    var b1 = toPx(bx,by), b2 = toPx(-bx,-by);
-    el(svg,"circle",{cx:b1[0],cy:b1[1],r:5,fill:"#3fa9f5"});
-    el(svg,"circle",{cx:b2[0],cy:b2[1],r:5,fill:"#3fa9f5"});
-    el(svg,"text",{x:b1[0]+8,y:b1[1]+16,"font-size":12,"font-weight":700,fill:"#3fa9f5","font-family":"Cairo,sans-serif"}).textContent = "B1";
-    el(svg,"text",{x:b2[0]-26,y:b2[1]+16,"font-size":12,"font-weight":700,fill:"#3fa9f5","font-family":"Cairo,sans-serif"}).textContent = "B2";
-
-    var fx = majorOnY?0:c, fy = majorOnY?c:0;
-    var f1 = toPx(fx,fy), f2 = toPx(-fx,-fy);
-    el(svg,"circle",{cx:f1[0],cy:f1[1],r:4.5,fill:"#ffab5e"});
-    el(svg,"circle",{cx:f2[0],cy:f2[1],r:4.5,fill:"#ffab5e"});
-    el(svg,"text",{x:f1[0]+6,y:f1[1]-16,"font-size":11,"font-weight":700,fill:"#ffab5e","font-family":"Cairo,sans-serif"}).textContent = "F1";
-    el(svg,"text",{x:f2[0]-20,y:f2[1]-16,"font-size":11,"font-weight":700,fill:"#ffab5e","font-family":"Cairo,sans-serif"}).textContent = "F2";
-
-    if(eqLabel){
-      el(svg,"text",{x:14,y:H-14,"font-size":13,"font-weight":800,fill:"var(--accent-purple)","font-family":"Cairo,sans-serif"}).textContent = eqLabel;
-    }
-  }
-
-  drawEllipseFull("fig-ex18", 5, 4, false, "x²/25 + y²/16 = 1");
-  drawEllipseFull("fig-ex19", 5, 3, true,  "x²/9 + y²/25 = 1");
-  drawEllipseFull("fig-pq2",  4, 2, true,  "x²/4 + y²/16 = 1");
-  drawEllipseFull("fig-pq3",  5, 4, false, "x²/25 + y²/16 = 1");
-  drawEllipseFull("fig-pq5",  5, 3, false, "x²/25 + y²/9 = 1");
-  drawEllipseFull("fig-pq6",  8, Math.sqrt(60), true, "x²/60 + y²/64 = 1");
-
-  /* definition figure: any point P with its distances d1, d2 to the foci */
-  drawEllipseFull("defFigEllipse", 5, 4, false);
-  (function(){
-    var svg = document.getElementById("defFigEllipse"), P = [275, 83.4]; /* on the ellipse: x = 2.6 units, 25px each */
-    [[285,"d1",290,130,"#ff6b9d"],[135,"d2",186,120,"#ffab5e"]].forEach(function(s){
-      el(svg,"line",{x1:P[0],y1:P[1],x2:s[0],y2:170,stroke:s[4],"stroke-width":2,"stroke-dasharray":"4 3"});
-      el(svg,"text",{x:s[2],y:s[3],"font-size":13,"font-weight":700,fill:s[4],"font-family":"Cairo,sans-serif"}).textContent = s[1];
-    });
-    el(svg,"circle",{cx:P[0],cy:P[1],r:5,fill:"#3fa9f5"});
-    el(svg,"text",{x:P[0]+8,y:P[1]-8,"font-size":13,"font-weight":700,fill:"#3fa9f5","font-family":"Cairo,sans-serif",direction:"ltr"}).textContent = "P(x,y)";
-  })();
+  /* pin and string: the pencil stands on the paper, the string goes from pin to pencil to pin */
+  Scene3D("pinStringFig", {view:[0,1.05], label:"رسم القطع الناقص بالخيط والدبوسين: الخيط مشدود بين الدبوسين F1 وF2 والقلم", build:function(s){
+    var a=1.5, b=1.2, c=.9, i, p=[], t=1.05, pen=[a*Math.cos(t), 0, -b*Math.sin(t)];
+    function up(q, h){ return [q[0], h, q[2]]; }
+    s.step(400, function(){ s.face([[-1.8,0,-1.5],[1.8,0,-1.5],[1.8,0,1.5],[-1.8,0,1.5]], "--line", .12, {flat:1, bias:-2}).line([[-1.8,0,-1.5],[1.8,0,-1.5],[1.8,0,1.5],[-1.8,0,1.5],[-1.8,0,-1.5]], "--line", 1.4, {bias:-1}); });
+    [[c,"F₁"],[-c,"F₂"]].forEach(function(q){ s.step(400, function(){ s.line([[q[0],0,0],[q[0],.35,0]], "--ink", 3).dot([q[0],.35,0], "--mark", q[1], 0, 24); }); });
+    s.step(500, function(){ s.line([pen, up([pen[0]+.12,0,pen[2]-.1], .9)], "--accent-green", 6).text(up(pen, .9), "القلم", "--accent-green", 12, -4); });
+    s.step(700, function(){ s.line([[c,.08,0], up(pen,.08), [-c,.08,0]], PINK, 2.6, {bias:.1}); });
+    for(i=0; i<=80; i++) p.push([a*Math.cos(t+i*Math.PI/40), 0, -b*Math.sin(t+i*Math.PI/40)]);
+    s.step(1800, function(){ s.line(p, "--line", 3.4); });
+  }});
 })();
 </script>
 </body>
