@@ -47,24 +47,10 @@
       <p style="margin:.3rem 0">لأي نقطة $P(x,y)$ على القطع الزائد:</p>
       <div class="mj-scroll">$$\left|\overline{PF_1}-\overline{PF_2}\right| = 2a \qquad \text{أي} \qquad |d_1-d_2|=2a$$</div>
       <p style="margin:.3rem 0">يسمى كل من $\overline{PF_1},\overline{PF_2}$ نصفي القطرين البؤريين للنقطة $P$. والقطعة $\overline{V_1V_2}$ (بين رأسي القطع) تمثّل <b>المحور الحقيقي</b> وطولها $2a$، أما القطعة $\overline{B_1B_2}$ (بين قطبي القطع، العمودية على المحور الحقيقي والمارة بالمركز) فتسمى <b>المحور التخيلي (المرافق)</b> وطولها $2b$.</p>
+      <div class="mindmap-wrap"><svg id="defFigHyperbola" width="460" height="320" viewBox="0 0 460 320" role="img" aria-label="القطع الزائد: المركز C والبؤرتان F1 وF2 والرأسان V1 وV2 والقطبان B1 وB2، ونقطة P بعداها عن البؤرتين d1 وd2"></svg></div>
       <div class="callout tip fade-up" style="margin-top:.8rem">
         <span class="icon">📌</span>
         <span>لرسم القطع الزائد يستوجب رسم مستطيل يمر بالرأسين والقطبين وأضلاعه توازي المحورين الإحداثيين؛ قطرا هذا المستطيل ممتدين خارج حدوده هما المستقيمان المحاذيان (المقاربان) اللذان يلامسهما منحني القطع الزائد.</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مثال تفاعلي">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: $|\overline{PF_1}-\overline{PF_2}|=2a$ عند كل نقطة</h2>
-      <p>حرّك المزلاج لتحريك النقطة $P$ على الفرع الأيمن من القطع الزائد $\dfrac{x^2}{16}-\dfrac{y^2}{9}=1$ (حيث $a=4,\,b=3,\,c=5$)، وشاهد كيف يبقى فرق المسافتين $d_1,d_2$ (بالقيمة المطلقة) ثابتاً ومساوياً لـ $2a=8$.</p>
-      <div class="io-panel">
-        <div class="mindmap-wrap"><svg id="defFigHyperbola" width="460" height="360" viewBox="0 0 460 360" role="img" aria-label="رسم يوضح ثبات القيمة المطلقة لفرق بعدي نقطة على القطع الزائد عن البؤرتين"></svg></div>
-        <div class="io-row">
-          <label for="tParamSlider" style="min-width:6rem">المعامل $t$ = <span id="tParamVal">0</span></label>
-          <input type="range" id="tParamSlider" class="neu-range" min="-150" max="150" step="5" value="0">
-        </div>
-        <div class="rule-box" id="hypDiffFormula" style="font-size:1.05rem">$$|d_1-d_2| = 8.00 = 2a$$</div>
       </div>
     </div>
   </section>
@@ -318,36 +304,6 @@
       <div class="exercise-final">✓ رأسا القطع $(0,\pm5)$، قطباه $(\pm3,0)$، بؤرتاه $(0,\pm\sqrt{34})$، ومستقيماه المحاذيان $y=\pm\tfrac53x$. ∎</div>
     </div>
 
-    <div class="example fade-up">
-      <div class="example-head">
-        <div class="example-title"><span class="example-badge">＋</span> مثال إضافي</div>
-        <button class="neu-btn" data-reveal-steps="steps-exbonus">إظهار الحل</button>
-      </div>
-      <div class="example-problem">النقطة $P(6,K)$ تنتمي إلى القطع الزائد الذي مركزه نقطة الأصل ومعادلته $x^2-3y^2=12$. جد قيمة $K$، ثم استخرج طول نصف القطر البؤري للنقطة $P$ من البؤرة اليمنى.</div>
-      <ol class="steps hidden-steps" id="steps-exbonus">
-        <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نرتّب المعادلة على الصورة القياسية</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x^2-3y^2=12 \Rightarrow \dfrac{x^2}{12}-\dfrac{y^2}{4}=1 \)</div></div>
-        </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض $x=6$ لإيجاد $K$</p>
-          <div class="calc-flow">
-            <div class="calc-line">\( \dfrac{36}{12}-\dfrac{K^2}{4}=1 \Rightarrow 3-\dfrac{K^2}{4}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( K^2=8 \Rightarrow K=\pm2\sqrt2 \)</div>
-          </div>
-        </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد البؤرة اليمنى: $a^2=12,\,b^2=4 \Rightarrow c^2=16 \Rightarrow c=4$، فالبؤرة اليمنى $F_1(4,0)$</p>
-          <div class="calc-flow">
-            <div class="calc-line">\( \overline{PF_1}=\sqrt{(6-4)^2+(2\sqrt2)^2}=\sqrt{4+8}=\sqrt{12} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( \overline{PF_1}=2\sqrt3 \)</div>
-          </div>
-        </div></li>
-      </ol>
-      <div class="exercise-final">✓ $K=\pm2\sqrt2$، ونصف القطر البؤري من البؤرة اليمنى $=2\sqrt3$ (هذا المثال هو نفسه السؤال 6 في تمرين (3-2) أدناه، محلولاً هنا بالتفصيل). ∎</div>
-    </div>
   </section>
 
   <section class="section fade-up" id="drawing" data-navlabel="🖊️ رسم القطع الزائد">
@@ -749,121 +705,7 @@
           </div>
         </div></li>
       </ol>
-      <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{16}-\dfrac{y^2}{9}=1$ (هو نفس قطع المثال التفاعلي أعلاه)، والمستقيمان المحاذيان $y=\pm\tfrac34x$. ∎</div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>1.</span><span>القطع الزائد هو مجموعة النقاط التي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>مجموع بعديها عن بؤرتين ثابت</span></label>
-          <label class="quiz-opt"><input type="radio"><span>القيمة المطلقة لفرق بعديها عن بؤرتين ثابتتين تساوي $2a$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>بعدها عن نقطة يساوي بعدها عن مستقيم</span></label>
-          <label class="quiz-opt"><input type="radio"><span>بعدها عن ثلاث نقاط ثابت</span></label>
-        </div>
-        <div class="quiz-explain">تعريف القطع الزائد: $|\overline{PF_1}-\overline{PF_2}|=2a$، بخلاف القطع الناقص حيث المجموع ثابت لا الفرق.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>2.</span><span>العلاقة الصحيحة بين $a,b,c$ في القطع الزائد:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$c^2=a^2+b^2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$c^2=a^2-b^2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$a^2=b^2+c^2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$b^2=a^2-c^2$</span></label>
-        </div>
-        <div class="quiz-explain">في القطع الزائد $c^2=a^2+b^2$ دائماً (بعكس القطع الناقص).</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>3.</span><span>الاختلاف المركزي $e=c/a$ للقطع الزائد دائماً:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$e=1$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$e=0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$e<1$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$e>1$</span></label>
-        </div>
-        <div class="quiz-explain">بما أن $c>a$ دائماً في القطع الزائد، فإن $e=c/a>1$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>4.</span><span>معادلتا المستقيمين المحاذيين للقطع الزائد $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ هما:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$y=\pm\dfrac{a}{b}x$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$x=\pm\dfrac{b}{a}y$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$y=\pm\dfrac{b}{a}x$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$y=\pm ab\,x$</span></label>
-        </div>
-        <div class="quiz-explain">نحصل عليهما باستبدال $1$ بـ$0$ في المعادلة القياسية: $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=0 \Rightarrow y=\pm\dfrac{b}{a}x$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>في القطع الزائد، على عكس القطع الناقص، لا يشترط أن يكون:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$c>a$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$a>b$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$e>1$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>البؤرتان والرأسان على نفس المحور</span></label>
-        </div>
-        <div class="quiz-explain">في القطع الزائد يمكن أن يكون $a\lt b$ أو $a\gt b$ أو $a=b$، بخلاف القطع الناقص الذي يشترط $a\gt b$ دائماً.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>القطع الزائد: مجموعة نقاط القيمة المطلقة لفرق بعديها عن بؤرتين ثابتتين $=2a$.</span></li>
-        <li><span>بؤرتان على $X$: $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$، مستقيماه المحاذيان $y=\pm\dfrac{b}{a}x$؛ بؤرتان على $Y$: $\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1$، مستقيماه $y=\pm\dfrac{a}{b}x$.</span></li>
-        <li><span>$c^2=a^2+b^2$ دائماً، $c>a$ دائماً، $e=\dfrac{c}{a}>1$ دائماً — ولا قيد على مقارنة $a$ بـ$b$.</span></li>
-        <li><span>يُرسم برسم مستطيل بالرأسين والقطبين، وامتداد قطريه ليكونا المستقيمين المحاذيين، ثم رسم فرعي المنحني بمحاذاتهما.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l5" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع يربط بين مفاهيم الدرس — مثالي للمراجعة قبل الاختبار.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l5">
-        <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الخامس">
-          <line x1="410" y1="180" x2="150" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="150" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="670" y2="280" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="180" r="58" fill="#7c6fee"/>
-            <text x="410" y="176" text-anchor="middle" fill="#fff" font-weight="800" font-size="15" font-family="Cairo,sans-serif">القطع</text>
-            <text x="410" y="195" text-anchor="middle" fill="#fff" font-weight="800" font-size="15" font-family="Cairo,sans-serif">الزائد</text></g>
-
-          <g><circle cx="150" cy="80" r="48" fill="#3fa9f5"/>
-            <text x="150" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">|d1-d2|=2a</text>
-            <text x="150" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">التعريف</text></g>
-
-          <g><circle cx="670" cy="80" r="48" fill="#2fd18f"/>
-            <text x="670" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">x²/a²-y²/b²=1</text>
-            <text x="670" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">المعادلة</text></g>
-
-          <g><circle cx="150" cy="280" r="48" fill="#ffab5e"/>
-            <text x="150" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">c²=a²+b², e&gt;1</text>
-            <text x="150" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">علاقات</text></g>
-
-          <g><circle cx="670" cy="280" r="48" fill="#ff6b9d"/>
-            <text x="670" y="276" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">مستطيل ومقاربان</text>
-            <text x="670" y="293" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">الرسم</text></g>
-        </svg>
-      </div>
+      <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{16}-\dfrac{y^2}{9}=1$، والمستقيمان المحاذيان $y=\pm\tfrac34x$. ∎</div>
     </div>
   </section>
 
@@ -872,8 +714,6 @@
 
 <footer class="site-footer">الفصل الثاني · القطوع المخروطية — الدرس 5: القطع الزائد</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch2.js"></script>
 <script>
 (function(){
@@ -885,73 +725,13 @@
     return e;
   }
 
-  /* ---- interactive: |PF1-PF2|=2a demo on x^2/16-y^2/9=1, right branch ---- */
-  (function(){
-    var svg = document.getElementById("defFigHyperbola");
-    var slider = document.getElementById("tParamSlider");
-    var tVal = document.getElementById("tParamVal");
-    var formula = document.getElementById("hypDiffFormula");
-    var a = 4, b = 3, c = 5;
-    var W = 460, H = 360, ox = W/2, oy = H/2, scale = 22;
-
-    function toPx(x,y){ return [ox + x*scale, oy - y*scale]; }
-
-    function render(){
-      while(svg.firstChild) svg.removeChild(svg.firstChild);
-      var t = parseFloat(slider.value) / 50; /* scale slider to a usable cosh/sinh range */
-      tVal.textContent = slider.value;
-      var x = a*Math.cosh(t), y = b*Math.sinh(t);
-
-      el(svg,"line",{x1:10,y1:oy,x2:W-10,y2:oy,stroke:"var(--text-faint)","stroke-width":1.2});
-      el(svg,"line",{x1:ox,y1:10,x2:ox,y2:H-10,stroke:"var(--text-faint)","stroke-width":1.2});
-
-      /* asymptotes */
-      var ay1 = toPx(-8, -8*b/a), ay2 = toPx(8, 8*b/a);
-      el(svg,"line",{x1:ay1[0],y1:ay1[1],x2:ay2[0],y2:ay2[1],stroke:"#b3bdcc","stroke-width":1.4,"stroke-dasharray":"5 4"});
-      var by1 = toPx(-8, 8*b/a), by2 = toPx(8, -8*b/a);
-      el(svg,"line",{x1:by1[0],y1:by1[1],x2:by2[0],y2:by2[1],stroke:"#b3bdcc","stroke-width":1.4,"stroke-dasharray":"5 4"});
-
-      /* both branches */
-      function branch(sign){
-        var d = "";
-        for(var tt=-2.2; tt<=2.2; tt+=0.08){
-          var xx = sign*a*Math.cosh(tt), yy = b*Math.sinh(tt);
-          var p = toPx(xx,yy);
-          d += (tt===-2.2 ? "M " : "L ") + p[0].toFixed(1) + " " + p[1].toFixed(1) + " ";
-        }
-        var path = document.createElementNS(ns,"path");
-        path.setAttribute("d", d.trim()); path.setAttribute("fill","none");
-        path.setAttribute("stroke","#7c6fee"); path.setAttribute("stroke-width","3");
-        svg.appendChild(path);
-      }
-      branch(1); branch(-1);
-
-      var f1P = toPx(c,0), f2P = toPx(-c,0), pP = toPx(x,y);
-      el(svg,"circle",{cx:f1P[0],cy:f1P[1],r:5,fill:"#ff6b9d"});
-      el(svg,"circle",{cx:f2P[0],cy:f2P[1],r:5,fill:"#ffab5e"});
-      el(svg,"text",{x:f1P[0]-6,y:f1P[1]+22,"font-size":12,"font-weight":700,fill:"#ff6b9d","font-family":"Cairo,sans-serif"}).textContent = "F1(5,0)";
-      el(svg,"text",{x:f2P[0]-30,y:f2P[1]+22,"font-size":12,"font-weight":700,fill:"#ffab5e","font-family":"Cairo,sans-serif"}).textContent = "F2(-5,0)";
-
-      el(svg,"line",{x1:pP[0],y1:pP[1],x2:f1P[0],y2:f1P[1],stroke:"#ff6b9d","stroke-width":2,"stroke-dasharray":"4 3"});
-      el(svg,"line",{x1:pP[0],y1:pP[1],x2:f2P[0],y2:f2P[1],stroke:"#ffab5e","stroke-width":2,"stroke-dasharray":"4 3"});
-      el(svg,"circle",{cx:pP[0],cy:pP[1],r:5,fill:"#3fa9f5"});
-      el(svg,"text",{x:pP[0]+8,y:pP[1]-8,"font-size":13,"font-weight":700,fill:"var(--text-primary)","font-family":"Cairo,sans-serif"}).textContent = "P";
-
-      var d1 = Math.sqrt((x-c)*(x-c)+y*y);
-      var d2 = Math.sqrt((x+c)*(x+c)+y*y);
-      formula.innerHTML = "$$|d_1-d_2| = " + Math.abs(d1-d2).toFixed(2) + " = 2a$$";
-      window.Ch4.typeset([formula]);
-    }
-    slider.addEventListener("input", render);
-    render();
-  })();
-
   /* ---- reusable full hyperbola figure: center, axial rectangle, asymptotes, both branches,
      vertices, co-vertices (poles), foci, axis labels, equation label ----
      a = semi-transverse axis, b = semi-conjugate axis, fociOnY = true if foci/vertices lie on Y */
   function drawHyperbolaFull(svgId, a, b, fociOnY, eqLabel){
     var svg = document.getElementById(svgId);
     if(!svg) return;
+    svg.setAttribute("direction", "ltr"); /* labels are placed by their left edge */
     while(svg.firstChild) svg.removeChild(svg.firstChild);
     var vb = svg.getAttribute("viewBox").split(" ").map(Number);
     var W = vb[2], H = vb[3], ox = W/2, oy = H/2;
@@ -1021,6 +801,21 @@
       el(svg,"text",{x:14,y:H-14,"font-size":13,"font-weight":800,fill:"var(--accent-purple)","font-family":"Cairo,sans-serif"}).textContent = eqLabel;
     }
   }
+  /* definition figure: any point P with its distances d1, d2 to the foci */
+  drawHyperbolaFull("defFigHyperbola", 4, 3, false);
+  (function(){
+    var svg = document.getElementById("defFigHyperbola");
+    var k = Math.min((230-45)/5, (160-45)/3); /* px per unit, as drawHyperbolaFull scales it */
+    var x = 5.4, P = [230 + x*k, 160 - 3*Math.sqrt(x*x/16-1)*k];
+    [[5,"d1",16,"#ff6b9d"],[-5,"d2",-40,"#ffab5e"]].forEach(function(s){
+      var fx = 230 + s[0]*k;
+      el(svg,"line",{x1:P[0],y1:P[1],x2:fx,y2:160,stroke:s[3],"stroke-width":2,"stroke-dasharray":"4 3"});
+      el(svg,"text",{x:(P[0]+fx)/2+(s[0]>0?8:-30),y:(P[1]+160)/2-6,"font-size":13,"font-weight":700,fill:s[3],"font-family":"Cairo,sans-serif"}).textContent = s[1];
+    });
+    el(svg,"circle",{cx:P[0],cy:P[1],r:5,fill:"#3fa9f5"});
+    el(svg,"text",{x:P[0]-8,y:P[1]-8,"font-size":13,"font-weight":700,fill:"#3fa9f5","font-family":"Cairo,sans-serif",direction:"ltr","text-anchor":"end"}).textContent = "P(x,y)";
+  })();
+
   drawHyperbolaFull("hypFig", 4, 3, false, "x²/16 - y²/9 = 1");
   drawHyperbolaFull("drawHypFig", 4, 3, false, "x²/16 - y²/9 = 1");
   drawHyperbolaFull("fig-ex25", 4, 6, false, "x²/16 - y²/36 = 1");
