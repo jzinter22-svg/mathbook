@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 7: تطبيقات عملية على النهايات العظمى والصغرى — الفصل الثالث</title>
-<meta name="description" content="حل المسائل العملية على القيم العظمى والصغرى: أبعاد مستطيل أكبر مساحة، عددان أصغر مجموع مربعات، أكبر أسطوانة داخل كرة، مع مختبر تفاعلي وتمرين (4-3) الشامل.">
+<meta name="description" content="حل المسائل العملية على القيم العظمى والصغرى: أبعاد مستطيل أكبر مساحة، عددان أصغر مجموع مربعات، أكبر أسطوانة داخل كرة، مع تمرين (4-3).">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
@@ -206,21 +206,6 @@
         </div></li>
       </ol>
       <div class="exercise-final">✓ أكبر حجم للأسطوانة $=96\sqrt3\,\pi\,cm^3$ عندما يكون ارتفاعها $4\sqrt3\,cm$ ونصف قطرها $2\sqrt6\,cm$. ∎</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مثال تفاعلي">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: أكبر مساحة لمستطيل بمحيط ثابت</h2>
-      <p>حرّك المزلاج لتغيير طول الضلع $x$ (مثال 15، محيط $600\,m$) وشاهد كيف تتغيّر مساحة المستطيل، ولاحظ أنها تبلغ أقصاها عندما يصبح المستطيل مربّعاً.</p>
-      <div class="io-panel">
-        <div class="mindmap-wrap"><svg id="rectPlot" width="480" height="320"></svg></div>
-        <div class="io-row">
-          <label for="rectSlider" style="min-width:8rem">الضلع <b>x</b> = <span id="rectXVal">150</span> m</label>
-          <input type="range" id="rectSlider" class="neu-range" min="10" max="290" step="5" value="150">
-        </div>
-        <div class="rule-box" id="rectOut" style="font-size:1.05rem"></div>
       </div>
     </div>
   </section>
@@ -491,183 +476,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>1.</span><span>في المسائل العملية، بعد التعبير عن الكمية المطلوبة بدلالة متغيّر واحد، الخطوة التالية هي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>رسم الشكل التوضيحي</span></label>
-          <label class="quiz-opt"><input type="radio"><span>تعيين الثوابت</span></label>
-          <label class="quiz-opt"><input type="radio"><span>الاشتقاق وجعل المشتقة صفراً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>حساب المساحة مباشرة</span></label>
-        </div>
-        <div class="quiz-explain">بعد اختزال العلاقة إلى متغيّر واحد، نطبّق طريقة إيجاد القيم العظمى والصغرى بالاشتقاق.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>2.</span><span>في مثال 15، أكبر مساحة لمستطيل محيطه ثابت تتحقق عندما يكون المستطيل:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>مربّعاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>طويلاً ورفيعاً جداً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>له طول ضعف عرضه</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يهم شكله</span></label>
-        </div>
-        <div class="quiz-explain">وجدنا $x=y=150\,m$، أي أن أكبر مساحة تتحقق عندما يكون المستطيل مربّعاً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>3.</span><span>إذا كانت قيمة المشتقة الثانية عند النقطة الحرجة موجبة، فإن هذه النقطة تمثّل:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>نهاية عظمى</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نهاية صغرى</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نقطة انقلاب دائماً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا شيء</span></label>
-        </div>
-        <div class="quiz-explain">القيمة الموجبة للمشتقة الثانية عند نقطة حرجة تدل على أن الدالة مقعرة هناك، فتكون نهاية صغرى.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>في مثال 17، أكبر أسطوانة داخل كرة نصف قطرها 6cm لها حجم:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$36\pi\,cm^3$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$972\pi\,cm^3$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$32.4\pi\,cm^3$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$96\sqrt3\,\pi\,cm^3$</span></label>
-        </div>
-        <div class="quiz-explain">وجدنا $h=2\sqrt3$، $r=2\sqrt6$، فيكون الحجم $V=96\sqrt3\,\pi\,cm^3$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>5.</span><span>لإيجاد أقرب نقطة على منحنٍ من نقطة معطاة، نصوغ الدالة المراد تصغيرها كـ:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>المسافة مباشرة (تحوي جذراً)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>معادلة المنحني نفسها</span></label>
-          <label class="quiz-opt"><input type="radio"><span>مربّع المسافة (لتفادي الجذر عند الاشتقاق)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>محيط الشكل</span></label>
-        </div>
-        <div class="quiz-explain">تصغير مربّع المسافة $D$ يعطي نفس نقطة تصغير المسافة نفسها، لكنه أسهل في الاشتقاق لتفادي الجذر التربيعي.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>نترجم المسألة العملية إلى دالة في متغيّر واحد باستخدام العلاقات الهندسية أو الجبرية المعطاة (محيط، فيثاغورس، تشابه مثلثات...).</span></li>
-        <li><span>نشتق الدالة، نجعل المشتقة صفراً، ونحل لإيجاد القيمة الحرجة.</span></li>
-        <li><span>عند الحاجة، نستخدم إشارة المشتقة الثانية عند تلك القيمة لتأكيد كونها عظمى (سالبة) أو صغرى (موجبة).</span></li>
-        <li><span>نُكمل الحل بحساب باقي الأبعاد والقيمة العظمى/الصغرى المطلوبة من العلاقات الأصلية.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l7" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع لمنهجية حل المسائل العملية.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l7">
-        <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس السابع">
-          <line x1="450" y1="130" x2="150" y2="130" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="150" y1="130" x2="330" y2="130" stroke="#b3bdcc" stroke-width="2" opacity="0"/>
-          <line x1="180" y1="130" x2="340" y2="130" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="450" y1="130" x2="620" y2="130" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="620" y1="130" x2="770" y2="130" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="90" cy="130" r="44" fill="#7c6fee"/>
-            <text x="90" y="126" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">شكل</text>
-            <text x="90" y="141" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">ورموز</text></g>
-
-          <g><circle cx="270" cy="130" r="44" fill="#3fa9f5"/>
-            <text x="270" y="126" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">دالة في</text>
-            <text x="270" y="141" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">متغيّر واحد</text></g>
-
-          <g><circle cx="450" cy="130" r="50" fill="#ff6b9d"/>
-            <text x="450" y="125" text-anchor="middle" fill="#fff" font-weight="800" font-size="12" font-family="Cairo,sans-serif">اشتقاق</text>
-            <text x="450" y="142" text-anchor="middle" fill="#fff" font-weight="800" font-size="11" font-family="Cairo,sans-serif">=0</text></g>
-
-          <g><circle cx="630" cy="130" r="44" fill="#2fd18f"/>
-            <text x="630" y="126" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">مشتقة</text>
-            <text x="630" y="141" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">ثانية</text></g>
-
-          <g><circle cx="810" cy="130" r="44" fill="#ffab5e"/>
-            <text x="810" y="126" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">عظمى/</text>
-            <text x="810" y="141" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">صغرى</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الثالث · تطبيقات على المشتقة — الدرس 7: تطبيقات عملية على النهايات العظمى والصغرى</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch3.js"></script>
-<script>
-(function(){
-  var svg = document.getElementById("rectPlot");
-  var slider = document.getElementById("rectSlider");
-  var xVal = document.getElementById("rectXVal");
-  var out = document.getElementById("rectOut");
-  var ns = "http://www.w3.org/2000/svg";
-
-  function render(){
-    while(svg.firstChild) svg.removeChild(svg.firstChild);
-    var x = parseFloat(slider.value);
-    var y = 300 - x;
-    xVal.textContent = x;
-    var area = x*y;
-
-    var W = 480, H = 320, pad = 30, scale = (Math.min(W,H)-2*pad)/300;
-    var rw = x*scale, rh = y*scale;
-    var rx = pad + (300*scale - rw)/2, ry = pad + (300*scale - rh)/2;
-
-    var bgRect = document.createElementNS(ns,"rect");
-    bgRect.setAttribute("x", pad); bgRect.setAttribute("y", pad);
-    bgRect.setAttribute("width", 300*scale); bgRect.setAttribute("height", 300*scale);
-    bgRect.setAttribute("fill","none"); bgRect.setAttribute("stroke","#c3cbd8"); bgRect.setAttribute("stroke-dasharray","4 4");
-    svg.appendChild(bgRect);
-
-    var rect = document.createElementNS(ns,"rect");
-    rect.setAttribute("x", rx); rect.setAttribute("y", ry);
-    rect.setAttribute("width", rw); rect.setAttribute("height", rh);
-    rect.setAttribute("fill","rgba(124,111,238,.28)"); rect.setAttribute("stroke","#7c6fee"); rect.setAttribute("stroke-width","3");
-    svg.appendChild(rect);
-
-    var t1 = document.createElementNS(ns,"text");
-    t1.setAttribute("x", rx+rw/2); t1.setAttribute("y", ry+rh+18);
-    t1.setAttribute("text-anchor","middle"); t1.setAttribute("font-size","13"); t1.setAttribute("font-weight","700");
-    t1.setAttribute("fill","var(--text-primary)"); t1.setAttribute("font-family","Cairo,sans-serif");
-    t1.textContent = "x = " + x + " m";
-    svg.appendChild(t1);
-
-    var t2 = document.createElementNS(ns,"text");
-    t2.setAttribute("x", rx-8); t2.setAttribute("y", ry+rh/2);
-    t2.setAttribute("text-anchor","end"); t2.setAttribute("font-size","13"); t2.setAttribute("font-weight","700");
-    t2.setAttribute("fill","var(--text-primary)"); t2.setAttribute("font-family","Cairo,sans-serif");
-    t2.textContent = "y = " + y + " m";
-    svg.appendChild(t2);
-
-    var color = Math.abs(x-150) < 5 ? "#2fd18f" : "#ff6b9d";
-    var note = Math.abs(x-150) < 5 ? " ← أقصى مساحة عند المربّع!" : "";
-    out.innerHTML = "$$A = x\\times y = "+x+"\\times"+y+" = "+area+"\\,m^2$$" +
-      "<div style='color:"+color+";font-weight:800;margin-top:.2rem'>"+(note||"أكبر مساحة تتحقق عند x=150 (مربّع)")+"</div>";
-    if(window.Ch4 && window.Ch4.typeset) window.Ch4.typeset([out]);
-  }
-  slider.addEventListener("input", render);
-  render();
-})();
-</script>
 </body>
 </html>

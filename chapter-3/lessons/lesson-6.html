@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 6: رسم الدوال الحقيقية — الفصل الثالث</title>
-<meta name="description" content="خطوات رسم بيان الدوال كثيرات الحدود: المجال، التناظر، نقاط التقاطع، النهايات المحلية، نقاط الانقلاب، ونقاط إضافية، مع مثال 14 كاملاً ومختبر تفاعلي وتمرين (3-3).">
+<meta name="description" content="خطوات رسم بيان الدوال كثيرات الحدود: المجال، التناظر، نقاط التقاطع، النهايات المحلية، نقاط الانقلاب، ونقاط إضافية، مع مثال 14 كاملاً وتمرين (3-3).">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
@@ -201,25 +201,6 @@
       </ol>
       <div class="mindmap-wrap" style="margin-top:.8rem"><svg id="graphEx14b" width="480" height="320"></svg></div>
       <div class="exercise-final">✓ منحني يبدأ من $-\infty$، يمر بـ $(-1,-16)$، يصعد إلى نهاية عظمى $(1,4)$، ينقلب عند $(2,2)$، ينزل إلى نهاية صغرى تلامس المحور عند $(3,0)$، ثم يصعد إلى $+\infty$. ∎</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مختبر الرسم">
-    <div class="card neu">
-      <h2>🕹️ مختبر تفاعلي: بناء الرسم خطوة بخطوة</h2>
-      <p>اختر أي دالة من دوال هذا الدرس، ثم حرّك المزلاج لإظهار النقاط المميزة تباعاً (تقاطعات ← نهايات محلية ← نقطة انقلاب) وشاهد كيف يتكوّن المنحني الكامل تدريجياً.</p>
-      <div class="io-panel">
-        <div class="io-row" style="flex-wrap:wrap;gap:.5rem">
-          <button class="neu-btn primary" data-fn-choice="0">$y=x^2-4$</button>
-          <button class="neu-btn" data-fn-choice="1">$f(x)=x^3-6x^2+9x$</button>
-        </div>
-        <div class="mindmap-wrap"><svg id="labGraph" width="520" height="340"></svg></div>
-        <div class="io-row">
-          <label for="labSlider" style="min-width:10rem">مرحلة الرسم</label>
-          <input type="range" id="labSlider" class="neu-range" min="0" max="3" step="1" value="0">
-        </div>
-        <div class="rule-box" id="labOut" style="font-size:1rem"></div>
       </div>
     </div>
   </section>
@@ -426,126 +407,12 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>1.</span><span>إذا تحقق $f(-x)=f(x)$ فإن منحني الدالة:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>متناظر مع نقطة الأصل</span></label>
-          <label class="quiz-opt"><input type="radio"><span>متناظر مع المحور $Y$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يقطع محور $X$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>يمر بنقطة الأصل حتماً</span></label>
-        </div>
-        <div class="quiz-explain">$f(-x)=f(x)$ هو تعريف التناظر مع المحور $Y$ (الدالة الزوجية).</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>2.</span><span>لإيجاد نقاط تقاطع المنحني مع محور $X$ نضع:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$x=0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$f'(x)=0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$y=0$ ونحل المعادلة في $x$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$f''(x)=0$</span></label>
-        </div>
-        <div class="quiz-explain">جميع نقاط محور $X$ يكون فيها $y=0$، فنحل $f(x)=0$ لإيجاد قيم $x$ المقابلة.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>في مثال 14(b)، $f(x)=x^3-6x^2+9x$، القيمة $x=3$ تمثّل:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>تقاطع مع $X$ ونهاية صغرى معاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نقطة انقلاب فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نهاية عظمى فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا تنتمي للمنحني</span></label>
-        </div>
-        <div class="quiz-explain">الجذر $x=3$ (المضاعف) يجعل $f(3)=0$ (تقاطع) وهو أيضاً نهاية صغرى محلية حسب اختبار المشتقة الأولى.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>عندما تكون جميع أسس $x$ في الدالة فردية، تكون الدالة:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>متناظرة مع المحور $Y$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>غير معرّفة عند $x=0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>محدبة دائماً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>متناظرة مع نقطة الأصل (فردية)</span></label>
-        </div>
-        <div class="quiz-explain">الأسس الفردية فقط تعني $f(-x)=-f(x)$، وهذا تعريف الدالة الفردية المتناظرة حول الأصل.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>الخطوة الأخيرة في منهجية رسم الدالة هي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>إيجاد المشتقة الثانية</span></label>
-          <label class="quiz-opt"><input type="radio"><span>تعيين النقاط على ورق بياني والوصل بينها</span></label>
-          <label class="quiz-opt"><input type="radio"><span>اختبار التناظر</span></label>
-          <label class="quiz-opt"><input type="radio"><span>إيجاد المجال</span></label>
-        </div>
-        <div class="quiz-explain">بعد جمع كل المعلومات (تقاطعات، نهايات، انقلاب، نقاط إضافية) نضعها في جدول ثم نرسم المنحني بالوصل بينها.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>منهجية الرسم: المجال ← التناظر ← نقاط التقاطع ← النهايات المحلية ← نقاط الانقلاب ← نقاط إضافية ← جدول ورسم.</span></li>
-        <li><span>$f(-x)=f(x)$ ⇐ تناظر مع $Y$ (زوجية)؛ $f(-x)=-f(x)$ ⇐ تناظر مع الأصل (فردية).</span></li>
-        <li><span>الجذر المضاعف في معادلة $f(x)=0$ يعني أن المنحني يلامس محور $X$ عند تلك النقطة دون قطعه.</span></li>
-        <li><span>عندما لا تتغيّر إشارة $f'(x)$ عند جذرها، تكون النقطة حرجة فقط لكنها غالباً تتطابق مع نقطة انقلاب.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l6" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع لخطوات رسم الدالة.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l6">
-        <svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس السادس">
-          <line x1="450" y1="150" x2="150" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="450" y1="150" x2="330" y2="250" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="450" y1="150" x2="570" y2="250" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="450" y1="150" x2="750" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="450" cy="150" r="52" fill="#ff6b9d"/>
-            <text x="450" y="145" text-anchor="middle" fill="#fff" font-weight="800" font-size="12" font-family="Cairo,sans-serif">رسم</text>
-            <text x="450" y="162" text-anchor="middle" fill="#fff" font-weight="800" font-size="11" font-family="Cairo,sans-serif">الدالة</text></g>
-
-          <g><circle cx="150" cy="70" r="44" fill="#7c6fee"/>
-            <text x="150" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">مجال</text>
-            <text x="150" y="81" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">وتناظر</text></g>
-
-          <g><circle cx="330" cy="250" r="44" fill="#3fa9f5"/>
-            <text x="330" y="246" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">تقاطعات</text></g>
-
-          <g><circle cx="570" cy="250" r="44" fill="#2fd18f"/>
-            <text x="570" y="246" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">نهايات</text>
-            <text x="570" y="261" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">محلية</text></g>
-
-          <g><circle cx="750" cy="70" r="44" fill="#ffab5e"/>
-            <text x="750" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">انقلاب</text>
-            <text x="750" y="81" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">وتقعر</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الثالث · تطبيقات على المشتقة — الدرس 6: رسم الدوال الحقيقية</footer>
 
 <script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch3.js"></script>
 <script>
 (function(){
@@ -594,58 +461,6 @@
   renderMiniGraph("graphG8", function(x){return Math.pow(x,5)+2*x;}, {xmin:-1.4,xmax:1.4,ymin:-4,ymax:4,step:2,w:440,h:260}, [[0,0,"#3fa9f5","انقلاب"]]);
   renderMiniGraph("graphG9", function(x){return 6-x-x*x;}, {xmin:-5,xmax:4,ymin:-6,ymax:8,step:2,w:440,h:260}, [[-3,0,"#2fd18f","-3"],[2,0,"#2fd18f","2"],[-0.5,6.25,"#ff6b9d","عظمى"]]);
   renderMiniGraph("graphG10", function(x){return Math.pow(2-x,3)+1;}, {xmin:-1,xmax:5,ymin:-14,ymax:10,step:4,w:440,h:260}, [[3,0,"#2fd18f","3"],[2,1,"#3fa9f5","انقلاب"]]);
-})();
-</script>
-<script>
-(function(){
-  var svg = document.getElementById("labGraph");
-  var slider = document.getElementById("labSlider");
-  var out = document.getElementById("labOut");
-  var buttons = document.querySelectorAll("[data-fn-choice]");
-  var current = 0;
-
-  var configs = [
-    {
-      fn: function(x){ return x*x-4; },
-      opts: {xmin:-4,xmax:4,ymin:-5,ymax:6,step:2,w:520,h:340},
-      stages: [
-        {label:"مجال ℝ، متناظرة مع المحور Y", points:[]},
-        {label:"نقاط التقاطع مع المحورين", points:[[0,-4,"#ff6b9d","(0,-4)"],[2,0,"#2fd18f","(2,0)"],[-2,0,"#2fd18f","(-2,0)"]]},
-        {label:"النهاية الصغرى المحلية", points:[[0,-4,"#ff6b9d","(0,-4)"],[2,0,"#2fd18f","(2,0)"],[-2,0,"#2fd18f","(-2,0)"]]},
-        {label:"الرسم الكامل — مقعرة في كل مجالها", points:[[0,-4,"#ff6b9d","(0,-4)"],[2,0,"#2fd18f","(2,0)"],[-2,0,"#2fd18f","(-2,0)"]]}
-      ]
-    },
-    {
-      fn: function(x){ return x*x*x-6*x*x+9*x; },
-      opts: {xmin:-1.5,xmax:4.5,ymin:-18,ymax:8,step:4,w:520,h:340},
-      stages: [
-        {label:"مجال ℝ، بلا تناظر خاص", points:[]},
-        {label:"نقاط التقاطع مع المحورين", points:[[0,0,"#2fd18f","(0,0)"],[3,0,"#2fd18f","(3,0)"]]},
-        {label:"النهاية العظمى والصغرى المحلية", points:[[0,0,"#2fd18f","(0,0)"],[3,0,"#2fd18f","(3,0)"],[1,4,"#ff6b9d","(1,4) عظمى"]]},
-        {label:"نقطة الانقلاب — الرسم الكامل", points:[[0,0,"#2fd18f","(0,0)"],[3,0,"#2fd18f","(3,0)"],[1,4,"#ff6b9d","(1,4) عظمى"],[2,2,"#3fa9f5","(2,2) انقلاب"]]}
-      ]
-    }
-  ];
-
-  function render(){
-    var cfg = configs[current];
-    var stageIdx = parseInt(slider.value, 10);
-    var stage = cfg.stages[Math.min(stageIdx, cfg.stages.length-1)];
-    window.renderMiniGraph("labGraph", cfg.fn, cfg.opts, stage.points);
-    out.textContent = "المرحلة " + (stageIdx+1) + ": " + stage.label;
-  }
-
-  buttons.forEach(function(btn, i){
-    btn.addEventListener("click", function(){
-      current = i;
-      buttons.forEach(function(b){ b.classList.remove("primary"); });
-      btn.classList.add("primary");
-      slider.value = 0;
-      render();
-    });
-  });
-  slider.addEventListener("input", render);
-  render();
 })();
 </script>
 </body>
