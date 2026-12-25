@@ -6,6 +6,7 @@
 <title>الدرس 7: التطبيق الفيزيائي للتكامل المحدد — الفصل الرابع</title>
 <meta name="description" content="الفرق بين المسافة والإزاحة وحسابهما بالتكامل المحدد، مع أمثلة محلولة وتمارين شاملة على الفصل الرابع.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
+<link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
   MathJax = {
     tex: { inlineMath: [['\\(','\\)'],['$','$']], displayMath: [['\\[','\\]'],['$$','$$']] },
@@ -61,37 +62,6 @@
       <div class="callout warn" style="margin-top:.8rem">
         <span class="icon">📌</span>
         <span><b>ملاحظة مهمة:</b> إذا لم يغيّر الجسم اتجاهه أثناء حركته ضمن الفترة المحددة، فإن المسافة تساوي القيمة المطلقة للإزاحة.</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة مصغّرة: المسافة والإزاحة</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l7-topic" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">هذا هو التمييز الجوهري الذي يقوم عليه الدرس كله — راجعه جيداً قبل الانتقال إلى الأمثلة.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l7-topic">
-        <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة مصغرة توضح الفرق بين المسافة والإزاحة">
-          <line x1="350" y1="130" x2="150" y2="130" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="350" y1="130" x2="550" y2="130" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="350" cy="130" r="62" fill="#3fa9f5"/>
-            <text x="350" y="122" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">الحركة على</text>
-            <text x="350" y="141" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">خط مستقيم</text></g>
-
-          <g><circle cx="150" cy="130" r="76" fill="#7c6fee"/>
-            <text x="150" y="112" text-anchor="middle" fill="#fff" font-weight="800" font-size="12" font-family="Cairo,sans-serif">الإزاحة</text>
-            <text x="150" y="130" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">s=∫v dt</text>
-            <text x="150" y="147" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">(اتجاهية)</text></g>
-
-          <g><circle cx="550" cy="130" r="76" fill="#ff6b9d"/>
-            <text x="550" y="105" text-anchor="middle" fill="#fff" font-weight="800" font-size="12" font-family="Cairo,sans-serif">المسافة</text>
-            <text x="550" y="123" text-anchor="middle" fill="#fff" font-weight="700" font-size="10.5" font-family="Cairo,sans-serif">d=|∫v dt|</text>
-            <text x="550" y="139" text-anchor="middle" fill="#fff" font-weight="700" font-size="10.5" font-family="Cairo,sans-serif">مع التجزئة عند v=0</text>
-            <text x="550" y="155" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">(غير اتجاهية)</text></g>
-        </svg>
       </div>
     </div>
   </section>
@@ -477,91 +447,8 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مثال تفاعلي">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: شاهد الجسم يعود أدراجه</h2>
-      <p>هذا جسم مثال 38 بسرعة $v(t)=4t-12$. حرّك الزمن وشاهد موقع الجسم على الخط المستقيم: يتراجع حتى اللحظة $t=3$ (حيث $v=0$) ثم ينطلق للأمام. قارن عدّادَي المسافة والإزاحة!</p>
-      <div class="io-panel">
-        <div class="mindmap-wrap"><svg id="motionPlot" width="560" height="220"></svg></div>
-        <div class="io-row">
-          <label for="tSlider" style="min-width:8rem">الزمن <b>t</b> = <span id="tVal">0</span> ثانية</label>
-          <input type="range" id="tSlider" class="neu-range" min="0" max="8" step="0.1" value="0">
-        </div>
-        <div class="io-row" style="gap:1rem">
-          <span class="tag" id="dispTag">📍 الإزاحة منذ t=0: 0 m</span>
-          <span class="tag" id="distTag">🛣️ المسافة منذ t=0: 0 m</span>
-          <span class="tag" id="velTag">⚡ السرعة: −12 m/s</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>1.</span><span>الكمية التي يمكن أن تكون سالبة من بين الآتي هي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>المسافة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>الإزاحة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>كلاهما</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا شيء منهما</span></label>
-        </div>
-        <div class="quiz-explain">المسافة غير اتجاهية وموجبة دائماً؛ الإزاحة اتجاهية فقد تكون سالبة أو صفراً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>2.</span><span>قبل حساب المسافة يجب دائماً أن نجد لحظات:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$a(t)=0$ (انعدام التعجيل)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$s(t)=0$ (انعدام الإزاحة)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$v(t)=0$ (انعدام السرعة)</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$t=0$ فقط</span></label>
-        </div>
-        <div class="quiz-explain">عند $v(t)=0$ قد يعكس الجسم اتجاهه، فنجزّئ الفترة عندها ونجمع القيم المطلقة.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>في مثال 38 كانت الإزاحة في $[1,5]$ صفراً بينما المسافة $16\,m$. التفسير:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>الجسم تراجع 8 أمتار ثم تقدم 8 أمتار فعاد لنقطة البداية</span></label>
-          <label class="quiz-opt"><input type="radio"><span>الجسم لم يتحرك إطلاقاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>خطأ حسابي في الكتاب</span></label>
-          <label class="quiz-opt"><input type="radio"><span>السرعة كانت صفراً طوال الفترة</span></label>
-        </div>
-        <div class="quiz-explain">الحركة قبل $t=3$ باتجاه سالب وبعدها باتجاه موجب، بمقدارين متساويين — فتلاشت الإزاحة وبقيت المسافة.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>جسم سرعته $v(t)=6t\,m/s$. المسافة التي يقطعها في $[0,2]$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$6\,m$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$24\,m$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$3\,m$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$12\,m$</span></label>
-        </div>
-        <div class="quiz-explain">$v=0$ فقط عند $t=0$ (لا انعكاس داخل الفترة): $d=\big[3t^2\big]_0^2=12\,m$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>متى تتساوى المسافة مع القيمة المطلقة للإزاحة؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>دائماً وفي كل الحالات</span></label>
-          <label class="quiz-opt"><input type="radio"><span>إذا لم يغيّر الجسم اتجاهه ضمن الفترة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>إذا كان التعجيل ثابتاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا تتساويان أبداً</span></label>
-        </div>
-        <div class="quiz-explain">هذه هي الملاحظة الأساسية في الدرس (مطبّقة في مثال 39 حيث كان انعكاس الاتجاه عند زمن سالب مرفوض).</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
   <section class="section fade-up" id="exercises" data-navlabel="📝 تمارين تطبيقية">
-    <h2 style="margin-bottom:.25rem">📝 تمارين شاملة على الفصل (تمرين 4-4)</h2>
+    <h2 style="margin-bottom:.25rem">📝 تمارين شاملة على الفصل — تمرين (4-4)</h2>
     <p class="lead" style="margin-top:0">جرّب حل كل سؤال بنفسك أولاً مستعيناً بكل ما تعلمته في الفصل، ثم اضغط «إظهار الحل» للتحقق.</p>
 
     <div class="example exercise-card fade-up">
@@ -746,7 +633,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $y=x\sqrt{x^2+9}$ والمحور على $[0,4]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y=x\sqrt{x^2+9}$، الفترة $[0,4]$</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من الإشارة، ثم نكامل بطريقة التعويض</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من الإشارة، ثم نطبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -762,7 +649,7 @@
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجهّز للتعويض: نضرب ونقسم على 2 لمطابقة مشتقة الداخل $2x$</p>
+          <p class="calc-note">نضرب ونقسم على 2 لمطابقة مشتقة الداخل $2x$</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x(x^2+9)^{1/2}dx=\frac12\int(2x)(x^2+9)^{1/2}dx \)</div>
           </div>
@@ -806,7 +693,7 @@
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
         <span class="icon">⚠️</span>
-        <span>خطأ شائع: نسيان الضرب/القسمة على 2 عند التعويض، أو حساب $25^{3/2}$ خطأً كضرب في الكسر بدل $(\sqrt{25})^3$.</span>
+        <span>خطأ شائع: نسيان الضرب والقسمة على 2، أو حساب $25^{3/2}$ خطأً كضرب في الكسر بدل $(\sqrt{25})^3$.</span>
       </div>
       <div class="exercise-final">✓ المساحة $=\dfrac{125}{3}-\dfrac{27}{3}=\dfrac{98}{3}\ (unit)^2$. ∎</div>
     </div>
@@ -1597,154 +1484,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>الإزاحة اتجاهية: $s=\int_{t_1}^{t_2}v(t)\,dt$ — قد تكون سالبة أو صفراً.</span></li>
-        <li><span>المسافة غير اتجاهية وموجبة دائماً: جزّئ عند $v(t)=0$ واجمع القيم المطلقة.</span></li>
-        <li><span>إذا لم ينعكس اتجاه الحركة في الفترة، فالمسافة = |الإزاحة| بتكامل واحد.</span></li>
-        <li><span>«الثانية الرابعة» تعني الفترة $[3,4]$ — انتبه لصياغة الأسئلة.</span></li>
-        <li><span>بُعد الجسم عن نقطة البداية بعد زمن $t$ هو إزاحته من $0$ إلى $t$.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l7" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري شامل يربط بين كل مفاهيم الدرس السابع — مثالي للمراجعة قبل اختبار نهاية الفصل الرابع.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l7">
-        <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس السابع">
-          <line x1="410" y1="180" x2="160" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="660" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="160" y2="285" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="180" x2="660" y2="285" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="180" r="58" fill="#3fa9f5"/>
-            <text x="410" y="176" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">حركة الجسم</text>
-            <text x="410" y="195" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">بالتكامل المحدد</text></g>
-
-          <g><circle cx="160" cy="80" r="50" fill="#7c6fee"/>
-            <text x="160" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">الإزاحة</text>
-            <text x="160" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">∫v dt اتجاهية</text></g>
-
-          <g><circle cx="660" cy="80" r="50" fill="#ff6b9d"/>
-            <text x="660" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">المسافة</text>
-            <text x="660" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">موجبة دائماً</text></g>
-
-          <g><circle cx="160" cy="285" r="50" fill="#ffab5e"/>
-            <text x="160" y="281" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">v = 0</text>
-            <text x="160" y="298" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">لحظة الانعكاس</text></g>
-
-          <g><circle cx="660" cy="285" r="50" fill="#2fd18f"/>
-            <text x="660" y="281" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">بلا انعكاس؟</text>
-            <text x="660" y="298" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">d = |s|</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الرابع · التكامل — الدرس 7: التطبيق الفيزيائي للتكامل المحدد 🎓 نهاية الفصل</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site.js"></script>
-<script>
-(function(){
-  var ns = "http://www.w3.org/2000/svg";
-  var svg = document.getElementById("motionPlot");
-  var slider = document.getElementById("tSlider");
-  var tVal = document.getElementById("tVal");
-  var dispTag = document.getElementById("dispTag");
-  var distTag = document.getElementById("distTag");
-  var velTag = document.getElementById("velTag");
-
-  function s(t){ return 2*t*t-12*t; }        /* displacement from t=0 */
-  function v(t){ return 4*t-12; }
-  function dist(t){                            /* total distance from t=0, turn at t=3 */
-    if(t<=3) return Math.abs(s(t));
-    return Math.abs(s(3)) + Math.abs(s(t)-s(3));
-  }
-
-  function render(){
-    var t = parseFloat(slider.value);
-    tVal.textContent = t.toFixed(1).replace(/\.0$/,"");
-    var W=560,H=220;
-    while(svg.firstChild) svg.removeChild(svg.firstChild);
-    svg.setAttribute("viewBox","0 0 "+W+" "+H);
-    /* number line: positions from -20 to 90 */
-    var pmin=-25, pmax=90;
-    function px(p){ return 30 + (p-pmin)/(pmax-pmin)*(W-60); }
-    var axis = document.createElementNS(ns,"line");
-    axis.setAttribute("x1",px(pmin)); axis.setAttribute("y1",130);
-    axis.setAttribute("x2",px(pmax)); axis.setAttribute("y2",130);
-    axis.setAttribute("stroke","#8a97ad"); axis.setAttribute("stroke-width","2");
-    svg.appendChild(axis);
-    for(var p=-20;p<=90;p+=10){
-      var tick = document.createElementNS(ns,"line");
-      tick.setAttribute("x1",px(p)); tick.setAttribute("y1",125);
-      tick.setAttribute("x2",px(p)); tick.setAttribute("y2",135);
-      tick.setAttribute("stroke","#8a97ad"); tick.setAttribute("stroke-width","1.5");
-      svg.appendChild(tick);
-      var lb = document.createElementNS(ns,"text");
-      lb.setAttribute("x",px(p)); lb.setAttribute("y",155);
-      lb.setAttribute("text-anchor","middle"); lb.setAttribute("font-size","11");
-      lb.setAttribute("fill","#8a97ad"); lb.setAttribute("font-family","Cairo,sans-serif");
-      lb.textContent = p;
-      svg.appendChild(lb);
-    }
-    /* start marker */
-    var st = document.createElementNS(ns,"circle");
-    st.setAttribute("cx",px(0)); st.setAttribute("cy",130); st.setAttribute("r","5");
-    st.setAttribute("fill","none"); st.setAttribute("stroke","#2fd18f"); st.setAttribute("stroke-width","2.5");
-    svg.appendChild(st);
-    var stl = document.createElementNS(ns,"text");
-    stl.setAttribute("x",px(0)); stl.setAttribute("y",178);
-    stl.setAttribute("text-anchor","middle"); stl.setAttribute("font-size","12"); stl.setAttribute("font-weight","700");
-    stl.setAttribute("fill","#2fd18f"); stl.setAttribute("font-family","Cairo,sans-serif");
-    stl.textContent = "نقطة البداية";
-    svg.appendChild(stl);
-    /* turnaround marker at s(3) = -18 */
-    var tm = document.createElementNS(ns,"line");
-    tm.setAttribute("x1",px(-18)); tm.setAttribute("y1",95);
-    tm.setAttribute("x2",px(-18)); tm.setAttribute("y2",130);
-    tm.setAttribute("stroke","#ffab5e"); tm.setAttribute("stroke-width","2"); tm.setAttribute("stroke-dasharray","4 4");
-    svg.appendChild(tm);
-    var tml = document.createElementNS(ns,"text");
-    tml.setAttribute("x",px(-18)); tml.setAttribute("y",86);
-    tml.setAttribute("text-anchor","middle"); tml.setAttribute("font-size","11"); tml.setAttribute("font-weight","700");
-    tml.setAttribute("fill","#ffab5e"); tml.setAttribute("font-family","Cairo,sans-serif");
-    tml.textContent = "نقطة الانعكاس (t=3)";
-    svg.appendChild(tml);
-    /* body */
-    var pos = s(parseFloat(slider.value));
-    var body = document.createElementNS(ns,"circle");
-    body.setAttribute("cx",px(pos)); body.setAttribute("cy",130); body.setAttribute("r","11");
-    body.setAttribute("fill", v(t)<0 ? "#ff6b9d" : "#3fa9f5");
-    svg.appendChild(body);
-    var arrowChar = v(t)<0 ? "◀" : "▶";
-    var ar = document.createElementNS(ns,"text");
-    ar.setAttribute("x",px(pos)); ar.setAttribute("y",112);
-    ar.setAttribute("text-anchor","middle"); ar.setAttribute("font-size","16");
-    ar.setAttribute("fill", v(t)<0 ? "#ff6b9d" : "#3fa9f5");
-    ar.textContent = Math.abs(v(t))<0.01 ? "⏸" : arrowChar;
-    svg.appendChild(ar);
-
-    dispTag.textContent = "📍 الإزاحة منذ t=0: " + s(t).toFixed(1).replace(/\.0$/,"") + " m";
-    distTag.textContent = "🛣️ المسافة منذ t=0: " + dist(t).toFixed(1).replace(/\.0$/,"") + " m";
-    velTag.textContent = "⚡ السرعة: " + v(t).toFixed(1).replace(/\.0$/,"") + " m/s";
-  }
-  slider.addEventListener("input", render);
-  if(document.readyState !== "loading") render();
-  else document.addEventListener("DOMContentLoaded", render);
-})();
-</script>
 </body>
 </html>

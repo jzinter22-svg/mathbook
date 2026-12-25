@@ -31,12 +31,17 @@ Keep the same:
 - JavaScript patterns
 - SVG style
 - Canvas style
-- Interactive widgets
 - Typography
 - Layout
 - Responsive behavior
 
-Never introduce a different visual style.
+The approved visual style is the "engineering drawing notebook" in `assets/css/blueprint.css`, loaded after `theme.css`. It replaces the look of Chapter 4; Chapter 4 stays the reference for structure, teaching style and interactions. It is applied to the whole book: the cover (`index.html`), `home.html` and all six chapters.
+
+Never introduce any other visual style.
+
+## Scope
+
+The book holds only what is in the ministry textbook, with every textbook example and exercise solved and numbered as in the textbook. The owner removed the interactive widgets, self-test quizzes, lesson summaries and mind maps on 2026-12-25; do not add them back, even though older versions of Chapter 4 have them.
 
 ---
 

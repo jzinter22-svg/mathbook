@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 2: قواعد وخواص التكامل غير المحدد — الفصل الرابع</title>
-<meta name="description" content="تعريف التكامل غير المحدد، قواعده الأساسية، وخواصه، مع أمثلة محلولة تفاعلية واختبار ذاتي.">
+<meta name="description" content="تعريف التكامل غير المحدد، قواعده الأساسية، وخواصه، مع أمثلة محلولة.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
+<link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
   MathJax = {
     tex: { inlineMath: [['\\(','\\)'],['$','$']], displayMath: [['\\[','\\]'],['$$','$$']] },
@@ -39,6 +40,14 @@
   </section>
 
   <section class="section fade-up" id="content" data-navlabel="💡 الشرح والتعريفات">
+    <h2>🔁 هل الدالة المقابلة وحيدة؟</h2>
+    <p>الدالة $F(x)=x^2$ هي دالة مقابلة للدالة $f(x)=2x$، ولكن هل هي الوحيدة؟ لنتأمل الدوال الآتية المعرّفة على $[1,3]$:</p>
+    <div class="mj-scroll">$$\begin{aligned}&F_1(x)=x^2+1\,, &&F_2(x)=x^2+\tfrac12\\ &F_3(x)=x^2-\sqrt2\,, &&F_4(x)=x^2-5\end{aligned}$$</div>
+    <p>كل منها مستمرة على $[1,3]$ وقابلة للاشتقاق على $(1,3)$، ومشتقاتها متساوية:</p>
+    <div class="mj-scroll">$$\begin{aligned}&F_1'(x)=F_2'(x)=F_3'(x)=F_4'(x)\\ &=2x\,,\quad \forall x\in(1,3)\end{aligned}$$</div>
+    <p>إذن توجد أكثر من دالة مقابلة للدالة المستمرة على فترة ما، والفرق بين أي دالتين منها عدد ثابت، فمثلاً:</p>
+    <div class="mj-scroll">$$F_1(x)-F_4(x)=(x^2+1)-(x^2-5)=6$$</div>
+
     <div class="def-box">
       <span class="def-label">📌 تعريف 4-2 — التكامل غير المحدد</span>
       <p style="margin:.3rem 0">تُسمّى مجموعة الدوال المقابلة بالصيغة $F(x)+c$ المستمرة على الفترة $[a,b]$ بـ <b>التكامل غير المحدد</b> للدالة $f(x)$، ويُرمز لها بالرمز:</p>
@@ -47,7 +56,7 @@
     </div>
     <div class="callout tip fade-up" style="margin-top:1rem">
       <span class="icon">💬</span>
-      <span>تذكّر من الدرس السابق: لو كانت $F_1,F_2,F_3,F_4$ كلها دوال مقابلة لنفس $f(x)$، فإن الفرق بين أي اثنتين منها عدد ثابت. لهذا نكتب "$+c$" لنغطي كل الاحتمالات دفعة واحدة.</span>
+      <span><b>ملاحظة:</b> إذا كانت للدالة $f(x)$ دالة مقابلة $F(x)$ فإنه يوجد عدد لا نهائي من الدوال المقابلة للدالة $f(x)$، كل منها بالصيغة $F(x)+c$ حيث $c$ عدد ثابت، والفرق بين أي اثنتين منها يساوي عدداً ثابتاً.</span>
     </div>
   </section>
 
@@ -68,14 +77,14 @@
         <div class="rule-box">$$\int x^n\,dx = \frac{x^{n+1}}{n+1} + c\,,\quad n\neq -1$$</div>
         <p style="color:var(--text-secondary);margin:.5rem 0 0">نزيد الأس بمقدار واحد ثم نقسم على الأس الجديد. تُسمّى أحياناً "قاعدة رفع القوة".</p>
         <div class="mj-scroll" style="margin-top:.5rem">
-          $$ex:\ \int x^5\,dx = \frac{x^6}{6}+c \qquad \int x^{-5}\,dx = \frac{-1}{4x^4}+c$$
+          $$\begin{aligned}ex:\ &\int x^5\,dx = \frac{x^6}{6}+c\\ &\int x^{-5}\,dx = \frac{x^{-4}}{-4}+c=\frac{-1}{4x^4}+c\end{aligned}$$
         </div>
       </div>
     </div>
 
     <div class="callout warn fade-up" style="margin-top:1rem">
       <span class="icon">⚠️</span>
-      <span>القاعدة الثانية لا تنطبق عندما $n=-1$ (أي على $\int \frac{1}{x}\,dx$) — هذه الحالة الخاصة ستُدرس لاحقاً ضمن الدوال اللوغاريتمية.</span>
+      <span>القاعدة الثانية لا تنطبق عندما $n=-1$ (أي على $\int \frac{1}{x}\,dx$) — لأن المقام $n+1$ يصبح صفراً.</span>
     </div>
   </section>
 
@@ -87,51 +96,18 @@
         <span class="tag">الخاصية 1</span>
         <div class="rule-box">$$\int [f(x)\pm g(x)]\,dx = \int f(x)\,dx \pm \int g(x)\,dx$$</div>
         <p style="color:var(--text-secondary)">تكامل مجموع (أو فرق) دالتين = مجموع (أو فرق) تكامليهما.</p>
-        <div class="mj-scroll">$$ex:\ \int (x^4+x^3-x^2)\,dx = \frac{x^5}{5}+\frac{x^4}{4}-\frac{x^3}{3}+c$$</div>
+        <div class="mj-scroll">$$\begin{aligned}ex:\ &\int (x^4+x^3-x^2)\,dx\\ &=\int x^4\,dx+\int x^3\,dx-\int x^2\,dx\\ &= \frac{x^5}{5}+\frac{x^4}{4}-\frac{x^3}{3}+c\end{aligned}$$</div>
       </div>
       <div class="neu" style="padding:1.4rem">
         <span class="tag">الخاصية 2</span>
-        <div class="rule-box">$$\int a\,f(x)\,dx = a\int f(x)\,dx$$</div>
+        <div class="rule-box">$$\int a\,f(x)\,dx = a\int f(x)\,dx=a\cdot F(x)+c$$</div>
         <p style="color:var(--text-secondary)">يمكن إخراج أي ثابت مضروب خارج إشارة التكامل.</p>
-        <div class="mj-scroll">$$ex:\ \int 5(2x^2-3x+5)\,dx = \frac{10x^3}{3}-\frac{15x^2}{2}+25x+c$$</div>
+        <div class="mj-scroll">$$\begin{aligned}ex:\ &\int 5(2x^2-3x+5)\,dx=5\int (2x^2-3x+5)\,dx\\ &=5\left(\frac{2x^3}{3}-\frac{3x^2}{2}+5x\right)+c\\ &= \frac{10x^3}{3}-\frac{15x^2}{2}+25x+c\end{aligned}$$</div>
       </div>
     </div>
     <div class="callout tip fade-up" style="margin-top:1rem">
       <span class="icon">✍️</span>
       <span>من الآن فصاعداً سنكامل حداً حداً مباشرة دون كتابة إشارة التكامل بشكل منفصل لكل حد — لكننا سنستمر في توضيح كل خطوة من خطوات الحل بالتفصيل في الأمثلة القادمة.</span>
-    </div>
-  </section>
-
-  <section class="section fade-up">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة مصغّرة: القواعد والخواص</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l2-topic" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">قبل الانتقال إلى الأمثلة، هذه خريطة سريعة تربط القاعدتين الأساسيتين بالخاصيتين اللتين تُستخدمان معهما.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l2-topic">
-        <svg viewBox="0 0 820 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة مصغّرة لقواعد وخواص التكامل">
-          <line x1="410" y1="160" x2="150" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="160" x2="670" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="160" x2="150" y2="250" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="160" x2="670" y2="250" stroke="#b3bdcc" stroke-width="2"/>
-          <g><circle cx="410" cy="160" r="56" fill="#7c6fee"/>
-            <text x="410" y="156" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">قواعد وخواص</text>
-            <text x="410" y="172" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">التكامل</text></g>
-          <g><circle cx="150" cy="70" r="46" fill="#3fa9f5"/>
-            <text x="150" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">∫a dx=ax+c</text>
-            <text x="150" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">القاعدة 1</text></g>
-          <g><circle cx="670" cy="70" r="46" fill="#2fd18f"/>
-            <text x="670" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">xⁿ⁺¹/(n+1)</text>
-            <text x="670" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">القاعدة 2</text></g>
-          <g><circle cx="150" cy="250" r="46" fill="#ffab5e"/>
-            <text x="150" y="246" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">جمع/فرق</text>
-            <text x="150" y="262" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">خاصية 1</text></g>
-          <g><circle cx="670" cy="250" r="46" fill="#ff6b9d"/>
-            <text x="670" y="246" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">ثابت خارج ∫</text>
-            <text x="670" y="262" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">خاصية 2</text></g>
-        </svg>
-      </div>
     </div>
   </section>
 
@@ -589,161 +565,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مثال تفاعلي">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: طبّق قاعدة رفع القوة بنفسك</h2>
-      <p>اختر الأس $n$ في $f(x)=x^n$، وشاهد التكامل يُحسب تلقائياً أمامك.</p>
-      <div class="io-panel">
-        <div class="io-row">
-          <label for="nSlider" style="min-width:8rem">الأس <b>n</b> = <span id="nVal">3</span></label>
-          <input type="range" id="nSlider" class="neu-range" min="-4" max="6" step="1" value="3">
-        </div>
-        <div class="rule-box" id="ruleOut">$$\int x^{3}\,dx = \frac{x^{4}}{4}+c$$</div>
-        <div class="feedback show" id="ruleNote" style="background:rgba(63,169,245,.12);color:#1c6fa8">نزيد الأس بمقدار 1 لنحصل على 4، ثم نقسم على 4.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>1.</span><span>ما ناتج $\int x^7\,dx$ ؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$7x^6+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$\dfrac{x^8}{8}+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$\dfrac{x^6}{6}+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$8x^8+c$</span></label>
-        </div>
-        <div class="quiz-explain">نزيد الأس 1 → 8، ونقسم على 8.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>2.</span><span>ما ناتج $\int 4\,dx$ ؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$4+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$\dfrac{x^2}{2}+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$4x+c$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$0$</span></label>
-        </div>
-        <div class="quiz-explain">حسب القاعدة 1: $\int a\,dx = ax+c$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>$\int [f(x)+g(x)]\,dx$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$\int f(x)\,dx + \int g(x)\,dx$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$\int f(x)\,dx \times \int g(x)\,dx$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$f(x)+g(x)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يمكن حسابها</span></label>
-        </div>
-        <div class="quiz-explain">هذه هي الخاصية الأولى للتكامل غير المحدد.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>القاعدة $\int x^n dx = \dfrac{x^{n+1}}{n+1}+c$ لا تصلح عندما:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$n=0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$n=1$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$n=2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$n=-1$</span></label>
-        </div>
-        <div class="quiz-explain">عند $n=-1$ يصبح المقام $n+1=0$ وهذا غير معرّف.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>5.</span><span>إذا كانت $F(x)=x^3-5x+c$ و $F(1)=2$، فإن $c$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$2$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$-4$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$6$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$-6$</span></label>
-        </div>
-        <div class="quiz-explain">$(1)-5+c=2 \Rightarrow -4+c=2 \Rightarrow c=6$ (راجع مثال 6).</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>التكامل غير المحدد $\int f(x)dx = F(x)+c$ يمثّل عائلة كاملة من الدوال المقابلة.</span></li>
-        <li><span>القاعدة 1: $\int a\,dx = ax+c$. القاعدة 2: $\int x^n\,dx=\dfrac{x^{n+1}}{n+1}+c\ (n\neq-1)$.</span></li>
-        <li><span>يمكن تكامل الجمع/الفرق حداً حداً، وإخراج أي ثابت ضربي خارج التكامل.</span></li>
-        <li><span>الجذور تُحوَّل إلى أسس كسرية قبل التكامل لتسهيل التطبيق.</span></li>
-        <li><span>إعطاء شرط مثل $F(1)=2$ يسمح بتحديد قيمة $c$ بدقة.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l2" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري شامل يربط بين تعريف التكامل غير المحدد، قاعدتيه، وخاصيتيه — مثالي للمراجعة قبل الاختبار.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l2">
-        <svg viewBox="0 0 820 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الثاني">
-          <line x1="410" y1="160" x2="150" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="160" x2="670" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="160" x2="150" y2="250" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="160" x2="670" y2="250" stroke="#b3bdcc" stroke-width="2"/>
-          <g><circle cx="410" cy="160" r="56" fill="#3fa9f5"/>
-            <text x="410" y="165" text-anchor="middle" fill="#fff" font-weight="800" font-size="14" font-family="Cairo,sans-serif">∫f(x)dx</text></g>
-          <g><circle cx="150" cy="70" r="46" fill="#7c6fee"/>
-            <text x="150" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">∫a dx=ax+c</text>
-            <text x="150" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">القاعدة 1</text></g>
-          <g><circle cx="670" cy="70" r="46" fill="#2fd18f"/>
-            <text x="670" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">xⁿ⁺¹/(n+1)</text>
-            <text x="670" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">القاعدة 2</text></g>
-          <g><circle cx="150" cy="250" r="46" fill="#ffab5e"/>
-            <text x="150" y="246" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">جمع/فرق</text>
-            <text x="150" y="262" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">خاصية 1</text></g>
-          <g><circle cx="670" cy="250" r="46" fill="#ff6b9d"/>
-            <text x="670" y="246" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">ثابت خارج ∫</text>
-            <text x="670" y="262" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">خاصية 2</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الرابع · التكامل — الدرس 2: قواعد وخواص التكامل غير المحدد</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site.js"></script>
-<script>
-(function(){
-  var slider = document.getElementById("nSlider");
-  var nVal = document.getElementById("nVal");
-  var ruleOut = document.getElementById("ruleOut");
-  var ruleNote = document.getElementById("ruleNote");
-  function render(){
-    var n = parseInt(slider.value, 10);
-    nVal.textContent = n;
-    if(n === -1){
-      ruleOut.innerHTML = "$$\\int x^{-1}\\,dx \\ \\text{(حالة خاصة — سنتعرف عليها لاحقاً)}$$";
-      ruleNote.textContent = "عند n = -1 يصبح المقام n+1 = 0، فالقاعدة لا تنطبق هنا.";
-    } else {
-      var np1 = n+1;
-      ruleOut.innerHTML = "$$\\int x^{"+n+"}\\,dx = \\frac{x^{"+np1+"}}{"+np1+"}+c$$";
-      ruleNote.textContent = "نزيد الأس بمقدار 1 لنحصل على " + np1 + "، ثم نقسم على " + np1 + ".";
-    }
-    if(window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([ruleOut]);
-  }
-  slider.addEventListener("input", render);
-  document.addEventListener("DOMContentLoaded", render);
-  if(document.readyState !== "loading") render();
-})();
-</script>
 </body>
 </html>

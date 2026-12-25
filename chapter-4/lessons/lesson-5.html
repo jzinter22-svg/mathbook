@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 5: التكامل المحدد وخواصه — الفصل الرابع</title>
-<meta name="description" content="تعريف التكامل المحدد وحسابه بين حدين، وخواصه التسع مع أمثلة محلولة خطوة بخطوة واختبار ذاتي.">
+<meta name="description" content="تعريف التكامل المحدد وحسابه بين حدين، وخواصه التسع مع أمثلة محلولة خطوة بخطوة.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
+<link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
   MathJax = {
     tex: { inlineMath: [['\\(','\\)'],['$','$']], displayMath: [['\\[','\\]'],['$$','$$']] },
@@ -203,19 +204,19 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{1}^{3}(2x-3)(x^2-3x-6)^2\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $(2x-3)(x^2-3x-6)^2,\; [1,3]$</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل بالتعويض ثم تعريف 4-3</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> قاعدة القوس ومشتقته ثم تعريف 4-3</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex27">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نشتق الداخل $u=x^2-3x-6$</p>
+          <p class="calc-note">نشتق داخل القوس $x^2-3x-6$</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( u'=2x-3+0=2x-3 \)</div>
+            <div class="calc-line calc-box">\( \dfrac{d}{dx}(x^2-3x-6)=2x-3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">$u'$ يطابق المعامل الخارجي ⇒ تعويض</p>
+          <p class="calc-note">مشتقة القوس تطابق العامل الخارجي: نزيد الأس ونقسم عليه</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \displaystyle\int u^2\,du=\dfrac{u^{2+1}}{2+1} \)</div>
+            <div class="calc-line">\( \dfrac{(x^2-3x-6)^{2+1}}{2+1} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( F(x)=\dfrac{(x^2-3x-6)^3}{3} \)</div>
           </div>
@@ -497,47 +498,15 @@
         </div>
       </div>
 
-      <div class="callout tip" style="margin-top:1.2rem">
-        <span class="icon">🔍</span>
-        <span>مثال سريع على الخاصية ⑤: $\displaystyle\int_{-3}^{3}(x^5+x^3+x)\,dx=0$ مباشرة دون أي حساب، لأن كل حدودها فردية الأس! وعلى الخاصية ⑥: $\displaystyle\int_{-3}^{3}(x^4+x^2+1)\,dx=2\int_{0}^{3}(x^4+x^2+1)\,dx=2\left(\dfrac{243}{5}+9+3\right)=\dfrac{606}{5}$.</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fade-up">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة مصغّرة: خواص التكامل المحدد التسع</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l5-topic" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">تجميع الخواص التسع في أربع مجموعات مترابطة تسهّل الحفظ والمراجعة السريعة قبل حل الأمثلة التالية.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l5-topic">
-        <svg viewBox="0 0 820 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية لخواص التكامل المحدد التسع">
-          <line x1="410" y1="190" x2="150" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="670" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="150" y2="300" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="670" y2="300" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="190" r="58" fill="#7c6fee"/>
-            <text x="410" y="186" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">خواص التكامل</text>
-            <text x="410" y="205" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">المحدد (9)</text></g>
-
-          <g><circle cx="150" cy="80" r="52" fill="#3fa9f5"/>
-            <text x="150" y="72" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">① الثابت يخرج</text>
-            <text x="150" y="88" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">⑦ تكامل المجموع</text></g>
-
-          <g><circle cx="670" cy="80" r="52" fill="#2fd18f"/>
-            <text x="670" y="72" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">② حدّان متساويان=0</text>
-            <text x="670" y="88" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">③④ عكس/تجزئة</text></g>
-
-          <g><circle cx="150" cy="300" r="52" fill="#ffab5e"/>
-            <text x="150" y="292" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">⑤ فردية = صفر</text>
-            <text x="150" y="308" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">⑥ زوجية = ×2</text></g>
-
-          <g><circle cx="670" cy="300" r="52" fill="#ff6b9d"/>
-            <text x="670" y="292" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">⑧⑨ المقارنة</text>
-            <text x="670" y="308" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">f≥g ⇒ ∫f≥∫g</text></g>
-        </svg>
+      <div class="grid grid-2" style="margin-top:1.2rem">
+        <div class="neu-inset" style="padding:1.1rem 1.2rem">
+          <strong style="color:var(--accent-pink)">مثال على الخاصية ⑤</strong>
+          <div class="mj-scroll">$$\begin{aligned}&\int_{-3}^{3}(x^5+x^3+x)\,dx\\ &=\left[\frac{x^6}{6}+\frac{x^4}{4}+\frac{x^2}{2}\right]_{-3}^{3}\\ &=\left(\frac{729}{6}+\frac{81}{4}+\frac92\right)\\ &\quad-\left(\frac{729}{6}+\frac{81}{4}+\frac92\right)\\ &=\boxed{0}\end{aligned}$$</div>
+        </div>
+        <div class="neu-inset" style="padding:1.1rem 1.2rem">
+          <strong style="color:var(--accent-pink)">مثال على الخاصية ⑥</strong>
+          <div class="mj-scroll">$$\begin{aligned}&\int_{-3}^{3}(x^4+x^2+1)\,dx\\ &=\left[\frac{x^5}{5}+\frac{x^3}{3}+x\right]_{-3}^{3}\\ &=\left(\frac{243}{5}+\frac{27}{3}+3\right)\\ &\quad-\left(\frac{-243}{5}-\frac{27}{3}-3\right)\\ &=\frac{303}{5}-\left(\frac{-303}{5}\right)=\boxed{\frac{606}{5}}\\ &2\int_{0}^{3}(x^4+x^2+1)\,dx\\ &=2\left[\frac{x^5}{5}+\frac{x^3}{3}+x\right]_{0}^{3}\\ &=2\left(\frac{243}{5}+\frac{27}{3}+3\right)\\ &=2\left(\frac{303}{5}\right)=\boxed{\frac{606}{5}}\end{aligned}$$</div>
+        </div>
       </div>
     </div>
   </section>
@@ -715,21 +684,6 @@
         <span>خطأ شائع: نسيان القسمة على $2$ في الخطوة الأخيرة، أو الخطأ في نقل $-12$.</span>
       </div>
       <div class="exercise-final">✓ $\displaystyle\int_{1}^{5}g(x)\,dx=9$. ∎</div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="interactive" data-navlabel="🕹️ مثال تفاعلي">
-    <div class="card neu">
-      <h2>🕹️ مثال تفاعلي: شاهد $F(b)-F(a)$ يتحرك</h2>
-      <p>التكامل $\displaystyle\int_{1}^{b}2x\,dx=b^2-1$ (مثال 25 عندما $b=2$). حرّك الحد الأعلى $b$ ولاحظ كيف تنمو المنطقة الملونة تحت المستقيم $y=2x$ وتتغير القيمة معها.</p>
-      <div class="io-panel">
-        <div class="mindmap-wrap"><svg id="defPlot" width="520" height="340"></svg></div>
-        <div class="io-row">
-          <label for="bSlider" style="min-width:9rem">الحد الأعلى <b>b</b> = <span id="bVal">2</span></label>
-          <input type="range" id="bSlider" class="neu-range" min="1" max="4" step="0.25" value="2">
-        </div>
-        <div class="rule-box" id="defFormula">$$\int_{1}^{2}2x\,dx=2^2-1^2=3$$</div>
-      </div>
     </div>
   </section>
 
@@ -995,163 +949,11 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>1.</span><span>قيمة $\displaystyle\int_{0}^{2}3x^2\,dx$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$4$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$12$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$8$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$6$</span></label>
-        </div>
-        <div class="quiz-explain">$\big[x^3\big]_0^2=8-0=8$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>2.</span><span>لماذا لا نكتب ثابت التكامل $c$ في التكامل المحدد؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>لأنه يُلغى دائماً عند طرح $F(a)$ من $F(b)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن قيمته صفر دائماً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن الدالة مستمرة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>نسيان شائع من الرياضيين</span></label>
-        </div>
-        <div class="quiz-explain">$(F(b)+c)-(F(a)+c)=F(b)-F(a)$ — الثابت يختفي بالطرح (مثال 25).</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>3.</span><span>قيمة $\displaystyle\int_{-5}^{5}(x^3+2x)\,dx$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$250$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$50$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$-250$</span></label>
-        </div>
-        <div class="quiz-explain">الدالة فردية ($f(-x)=-f(x)$) والفترة متناظرة حول الصفر، فبالخاصية ⑤ الناتج صفر فوراً.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>إذا كان $\displaystyle\int_{2}^{4}f(x)\,dx=12$ فإن $\displaystyle\int_{4}^{2}f(x)\,dx$ يساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$12$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$0$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$24$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$-12$</span></label>
-        </div>
-        <div class="quiz-explain">الخاصية ③: عكس حدَّي التكامل يعكس إشارة الناتج.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>5.</span><span>إذا كان $\displaystyle\int_{0}^{3}f(x)\,dx=5$ و $\displaystyle\int_{3}^{7}f(x)\,dx=4$ فإن $\displaystyle\int_{0}^{7}f(x)\,dx$ يساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$1$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$20$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$9$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يمكن معرفته</span></label>
-        </div>
-        <div class="quiz-explain">الخاصية ④ (تجزئة الفترة): $5+4=9$.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>التكامل المحدد رقمٌ وليس عائلة دوال: $\int_a^b f(x)\,dx=F(b)-F(a)$.</span></li>
-        <li><span>ثابت التكامل $c$ يُلغى دائماً بالطرح، لذلك لا نكتبه.</span></li>
-        <li><span>كل مهارات التكامل غير المحدد (التوزيع، الاختصار، التعويض) تعمل هنا أيضاً — الفرق فقط في التعويض بالحدود في النهاية.</span></li>
-        <li><span>خواص مهمة: الثابت يخرج، تجزئة الفترة، عكس الحدين يعكس الإشارة.</span></li>
-        <li><span>على فترة متناظرة $[-a,a]$: تكامل الدالة الفردية = صفر، وتكامل الزوجية = ضعف تكاملها على $[0,a]$.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l5" data-show-label="إظهار الخريطة" data-hide-label="إخفاء الخريطة">إظهار الخريطة</button>
-      </div>
-      <p style="color:var(--text-secondary);margin-top:.3rem">ملخص بصري سريع يربط بين مفاهيم الدرس — مثالي للمراجعة قبل الاختبار.</p>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l5">
-        <svg viewBox="0 0 820 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الخامس">
-          <line x1="410" y1="190" x2="150" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="670" y2="80" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="150" y2="300" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="670" y2="300" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="190" x2="410" y2="330" stroke="#b3bdcc" stroke-width="2"/>
-
-          <g><circle cx="410" cy="190" r="58" fill="#7c6fee"/>
-            <text x="410" y="186" text-anchor="middle" fill="#fff" font-weight="800" font-size="14" font-family="Cairo,sans-serif">التكامل</text>
-            <text x="410" y="205" text-anchor="middle" fill="#fff" font-weight="800" font-size="14" font-family="Cairo,sans-serif">المحدد</text></g>
-
-          <g><circle cx="150" cy="80" r="50" fill="#3fa9f5"/>
-            <text x="150" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">F(b) − F(a)</text>
-            <text x="150" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">التعريف</text></g>
-
-          <g><circle cx="670" cy="80" r="50" fill="#2fd18f"/>
-            <text x="670" y="76" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">بلا ثابت c</text>
-            <text x="670" y="93" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">يُلغى بالطرح</text></g>
-
-          <g><circle cx="150" cy="300" r="50" fill="#ffab5e"/>
-            <text x="150" y="296" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">9 خواص</text>
-            <text x="150" y="313" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">تبسّط الحساب</text></g>
-
-          <g><circle cx="670" cy="300" r="50" fill="#ff6b9d"/>
-            <text x="670" y="296" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">فردية = 0</text>
-            <text x="670" y="313" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">زوجية = ×2</text></g>
-
-          <g><circle cx="410" cy="330" r="44" fill="#63c7ff"/>
-            <text x="410" y="326" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">حد مجهول؟</text>
-            <text x="410" y="342" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">معادلة وحلّها</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل الرابع · التكامل — الدرس 5: التكامل المحدد وخواصه</footer>
 
-<script src="../../assets/js/plot.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site.js"></script>
-<script>
-(function(){
-  var svg = document.getElementById("defPlot");
-  var slider = document.getElementById("bSlider");
-  var bVal = document.getElementById("bVal");
-  var formula = document.getElementById("defFormula");
-  function render(){
-    var b = parseFloat(slider.value);
-    bVal.textContent = b;
-    var mapper = Ch4Plot.drawAxes(svg, {xmin:-0.5,xmax:4.5,ymin:-1,ymax:9,step:1,w:520,h:340});
-    var ns = "http://www.w3.org/2000/svg";
-    var area = document.createElementNS(ns,"path");
-    area.setAttribute("d", Ch4Plot.areaD(function(x){return 2*x;}, 1, b, mapper));
-    area.setAttribute("fill","rgba(124,111,238,.30)");
-    area.setAttribute("stroke","none");
-    svg.appendChild(area);
-    var line = document.createElementNS(ns,"path");
-    line.setAttribute("d", Ch4Plot.pathD(function(x){return 2*x;}, -0.5, 4.5, mapper));
-    line.setAttribute("fill","none"); line.setAttribute("stroke","#7c6fee");
-    line.setAttribute("stroke-width","3");
-    svg.appendChild(line);
-    var val = (b*b-1).toFixed(2).replace(/\.00$/,"");
-    formula.innerHTML = "$$\\int_{1}^{"+b+"}2x\\,dx="+b+"^2-1^2="+val+"$$";
-    if(window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([formula]);
-  }
-  slider.addEventListener("input", render);
-  if(document.readyState !== "loading") render();
-  else document.addEventListener("DOMContentLoaded", render);
-})();
-</script>
 </body>
 </html>

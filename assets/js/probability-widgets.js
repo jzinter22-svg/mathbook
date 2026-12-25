@@ -1,6 +1,6 @@
 /* Chapter 6 — reusable probability visuals: dice, coins, balls, cards, and a generic
    tree-diagram renderer. Purely additive (new file, loaded only by chapter-6/ pages);
-   follows the declarative data-attribute pattern already used by quiz.js / plot.js.
+   follows the declarative data-attribute pattern already used by plot.js.
 
    Usage (static, auto-rendered on load):
      <span class="pw-die"  data-die="4"></span>

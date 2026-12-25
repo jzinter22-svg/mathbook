@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 5: نسبة الاحتمال وقوانينها — الفصل السادس</title>
-<meta name="description" content="نسبة الاحتمال P(E)=r/n، الحوادث المستقلة، وقوانين الاحتمال الخمسة، مع ثماني أمثلة محلولة (سيارات سباق، طلاب، بالونات، فواكه) وأشجار احتمال تفاعلية.">
+<meta name="description" content="نسبة الاحتمال P(E)=r/n، الحوادث المستقلة، وقوانين الاحتمال الخمسة، مع ثماني أمثلة محلولة (سيارات سباق، طلاب، بالونات، فواكه) وأشجار احتمال.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/theme-ch6.css">
+<link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
   MathJax = {
     tex: { inlineMath: [['\\(','\\)'],['$','$']], displayMath: [['\\[','\\]'],['$$','$$']] },
@@ -340,121 +341,12 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>1.</span><span>نسبة احتمال أي حدث $P(E)$ تنتمي دائماً للفترة:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$(-1,1)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$(0,\infty)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$[0,1]$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$[1,100]$</span></label>
-        </div>
-        <div class="quiz-explain">القانون 1: $0\le P(A)\le1$ لأي حدث $A$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>2.</span><span>إذا كان $A,B$ حدثين متنافيين، فإن $P(A\cup B)$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$P(A)\cdot P(B)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$P(A)+P(B)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$P(A)-P(B)$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$P(A)+P(B)-P(A\cap B)$ حيث $P(A\cap B)\ne0$</span></label>
-        </div>
-        <div class="quiz-explain">القانون 4: للحدثين المتنافيين $P(A\cap B)=0$، فيبسّط القانون العام إلى $P(A)+P(B)$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>3.</span><span>إذا كان $P(A)=0.3$، فإن $P(A^c)$ تساوي:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>0.7</span></label>
-          <label class="quiz-opt"><input type="radio"><span>0.3</span></label>
-          <label class="quiz-opt"><input type="radio"><span>1.3</span></label>
-          <label class="quiz-opt"><input type="radio"><span>0</span></label>
-        </div>
-        <div class="quiz-explain">القانون 5: $P(A)+P(A^c)=1 \Rightarrow P(A^c)=1-0.3=0.7$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>كلمة «أو» في نسبة الاحتمال تعني عملية:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>الضرب</span></label>
-          <label class="quiz-opt"><input type="radio"><span>الطرح</span></label>
-          <label class="quiz-opt"><input type="radio"><span>التقاطع ∩</span></label>
-          <label class="quiz-opt"><input type="radio"><span>الاتحاد ∪</span></label>
-        </div>
-        <div class="quiz-explain">«أو» = اتحاد $\cup$، بينما «و» = تقاطع $\cap$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>في مثال 25، لماذا أصبح احتمال البالون الثاني الفردي $\dfrac{8}{16}$ لا $\dfrac{9}{17}$؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>خطأ مطبعي في الكتاب</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن السحب دون إرجاع، فتناقص عدد البالونات الفردية والعدد الكلي معاً بمقدار واحد بعد السحبة الأولى</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن البالونات تغيّرت ألوانها</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن الحدثين غير مستقلين إطلاقاً</span></label>
-        </div>
-        <div class="quiz-explain">بعد سحب بالون فردي واحد دون إرجاعه، يتبقى 8 بالونات فردية من أصل 16 بالوناً فقط.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>نسبة الاحتمال: $P(E)=\dfrac{r}{n}$، حيث $r$ عدد طرق وقوع $E$ و$n$ عدد الطرق الكلية.</span></li>
-        <li><span>الحدثان المستقلان: $P(E_1\cap E_2)=P(E_1)\cdot P(E_2)$.</span></li>
-        <li><span>القوانين الخمسة: المدى $[0,1]$ · الاستقلال · $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ · التنافي $P(A\cup B)=P(A)+P(B)$ · المتمم $P(A)+P(A^c)=1$.</span></li>
-        <li><span>«أو» = اتحاد $\cup$، «و» = تقاطع $\cap$.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l5">إظهار الخريطة</button>
-      </div>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l5">
-        <svg viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الخامس">
-          <line x1="410" y1="150" x2="170" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="650" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="170" y2="230" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="650" y2="230" stroke="#b3bdcc" stroke-width="2"/>
-          <g><circle cx="410" cy="150" r="56" fill="#7c6fee"/>
-            <text x="410" y="146" text-anchor="middle" fill="#fff" font-weight="800" font-size="12" font-family="Cairo,sans-serif">P(E)=r/n</text>
-            <text x="410" y="163" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">نسبة الاحتمال</text></g>
-          <g><circle cx="170" cy="70" r="46" fill="#3fa9f5"/>
-            <text x="170" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">[0,1]</text>
-            <text x="170" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">مدى الاحتمال</text></g>
-          <g><circle cx="650" cy="70" r="46" fill="#2fd18f"/>
-            <text x="650" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">P(A∩B)=P(A)P(B)</text>
-            <text x="650" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">حوادث مستقلة</text></g>
-          <g><circle cx="170" cy="230" r="46" fill="#ffab5e"/>
-            <text x="170" y="223" text-anchor="middle" fill="#fff" font-weight="700" font-size="9.5" font-family="Cairo,sans-serif">P(A∪B)=P(A)+P(B)-P(A∩B)</text>
-            <text x="170" y="240" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">اتحاد عام</text></g>
-          <g><circle cx="650" cy="230" r="46" fill="#ff6b9d"/>
-            <text x="650" y="223" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">P(A)+P(Aᶜ)=1</text>
-            <text x="650" y="240" text-anchor="middle" fill="#fff" font-weight="700" font-size="11" font-family="Cairo,sans-serif">المتمم</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل السادس · نظرية الاحتمال — الدرس 5: نسبة الاحتمال وقوانينها</footer>
 
 <script src="../../assets/js/probability-widgets.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch6.js"></script>
 <script>
 (function(){

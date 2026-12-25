@@ -7,6 +7,7 @@
 <meta name="description" content="سحب عيّنة من مجتمع مع الإرجاع وبدونه، وبالترتيب وبدونه، مع أمثلة محلولة كاملة وتمرين (2-6) بجميع فقراته الـ16 كبطاقات مستقلة.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/theme-ch6.css">
+<link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
   MathJax = {
     tex: { inlineMath: [['\\(','\\)'],['$','$']], displayMath: [['\\[','\\]'],['$$','$$']] },
@@ -498,121 +499,12 @@
     </div>
   </section>
 
-  <section class="section fade-up" id="quiz" data-navlabel="🧠 اختبر نفسك">
-    <div class="neu quiz" data-quiz>
-      <h2>🧠 اختبر نفسك</h2>
-
-      <div class="quiz-q" data-correct="0">
-        <div class="quiz-q-title"><span>1.</span><span>إن لم تُذكر طريقة السحب في السؤال، فإننا نفترض:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>سحباً دون إرجاع ودون ترتيب</span></label>
-          <label class="quiz-opt"><input type="radio"><span>سحباً مع إرجاع ومع ترتيب</span></label>
-          <label class="quiz-opt"><input type="radio"><span>سحباً عشوائياً تماماً بلا قاعدة</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا يمكن حل السؤال إطلاقاً</span></label>
-        </div>
-        <div class="quiz-explain">القاعدة الافتراضية: دون إرجاع ودون ترتيب، أي $C^n_r$.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="2">
-        <div class="quiz-q-title"><span>2.</span><span>سحب مع الترتيب ومع الإرجاع يُحسب بالصيغة:</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>$C^n_r$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$P^n_r$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$n^r$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>$C^{n+r-1}_r$</span></label>
-        </div>
-        <div class="quiz-explain">مع الترتيب ومع الإرجاع = $n^r$ (كل سحبة مستقلة تماماً عن الأخرى، بنفس عدد الخيارات $n$).</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>3.</span><span>في مثال 12 (سحب كرات من وعاء دون إرجاع)، لماذا تناقص عدد الكرات من 7 إلى 5 ثم إلى 2؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>خطأ في المثال</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن السحب دون إرجاع، فكل كرة تُسحب لا تعود للوعاء</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأننا نكسر بعض الكرات</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لا علاقة له بالإرجاع</span></label>
-        </div>
-        <div class="quiz-explain">السحب دون إرجاع يعني أن عدد عناصر المجتمع يتناقص بمقدار العدد المسحوب في كل مرة.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="3">
-        <div class="quiz-q-title"><span>4.</span><span>في السؤال 1a من تمرين (2-6)، لماذا استخدمنا $C^{14}_5$ لا $P^{14}_5$؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>لأن العدد 14 زوجي</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن اللجنة فيها رجال ونساء فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>خطأ، الصحيح $P^{14}_5$</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن أعضاء اللجنة الخمسة متساوون في المكانة (لا ترتيب بينهم)</span></label>
-        </div>
-        <div class="quiz-explain">اللجنة لا تميّز بين مناصب أعضائها، فالترتيب لا يهم — وهذا هو جوهر التوافيق.</div>
-      </div>
-
-      <div class="quiz-q" data-correct="1">
-        <div class="quiz-q-title"><span>5.</span><span>في مثال 18، لماذا تساوت النتيجة في الحالتين (مع ترتيب/بدون ترتيب) رغم اختلاف القانون؟</span></div>
-        <div class="quiz-options">
-          <label class="quiz-opt"><input type="radio"><span>لأن الأرقام من 1 إلى 10 فقط</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن كل حل يسحب عنصراً واحداً فقط من كل مجموعة (فردية/زوجية)، فلا معنى للترتيب هناك أصلاً</span></label>
-          <label class="quiz-opt"><input type="radio"><span>صدفة حسابية لا تفسير لها</span></label>
-          <label class="quiz-opt"><input type="radio"><span>لأن المجموع دائماً فردي</span></label>
-        </div>
-        <div class="quiz-explain">عند اختيار عنصر واحد ($r=1$) من كل مجموعة، $C^n_1=P^n_1=n$، فلا فرق بين الطريقتين هنا تحديداً.</div>
-      </div>
-
-      <button class="neu-btn primary" data-quiz-check>تحقق من الإجابات</button>
-      <div class="quiz-score"></div>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="summary" data-navlabel="📋 الملخص">
-    <div class="card neu">
-      <h2>📋 ملخص الدرس</h2>
-      <ul class="summary-list">
-        <li><span>دون إرجاع: عدد المجتمع يتناقص بعد كل سحبة. مع إرجاع: يبقى ثابتاً.</span></li>
-        <li><span>دون إرجاع ودون ترتيب → $C^n_r$. دون إرجاع ومع ترتيب → $P^n_r$.</span></li>
-        <li><span>مع إرجاع ودون ترتيب → $C^{n+r-1}_r$. مع إرجاع ومع ترتيب → $n^r$.</span></li>
-        <li><span>افتراضياً (إن لم تُذكر الطريقة): دون إرجاع ودون ترتيب.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section fade-up" id="mindmap" data-navlabel="🗺 الخريطة الذهنية">
-    <div class="card neu">
-      <div class="example-head">
-        <h2 style="margin:0">🗺 خريطة الدرس الذهنية</h2>
-        <button class="neu-btn" data-reveal-steps="mindmap-l4">إظهار الخريطة</button>
-      </div>
-      <div class="mindmap-wrap hidden-steps" id="mindmap-l4">
-        <svg viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة ذهنية للدرس الرابع">
-          <line x1="410" y1="150" x2="170" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="650" y2="70" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="170" y2="230" stroke="#b3bdcc" stroke-width="2"/>
-          <line x1="410" y1="150" x2="650" y2="230" stroke="#b3bdcc" stroke-width="2"/>
-          <g><circle cx="410" cy="150" r="56" fill="#7c6fee"/>
-            <text x="410" y="146" text-anchor="middle" fill="#fff" font-weight="800" font-size="14" font-family="Cairo,sans-serif">طرق سحب</text>
-            <text x="410" y="163" text-anchor="middle" fill="#fff" font-weight="800" font-size="13" font-family="Cairo,sans-serif">العيّنة</text></g>
-          <g><circle cx="170" cy="70" r="46" fill="#2fd18f"/>
-            <text x="170" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">Cⁿᵣ</text>
-            <text x="170" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">بدون إرجاع/ترتيب</text></g>
-          <g><circle cx="650" cy="70" r="46" fill="#3fa9f5"/>
-            <text x="650" y="66" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">Pⁿᵣ</text>
-            <text x="650" y="82" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">بدون إرجاع، مع ترتيب</text></g>
-          <g><circle cx="170" cy="230" r="46" fill="#ffab5e"/>
-            <text x="170" y="226" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">Cⁿ⁺ʳ⁻¹ᵣ</text>
-            <text x="170" y="242" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">مع إرجاع، بدون ترتيب</text></g>
-          <g><circle cx="650" cy="230" r="46" fill="#ff6b9d"/>
-            <text x="650" y="226" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">nʳ</text>
-            <text x="650" y="242" text-anchor="middle" fill="#fff" font-weight="700" font-size="10" font-family="Cairo,sans-serif">مع إرجاع ومع ترتيب</text></g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
   <nav class="lesson-nav" data-auto></nav>
 </main>
 
 <footer class="site-footer">الفصل السادس · نظرية الاحتمال — الدرس 4: طرق سحب العيّنة</footer>
 
 <script src="../../assets/js/probability-widgets.js"></script>
-<script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/site-ch6.js"></script>
 <script>
 (function(){

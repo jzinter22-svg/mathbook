@@ -312,25 +312,6 @@ input[type=text].neu-input,input[type=number].neu-input{
 .feedback.bad{background:rgba(255,107,107,.15);color:#d84343}
 @keyframes fadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
 
-/* Quiz */
-.quiz{padding:1.75rem}
-.quiz-q{margin-bottom:1.6rem;padding-bottom:1.6rem;border-bottom:1px dashed var(--shadow-dark)}
-.quiz-q:last-of-type{border-bottom:none}
-.quiz-q-title{font-weight:800;margin-bottom:.9rem;display:flex;gap:.6rem}
-.quiz-options{display:grid;gap:.6rem}
-.quiz-opt{
-  display:flex;align-items:center;gap:.7rem;padding:.8rem 1rem;border-radius:14px;cursor:pointer;
-  background:var(--surface);box-shadow:4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
-  transition:box-shadow .15s ease;
-}
-.quiz-opt:hover{box-shadow:inset 2px 2px 4px var(--shadow-dark), inset -2px -2px 4px var(--shadow-light)}
-.quiz-opt input{accent-color:var(--accent-purple)}
-.quiz-opt.correct{box-shadow:0 0 0 2px var(--accent-green) inset}
-.quiz-opt.wrong{box-shadow:0 0 0 2px var(--accent-red) inset}
-.quiz-score{text-align:center;font-weight:800;font-size:1.2rem;margin-top:1rem}
-.quiz-explain{font-size:.92rem;color:var(--text-secondary);margin-top:.5rem;display:none;padding:.6rem .9rem;border-radius:10px;background:rgba(124,111,238,.08)}
-.quiz-explain.show{display:block}
-
 /* Mind map */
 .mindmap-wrap{overflow-x:auto;padding:1rem 0}
 .mindmap-wrap.hidden-steps{display:none}
