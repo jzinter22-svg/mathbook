@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الدرس 3: مهارات استخراج قيمة التكامل — الفصل الرابع</title>
-<meta name="description" content="مهارات تكامل حاصل الضرب والقسمة، وقاعدة التعويض المتسلسل [f(x)]ⁿ·f'(x)، مع عشرة أمثلة محلولة خطوة بخطوة.">
+<meta name="description" content="مهارات تكامل حاصل الضرب والقسمة، وقاعدة القوس ومشتقته [f(x)]ⁿ·f'(x)، مع عشرة أمثلة محلولة خطوة بخطوة.">
 <link rel="stylesheet" href="../../assets/css/theme.css">
 <link rel="stylesheet" href="../../assets/css/blueprint.css">
 <script>
@@ -23,7 +23,7 @@
   <section class="hero fade-up">
     <span class="eyebrow">📖 الدرس 3 من 7 · 4-3-3</span>
     <h1>مهارات استخراج قيمة التكامل</h1>
-    <p class="lead">ثلاث مهارات عملية تحوّل تكاملاً "صعب الشكل" إلى تطبيق مباشر للقواعد: توزيع حاصل الضرب، تبسيط حاصل القسمة، وأهم أداة في هذا الدرس — <b>قاعدة التعويض المتسلسل</b>.</p>
+    <p class="lead">ثلاث مهارات عملية تحوّل تكاملاً "صعب الشكل" إلى تطبيق مباشر للقواعد: توزيع حاصل الضرب، تبسيط حاصل القسمة، وأهم أداة في هذا الدرس — <b>قاعدة القوس ومشتقته</b>.</p>
   </section>
 
   <section class="section fade-up" id="objectives" data-navlabel="🎯 الأهداف">
@@ -32,7 +32,7 @@
       <ol class="obj-list">
         <li><span class="obj-num">1</span><span>يكامل حاصل ضرب دالتين جبريتين بعد توزيعهما.</span></li>
         <li><span class="obj-num">2</span><span>يكامل حاصل قسمة دالتين بالتحليل أو بتحويل المقام إلى بسط بأس سالب.</span></li>
-        <li><span class="obj-num">3</span><span>يتعرف على نمط "قوس مرفوع لأس × مشتقة القوس" ويطبّق قاعدة التعويض المتسلسل.</span></li>
+        <li><span class="obj-num">3</span><span>يتعرف على نمط "قوس مرفوع لأس × مشتقة القوس" ويطبّق قاعدة القوس ومشتقته.</span></li>
         <li><span class="obj-num">4</span><span>يضبط المعاملات الناقصة بالضرب والقسمة على نفس الثابت دون تغيير قيمة التكامل.</span></li>
       </ol>
     </div>
@@ -359,7 +359,7 @@
 
   <section class="section fade-up">
     <div class="card neu">
-      <h2>3️⃣ قاعدة التعويض المتسلسل ⭐</h2>
+      <h2>3️⃣ قاعدة القوس ومشتقته ⭐</h2>
       <p>لإيجاد تكامل دالتين إحداهما داخل قوس مرفوع لأس (أو تحت جذر) والأخرى <b>مشتقة</b> ذلك القوس، نستخدم القاعدة الآتية:</p>
       <div class="rule-box">$$\int [f(x)]^n \cdot f'(x)\,dx = \frac{[f(x)]^{n+1}}{n+1} + c\,,\quad n\neq -1$$</div>
       <div class="callout tip">
@@ -370,7 +370,7 @@
   </section>
 
   <section class="section fade-up" id="examples" data-navlabel="✍️ أمثلة محلولة">
-    <h2 style="margin-bottom:.25rem">✍️ أمثلة محلولة على التعويض المتسلسل</h2>
+    <h2 style="margin-bottom:.25rem">✍️ أمثلة محلولة على قاعدة القوس ومشتقته</h2>
     <p class="lead" style="margin-top:0">لاحظ الملاحظة الملوّنة "مشتقة القوس من الداخل" في كل مثال — هي مفتاح الحل.</p>
 
     <div class="example fade-up">
@@ -608,7 +608,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int (2x^6-3x)^4\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> قوس للأس $4$ بلا عامل ثانٍ ظاهر خارجه</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل داخل القوس لكشف العامل الثاني، ثم طبّق التعويض المتسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل داخل القوس لكشف العامل الثاني، ثم طبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex15">
         <li class="step"><span class="step-dot">🔑</span><div class="step-body">
@@ -784,7 +784,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int \dfrac{dx}{\sqrt[3]{9-12x+4x^2}}$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر تكعيبي لثلاثية حدود في المقام</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحقّق من مربّع كامل ← أس كسري ← أس سالب في البسط ← تعويض متسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحقّق من مربّع كامل ← أس كسري ← أس سالب في البسط ← قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex18">
         <li class="step"><span class="step-dot">🔑</span><div class="step-body">
@@ -915,7 +915,7 @@
   </section>
 
   <section class="section fade-up" id="exercises" data-navlabel="📝 تمارين تطبيقية">
-    <h2 style="margin-bottom:.25rem">📝 تمرين (4-1)</h2>
+    <h2 style="margin-bottom:.25rem">📝 تمرين (1-4)</h2>
     <p class="lead" style="margin-top:0">حاول حل كل سؤال بنفسك أولاً، ثم اضغط «إظهار الحل» للتحقق من إجابتك خطوة بخطوة.</p>
 
     <div class="example exercise-card fade-up">
@@ -1165,7 +1165,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \sqrt{3x^4-10x^2}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $3x^4-10x^2$ تحت الجذر</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> أخرج $x^2$ من تحت الجذر، ثم طبّق التعويض المتسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> أخرج $x^2$ من تحت الجذر، ثم طبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -1245,7 +1245,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{\sqrt{10-\sqrt[3]{x}}}{\sqrt[3]{2x^2}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذور متداخلة في البسط والمقام</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حوّل الجذور لأسس، اشتق الداخل $10-\sqrt[3]{x}$ للمقارنة، ثم اضبط المعامل وطبّق قاعدة التعويض المتسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حوّل الجذور لأسس، اشتق الداخل $10-\sqrt[3]{x}$ للمقارنة، ثم اضبط المعامل وطبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -1291,7 +1291,7 @@
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
-          <p class="calc-note">نطبّق قاعدة التعويض المتسلسل ونزيد الأس</p>
+          <p class="calc-note">نطبّق قاعدة القوس ومشتقته ونزيد الأس</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{\left(10-x^{1/3}\right)^{3/2}}{3/2} \)</div>
           </div>
@@ -1337,7 +1337,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int (4x^2-4x+1)^{1/3}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> ثلاثية حدود مرفوعة لأس كسري</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحقّق من مربّع كامل، بسّط الأس المزدوج، ثم طبّق التعويض المتسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحقّق من مربّع كامل، بسّط الأس المزدوج، ثم طبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -1411,7 +1411,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{5x-10}{\sqrt[3]{2-x}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط $5x-10$، والمقام $\sqrt[3]{2-x}$</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> وحّد إشارة القوسين، بسّط الكسر بطرح الأسين، ثم طبّق التعويض المتسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> وحّد إشارة القوسين، بسّط الكسر بطرح الأسين، ثم طبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -1571,7 +1571,7 @@
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{5x+2}{\sqrt{5x+2}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط والمقام من نفس القوس $5x+2$ بأسين مختلفين</p>
-        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بسّط بطرح الأسين، ثم طبّق التعويض المتسلسل</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بسّط بطرح الأسين، ثم طبّق قاعدة القوس ومشتقته</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3g">
         <li class="step"><span class="step-dot">1</span><div class="step-body">

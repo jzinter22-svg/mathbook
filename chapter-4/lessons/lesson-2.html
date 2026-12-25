@@ -40,6 +40,14 @@
   </section>
 
   <section class="section fade-up" id="content" data-navlabel="💡 الشرح والتعريفات">
+    <h2>🔁 هل الدالة المقابلة وحيدة؟</h2>
+    <p>الدالة $F(x)=x^2$ هي دالة مقابلة للدالة $f(x)=2x$، ولكن هل هي الوحيدة؟ لنتأمل الدوال الآتية المعرّفة على $[1,3]$:</p>
+    <div class="mj-scroll">$$\begin{aligned}&F_1(x)=x^2+1\,, &&F_2(x)=x^2+\tfrac12\\ &F_3(x)=x^2-\sqrt2\,, &&F_4(x)=x^2-5\end{aligned}$$</div>
+    <p>كل منها مستمرة على $[1,3]$ وقابلة للاشتقاق على $(1,3)$، ومشتقاتها متساوية:</p>
+    <div class="mj-scroll">$$\begin{aligned}&F_1'(x)=F_2'(x)=F_3'(x)=F_4'(x)\\ &=2x\,,\quad \forall x\in(1,3)\end{aligned}$$</div>
+    <p>إذن توجد أكثر من دالة مقابلة للدالة المستمرة على فترة ما، والفرق بين أي دالتين منها عدد ثابت، فمثلاً:</p>
+    <div class="mj-scroll">$$F_1(x)-F_4(x)=(x^2+1)-(x^2-5)=6$$</div>
+
     <div class="def-box">
       <span class="def-label">📌 تعريف 4-2 — التكامل غير المحدد</span>
       <p style="margin:.3rem 0">تُسمّى مجموعة الدوال المقابلة بالصيغة $F(x)+c$ المستمرة على الفترة $[a,b]$ بـ <b>التكامل غير المحدد</b> للدالة $f(x)$، ويُرمز لها بالرمز:</p>
@@ -48,7 +56,7 @@
     </div>
     <div class="callout tip fade-up" style="margin-top:1rem">
       <span class="icon">💬</span>
-      <span>تذكّر من الدرس السابق: لو كانت $F_1,F_2,F_3,F_4$ كلها دوال مقابلة لنفس $f(x)$، فإن الفرق بين أي اثنتين منها عدد ثابت. لهذا نكتب "$+c$" لنغطي كل الاحتمالات دفعة واحدة.</span>
+      <span><b>ملاحظة:</b> إذا كانت للدالة $f(x)$ دالة مقابلة $F(x)$ فإنه يوجد عدد لا نهائي من الدوال المقابلة للدالة $f(x)$، كل منها بالصيغة $F(x)+c$ حيث $c$ عدد ثابت، والفرق بين أي اثنتين منها يساوي عدداً ثابتاً.</span>
     </div>
   </section>
 
@@ -69,14 +77,14 @@
         <div class="rule-box">$$\int x^n\,dx = \frac{x^{n+1}}{n+1} + c\,,\quad n\neq -1$$</div>
         <p style="color:var(--text-secondary);margin:.5rem 0 0">نزيد الأس بمقدار واحد ثم نقسم على الأس الجديد. تُسمّى أحياناً "قاعدة رفع القوة".</p>
         <div class="mj-scroll" style="margin-top:.5rem">
-          $$ex:\ \int x^5\,dx = \frac{x^6}{6}+c \qquad \int x^{-5}\,dx = \frac{-1}{4x^4}+c$$
+          $$\begin{aligned}ex:\ &\int x^5\,dx = \frac{x^6}{6}+c\\ &\int x^{-5}\,dx = \frac{x^{-4}}{-4}+c=\frac{-1}{4x^4}+c\end{aligned}$$
         </div>
       </div>
     </div>
 
     <div class="callout warn fade-up" style="margin-top:1rem">
       <span class="icon">⚠️</span>
-      <span>القاعدة الثانية لا تنطبق عندما $n=-1$ (أي على $\int \frac{1}{x}\,dx$) — هذه الحالة الخاصة ستُدرس لاحقاً ضمن الدوال اللوغاريتمية.</span>
+      <span>القاعدة الثانية لا تنطبق عندما $n=-1$ (أي على $\int \frac{1}{x}\,dx$) — لأن المقام $n+1$ يصبح صفراً.</span>
     </div>
   </section>
 
@@ -88,13 +96,13 @@
         <span class="tag">الخاصية 1</span>
         <div class="rule-box">$$\int [f(x)\pm g(x)]\,dx = \int f(x)\,dx \pm \int g(x)\,dx$$</div>
         <p style="color:var(--text-secondary)">تكامل مجموع (أو فرق) دالتين = مجموع (أو فرق) تكامليهما.</p>
-        <div class="mj-scroll">$$ex:\ \int (x^4+x^3-x^2)\,dx = \frac{x^5}{5}+\frac{x^4}{4}-\frac{x^3}{3}+c$$</div>
+        <div class="mj-scroll">$$\begin{aligned}ex:\ &\int (x^4+x^3-x^2)\,dx\\ &=\int x^4\,dx+\int x^3\,dx-\int x^2\,dx\\ &= \frac{x^5}{5}+\frac{x^4}{4}-\frac{x^3}{3}+c\end{aligned}$$</div>
       </div>
       <div class="neu" style="padding:1.4rem">
         <span class="tag">الخاصية 2</span>
-        <div class="rule-box">$$\int a\,f(x)\,dx = a\int f(x)\,dx$$</div>
+        <div class="rule-box">$$\int a\,f(x)\,dx = a\int f(x)\,dx=a\cdot F(x)+c$$</div>
         <p style="color:var(--text-secondary)">يمكن إخراج أي ثابت مضروب خارج إشارة التكامل.</p>
-        <div class="mj-scroll">$$ex:\ \int 5(2x^2-3x+5)\,dx = \frac{10x^3}{3}-\frac{15x^2}{2}+25x+c$$</div>
+        <div class="mj-scroll">$$\begin{aligned}ex:\ &\int 5(2x^2-3x+5)\,dx=5\int (2x^2-3x+5)\,dx\\ &=5\left(\frac{2x^3}{3}-\frac{3x^2}{2}+5x\right)+c\\ &= \frac{10x^3}{3}-\frac{15x^2}{2}+25x+c\end{aligned}$$</div>
       </div>
     </div>
     <div class="callout tip fade-up" style="margin-top:1rem">
