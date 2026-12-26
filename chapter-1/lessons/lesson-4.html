@@ -70,22 +70,32 @@
         <button class="neu-btn" data-reveal-steps="steps-ex1">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $z_1=2+3i,\; z_2=3-5i$، فتحقق من صحة الخاصية $\overline{z_1+z_2}=\bar z_1+\bar z_2$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن مرافق المجموع يساوي مجموع المرافقين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_1=2+3i$ و$z_2=3-5i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مرافق $a+bi$ هو $a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> للتحقق من خاصية نحسب كل طرف وحده، ثم نقارن. لا يجوز أن نفترض تساويهما من البداية.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الطرف الأيسر: $\overline{z_1+z_2}$</p>
+          <p class="calc-why"><b>لماذا؟</b> الشريط فوق المجموع كله، فنجمع أولاً ثم نأخذ المرافق: $2+3=5$ و$3-5=-2$، ثم نغيّر إشارة الجزء التخيلي فقط.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \overline{(2+3i)+(3-5i)}=\overline{5-2i} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =5+2i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا ناتج الطرف الأيسر.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الطرف الأيمن: $\bar z_1+\bar z_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> هنا الشريط فوق كل عدد وحده، فنأخذ المرافقين أولاً ثم نجمع: $-3+5=2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2-3i)+(3+5i) \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =5+2i \quad ✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتجان متساويان، فالخاصية صحيحة لهذين العددين.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\overline{z_1+z_2}=\bar z_1+\bar z_2=5+2i$. ∎</div>
@@ -97,22 +107,32 @@
         <button class="neu-btn" data-reveal-steps="steps-ex2">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $z_1=2+3i,\; z_2=3-5i$، فتحقق من صحة الخاصية $\overline{z_1-z_2}=\bar z_1-\bar z_2$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن مرافق الفرق يساوي فرق المرافقين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_1=2+3i$ و$z_2=3-5i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مرافق $a+bi$ هو $a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحسب الطرفين منفصلين بترتيب مختلف للعمليات، فإن اتفق الناتجان تحققت الخاصية.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الطرف الأيسر: $\overline{z_1-z_2}$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح أولاً: $2-3=-1$، و$3-(-5)=3+5=8$. ثم نغيّر إشارة الجزء التخيلي.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \overline{(2+3i)-(3-5i)}=\overline{-1+8i} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =-1-8i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الجزء الحقيقي $-1$ لا تتغير إشارته في المرافق.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الطرف الأيمن: $\bar z_1-\bar z_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ المرافقين ثم نطرح: $2-3=-1$، و$-3-5=-8$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2-3i)-(3+5i) \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =-1-8i \quad ✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> حصلنا على الناتج نفسه.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\overline{z_1-z_2}=\bar z_1-\bar z_2=-1-8i$. ∎</div>
@@ -124,18 +144,28 @@
         <button class="neu-btn" data-reveal-steps="steps-ex3">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن $(1-i)(1-i^2)(1-i^3)=4$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن الطرف الأيسر يساوي $4$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حاصل ضرب ثلاثة أقواس فيها قوى $i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $i^2=-1$، $\;i^3=-i$، $\;(a-b)(a+b)=a^2-b^2$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> تبسيط القوى أولاً يصغّر الأقواس قبل ضربها، ويُظهر قوسين مترافقين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نستبدل $i^2=-1,\; i^3=-i$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع القيمة بين قوسين لأن قبلها إشارة سالبة: $1-(-1)=2$، و$1-(-i)=1+i$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (1-i)\big(1-(-1)\big)\big(1-(-i)\big)=(1-i)(2)(1+i) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ظهر القوسان المترافقان $(1-i)$ و$(1+i)$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعيد الترتيب ونضرب $(1-i)(1+i)$ أولاً (فرق مربعين)</p>
+          <p class="calc-why"><b>لماذا؟</b> ترتيب الضرب لا يغيّر الناتج، فنضرب المترافقين أولاً لأن ناتجهما حقيقي: $1-(-1)=2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( =2(1-i)(1+i)=2(1^2-i^2) \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =2(1+1)=2\times2=4 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> وصلنا إلى $4$ وهو الطرف الأيمن المطلوب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(1-i)(1-i^2)(1-i^3)=4$. ∎</div>
@@ -148,23 +178,31 @@
       </div>
       <div class="example-problem">جد النظير الضربي للعدد المركب $z=1+2i$ بالصيغة الاعتيادية، ثم تحقق من صحة الحل.</div>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $\dfrac1z$ بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z=1+2i$، ومرافقه $\bar z=1-2i$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نضرب البسط والمقام في مرافق المقام لإزالة $i$ من المقام</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الصيغة الاعتيادية لا تسمح بوجود $i$ في المقام. وضرب العدد في مرافقه يعطي عدداً حقيقياً، فيختفي $i$ من المقام.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex4-inv">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب $\dfrac1z$ ونضرب في مرافق المقام $\dfrac{1-2i}{1-2i}$</p>
+          <p class="calc-why"><b>لماذا؟</b> الكسر $\dfrac{1-2i}{1-2i}$ يساوي $1$، والضرب في $1$ لا يغيّر القيمة بل يغيّر الشكل فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac1z=\dfrac{1}{1+2i}\times\dfrac{1-2i}{1-2i} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام صار حاصل ضرب عدد في مرافقه.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">المقام: $z\bar z=a^2+b^2=1+4=5$</p>
+          <p class="calc-why"><b>لماذا؟</b> $(1+2i)(1-2i)=1^2-(2i)^2=1+4$. ثم نقسم كل حد في البسط على $5$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac1z=\dfrac{1-2i}{1+4} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =\dfrac{1-2i}{5}=\dfrac15-\dfrac25 i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> انفصل الجزء الحقيقي $\dfrac15$ عن الجزء التخيلي $-\dfrac25$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">التحقق: نضرب $z\cdot\dfrac1z$ ويجب أن نحصل على $1+0i$</p>
+          <p class="calc-why"><b>لماذا؟</b> النظير الضربي معناه عدد حاصل ضربه في $z$ هو $1$، فهذا هو الاختبار الحقيقي للجواب. والحد $2i\times\left(-\dfrac25i\right)=-\dfrac45i^2=+\dfrac45$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (1+2i)\left(\tfrac15-\tfrac25i\right)=\left(\tfrac15+\tfrac45\right)+\left(\tfrac25-\tfrac25\right)i \)</div>
             <div class="calc-arrow">↓</div>
@@ -195,13 +233,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex5">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $\dfrac{5}{2-i}$ بالصيغة الجبرية الاعتيادية.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة الكسر بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> المقام $2-i$، ومرافقه $2+i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نضرب البسط والمقام في مرافق المقام</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لأن $z\bar z=a^2+b^2$ عدد حقيقي، وعندها نستطيع قسمة كل حد عليه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نضرب في مرافق المقام $\dfrac{2+i}{2+i}$</p>
+          <p class="calc-why"><b>لماذا؟</b> مرافق $2-i$ هو $2+i$. البسط: $5(2+i)=10+5i$، والمقام: $2^2+1^2=5$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{5}{2-i}\times\dfrac{2+i}{2+i}=\dfrac{10+5i}{4+1} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =\dfrac{10+5i}{5}=2+i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نقسم كل حد على $5$: $\dfrac{10}{5}=2$ و$\dfrac{5}{5}=1$.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب الناتج في المقام، فيجب أن يعود البسط</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (2+i)(2-i)=4-i^2=4+1=5 \)</div>
           </div>
         </div></li>
       </ol>
@@ -218,13 +270,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex6">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $\dfrac{2i}{1+i}$ بالصيغة الجبرية الاعتيادية.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة الكسر بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> المقام $1+i$، ومرافقه $1-i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نضرب البسط والمقام في مرافق المقام</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نريد مقاماً حقيقياً، والمرافق هو الذي يحقق ذلك.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نضرب في مرافق المقام $\dfrac{1-i}{1-i}$</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط: $2i\times1=2i$، و$2i\times(-i)=-2i^2=+2$. المقام: $1^2+1^2=2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{2i}{1+i}\times\dfrac{1-i}{1-i}=\dfrac{2i-2i^2}{1+1}=\dfrac{2i+2}{2} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =1+i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نقسم الحدين على $2$ ونكتب الحقيقي أولاً.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب الناتج في المقام</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (1+i)(1+i)=1+2i+i^2=2i \)</div>
           </div>
         </div></li>
       </ol>
@@ -237,14 +303,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex7">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $\dfrac{2-4i}{3+5i}$ بالصيغة الجبرية الاعتيادية.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة الكسر بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> المقام $3+5i$، ومرافقه $3-5i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نضرب البسط والمقام في مرافق المقام</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نريد مقاماً حقيقياً، والمرافق هو الذي يحقق ذلك.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نضرب في مرافق المقام $\dfrac{3-5i}{3-5i}$</p>
+          <p class="calc-why"><b>لماذا؟</b> نوزّع البسط: $2\times3=6$، $2\times(-5i)=-10i$، $-4i\times3=-12i$، $(-4i)(-5i)=20i^2=-20$. والمقام $3^2+5^2=34$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \dfrac{2-4i}{3+5i}\times\dfrac{3-5i}{3-5i}=\dfrac{(6-20)+(-12-10)i}{9+25} \)</div>
+            <div class="calc-line">\( (2-4i)(3-5i)=6-10i-12i+20i^2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac{-14-22i}{34}=-\dfrac{7}{17}-\dfrac{11}{17}i \)</div>
+            <div class="calc-line">\( =(6-20)+(-12-10)i=-14-22i \)</div>
+            <div class="calc-line">\( (3+5i)(3-5i)=9+25=34 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \dfrac{-14-22i}{34}=-\dfrac{14}{34}-\dfrac{22}{34}i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =-\dfrac{7}{17}-\dfrac{11}{17}i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نقسم كل حد على $34$ ثم نختصر على $2$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\dfrac{2-4i}{3+5i}=-\dfrac{7}{17}-\dfrac{11}{17}i$. ∎</div>
@@ -266,21 +345,36 @@
         <button class="neu-btn" data-reveal-steps="steps-ex8">إظهار الحل</button>
       </div>
       <div class="example-problem">حلل العدد الحقيقي $50$ إلى عاملين بالصورة $(a+bi)$ حيث $a,b\in\mathbb{R}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $50$ حاصل ضرب عددين مركبين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> العدد الحقيقي $50$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^2+b^2=a^2-b^2i^2=(a-bi)(a+bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> ضرب عدد مركب في مرافقه يعطي مجموع مربعين. فإذا كتبنا $50$ مجموع مربعين استطعنا أن نرجع إلى العاملين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex8">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبحث عن مربعين كاملين مجموعهما 50 — الحل الأول: $50=49+1$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب المربعات الأصغر من $50$: $49+1=50$ ناجح. وبما أن $i^2=-1$ فإن $+1$ هي نفسها $-i^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 50=49-i^2 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =(7-i)(7+i) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار فرق مربعين: $7^2-i^2$، وهو يتحلل إلى قوسين.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الحل الثاني: $50=1+49$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ المربعين نفسيهما بترتيب معكوس: $1$ أولاً و$49$ ثانياً، و$+49=-49i^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 50=1-49i^2 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =(1-7i)(1+7i) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب العاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (7-i)(7+i)=49-i^2=49+1=50 \)</div>
           </div>
         </div></li>
       </ol>
@@ -311,21 +405,44 @@
         <button class="neu-btn" data-reveal-steps="steps-ex9">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين اللتين تحققان: $(3x+2)+6i = 8+(y-1)i$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $x$ وقيمة $y$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> عددان مركبان متساويان، و$x,y$ حقيقيان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إذا كان $a+bi=c+di$ فإن $a=c$ و$b=d$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجزء الحقيقي لا يمكن أن يعوّض عن الجزء التخيلي، فالتساوي يعني تساوي كل جزء مع نظيره. وهكذا تعطينا معادلة واحدة معادلتين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex9">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الجزءين الحقيقيين</p>
+          <p class="calc-why"><b>لماذا؟</b> الجزء الحقيقي في اليسار $3x+2$ وفي اليمين $8$. نطرح $2$ من الطرفين حتى يبقى حد $x$ وحده، ثم نقسم الطرفين على $3$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( 3x+2=8 \;\Rightarrow\; 3x=6 \)</div>
+            <div class="calc-line">\( 3x+2=8 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3x+2-2=8-2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3x=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \dfrac{3x}{3}=\dfrac{6}{3} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( x=2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نساوي الجزءين التخيليين</p>
+          <p class="calc-why"><b>لماذا؟</b> معامل $i$ في اليسار $6$ وفي اليمين $y-1$. نضيف $1$ إلى الطرفين حتى يبقى $y$ وحده.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 6=y-1 \)</div>
             <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 6+1=y-1+1 \)</div>
+            <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( y=7 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض في المعادلة الأصلية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (3\times2+2)+6i=8+6i \)</div>
+            <div class="calc-line">\( 8+(7-1)i=8+6i \quad ✓ \)</div>
           </div>
         </div></li>
       </ol>
@@ -338,29 +455,48 @@
         <button class="neu-btn" data-reveal-steps="steps-ex10">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين اللتين تحققان: $y+20i = (3x+i)(x+3i)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $x$ وقيمة $y$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y$ هو الجزء الحقيقي في الطرف الأيسر، و$20$ معامل $i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تساوي عددين مركبين: الحقيقي يساوي الحقيقي، والتخيلي يساوي التخيلي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا يمكن المقارنة والطرف الأيمن حاصل ضرب، فنوسّعه أولاً حتى يظهر جزؤه الحقيقي وجزؤه التخيلي.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex10">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نوسّع الطرف الأيمن (FOIL)</p>
+          <p class="calc-why"><b>لماذا؟</b> $3i^2=-3$ ينضم إلى الجزء الحقيقي، و$9x+x=10x$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (3x+i)(x+3i)=3x^2+9xi+xi+3i^2 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =(3x^2-3)+10xi \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> أصبح الطرفان بالصيغة $a+bi$ وصارت المقارنة ممكنة.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نساوي الجزء التخيلي أولاً (معادلة بمجهول واحد)</p>
+          <p class="calc-why"><b>لماذا؟</b> معادلة الجزء الحقيقي فيها مجهولان، أما هذه ففيها $x$ فقط. نقسم الطرفين على $10$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 10x=20 \)</div>
             <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \dfrac{10x}{10}=\dfrac{20}{10} \)</div>
+            <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( x=2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معرفة $x$ تفتح لنا معادلة $y$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نساوي الجزء الحقيقي ونعوّض $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نربّع $2$ أولاً ثم نضرب في $3$، لأن الأس يخص $x$ وحده: $3\times4=12$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( y=3x^2-3=3(2)^2-3 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( y=12-3=9 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض $x=2$ في الطرف الأيمن</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (6+i)(2+3i)=12+18i+2i+3i^2=9+20i \)</div>
           </div>
         </div></li>
       </ol>
@@ -400,10 +536,20 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $i^8$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^8$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونأخذ الباقي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لأن $i^4=1$، فكل أربعة من الأس لا أثر لها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$8\div4=2$ باقٍ $0$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^8=i^0=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $8=4\times2$، فالعدد مكوّن من أربعتين كاملتين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^8=(i^4)^2=1^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^8=1=1+0i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^8=1$. ∎</div>
@@ -415,10 +561,21 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1b">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $i^{11}$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^{11}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونأخذ الباقي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لأن $i^4=1$، فالمهم هو الباقي فقط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$11\div4=2$ باقٍ $3$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{11}=i^3=-i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $4\times2=8$ ويزيد $3$ حتى $11$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{11}=(i^4)^2\times i^3=1\times i^3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{11}=-i=0-i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الباقي $3$، و$i^3=i^2\times i=-i$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{11}=-i$. ∎</div>
@@ -430,10 +587,21 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1c">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $i^{65}$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^{65}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونأخذ الباقي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لأن $i^4=1$، فالمهم هو الباقي فقط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$65\div4=16$ باقٍ $1$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{65}=i^1=i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $4\times16=64$ ويزيد $1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{65}=(i^4)^{16}\times i=1\times i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{65}=i=0+i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي $i$ واحدة.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{65}=i$. ∎</div>
@@ -445,10 +613,20 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1d">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $i^{105}$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^{105}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونأخذ الباقي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لأن $i^4=1$، فالمهم هو الباقي فقط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$105\div4=26$ باقٍ $1$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{105}=i^1=i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $4\times26=104$ ويزيد $1$. ويكفي أن تنظر إلى آخر رقمين: $05$ باقيه $1$ عند القسمة على $4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{105}=(i^4)^{26}\times i=1\times i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{105}=i=0+i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{105}=i$. ∎</div>
@@ -460,10 +638,27 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1e">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $i^{16n-1}$ بالصيغة الاعتيادية للعدد المركب، حيث $n\in\mathbb{N}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة واحدة تصلح لكل عدد طبيعي $n$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $i^4=1$، والباقي يجب أن يكون عدداً غير سالب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $16n$ يقبل القسمة على $4$، لكن الأس ينقص عنه واحداً. فنستعير أربعة واحدة: $-1=-4+3$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$16n$ من مضاعفات $4$ لأي $n$، إذن باقي قسمة $16n-1$ على $4$ هو $3$ دائماً</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{16n-1}=i^3=-i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $16n-1=(16n-4)+3$، و$16n-4$ يقبل القسمة على $4$، فالباقي $3$ وليس $-1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{16n-1}=i^{16n-4}\times i^3=1\times i^3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{16n-1}=i^3=-i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي $i^3$.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجرّب $n=1$: الأس $15=4\times3+3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{15}=i^3=-i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{16n-1}=-i$ لكل $n\in\mathbb{N}$. ∎</div>
@@ -475,10 +670,21 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1f">إظهار الحل</button>
       </div>
       <div class="example-problem">ضع $i^{8n+2}$ بالصيغة الاعتيادية للعدد المركب، حيث $n\in\mathbb{N}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة واحدة تصلح لكل عدد طبيعي $n$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^{m+k}=a^m\times a^k$ ثم $i^4=1$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نفصل الجزء الذي يقبل القسمة على $4$ مهما كان $n$، فيختفي $n$ من الحساب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$8n$ من مضاعفات $4$ لأي $n$، إذن باقي قسمة $8n+2$ على $4$ هو $2$ دائماً</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{8n+2}=i^2=-1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $8n=4\times2n$، فقيمة $i^{8n}$ هي $1$ دائماً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{8n+2}=(i^4)^{2n}\times i^2=1\times i^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{8n+2}=i^2=-1 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي $i^2$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{8n+2}=-1$ لكل $n\in\mathbb{N}$. ∎</div>
@@ -490,13 +696,22 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $(1+i)^3+(1+i)^4$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مجموع القوتين بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الأساس نفسه $1+i$ في الحدين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^3=a^2\cdot a$ و$a^4=(a^2)^2$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> القوتان تشتركان في $(1+i)^2$، فنحسبه مرة واحدة ونستعمله مرتين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحسب $(1+i)^2=2i$ أولاً (تربيع متكرر)</p>
+          <p class="calc-why"><b>لماذا؟</b> $1$ مع $i^2=-1$ يُختصران، فيبقى حد واحد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (1+i)^2=1+2i+i^2=2i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا الناتج البسيط يدخل في الخطوتين التاليتين.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$(1+i)^3=(1+i)^2(1+i)=2i(1+i)$؛ نوزّع $2i$ على القوس</p>
+          <p class="calc-why"><b>لماذا؟</b> المكعب هو المربع في القوس مرة أخرى، و$2i\times i=2i^2=-2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2i(1+i)=2i+2i^2 \)</div>
             <div class="calc-arrow">↓ نستبدل $i^2=-1$</div>
@@ -505,14 +720,17 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$(1+i)^4=[(1+i)^2]^2=(2i)^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> مربع المربع يعطي الأس $4$، و$(2i)^2=4i^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2i)^2=4i^2 \)</div>
             <div class="calc-arrow">↓ نستبدل $i^2=-1$</div>
             <div class="calc-line calc-box">\( (1+i)^4=4(-1)=-4 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القوة الرابعة عدد حقيقي.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نجمع الناتجين، كلاً من الجزء الحقيقي والتخيلي على حدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $-4$ لا يحوي $i$، فيُجمع مع $-2$ فقط، ويبقى $2i$ كما هو.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (1+i)^3+(1+i)^4=(-2+2i)+(-4+0i)=(-2-4)+2i=-6+2i \)</div></div>
         </div></li>
       </ol>
@@ -525,10 +743,21 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $(2-3i)+(-6-7i)$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> ناتج الجمع بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $2-3i$ و$-6-7i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجمع الحقيقي مع الحقيقي، ومعامل $i$ مع معامل $i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحقيقي وحد $i$ ليسا حدين متشابهين، فيُجمع كل نوع وحده.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجمع الأجزاء الحقيقية معاً والتخيلية معاً</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (2-3i)+(-6-7i)=-4-10i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $2+(-6)=-4$، و$-3+(-7)=-10$. انتبه: كلا المعاملين سالب فيزيد الناتج سالباً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (2-3i)+(-6-7i)=(2-6)+(-3-7)i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =-4-10i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(2-3i)+(-6-7i)=-4-10i$. ∎</div>
@@ -540,10 +769,28 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2c">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $(5+i)-(1-4i)$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> ناتج الطرح بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $z_1-z_2=z_1+(-z_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحوّل الطرح إلى جمع حتى تتغير إشارة الجزأين معاً ولا ننسى إحداهما.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نطرح باستخدام النظير الجمعي: $-(1-4i)=-1+4i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (5+i)+(-1+4i)=4+5i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $5-1=4$، و$1+4=5$ لأن $-(-4i)=+4i$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (5+i)-(1-4i)=(5+i)+(-1+4i) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( =(5-1)+(1+4)i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =4+5i \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجمع الناتج مع المطروح</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (4+5i)+(1-4i)=5+i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(5+i)-(1-4i)=4+5i$. ∎</div>
@@ -555,14 +802,29 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2d">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $(3-2i)^3$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة المكعب بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $z^3=z^2\cdot z$ و$(a-b)^2=a^2-2ab+b^2$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نبدأ بالمربع لأن له قاعدة جاهزة، ثم يبقى ضرب واحد فقط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحسب $(3-2i)^2$ أولاً</p>
+          <p class="calc-why"><b>لماذا؟</b> $3^2=9$، و$2(3)(2i)=12i$، و$(2i)^2=4i^2=-4$. ثم $9-4=5$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (3-2i)^2=9-12i+4i^2=5-12i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار المكعب ضرب قوسين.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نضرب الناتج في $(3-2i)$ المتبقية</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (5-12i)(3-2i)=15-46i+24i^2=-9-46i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نوزّع: $5\times3=15$، $5\times(-2i)=-10i$، $-12i\times3=-36i$، $(-12i)(-2i)=24i^2=-24$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (5-12i)(3-2i)=15-10i-36i+24i^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( =(15-24)+(-10-36)i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =-9-46i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $15-24=-9$، و$-10-36=-46$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(3-2i)^3=-9-46i$. ∎</div>
@@ -574,10 +836,18 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2e">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $(-3+i)+(3+i)$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> ناتج الجمع بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الجزءان الحقيقيان $-3$ و$3$ متعاكسان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجمع الحقيقي مع الحقيقي، ومعامل $i$ مع معامل $i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحقيقي وحد $i$ ليسا حدين متشابهين، فيُجمع كل نوع وحده.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الجزء الحقيقي يُلغى تماماً ($-3+3=0$)</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد ونظيره مجموعهما صفر، و$i+i=2i$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (-3+i)+(3+i)=0+2i=2i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتج عدد تخيلي بحت، وصيغته الاعتيادية $0+2i$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(-3+i)+(3+i)=2i$. ∎</div>
@@ -589,30 +859,47 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2f">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $\left(\dfrac{1+3i}{4-i}\right)^2$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة مربع الكسر بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> كسر مقامه $4-i$، ومرافقه $4+i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتخلص من $i$ في المقام بالمرافق، ثم $\left(\dfrac pq\right)^2=\dfrac{p^2}{q^2}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا بسّطنا داخل القوس أولاً صار المقام عدداً حقيقياً، ويصبح تربيعه سهلاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبسّط الكسر الداخلي أولاً بضرب البسط والمقام في مرافق المقام $\dfrac{4+i}{4+i}$؛ المقام يصبح $(4-i)(4+i)=4^2+1^2=17$ (فرق مربعين)</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $\dfrac{4+i}{4+i}$ هو ضرب في $1$ فلا يغيّر قيمة الكسر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{1+3i}{4-i}\times\dfrac{4+i}{4+i}=\dfrac{(1+3i)(4+i)}{17} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي توزيع البسط.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نوزّع البسط (FOIL)</p>
+          <p class="calc-why"><b>لماذا؟</b> $3i\times i=3i^2=-3$، و$1+12=13$ معامل $i$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (1+3i)(4+i)=1(4)+1(i)+3i(4)+3i(i)=4+i+12i+3i^2 \)</div>
             <div class="calc-arrow">↓ نستبدل $i^2=-1$ ونجمع الأجزاء المتشابهة</div>
             <div class="calc-line calc-box">\( =4-3+13i=1+13i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> البسط بالصيغة $a+bi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">فيصبح الكسر المبسّط $\dfrac{1+13i}{17}$؛ نربّعه بمربع الحدين $(a+b)^2=a^2+2ab+b^2$ على البسط، والمقام يُرفع للأس 2 مباشرة</p>
+          <p class="calc-why"><b>لماذا؟</b> المربع خارج الكسر يشمل البسط والمقام معاً. و$13^2=169$ مضروباً في $i^2$ يصبح $-169$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (1+13i)^2=1^2+2(1)(13i)+(13i)^2=1+26i+169i^2 \)</div>
             <div class="calc-arrow">↓ نستبدل $i^2=-1$: $169i^2=-169$</div>
             <div class="calc-line calc-box">\( (1+13i)^2=(1-169)+26i=-168+26i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي تربيع المقام فقط.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">والمقام $17^2=289$، فالناتج النهائي</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \left(\dfrac{1+13i}{17}\right)^2=\dfrac{-168+26i}{289} \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $17\times17=289$. ونستطيع كتابة الناتج مفصولاً لتظهر الصيغة الاعتيادية.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \left(\dfrac{1+13i}{17}\right)^2=\dfrac{-168+26i}{289} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =-\dfrac{168}{289}+\dfrac{26}{289}i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\left(\dfrac{1+3i}{4-i}\right)^2=\dfrac{-168+26i}{289}$. ∎</div>
@@ -624,14 +911,36 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2g">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $\dfrac{3-5i}{(2-2i)^2}$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة الكسر بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> المقام مربع قوس: $(2-2i)^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نبسّط المقام أولاً، ثم نجعله حقيقياً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لو ضربنا في المرافق قبل التبسيط لصار الحساب أطول، والتبسيط هنا يعطي حداً واحداً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2g">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبسّط المقام أولاً</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^2=4$، و$2(2)(2i)=8i$، و$4i^2=-4$. يُختصر $4$ مع $-4$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (2-2i)^2=4-8i+4i^2=-8i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام حد واحد فيه $i$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نقسم $\dfrac{3-5i}{-8i}$ بضرب $\dfrac{i}{i}$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{(3-5i)i}{-8i^2}=\dfrac{3i-5i^2}{8}=\dfrac{5+3i}{8}=\tfrac58+\tfrac38 i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> المقام $-8i$، ويكفي ضربه في $i$ ليصبح $-8i^2=8$ حقيقياً. ونضرب البسط في $i$ أيضاً حتى لا تتغير القيمة: $-5i^2=+5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{3-5i}{-8i}\times\dfrac{i}{i}=\dfrac{3i-5i^2}{-8i^2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( =\dfrac{5+3i}{8} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =\tfrac58+\tfrac38i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نقسم كل حد على $8$.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب الناتج في المقام $-8i$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \left(\tfrac58+\tfrac38i\right)(-8i)=-5i-3i^2=3-5i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\dfrac{3-5i}{(2-2i)^2}=\tfrac58+\tfrac38i$. ∎</div>
@@ -643,14 +952,30 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2h">إظهار الحل</button>
       </div>
       <div class="example-problem">جد ناتج $\dfrac{(1-2i)^2}{3-5i}$ بالصيغة الاعتيادية للعدد المركب.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة الكسر بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط مربع قوس، والمقام $3-5i$ ومرافقه $3+5i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نبسّط البسط، ثم نضرب البسط والمقام في مرافق المقام</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحوّل الكسر إلى قسمة عدد مركب على عدد مركب، وهذه نعرف طريقتها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq2h">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبسّط البسط أولاً</p>
+          <p class="calc-why"><b>لماذا؟</b> $(2i)^2=4i^2=-4$، ثم $1-4=-3$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (1-2i)^2=1-4i+4i^2=-3-4i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار البسط بالصيغة $a+bi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نقسم على $3-5i$ بضرب مرافقه $\dfrac{3+5i}{3+5i}$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{(-3-4i)(3+5i)}{34}=\dfrac{11-27i}{34}=\tfrac{11}{34}-\tfrac{27}{34}i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نوزّع: $-3\times3=-9$، $-3\times5i=-15i$، $-4i\times3=-12i$، $-4i\times5i=-20i^2=+20$. والمقام $9+25=34$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (-3-4i)(3+5i)=-9-15i-12i-20i^2=11-27i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \dfrac{11-27i}{34} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =\tfrac{11}{34}-\tfrac{27}{34}i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $-9+20=11$، و$-15-12=-27$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\dfrac{(1-2i)^2}{3-5i}=\tfrac{11}{34}-\tfrac{27}{34}i$. ∎</div>
@@ -662,14 +987,41 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين إذا علمت أن: $(2x+3yi)(1+i)^2=\dfrac{3-i}{1-i}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $x$ وقيمة $y$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> معادلة طرفاها عددان مركبان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نبسّط كل طرف إلى $a+bi$، ثم نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المقارنة لا تصح إلا إذا كان كل طرف مكتوباً بالصيغة الاعتيادية.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$(1+i)^2=2i$، والطرف الأيمن $\dfrac{3-i}{1-i}\times\dfrac{1+i}{1+i}=\dfrac{4+2i}{2}=2+i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (2x+3yi)(2i)=-6y+4xi=2+i \)</div></div>
+          <p class="calc-note">نبسّط الطرفين كلاً على حدة</p>
+          <p class="calc-why"><b>لماذا؟</b> في اليسار $(1+i)^2=1+2i-1=2i$، و$3yi\times2i=6yi^2=-6y$ فينتقل إلى الجزء الحقيقي. وفي اليمين نضرب في المرافق $1+i$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{3-i}{1-i}\times\dfrac{1+i}{1+i}=\dfrac{3+3i-i-i^2}{1+1}=\dfrac{4+2i}{2}=2+i \)</div>
+            <div class="calc-line">\( (2x+3yi)(2i)=4xi+6yi^2=-6y+4xi \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -6y+4xi=2+i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الطرفان الآن بالصيغة $a+bi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نساوي الجزءين الحقيقي والتخيلي</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( -6y=2,\; 4x=1 \Rightarrow x=\tfrac14,\; y=-\tfrac13 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الحقيقي: $-6y=2$، نقسم الطرفين على $-6$. والتخيلي: معامل $i$ في اليمين هو $1$، فيكون $4x=1$، ونقسم على $4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -6y=2 \;\Rightarrow\; y=\dfrac{2}{-6} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=-\tfrac13 \)</div>
+            <div class="calc-line">\( 4x=1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=\tfrac14 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض في الطرف الأيسر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -6\left(-\tfrac13\right)+4\left(\tfrac14\right)i=2+i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $x=\frac14,\; y=-\frac13$. ∎</div>
@@ -681,14 +1033,40 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين إذا علمت أن: $6i=(x+i)(y+i)+1$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيم $x$ و$y$ الممكنة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الطرف الأيسر $6i$، أي $0+6i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نوسّع الطرف الأيمن، ثم نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا يظهر الجزء الحقيقي من الجزء التخيلي قبل فك القوسين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq3b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نوسّع: $(x+i)(y+i)+1 = (xy-1)+(x+y)i+1 = xy+(x+y)i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( xy=0,\quad x+y=6 \)</div></div>
+          <p class="calc-note">نوسّع الطرف الأيمن ونقارنه مع $0+6i$</p>
+          <p class="calc-why"><b>لماذا؟</b> $i\times i=i^2=-1$ يُختصر مع $+1$، و$xi+yi=(x+y)i$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x+i)(y+i)+1=xy+xi+yi+i^2+1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( =xy+(x+y)i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( xy=0\,,\quad x+y=6 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> حصلنا على معادلتين: حاصل ضرب ومجموع.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">من $xy=0$ إما $x=0$ أو $y=0$؛ مع $x+y=6$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (x,y)=(0,6) \) أو \( (6,0) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> حاصل ضرب عددين لا يكون صفراً إلا إذا كان أحدهما صفراً. نعوّض كل حالة في معادلة المجموع لنجد العدد الآخر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=0\;\Rightarrow\;0+y=6\;\Rightarrow\;y=6 \)</div>
+            <div class="calc-line">\( y=0\;\Rightarrow\;x+0=6\;\Rightarrow\;x=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( (x,y)=(0,6)\;\text{ أو }\;(6,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض $x=0,\;y=6$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (0+i)(6+i)+1=6i+i^2+1=6i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(x,y)=(0,6)$ أو $(6,0)$. ∎</div>
@@ -700,14 +1078,44 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3c">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين إذا علمت أن: $\left(\dfrac{1+i}{1-i}\right)^3+(2x-yi)=(1+2i)^2$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $x$ وقيمة $y$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> في الطرف الأيسر كسر مرفوع للأس $3$، وفي الأيمن مربع قوس</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نبسّط المعلوم في الطرفين أولاً، ثم نساوي الأجزاء المتناظرة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الكسر والمربع أعداد معلومة لا مجهول فيها، وحسابها أولاً يترك معادلة قصيرة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq3c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$\dfrac{1+i}{1-i}=i \Rightarrow i^3=-i$، والطرف الأيمن $(1+2i)^2=-3+4i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( -i+2x-yi=-3+4i \)</div></div>
+          <p class="calc-note">نبسّط الكسر وقوته، ثم مربع الطرف الأيمن</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب الكسر في المرافق فيصبح $i$ فقط، ومكعب $i$ هو $-i$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{1+i}{1-i}\times\dfrac{1+i}{1+i}=\dfrac{1+2i+i^2}{1+1}=\dfrac{2i}{2}=i \)</div>
+            <div class="calc-line">\( i^3=-i \)</div>
+            <div class="calc-line">\( (1+2i)^2=1+4i+4i^2=-3+4i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -i+2x-yi=-3+4i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> لم يبقَ مجهول إلا في القوس $2x-yi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نساوي الجزءين الحقيقي والتخيلي</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2x=-3\Rightarrow x=-\tfrac32,\quad -1-y=4\Rightarrow y=-5 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الجزء الحقيقي في اليسار هو $2x$ فقط. ومعامل $i$ في اليسار هو $-1-y$. نضيف $1$ إلى الطرفين ثم نغيّر الإشارة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2x=-3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=-\tfrac32 \)</div>
+            <div class="calc-line">\( -1-y=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -y=4+1=5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=-5 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض في الطرف الأيسر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -i+2\left(-\tfrac32\right)-(-5)i=-3-i+5i=-3+4i \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $x=-\frac32,\; y=-5$. ∎</div>
@@ -719,26 +1127,54 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3d">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة كل من $x,y$ الحقيقيتين إذا علمت أن: $(2x+i)(x-i)=\dfrac{16y^2+9}{4y+3i}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $x$ وقيمة $y$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> في الطرف الأيمن كسر بسطه مجموع مربعين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^2+b^2=(a+bi)(a-bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المقام $4y+3i$ هو أحد عاملي البسط، فالتحليل يختصر الكسر دون ضرب طويل.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq3d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نبسّط الطرف الأيمن أولاً. نلاحظ أن $16y^2+9=(4y)^2+3^2$ هو مجموع مربعين، أي حاصل ضرب مرافقين: $16y^2+9=(4y+3i)(4y-3i)$ (تحقّق: $(4y+3i)(4y-3i)=16y^2-9i^2=16y^2+9$ ✓). بما أن المقام هو نفسه العامل الأول، يبسّط الكسر مباشرة</p>
+          <p class="calc-note">نحلل البسط $16y^2+9=(4y)^2+3^2$ ونختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> مجموع المربعين يساوي حاصل ضرب مترافقين: $(4y+3i)(4y-3i)=16y^2-9i^2=16y^2+9$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{16y^2+9}{4y+3i}=\dfrac{(4y+3i)(4y-3i)}{4y+3i}=4y-3i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> اختفى الكسر وصار الطرف الأيمن بالصيغة $a+bi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نوزّع الطرف الأيسر $(2x+i)(x-i)$ (FOIL)</p>
+          <p class="calc-why"><b>لماذا؟</b> $-i^2=+1$ ينضم إلى الجزء الحقيقي، و$-2x+x=-x$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2x+i)(x-i)=2x(x)+2x(-i)+i(x)+i(-i)=2x^2-2xi+xi-i^2 \)</div>
             <div class="calc-arrow">↓ نستبدل $i^2=-1$، ونجمع حدّي $i$ ($-2xi+xi=-xi$)</div>
             <div class="calc-line calc-box">\( (2x+i)(x-i)=(2x^2+1)-xi \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الطرفان جاهزان للمقارنة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نساوي الطرفين $(2x^2+1)-xi=4y-3i$، ونقارن الجزء التخيلي أولاً</p>
+          <p class="calc-why"><b>لماذا؟</b> معادلة الجزء التخيلي فيها مجهول واحد، أما الحقيقي ففيه $x$ و$y$ معاً. نضرب الطرفين في $-1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -x=-3 \Rightarrow x=3 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستعمل $x=3$ في المعادلة الأخرى.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض $x=3$ في الجزء الحقيقي $2x^2+1=4y$ لإيجاد $y$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2(3)^2+1=4y \Rightarrow 19=4y \Rightarrow y=\tfrac{19}{4} \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $3^2=9$، ثم $2\times9+1=19$، ثم نقسم الطرفين على $4$ ليبقى $y$ وحده.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2(3)^2+1=4y \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 19=4y \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \dfrac{19}{4}=\dfrac{4y}{4} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=\tfrac{19}{4} \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض في الطرفين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (6+i)(3-i)=18-6i+3i-i^2=19-3i \)</div>
+            <div class="calc-line">\( 4\left(\tfrac{19}{4}\right)-3i=19-3i \quad ✓ \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $x=3,\; y=\frac{19}{4}$. ∎</div>
@@ -750,21 +1186,33 @@
         <button class="neu-btn" data-reveal-steps="steps-pq4a">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن: $\dfrac{1+i^2+i^4+i^5+i^7}{i+i^8-i^9}=1$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن الكسر يساوي $1$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نستبدل كل قوة من قوى $i$ بقيمتها: $1,\;i,\;-1,\;-i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> بعد استبدال القوى يصبح البسط والمقام جمعاً بسيطاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq4a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبسّط كل قوة من قوى $i$ في البسط والمقام على حدة (باستخدام $i^2=-1,\,i^3=-i,\,i^4=1$ ثم تكرار الدورة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل أس على $4$ ونأخذ الباقي: باقي $5$ هو $1$، وباقي $7$ هو $3$، وباقي $8$ هو $0$، وباقي $9$ هو $1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( i^2=-1\,,\;\; i^4=1\,,\;\; i^5=i^4\!\cdot i=i\,,\;\; i^7=i^4\!\cdot i^3=-i\,,\;\; i^8=1\,,\;\; i^9=i^8\!\cdot i=i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> كل القوى صارت قيماً معروفة.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض في البسط ونجمع الحدود</p>
+          <p class="calc-why"><b>لماذا؟</b> $1$ مع $-1$ يُختصران، و$i$ مع $-i$ يُختصران، فيبقى $1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 1+i^2+i^4+i^5+i^7 = 1+(-1)+1+i+(-i)=1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو البسط كله.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض في المقام ونجمع الحدود</p>
+          <p class="calc-why"><b>لماذا؟</b> $i$ مع $-i$ يُختصران ويبقى $i^8=1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( i+i^8-i^9 = i+1-i=1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام يساوي البسط.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نقسم البسط على المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> عدد مقسوم على نفسه يساوي $1$، وهو الطرف الأيمن المطلوب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{1+i^2+i^4+i^5+i^7}{i+i^8-i^9}=\dfrac{1}{1}=1 \quad ✓ \)</div></div>
         </div></li>
       </ol>
@@ -777,18 +1225,28 @@
         <button class="neu-btn" data-reveal-steps="steps-pq4b">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن: $\dfrac{1}{(1+2i)^2}+\dfrac{1}{(1-2i)^2}=\dfrac{-6}{25}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن مجموع الكسرين يساوي $\dfrac{-6}{25}$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> المقامان مربعا عددين مترافقين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نفك المربعين، ثم نجمع الكسرين بتوحيد المقامات</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مربعا المترافقين مترافقان أيضاً، لذلك يكون المقام المشترك عدداً حقيقياً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq4b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$(1+2i)^2=-3+4i,\;\; (1-2i)^2=-3-4i$</p>
+          <p class="calc-why"><b>لماذا؟</b> $1^2+2(1)(2i)+4i^2=1+4i-4$، والقوس الثاني مثله مع تغيير إشارة الحد الأوسط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{1}{-3+4i}+\dfrac{1}{-3-4i} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقامان $-3+4i$ و$-3-4i$ مترافقان.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجمع الكسرين على مقام مشترك</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب كل بسط في مقام الكسر الآخر. في البسط $-4i$ مع $4i$ يُختصران ويبقى $-6$، والمقام $(-3)^2+4^2=25$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( =\dfrac{(-3-4i)+(-3+4i)}{(-3+4i)(-3-4i)} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =\dfrac{-6}{9+16}=\dfrac{-6}{25} \quad ✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الطرف الأيمن.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\dfrac{1}{(1+2i)^2}+\dfrac{1}{(1-2i)^2}=\dfrac{-6}{25}$. ∎</div>
@@ -800,14 +1258,31 @@
         <button class="neu-btn" data-reveal-steps="steps-pq4c">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن: $\dfrac{(1-i)^2}{1+i}-\dfrac{(1+i)^2}{1-i}=-2i$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن الفرق يساوي $-2i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نبسّط المربعات، ثم نجعل كل مقام حقيقياً بمرافقه</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لو وحّدنا المقامات من البداية لظهرت مكعبات، وتبسيط كل كسر وحده أقصر.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq4c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$(1-i)^2=-2i,\;\;(1+i)^2=2i$. نقسّم كلاً على حدة بضرب مرافق المقام</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{-2i}{1+i}=\dfrac{-2i(1-i)}{2}=-1-i\,,\qquad \dfrac{2i}{1-i}=\dfrac{2i(1+i)}{2}=-1+i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> المقامان $(1+i)$ و$(1-i)$ كل منهما في مرافقه يساوي $2$، فيُختصر $2$ مع البسط. و$-2i\times(-i)=2i^2=-2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (1-i)^2=-2i\,,\qquad (1+i)^2=2i \)</div>
+            <div class="calc-line">\( \dfrac{-2i(1-i)}{(1+i)(1-i)}=\dfrac{-2i+2i^2}{2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =-1-i \)</div>
+            <div class="calc-line">\( \dfrac{2i(1+i)}{(1-i)(1+i)}=\dfrac{2i+2i^2}{2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =-1+i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> كل كسر صار بالصيغة $a+bi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نطرح الناتجين</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح مع تغيير إشارة الجزأين: $-1+1=0$، و$-i-i=-2i$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (-1-i)-(-1+i)=-2i \quad ✓ \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الطرف الأيمن المطلوب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\dfrac{(1-i)^2}{1+i}-\dfrac{(1+i)^2}{1-i}=-2i$. ∎</div>
@@ -820,16 +1295,27 @@
       </div>
       <div class="example-problem">حلل العدد $25$ إلى حاصل ضرب عاملين مركبين بالصورة $a+bi$.</div>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $25$ حاصل ضرب عددين مركبين</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بما أن $(a+bi)(a-bi)=a^2-b^2i^2=a^2+b^2$ (خاصية المرافق $z\bar z=a^2+b^2$)، فإن أي عدد حقيقي موجب يُكتب على صورة مجموع مربعين $a^2+b^2$ يُحلَّل مباشرة إلى $(a+bi)(a-bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> ضرب المترافقين يعطي مجموع مربعين، ونحن نسير بالعكس: من المجموع إلى العاملين.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pq5a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب $25$ كمجموع مربعين كاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب المربعات الأصغر من $25$، وهي $1,4,9,16$: نجد $9+16=25$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 25=3^2+4^2 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $a=3$ و$b=4$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نطبّق $a^2+b^2=(a+bi)(a-bi)$ مع $a=3,\,b=4$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $a$ حقيقياً و$b$ أمام $i$، وتختلف الإشارة بين القوسين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 25=(3+4i)(3-4i) \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب العاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (3+4i)(3-4i)=9-16i^2=9+16=25 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $25=(3+4i)(3-4i)$. ∎</div>
@@ -841,10 +1327,26 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5b">إظهار الحل</button>
       </div>
       <div class="example-problem">حلل العدد $40$ إلى حاصل ضرب عاملين مركبين بالصورة $a+bi$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $40$ حاصل ضرب عددين مركبين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^2+b^2=(a+bi)(a-bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل عدد يُكتب مجموع مربعين يتحلل إلى مترافقين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq5b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$40=6^2+2^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 40=(6+2i)(6-2i) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب أكبر مربع أصغر من $40$: $36$ ويبقى $4$ وهو مربع كامل أيضاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 40=36+4=6^2+2^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 40=(6+2i)(6-2i) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب العاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (6+2i)(6-2i)=36-4i^2=36+4=40 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $40=(6+2i)(6-2i)$. ∎</div>
@@ -856,10 +1358,27 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5c">إظهار الحل</button>
       </div>
       <div class="example-problem">حلل العدد $65$ إلى حاصل ضرب عاملين مركبين بالصورة $a+bi$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $65$ حاصل ضرب عددين مركبين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^2+b^2=(a+bi)(a-bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل عدد يُكتب مجموع مربعين يتحلل إلى مترافقين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq5c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$65=8^2+1^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 65=(8+i)(8-i) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> أكبر مربع أصغر من $65$ هو $64$، ويبقى $1=1^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 65=64+1=8^2+1^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 65=(8+i)(8-i) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $a=8$ و$b=1$.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب العاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (8+i)(8-i)=64-i^2=64+1=65 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="callout tip" style="margin-top:.8rem">
@@ -875,10 +1394,26 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5d">إظهار الحل</button>
       </div>
       <div class="example-problem">حلل العدد $125$ إلى حاصل ضرب عاملين مركبين بالصورة $a+bi$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $125$ حاصل ضرب عددين مركبين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^2+b^2=(a+bi)(a-bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل عدد يُكتب مجموع مربعين يتحلل إلى مترافقين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq5d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$125=10^2+5^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 125=(10+5i)(10-5i) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب $121$ فيبقى $4$ وهو مربع كامل أيضاً، ونجرّب $100$ فيبقى $25=5^2$. كلا الاختيارين صحيح، ونأخذ هنا الثاني.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 125=100+25=10^2+5^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 125=(10+5i)(10-5i) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب العاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (10+5i)(10-5i)=100-25i^2=100+25=125 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $125=(10+5i)(10-5i)$. ∎</div>
@@ -890,10 +1425,26 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5e">إظهار الحل</button>
       </div>
       <div class="example-problem">حلل العدد $170$ إلى حاصل ضرب عاملين مركبين بالصورة $a+bi$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $170$ حاصل ضرب عددين مركبين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^2+b^2=(a+bi)(a-bi)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل عدد يُكتب مجموع مربعين يتحلل إلى مترافقين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq5e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$170=13^2+1^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 170=(13+i)(13-i) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> أكبر مربع أصغر من $170$ هو $169=13^2$، ويبقى $1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 170=169+1=13^2+1^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 170=(13+i)(13-i) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضرب العاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (13+i)(13-i)=169-i^2=169+1=170 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $170=(13+i)(13-i)$. ∎</div>

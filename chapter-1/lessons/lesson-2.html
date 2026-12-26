@@ -72,12 +72,22 @@
       </div>
       <div class="example-problem">بسّط $i^{28}$ إلى أبسط صورة.</div>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $i^{28}$ بواحدة من القيم الأربع: $1,\; i,\; -1,\; -i$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الأس هو $28$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونعتبر الباقي هو الأس الجديد.</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قوى $i$ تتكرر كل أربع خطوات، لأن $i^4=1$. لذلك لا يهمنا إلا ما يبقى من الأس بعد إخراج الأربعات.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$28\div4=7$ باقٍ $=0$ (يقبل القسمة تماماً)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{28}=i^0=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> كل أربعة عوامل من $i$ حاصل ضربها $1$، والضرب في $1$ لا يغيّر شيئاً. في $28$ سبع أربعات كاملة ولا يبقى شيء.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 28=4\times7+0 \)</div>
+            <div class="calc-line">\( i^{28}=(i^4)^7=1^7 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{28}=i^0=1 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الباقي صفر يعني أن القوة كلها تساوي $1$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{28}=1$. ∎</div>
@@ -89,10 +99,22 @@
         <button class="neu-btn" data-reveal-steps="steps-ex2">إظهار الحل</button>
       </div>
       <div class="example-problem">بسّط $i^{62}$ إلى أبسط صورة.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^{62}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونجعل الباقي أساً جديداً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لأن $i^4=1$، فالأربعات الكاملة تتحول إلى $1$ ولا يؤثر في الناتج إلا الباقي.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$62\div4=15$ والباقي $2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{62}=i^2=-1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن نعرف كم أربعة كاملة في $62$: فيها $15$ أربعة (أي $60$) ويزيد عليها $2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 62=4\times15+2 \)</div>
+            <div class="calc-line">\( i^{62}=(i^4)^{15}\times i^2=1\times i^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{62}=i^2=-1 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي $i^2$، وقيمته من تعريف $i$ هي $-1$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{62}=-1$. ∎</div>
@@ -104,10 +126,22 @@
         <button class="neu-btn" data-reveal-steps="steps-ex3">إظهار الحل</button>
       </div>
       <div class="example-problem">بسّط $i^{37}$ إلى أبسط صورة.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^{37}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونجعل الباقي أساً جديداً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الأس فردي وكبير، وقاعدة $i^4=1$ تختصره إلى أس أصغر من $4$ دون ضرب طويل.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$37\div4=9$ والباقي $1$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{37}=i^1=i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $4\times9=36$، ويزيد واحد حتى نصل إلى $37$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 37=4\times9+1 \)</div>
+            <div class="calc-line">\( i^{37}=(i^4)^{9}\times i^1=1\times i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{37}=i^1=i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الباقي $1$ يعني أن العدد يعود إلى $i$ نفسه.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{37}=i$. ∎</div>
@@ -119,10 +153,23 @@
         <button class="neu-btn" data-reveal-steps="steps-ex4">إظهار الحل</button>
       </div>
       <div class="example-problem">بسّط $i^{23}$ إلى أبسط صورة.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> أبسط صورة للعدد $i^{23}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نقسم الأس على $4$ ونجعل الباقي أساً جديداً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قوى $i$ تدور في أربع قيم فقط، والباقي يحدد أي قيمة منها نأخذ.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$23\div4=5$ والباقي $3$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i^{23}=i^3=-i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $4\times5=20$، ويزيد $3$ حتى نصل إلى $23$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 23=4\times5+3 \)</div>
+            <div class="calc-line">\( i^{23}=(i^4)^{5}\times i^3=i^3 \)</div>
+            <div class="calc-line">\( i^3=i^2\times i=(-1)\times i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( i^{23}=-i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي $i^3$، ونكتبه $i^2\times i$ لنستعمل $i^2=-1$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $i^{23}=-i$. ∎</div>
@@ -134,21 +181,39 @@
         <button class="neu-btn" data-reveal-steps="steps-ex5">إظهار الحل</button>
       </div>
       <div class="example-problem">بسّط العدد $i^{12n+3}$ إلى أبسط صورة، حيث $n\in\mathbb{N}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة واحدة تصلح لكل عدد طبيعي $n$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الأس $12n+3$ فيه الرمز $n$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a^{m+k}=a^m\times a^k$ ثم $i^4=1$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نستطيع قسمة الأس على $4$ مباشرة لأن $n$ مجهول، فنفصل الجزء الذي يقبل القسمة على $4$ مهما كان $n$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفصل الأس إلى جزء يقبل القسمة على 4 وجزء باقٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> عند ضرب أساسات متساوية نجمع الأسس، وهنا نعكس ذلك فنفصل الجمع إلى ضرب. و$12n=4\times3n$ يقبل القسمة على $4$ دائماً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( i^{12n+3}=i^{12n}\times i^3=(i^4)^{3n}\times i^3 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار عندنا جزء فيه $i^4$ قيمته معروفة، وجزء بسيط هو $i^3$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$i^4=1$، وأي قوة للعدد $1$ تساوي $1$</p>
+          <p class="calc-why"><b>لماذا؟</b> اختفى $n$ من الحساب، لأن العدد $1$ مضروباً في نفسه أي عدد من المرات يبقى $1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (i^4)^{3n}=(1)^{3n}=1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتج لا يعتمد على قيمة $n$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض ونستخدم $i^3=-i$</p>
+          <p class="calc-why"><b>لماذا؟</b> لم يبقَ إلا $i^3=i^2\times i=-1\times i$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( i^{12n+3}=1\times i^3=i^3 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =-i=0-i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> كتبناه $0-i$ لنظهر أن جزءه الحقيقي صفر.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجرّب $n=1$: يصبح الأس $15$، و$15=4\times3+3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( i^{15}=(i^4)^3\times i^3=i^3=-i \)</div>
           </div>
         </div></li>
       </ol>
@@ -166,12 +231,27 @@
       </div>
       <div class="example-problem">عبّر عن $\sqrt{-9}$ بدلالة $i$.</div>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة الجذر على صورة عدد حقيقي مضروب في $i$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> تحت الجذر التربيعي عدد سالب هو $-9$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt{-a}=\sqrt{a}\,i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا يوجد عدد حقيقي مربعه سالب. لذلك نفصل $-1$ ونكتب $\sqrt{-1}=i$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$\sqrt{-9}=\sqrt{9}\,i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{-9}=3i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $-9=9\times(-1)$، وجذر $-1$ هو $i$ حسب التعريف، وجذر $9$ هو $3$ لأن $3\times3=9$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{-9}=\sqrt{9\times(-1)}=\sqrt9\times\sqrt{-1} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \sqrt{-9}=3i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تخلصنا من السالب تحت الجذر.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نربّع الناتج، فيجب أن نعود إلى $-9$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (3i)^2=9i^2=9(-1)=-9 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\sqrt{-9}=3i$. ∎</div>
@@ -183,10 +263,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex7">إظهار الحل</button>
       </div>
       <div class="example-problem">عبّر عن $\sqrt{-100}$ بدلالة $i$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $\sqrt{-100}$ بدلالة $i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt{-a}=\sqrt{a}\,i$ حيث $a>0$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> العدد تحت الجذر سالب، و$i=\sqrt{-1}$ هو الذي يعبّر عن هذا السالب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$\sqrt{-100}=\sqrt{100}\,i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{-100}=10i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نفصل $-1$ عن $100$، و$100$ مربع كامل لأن $10\times10=100$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{-100}=\sqrt{100}\times\sqrt{-1} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \sqrt{-100}=10i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي عدد صحيح مضروب في $i$ بلا جذر.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نربّع الناتج</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (10i)^2=100i^2=-100 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\sqrt{-100}=10i$. ∎</div>
@@ -198,10 +295,21 @@
         <button class="neu-btn" data-reveal-steps="steps-ex8">إظهار الحل</button>
       </div>
       <div class="example-problem">عبّر عن $\sqrt{-7}$ بدلالة $i$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $\sqrt{-7}$ بدلالة $i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt{-a}=\sqrt{a}\,i$ حيث $a>0$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> القاعدة تعالج السالب فقط، ولا تشترط أن يكون العدد مربعاً كاملاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex8">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$\sqrt{-7}=\sqrt{7}\,i$ ($7$ ليس مربعاً كاملاً فيبقى تحت الجذر)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{-7}=\sqrt7\,i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد عدد صحيح مربعه $7$، فلا نستبدل $\sqrt7$ بعدد عشري تقريبي، بل نتركه جذراً ليبقى الجواب دقيقاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{-7}=\sqrt7\times\sqrt{-1} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \sqrt{-7}=\sqrt7\,i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نكتب $i$ خارج الجذر حتى لا يُظن أنها تحته.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\sqrt{-7}=\sqrt7\,i$. ∎</div>
@@ -213,10 +321,29 @@
         <button class="neu-btn" data-reveal-steps="steps-ex9">إظهار الحل</button>
       </div>
       <div class="example-problem">عبّر عن $\sqrt{-20}$ بدلالة $i$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كتابة $\sqrt{-20}$ بدلالة $i$ بأبسط صورة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt{-a}=\sqrt{a}\,i$ ثم $\sqrt{m\times n}=\sqrt m\times\sqrt n$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $20$ ليس مربعاً كاملاً، لكن أحد عوامله مربع كامل هو $4$، فيمكن إخراج جذره.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex9">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$\sqrt{-20}=\sqrt{20}\,i=\sqrt{4\times5}\,i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{-20}=2\sqrt5\,i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نبحث في عوامل $20$ عن مربع كامل: $20=4\times5$. جذر $4$ هو $2$ فيخرج، ويبقى $5$ تحت الجذر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{-20}=\sqrt{20}\,i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( =\sqrt{4\times5}\,i=\sqrt4\times\sqrt5\,i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \sqrt{-20}=2\sqrt5\,i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذه أبسط صورة، لأن $5$ لا يحوي عاملاً مربعاً.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نربّع الناتج</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (2\sqrt5\,i)^2=4\times5\times i^2=-20 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\sqrt{-20}=2\sqrt5\,i$. ∎</div>
@@ -242,14 +369,22 @@
         <button class="neu-btn" data-reveal-steps="steps-ex10">إظهار الحل</button>
       </div>
       <div class="example-problem">جد مجموع العددين المركبين $(5+2i),\; (3+4i)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد مركب واحد يساوي مجموع العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $5+2i$ جزؤه الحقيقي $5$ والتخيلي $2$، و$3+4i$ جزؤه الحقيقي $3$ والتخيلي $4$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $(a+bi)+(c+di)=(a+c)+(b+d)i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نعامل $i$ كحد متشابه: $2i+4i=6i$ مثلما أن $2x+4x=6x$، أما العدد الحقيقي فلا يُجمع مع حد فيه $i$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex10">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجمع الأجزاء الحقيقية معاً والتخيلية معاً</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع المتشابه بجانب المتشابه حتى لا يختلط الجزءان.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (5+2i)+(3+4i)=(5+3)+(2+4)i \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =8+6i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $5+3=8$ هو الجزء الحقيقي، و$2+4=6$ هو الجزء التخيلي.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(5+2i)+(3+4i)=8+6i$. ∎</div>
@@ -261,17 +396,32 @@
         <button class="neu-btn" data-reveal-steps="steps-ex11">إظهار الحل</button>
       </div>
       <div class="example-problem">جد مجموع العددين المركبين $(2-5\sqrt3\,i),\; (-7-\sqrt3\,i)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مجموع العددين بالصيغة الاعتيادية $a+bi$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الجزءان الحقيقيان $2$ و$-7$، ومعاملا $i$ هما $-5\sqrt3$ و$-\sqrt3$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجمع الحقيقي مع الحقيقي، ومعامل $i$ مع معامل $i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجذور هنا جزء من معامل $i$ ولا تغيّر طريقة الجمع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex11">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجمع الأجزاء الحقيقية: $2+(-7)$</p>
+          <p class="calc-why"><b>لماذا؟</b> إضافة $-7$ معناها طرح $7$: $2-7=-5$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -5 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الجزء الحقيقي من الجواب.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجمع معاملات $i$: $-5\sqrt3+(-\sqrt3)$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( -6\sqrt3 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الجذران متشابهان، فنجمع العددين أمامهما: $-5-1=-6$. تذكّر أن $-\sqrt3$ معناها $-1\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -5\sqrt3+(-1\sqrt3)=(-5-1)\sqrt3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -6\sqrt3 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو معامل $i$ في الجواب.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">النتيجة النهائية</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب الجزء الحقيقي أولاً ثم الجزء التخيلي مضروباً في $i$، وهذه هي الصيغة الاعتيادية.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -5-6\sqrt3\,i \)</div></div>
         </div></li>
       </ol>
@@ -284,18 +434,29 @@
         <button class="neu-btn" data-reveal-steps="steps-ex12">إظهار الحل</button>
       </div>
       <div class="example-problem">جد مجموع العددين المركبين $(4-2i),\; (i)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مجموع $4-2i$ والعدد $i$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجمع الحقيقي مع الحقيقي، ومعامل $i$ مع معامل $i$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> العدد $i$ مركب أيضاً، لكن جزأه الحقيقي صفر ومعامله $1$ غير مكتوبين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex12">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب $i$ بالصيغة الاعتيادية $0+i$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( i = 0+i \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نظهر الجزء الحقيقي $0$ والمعامل $1$ حتى نرى ماذا يُجمع مع ماذا.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( i=0+1i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار العددان مكتوبين بالشكل نفسه.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجمع الأجزاء المتناظرة</p>
+          <p class="calc-why"><b>لماذا؟</b> $4+0=4$، و$-2+1=-1$. نكتب $-i$ بدل $-1i$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (4-2i)+(0+i) = (4+0)+(-2+1)i \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =4-i \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الجزء الحقيقي بقي كما هو، لأن $i$ لا يضيف إليه شيئاً.</p>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -358,17 +519,31 @@
         <button class="neu-btn" data-reveal-steps="steps-ex13">إظهار الحل</button>
       </div>
       <div class="example-problem">جد حاصل الطرح: $(5+6i)-(2+3i)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> ناتج الطرح بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $z_1-z_2=z_1+(-z_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الطرح هو جمع النظير الجمعي. هذا التحويل يحمينا من نسيان إشارة أحد الجزأين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex13">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نأخذ النظير الجمعي للمطروح $(2+3i)$</p>
+          <p class="calc-why"><b>لماذا؟</b> النظير الجمعي يغيّر إشارة الجزأين معاً، لأن السالب مضروب في القوس كله.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -(2+3i) = -2-3i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تحولت المسألة من طرح إلى جمع نعرف طريقته.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجمع $(5+6i)$ مع النظير الجمعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $5-2=3$ للحقيقي، و$6-3=3$ لمعامل $i$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (5+6i)+(-2-3i) = [5+(-2)]+[6+(-3)]i \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =3+3i \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجمع الناتج مع المطروح، فيجب أن نحصل على $5+6i$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (3+3i)+(2+3i)=5+6i \)</div>
           </div>
         </div></li>
       </ol>
@@ -381,17 +556,31 @@
         <button class="neu-btn" data-reveal-steps="steps-ex14">إظهار الحل</button>
       </div>
       <div class="example-problem">جد حاصل الطرح: $(-3+9i)-(3+i)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> ناتج الطرح بالصيغة $a+bi$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $z_1-z_2=z_1+(-z_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحوّل الطرح إلى جمع حتى نجمع الأجزاء المتشابهة مباشرة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex14">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نأخذ النظير الجمعي للمطروح $(3+i)$</p>
+          <p class="calc-why"><b>لماذا؟</b> السالب أمام القوس يضرب $3$ ويضرب $i$ أيضاً، فتتغير الإشارتان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -(3+i) = -3-i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> أصبح لدينا جمع عددين فقط.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجمع $(-3+9i)$ مع النظير الجمعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $-3-3=-6$، و$9-1=8$ (معامل $i$ في العدد الثاني هو $-1$).</p>
           <div class="calc-flow">
             <div class="calc-line">\( (-3+9i)+(-3-i) = [(-3)+(-3)]+[9+(-1)]i \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =-6+8i \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجمع الناتج مع المطروح</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (-6+8i)+(3+i)=-3+9i \)</div>
           </div>
         </div></li>
       </ol>

@@ -56,10 +56,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex11a">إظهار الحل</button>
       </div>
       <div class="example-problem">حدد شكل منحني الدالة (محدب، مقعر) للدالة $f(x)=x^2$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> شكل المنحني: محدب أم مقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f''(x)>0$ تعني مقعراً، و$f''(x)&lt;0$ تعني محدباً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المشتقة الثانية تخبرنا كيف يتغير الميل، ومن تغيره نعرف جهة انحناء المنحني.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex11a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الأولى ثم الثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> نشتق مرتين. مشتقة $2x$ هي $2$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=2x$</div>
             <div class="calc-arrow">↓</div>
@@ -68,7 +75,9 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن $f''(x)=2>0,\;x\in\mathbb{R}$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2$ عدد موجب ولا يعتمد على $x$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">أي أن الدالة مقعرة عند جميع القيم الحقيقية</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الشكل نفسه في كل مكان، ولا توجد نقطة انقلاب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ مقعرة في كامل $\mathbb{R}$. ∎</div>
@@ -81,10 +90,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex11b">إظهار الحل</button>
       </div>
       <div class="example-problem">حدد شكل منحني الدالة (محدب، مقعر) للدالة $f(x)=2x-3x^2$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> شكل المنحني: محدب أم مقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=2x-3x^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f''(x)>0$ تعني مقعراً، و$f''(x)&lt;0$ تعني محدباً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إشارة المشتقة الثانية هي التي تحدد جهة الانحناء.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex11b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الأولى ثم الثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $2x$ هي $2$ ومشتقة $-3x^2$ هي $-6x$. ثم نشتق مرة ثانية.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=2-6x$</div>
             <div class="calc-arrow">↓</div>
@@ -93,6 +109,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن $f''(x)=-6<0,\;\forall x\in\mathbb{R}$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-6$ سالب دائماً ولا يعتمد على $x$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">أي أن الدالة محدبة عند جميع القيم الحقيقية</div></div>
         </div></li>
       </ol>
@@ -120,18 +137,28 @@
         <button class="neu-btn" data-reveal-steps="steps-ex12">إظهار الحل</button>
       </div>
       <div class="example-problem">جد نقاط الانقلاب ومناطق التقعر والتحدب للدالة $f(x)=4x^3-3x+4$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> نقاط الانقلاب ومناطق التقعر والتحدب</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=4x^3-3x+4$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد $f''(x)=0$، ثم نتأكد أن إشارة $f''$ تتغير عند الجذر</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نقطة الانقلاب هي التي ينتقل عندها المنحني من محدب إلى مقعر أو العكس، أي تتغير إشارة $f''$.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex12">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الأولى ثم الثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> $4\times3=12$ ثم $12\times2=24$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=12x^2-3 \Rightarrow f''(x)=24x$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجعل المشتقة الثانية تساوي صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم الطرفين على $24$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$24x=0 \Rightarrow x=0$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $x=0$ مرشحة لتكون نقطة انقلاب، ولا بد من فحص الإشارة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">إشارة $f''(x)$: &nbsp; $-\;-\;-\;(0)\;+\;+\;+$ &nbsp; (محدب ⇐ مقعر): تتغيّر الإشارة، إذاً $x=0$ نقطة انقلاب</p>
+          <p class="calc-why"><b>لماذا؟</b> $f''(-1)=-24$ سالب، و$f''(1)=24$ موجب، فالإشارة تغيرت فعلاً. ونجد $y$ من الدالة الأصلية.</p>
           <div class="calc-flow">
             <div class="calc-line">نعوّض $x=0$ في الدالة الأصلية لاستخراج قيمة $y$</div>
             <div class="calc-line calc-box">$y=f(0)=4(0)^3-3(0)+4=4$</div>
@@ -148,10 +175,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex13">إظهار الحل</button>
       </div>
       <div class="example-problem">جد النهايات العظمى والصغرى المحلية ومناطق التزايد والتناقص ونقاط الانقلاب ومناطق التحدب والتقعر للدالة $f(x)=2x^3-6x^2+6x+5$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> كل النهايات ومناطق التزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=2x^3-6x^2+6x+5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f'$ للنهايات والتزايد والتناقص، و$f''$ للانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل مشتقة تجيب عن نصف السؤال، فنعمل بالأولى كاملة ثم بالثانية.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex13">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الأولى ونجعلها تساوي صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> المعادلة بعد القسمة على $6$ مربع كامل، فلها جذر واحد مكرر.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=6x^2-12x+6$</div>
             <div class="calc-arrow">↓</div>
@@ -162,10 +196,13 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إشارة $f'(x)$: &nbsp; $+\;+\;+\;+\;(1)\;+\;+\;+\;+$ — لا تتغيّر الإشارة حول $x=1$ (موجبة من الجهتين)</p>
+          <p class="calc-why"><b>لماذا؟</b> $f'(x)=6(x-1)^2$، والمربع لا يكون سالباً. نجرّب $f'(0)=6$ و$f'(2)=6$ وكلاهما موجب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">∴ لا توجد للدالة نهاية عظمى أو صغرى محلية، والنقطة $(1,7)$ حرجة فقط، والدالة متزايدة في مجالها بأكمله</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> شرط النهاية هو تغير الإشارة، ولم تتغير.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض $x=1$ فينتج قيمة $y$</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض في الدالة الأصلية لأننا نريد ارتفاع النقطة.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=f(1)=2(1)^3-6(1)^2+6(1)+5$</div>
             <div class="calc-arrow">↓</div>
@@ -174,6 +211,7 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الثانية ونجعلها تساوي صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $6x^2$ هي $12x$ ومشتقة $-12x$ هي $-12$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f''(x)=12x-12$</div>
             <div class="calc-arrow">↓</div>
@@ -182,6 +220,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نفحص إشارة المشتقة الثانية على خط الأعداد: &nbsp; $-\;-\;-\;(1)\;+\;+\;+$ — تتغيّر الإشارة، إذاً $x=1$ نقطة انقلاب</p>
+          <p class="calc-why"><b>لماذا؟</b> $f''(0)=-12$ سالب، و$f''(2)=12$ موجب، فالإشارة تغيرت.</p>
           <div class="calc-flow"><div class="calc-line calc-box">النقطة $(1,7)$ تمثّل نقطة انقلاب أيضاً (نفس النقطة الحرجة السابقة)</div></div>
         </div></li>
       </ol>
@@ -221,13 +260,48 @@
         <div class="example-title"><span class="example-badge">1</span> $f(x)=5-2x+x^2$</div>
         <button class="neu-btn" data-reveal-steps="steps-t1">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=5-2x+x^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل مشتقة تجيب عن نصف السؤال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t1">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f'(x)=2x-2=0\Rightarrow x=1$ &nbsp;؛&nbsp; إشارة $f'$: $-\,-\,(1)\,+\,+$ ⇐ نهاية صغرى محلية عند $f(1)=4$</div></div>
+          <p class="calc-note">نجد المشتقة الأولى ونساويها بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> النهاية المحلية لا تكون إلا حيث الميل صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=-2+2x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2x-2=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نختبر إشارة $f'$ على جانبي $x=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> يكفي عدد واحد من كل جهة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=-2&lt;0 \Rightarrow \text{متناقصة عندما } x&lt;1 \)</div>
+            <div class="calc-line calc-box">\( f'(2)=2>0 \Rightarrow \text{متزايدة عندما } x>1 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نزول ثم صعود، فهي نهاية صغرى.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجد قيمة الدالة عند $x=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض في الدالة الأصلية لنعرف ارتفاع النقطة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(1)=5-2(1)+(1)^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(1)=4 \Rightarrow (1,4)\;\text{ نهاية صغرى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> نشتق $2x-2$ فنحصل على عدد ثابت موجب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=2>0\;\forall x$ — مقعرة في كامل $\mathbb{R}$، لا توجد نقطة انقلاب</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الإشارة لا تتغير، فلا يوجد انقلاب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية صغرى محلية $(1,4)$؛ متناقصة $\{x<1\}$، متزايدة $\{x>1\}$؛ مقعرة في كامل $\mathbb{R}$، بلا نقطة انقلاب. ∎</div>
@@ -239,9 +313,17 @@
         <div class="example-title"><span class="example-badge">2</span> $f(x)=\dfrac{x^2}{x-1}$</div>
         <button class="neu-btn" data-reveal-steps="steps-t2">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=\dfrac{x^2}{x-1}$، وهي غير معرفة عند $x=1$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مشتقة القسمة: $\dfrac{\text{المقام}\times\text{مشتقة البسط}-\text{البسط}\times\text{مشتقة المقام}}{(\text{المقام})^2}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الدالة كسر فيه $x$ في البسط والمقام. ونتذكر أن $x=1$ يجعل المقام صفراً، فهو خارج المجال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t2">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الأولى ونساويها بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> $2x(x-1)=2x^2-2x$، نطرح $x^2$ فيبقى $x^2-2x$. والكسر يساوي صفراً عندما يكون بسطه صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line">بقاعدة القسمة: $f'(x)=\dfrac{2x(x-1)-x^2}{(x-1)^2}$</div>
             <div class="calc-arrow">↓</div>
@@ -251,11 +333,29 @@
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">إشارة $f'$ (المقام دائماً موجب): $+\,(0)\,-\,-\,(1$ غير معرّفة$)\,-\,-\,(2)\,+$</div>
-          <div class="calc-line calc-box">نهاية عظمى عند $f(0)=0$؛ نهاية صغرى عند $f(2)=4$</div></div>
+          <p class="calc-note">نختبر إشارة $f'$ في كل فترة، ثم نعوّض في الدالة</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام مربع فهو موجب دائماً، والإشارة تأتي من البسط $x(x-2)$: عند $x=-1$ موجب، وعند $x=\frac12$ و$x=\frac32$ سالب، وعند $x=3$ موجب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$x&lt;0$: $f'(x)>0$ متزايدة</div>
+            <div class="calc-line">$0&lt;x&lt;1$ و$1&lt;x&lt;2$: $f'(x)&lt;0$ متناقصة</div>
+            <div class="calc-line">$x>2$: $f'(x)>0$ متزايدة</div>
+            <div class="calc-line calc-box">\( f(0)=\dfrac{0}{-1}=0 \Rightarrow (0,0)\;\text{ نهاية عظمى} \)</div>
+            <div class="calc-line calc-box">\( f(2)=\dfrac{4}{1}=4 \Rightarrow (2,4)\;\text{ نهاية صغرى} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=\dfrac{2}{(x-1)^3}$ — لا تساوي صفراً أبداً، فلا توجد نقطة انقلاب (عدم الاستمرارية عند $x=1$ فقط)</div></div>
+          <p class="calc-note">نجد المشتقة الثانية من $f'(x)=\dfrac{x^2-2x}{(x-1)^2}$ وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> نطبق مشتقة القسمة، ثم نختصر $(x-1)$ مرة واحدة من البسط والمقام. والبسط $2$ لا يساوي صفراً أبداً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f''(x)=\dfrac{(2x-2)(x-1)^2-2(x-1)(x^2-2x)}{(x-1)^4} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f''(x)=\dfrac{2(x-1)^2-2(x^2-2x)}{(x-1)^3} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f''(x)=\dfrac{2x^2-4x+2-2x^2+4x}{(x-1)^3} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f''(x)=\dfrac{2}{(x-1)^3} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عندما $x&lt;1$ تكون $f''$ سالبة (محدبة)، وعندما $x>1$ تكون موجبة (مقعرة). و$x=1$ ليست نقطة على المنحني.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية عظمى $(0,0)$، نهاية صغرى $(2,4)$؛ متزايدة $\{x<0\}\cup\{x>2\}$، متناقصة $(0,1)\cup(1,2)$؛ محدبة $\{x<1\}$، مقعرة $\{x>1\}$؛ بلا نقطة انقلاب. ∎</div>
@@ -267,15 +367,39 @@
         <div class="example-title"><span class="example-badge">3</span> $f(x)=x(x-2)$</div>
         <button class="neu-btn" data-reveal-steps="steps-t3">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x(x-2)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نفك القوس أولاً، لأن اشتقاق كثيرة الحدود أسهل من اشتقاق حاصل الضرب.</p>
+      </div>
       <div class="hidden-steps" id="steps-t3">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
+          <p class="calc-note">نفك القوس، ثم نشتق ونساوي بالصفر</p>
           <div class="calc-flow">
-            <div class="calc-line">$f(x)=x^2-2x \Rightarrow f'(x)=2x-2$</div>
-            <div class="calc-line">$f'(x)=0\Rightarrow x=1$؛ إشارة $f'$: $-\,(1)\,+$ ⇐ نهاية صغرى $f(1)=-1$</div>
+            <div class="calc-line">\( f(x)=x^2-2x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f'(x)=2x-2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2x-2=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نختبر إشارة $f'$ على جانبي $x=1$، ثم نعوّض في الدالة</p>
+          <p class="calc-why"><b>لماذا؟</b> نزول ثم صعود يعني نهاية صغرى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=-2&lt;0 \Rightarrow \text{متناقصة عندما } x&lt;1 \)</div>
+            <div class="calc-line">\( f'(2)=2>0 \Rightarrow \text{متزايدة عندما } x>1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(1)=1(1-2)=-1 \Rightarrow (1,-1)\;\text{ نهاية صغرى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> $2$ عدد ثابت موجب، فلا تتغير الإشارة ولا يوجد انقلاب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=2>0\;\forall x$ — مقعرة في كامل $\mathbb{R}$، بلا نقطة انقلاب</div></div>
         </div></li>
       </ol>
@@ -288,18 +412,66 @@
         <div class="example-title"><span class="example-badge">4</span> $f(x)=\dfrac13x^3-\dfrac12x^2-6x$</div>
         <button class="neu-btn" data-reveal-steps="steps-t4">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=\frac13x^3-\frac12x^2-6x$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل مشتقة تجيب عن نصف السؤال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t4">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الأولى ونساويها بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac13\times3=1$ و$\frac12\times2=1$. ثم عددان ضربهما $-6$ ومجموعهما $-1$: هما $-3$ و$+2$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=x^2-x-6=(x-3)(x+2)$</div>
+            <div class="calc-line">\( f'(x)=x^2-x-6 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$f'(x)=0\Rightarrow x=3,-2$</div>
-          <div class="calc-line">إشارة $f'$: $+\,(-2)\,-\,(3)\,+$ ⇐ نهاية عظمى $f(-2)=\dfrac{22}{3}$، نهاية صغرى $f(3)=-\dfrac{27}{2}$</div></div>
+            <div class="calc-line">\( (x-3)(x+2)=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=3\;\text{ أو }\;x=-2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f''(x)=2x-1=0\Rightarrow x=\dfrac12$؛ إشارة $f''$: $-\,(\frac12)\,+$ ⇐ نقطة انقلاب</div>
-          <div class="calc-line calc-box">$f(\tfrac12)=-\dfrac{37}{12}$ &nbsp;⇒&nbsp; نقطة الانقلاب $\left(\dfrac12,-\dfrac{37}{12}\right)$</div></div>
+          <p class="calc-note">نختبر إشارة $f'$ في الفترات الثلاث</p>
+          <p class="calc-why"><b>لماذا؟</b> عدد واحد من كل فترة يكفي.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(-3)=9+3-6=6>0 \Rightarrow \text{متزايدة عندما } x&lt;-2 \)</div>
+            <div class="calc-line">\( f'(0)=-6&lt;0 \Rightarrow \text{متناقصة في } (-2,3) \)</div>
+            <div class="calc-line">\( f'(4)=16-4-6=6>0 \Rightarrow \text{متزايدة عندما } x>3 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صعود ثم نزول ثم صعود.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض في الدالة الأصلية لنجد النهايتين</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $-2$ صعود ثم نزول: عظمى. وعند $3$ نزول ثم صعود: صغرى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(-2)=-\dfrac83-2+12=10-\dfrac83 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(-2)=\dfrac{22}{3}\;\text{ نهاية عظمى محلية} \)</div>
+            <div class="calc-line">\( f(3)=9-\dfrac92-18=-9-\dfrac92 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(3)=-\dfrac{27}{2}\;\text{ نهاية صغرى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية ونفحص إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> تغير الإشارة شرط لنقطة الانقلاب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f''(x)=2x-1=0 \Rightarrow x=\dfrac12 \)</div>
+            <div class="calc-line">\( f''(0)=-1&lt;0 \Rightarrow \text{محدبة عندما } x&lt;\tfrac12 \)</div>
+            <div class="calc-line">\( f''(1)=1>0 \Rightarrow \text{مقعرة عندما } x>\tfrac12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=\frac12$ في الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نوحّد المقامات على $24$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f\left(\tfrac12\right)=\dfrac{1}{24}-\dfrac18-3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( =\dfrac{1-3-72}{24}=-\dfrac{74}{24} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \left(\tfrac12,-\tfrac{37}{12}\right)\;\text{ نقطة انقلاب} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية عظمى $(-2,\frac{22}{3})$، نهاية صغرى $(3,-\frac{27}{2})$؛ متزايدة $\{x<-2\}\cup\{x>3\}$، متناقصة $(-2,3)$؛ نقطة انقلاب $(\frac12,-\frac{37}{12})$؛ محدبة $\{x<\frac12\}$، مقعرة $\{x>\frac12\}$. ∎</div>
@@ -311,15 +483,54 @@
         <div class="example-title"><span class="example-badge">5</span> $f(x)=x+\dfrac4x$</div>
         <button class="neu-btn" data-reveal-steps="steps-t5">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x+\dfrac4x$، وهي غير معرفة عند $x=0$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نكتب $\dfrac4x=4x^{-1}$ حتى نشتق بقاعدة القوى. ونتذكر أن $x=0$ خارج المجال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t5">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f'(x)=1-\dfrac{4}{x^2}=\dfrac{x^2-4}{x^2}$</div>
-          <div class="calc-line">$f'(x)=0\Rightarrow x=\pm2$</div>
-          <div class="calc-line">إشارة $f'$: $+\,(-2)\,-\,(0$ غير معرّفة$)\,-\,(2)\,+$ ⇐ نهاية عظمى $f(-2)=-4$، نهاية صغرى $f(2)=4$</div></div>
+          <p class="calc-note">نجد المشتقة الأولى ونساويها بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $4x^{-1}$ هي $-4x^{-2}$. والكسر يساوي صفراً عندما يكون بسطه صفراً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=1-\dfrac{4}{x^2}=\dfrac{x^2-4}{x^2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x^2-4=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x^2=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=\pm2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=\dfrac{8}{x^3}$ — لا تساوي صفراً أبداً، فلا توجد نقطة انقلاب (عدم استمرارية عند $x=0$)</div></div>
+          <p class="calc-note">نختبر إشارة $f'$ في كل فترة</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام $x^2$ موجب، فالإشارة تأتي من البسط. والعدد $0$ يفصل بين الفترات لأنه خارج المجال.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(-3)=\dfrac59>0 \Rightarrow \text{متزايدة عندما } x&lt;-2 \)</div>
+            <div class="calc-line">\( f'(-1)=-3&lt;0 \Rightarrow \text{متناقصة في } (-2,0) \)</div>
+            <div class="calc-line">\( f'(1)=-3&lt;0 \Rightarrow \text{متناقصة في } (0,2) \)</div>
+            <div class="calc-line">\( f'(3)=\dfrac59>0 \Rightarrow \text{متزايدة عندما } x>2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض في الدالة الأصلية لنجد النهايتين</p>
+          <p class="calc-why"><b>لماذا؟</b> العظمى المحلية أصغر من الصغرى المحلية هنا، وهذا ممكن لأن المنحني جزءان منفصلان.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f(-2)=-2-2=-4 \Rightarrow (-2,-4)\;\text{ نهاية عظمى} \)</div>
+            <div class="calc-line calc-box">\( f(2)=2+2=4 \Rightarrow (2,4)\;\text{ نهاية صغرى} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $-4x^{-2}$ هي $8x^{-3}$، والبسط $8$ لا يساوي صفراً أبداً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f''(x)=\dfrac{8}{x^3} \)</div>
+            <div class="calc-line">\( x&lt;0:\; f''(x)&lt;0 \Rightarrow \text{محدبة} \)</div>
+            <div class="calc-line">\( x>0:\; f''(x)>0 \Rightarrow \text{مقعرة} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الإشارة تتغير عند $0$، لكنه خارج المجال فلا توجد نقطة انقلاب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية عظمى $(-2,-4)$، نهاية صغرى $(2,4)$؛ متزايدة $\{x<-2\}\cup\{x>2\}$، متناقصة $(-2,0)\cup(0,2)$؛ محدبة $\{x<0\}$، مقعرة $\{x>0\}$؛ بلا نقطة انقلاب. ∎</div>
@@ -331,13 +542,48 @@
         <div class="example-title"><span class="example-badge">6</span> $f(x)=1-(3-x)^2$</div>
         <button class="neu-btn" data-reveal-steps="steps-t6">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=1-(3-x)^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نفك المربع أولاً فتصبح الدالة كثيرة حدود سهلة الاشتقاق.</p>
+      </div>
       <div class="hidden-steps" id="steps-t6">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">بالتبسيط: $f(x)=-x^2+6x-8$؛ &nbsp; $f'(x)=-2x+6=0\Rightarrow x=3$</div>
-          <div class="calc-line">إشارة $f'$: $+\,(3)\,-$ ⇐ نهاية عظمى $f(3)=1$</div></div>
+          <p class="calc-note">نبسّط الدالة</p>
+          <p class="calc-why"><b>لماذا؟</b> الإشارة السالبة قبل القوس تغيّر إشارة كل حد داخله.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(x)=1-(9-6x+x^2) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f(x)=1-9+6x-x^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(x)=-x^2+6x-8 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نشتق ونساوي بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=-2x+6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -2x+6=0 \Rightarrow 2x=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نختبر إشارة $f'$ على جانبي $x=3$، ثم نعوّض في الدالة</p>
+          <p class="calc-why"><b>لماذا؟</b> صعود ثم نزول يعني نهاية عظمى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=6>0 \Rightarrow \text{متزايدة عندما } x&lt;3 \)</div>
+            <div class="calc-line">\( f'(4)=-2&lt;0 \Rightarrow \text{متناقصة عندما } x>3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(3)=1-(0)^2=1 \Rightarrow (3,1)\;\text{ نهاية عظمى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> $-2$ عدد ثابت سالب، فالمنحني محدب في كل مكان ولا يوجد انقلاب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=-2<0\;\forall x$ — محدبة في كامل $\mathbb{R}$، بلا نقطة انقلاب</div></div>
         </div></li>
       </ol>
@@ -350,16 +596,58 @@
         <div class="example-title"><span class="example-badge">7</span> $f(x)=x^3-x^2+1$</div>
         <button class="neu-btn" data-reveal-steps="steps-t7">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^3-x^2+1$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل مشتقة تجيب عن نصف السؤال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t7">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f'(x)=3x^2-2x=x(3x-2)$</div>
-          <div class="calc-line">$f'(x)=0\Rightarrow x=0,\dfrac23$</div>
-          <div class="calc-line">إشارة $f'$: $+\,(0)\,-\,(\frac23)\,+$ ⇐ نهاية عظمى $f(0)=1$، نهاية صغرى $f(\frac23)=\frac{23}{27}$</div></div>
+          <p class="calc-note">نجد المشتقة الأولى ونساويها بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> نُخرج $x$ عاملاً مشتركاً. حاصل الضرب صفر فأحد العاملين صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=3x^2-2x=x(3x-2) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x=0\;\text{ أو }\;3x-2=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=0\;\text{ أو }\;x=\dfrac23 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f''(x)=6x-2=0\Rightarrow x=\dfrac13$؛ إشارة $f''$: $-\,(\frac13)\,+$ ⇐ نقطة انقلاب</div>
-          <div class="calc-line calc-box">$f(\tfrac13)=\dfrac{25}{27}$ &nbsp;⇒&nbsp; نقطة الانقلاب $\left(\dfrac13,\dfrac{25}{27}\right)$</div></div>
+          <p class="calc-note">نختبر إشارة $f'$ في الفترات الثلاث</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(-1)=3+2=5>0 \Rightarrow \text{متزايدة عندما } x&lt;0 \)</div>
+            <div class="calc-line">\( f'\left(\tfrac13\right)=\tfrac13-\tfrac23&lt;0 \Rightarrow \text{متناقصة في } \left(0,\tfrac23\right) \)</div>
+            <div class="calc-line">\( f'(1)=1>0 \Rightarrow \text{متزايدة عندما } x>\tfrac23 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض في الدالة الأصلية لنجد النهايتين</p>
+          <p class="calc-why"><b>لماذا؟</b> نوحّد المقامات على $27$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f(0)=1\;\text{ نهاية عظمى محلية} \)</div>
+            <div class="calc-line">\( f\left(\tfrac23\right)=\dfrac{8}{27}-\dfrac49+1=\dfrac{8-12+27}{27} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f\left(\tfrac23\right)=\dfrac{23}{27}\;\text{ نهاية صغرى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية ونفحص إشارتها</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f''(x)=6x-2=0 \Rightarrow x=\dfrac13 \)</div>
+            <div class="calc-line">\( f''(0)=-2&lt;0 \Rightarrow \text{محدبة عندما } x&lt;\tfrac13 \)</div>
+            <div class="calc-line">\( f''(1)=4>0 \Rightarrow \text{مقعرة عندما } x>\tfrac13 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=\frac13$ في الدالة الأصلية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f\left(\tfrac13\right)=\dfrac{1}{27}-\dfrac19+1=\dfrac{1-3+27}{27} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \left(\tfrac13,\tfrac{25}{27}\right)\;\text{ نقطة انقلاب} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية عظمى $(0,1)$، نهاية صغرى $(\frac23,\frac{23}{27})$؛ متزايدة $\{x<0\}\cup\{x>\frac23\}$، متناقصة $(0,\frac23)$؛ نقطة انقلاب $(\frac13,\frac{25}{27})$؛ محدبة $\{x<\frac13\}$، مقعرة $\{x>\frac13\}$. ∎</div>
@@ -371,15 +659,27 @@
         <div class="example-title"><span class="example-badge">8</span> $f(x)=\dfrac{x}{x+1}$</div>
         <button class="neu-btn" data-reveal-steps="steps-t8">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=\dfrac{x}{x+1}$، وهي غير معرفة عند $x=-1$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مشتقة القسمة: $\dfrac{\text{المقام}\times\text{مشتقة البسط}-\text{البسط}\times\text{مشتقة المقام}}{(\text{المقام})^2}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الدالة كسر فيه $x$ في البسط والمقام. و$x=-1$ يجعل المقام صفراً، فهو خارج المجال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t8">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الأولى وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> $x+1-x=1$. البسط $1$ والمقام مربع، فالكسر موجب دائماً ولا يساوي صفراً.</p>
           <div class="calc-flow"><div class="calc-line">بقاعدة القسمة: $f'(x)=\dfrac{(x+1)-x}{(x+1)^2}$</div>
           <div class="calc-line">$f'(x)=\dfrac{1}{(x+1)^2}>0\;\forall x\neq-1$</div>
           <div class="calc-line calc-box">لا توجد نهايات محلية؛ الدالة متزايدة على كامل مجالها</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> لا يتوقف الصعود أبداً، فلا توجد نهاية محلية.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب $f'(x)=(x+1)^{-2}$ ثم ننزل الأس $-2$ ونطرح منه واحداً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=-\dfrac{2}{(x+1)^3}$ — لا تساوي صفراً أبداً، فلا توجد نقطة انقلاب (عدم استمرارية عند $x=-1$)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عندما $x>-1$ يكون المقام موجباً فـ $f''$ سالبة (محدبة)، وعندما $x&lt;-1$ يكون المقام سالباً فـ $f''$ موجبة (مقعرة).</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ لا نهايات محلية؛ متزايدة على $\{x\neq-1\}$؛ محدبة $\{x>-1\}$، مقعرة $\{x<-1\}$؛ بلا نقطة انقلاب. ∎</div>
@@ -391,16 +691,51 @@
         <div class="example-title"><span class="example-badge">9</span> $f(x)=x^3-9x^2+24x$</div>
         <button class="neu-btn" data-reveal-steps="steps-t9">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^3-9x^2+24x$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل مشتقة تجيب عن نصف السؤال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t9">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f'(x)=3x^2-18x+24=3(x-2)(x-4)$</div>
-          <div class="calc-line">$f'(x)=0\Rightarrow x=2,4$</div>
-          <div class="calc-line">إشارة $f'$: $+\,(2)\,-\,(4)\,+$ ⇐ نهاية عظمى $f(2)=20$، نهاية صغرى $f(4)=16$</div></div>
+          <p class="calc-note">نجد المشتقة الأولى ونساويها بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على $3$، ثم عددان ضربهما $8$ ومجموعهما $-6$: هما $-2$ و$-4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=3x^2-18x+24 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x^2-6x+8=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (x-2)(x-4)=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=2\;\text{ أو }\;x=4 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f''(x)=6x-18=0\Rightarrow x=3$؛ إشارة $f''$: $-\,(3)\,+$ ⇐ نقطة انقلاب</div>
-          <div class="calc-line calc-box">$f(3)=18$ &nbsp;⇒&nbsp; نقطة الانقلاب $(3,18)$</div></div>
+          <p class="calc-note">نختبر إشارة $f'$ في الفترات الثلاث</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=24>0 \Rightarrow \text{متزايدة عندما } x&lt;2 \)</div>
+            <div class="calc-line">\( f'(3)=27-54+24=-3&lt;0 \Rightarrow \text{متناقصة في } (2,4) \)</div>
+            <div class="calc-line">\( f'(5)=75-90+24=9>0 \Rightarrow \text{متزايدة عندما } x>4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض في الدالة الأصلية لنجد النهايتين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f(2)=8-36+48=20\;\text{ نهاية عظمى محلية} \)</div>
+            <div class="calc-line calc-box">\( f(4)=64-144+96=16\;\text{ نهاية صغرى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية، ونفحص إشارتها، ثم نعوّض</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f''(x)=6x-18=0 \Rightarrow x=3 \)</div>
+            <div class="calc-line">\( f''(2)=-6&lt;0 \Rightarrow \text{محدبة عندما } x&lt;3 \)</div>
+            <div class="calc-line">\( f''(4)=6>0 \Rightarrow \text{مقعرة عندما } x>3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(3)=27-81+72=18 \Rightarrow (3,18)\;\text{ نقطة انقلاب} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية عظمى $(2,20)$، نهاية صغرى $(4,16)$؛ متزايدة $\{x<2\}\cup\{x>4\}$، متناقصة $(2,4)$؛ نقطة انقلاب $(3,18)$؛ محدبة $\{x<3\}$، مقعرة $\{x>3\}$. ∎</div>
@@ -412,13 +747,44 @@
         <div class="example-title"><span class="example-badge">10</span> $f(x)=4+3x-x^2$</div>
         <button class="neu-btn" data-reveal-steps="steps-t10">إظهار الحل</button>
       </div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات والتزايد والتناقص والانقلاب والتحدب والتقعر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=4+3x-x^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إشارة $f'$ للتزايد والنهايات، وإشارة $f''$ للتقعر والانقلاب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل مشتقة تجيب عن نصف السؤال.</p>
+      </div>
       <div class="hidden-steps" id="steps-t10">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <div class="calc-flow"><div class="calc-line">$f'(x)=3-2x=0\Rightarrow x=\dfrac32$</div>
-          <div class="calc-line">إشارة $f'$: $+\,(\frac32)\,-$ ⇐ نهاية عظمى $f(\frac32)=\frac{25}{4}$</div></div>
+          <p class="calc-note">نشتق ونساوي بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=3-2x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3-2x=0 \Rightarrow 2x=3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=\dfrac32 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نختبر إشارة $f'$ على جانبي $x=\frac32$</p>
+          <p class="calc-why"><b>لماذا؟</b> صعود ثم نزول، فهي نهاية عظمى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=3>0 \Rightarrow \text{متزايدة عندما } x&lt;\tfrac32 \)</div>
+            <div class="calc-line">\( f'(2)=-1&lt;0 \Rightarrow \text{متناقصة عندما } x>\tfrac32 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=\frac32$ في الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نوحّد المقامات على $4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f\left(\tfrac32\right)=4+\dfrac92-\dfrac94=\dfrac{16+18-9}{4} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \left(\tfrac32,\tfrac{25}{4}\right)\;\text{ نهاية عظمى محلية} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد المشتقة الثانية وندرس إشارتها</p>
+          <p class="calc-why"><b>لماذا؟</b> $-2$ عدد ثابت سالب، فالمنحني محدب في كل مكان ولا يوجد انقلاب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=-2<0\;\forall x$ — محدبة في كامل $\mathbb{R}$، بلا نقطة انقلاب</div></div>
         </div></li>
       </ol>

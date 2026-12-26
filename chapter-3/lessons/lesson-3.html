@@ -52,22 +52,33 @@
         <button class="neu-btn" data-reveal-steps="steps-ex6">إظهار الحل</button>
       </div>
       <div class="example-problem">جد مناطق التزايد والتناقص للدالة $f(x)=x^2-4x+3$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مناطق التزايد والتناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2-4x+3$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f'(x)>0$ تعني تزايداً، و$f'(x)&lt;0$ تعني تناقصاً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المشتقة هي ميل المماس. إذا كان الميل موجباً فالمنحني يصعد، وإذا كان سالباً فالمنحني ينزل.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex6">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">أولاً: نجد مشتقة الدالة، ومن المعلوم أن هذه المشتقة تمثّل ميل المماس للمنحني في أي نقطة $x$، وأن ميل المماس يمثّل ظل الزاوية أي $m=\tan\theta$</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=2x-4$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> لدينا دالة تعطي ميل المنحني عند أي نقطة.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ثانياً: نجعل مشتقة الدالة مساوية إلى الصفر أي</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $f'(x)=0$ يتوقف المنحني عن الصعود أو النزول، وهناك فقط يمكن أن يتغير اتجاهه. ننقل $4$ ونقسم على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=0 \Rightarrow 2x-4=0 \Rightarrow x=2$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> انقسم المجال إلى جزأين حول $2$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">هذا يعني أن مماس المنحني عندما $x=2$ يكون موازياً لمحور السينات. أما جميع المماسات التي تُرسم للمنحني عندما $x>2$ (التي تصنعها مع الجزء الموجب من المحور السيني) تكون زواياها حادة، وبذلك يكون ميلها موجباً، فقيمة الدالة تكبر أو تزداد تبعاً لازدياد قيمة $x$ في هذا الجزء من مجالها — أي الدالة متزايدة</p>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب عدداً أكبر من $2$ مثل $3$: $f'(3)=2(3)-4=2$ وهو موجب.</p>
           <div class="calc-flow"><div class="calc-line">$x>2 \Rightarrow f'(x)>0 \Rightarrow$ الدالة متزايدة</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">أما المماسات التي تُرسم للمنحني عندما $x<2$ فتكون زوايا ميلها جميعاً منفرجة، وبذلك يكون ميلها سالباً، فقيمة الدالة تصغر أو تتناقص لازدياد قيمة $x$ — أي الدالة متناقصة</p>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب عدداً أصغر من $2$ مثل $0$: $f'(0)=-4$ وهو سالب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$x<2 \Rightarrow f'(x)<0 \Rightarrow$ الدالة متناقصة</div></div>
         </div></li>
       </ol>
@@ -110,6 +121,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex7a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد مناطق التزايد والتناقص للدالة $f(x)=x^2-4x+6$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مناطق التزايد والتناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2-4x+6$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد $f'(x)=0$، ثم نختبر إشارة $f'(x)$ على جانبي الجذر</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إشارة المشتقة لا تتغير إلا عند جذورها، فيكفي اختبار عدد واحد من كل جهة.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex7a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -119,9 +136,11 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$2x-4=0 \;(\div2)\; \Rightarrow x-2=0 \Rightarrow x=2$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> النقطة الفاصلة $x=2$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$f'(x)>0 \;\forall x>2 \Rightarrow \{x:x>2,x\in\mathbb{R}\}$ مناطق التزايد؛ &nbsp; $f'(x)<0 \;\forall x<2 \Rightarrow \{x:x<2,x\in\mathbb{R}\}$ مناطق التناقص</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $x=3$: $f'(3)=2>0$، وعند $x=0$: $f'(0)=-4&lt;0$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">مناطق التزايد: $\{x:x>2\}$ &nbsp;،&nbsp; مناطق التناقص: $\{x:x<2\}$</div></div>
         </div></li>
       </ol>
@@ -135,10 +154,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex7b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد مناطق التزايد والتناقص للدالة $f(x)=2x^3-3x^2-12x+2$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مناطق التزايد والتناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=2x^3-3x^2-12x+2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد $f'(x)=0$، ثم نختبر إشارة $f'(x)$ في كل فترة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المشتقة من الدرجة الثانية فلها جذران، وهما يقسمان خط الأعداد إلى ثلاث فترات.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex7b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بإيجاد مشتقة الدالة، ثم نجعل المشتقة تساوي صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $6$ تبسّط المعادلة ولا تغيّر جذورها. ثم نبحث عن عددين ضربهما $-2$ ومجموعهما $-1$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=6x^2-6x-12$</div>
             <div class="calc-arrow">↓</div>
@@ -146,10 +172,13 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$(x-2)(x+1)=0 \Rightarrow x=2$ <span class="ar-safe">أو</span> $x=-1$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الفترات: $x&lt;-1$ ثم $(-1,2)$ ثم $x>2$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نختبر على خط الأعداد إشارة المشتقة الأولى بالتعويض بقيم مجاورة للعددين $x=-1$ <span class="ar-safe">و</span> $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض في $f'(x)=6(x-2)(x+1)$: عند $x=-2$ الناتج $24$، وعند $x=0$ الناتج $-12$، وعند $x=3$ الناتج $24$.</p>
           <div class="calc-flow"><div class="calc-line">إشارة $f'(x)$: &nbsp; $+\;+\;+\;(-1)\;-\;-\;-\;(2)\;+\;+\;+$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الموجب تزايد والسالب تناقص.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ مناطق التزايد $\{x:x<-1\}\cup\{x:x>2\}$، ومناطق التناقص الفترة المفتوحة $(-1,2)$. ∎</div>
@@ -162,15 +191,24 @@
         <button class="neu-btn" data-reveal-steps="steps-ex8">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن الدالة $f(x)=7x-3$ متزايدة في $\mathbb{R}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن الدالة متزايدة في $\mathbb{R}$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=7x-3$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إذا كانت $f'(x)>0$ لكل $x$ فالدالة متزايدة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> يكفي أن نثبت أن المشتقة موجبة دائماً، ولا حاجة إلى تجربة الأعداد واحداً واحداً.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex8">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الأولى للدالة، فنلاحظ أن</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $7x$ هي $7$، ومشتقة الثابت صفر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=7$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن المشتقة عدد ثابت موجب لكل قيم $x$ (لا تعتمد على $x$ إطلاقاً)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد $x$ في المشتقة، فقيمتها $7$ في كل مكان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=7>0 \quad \forall x\in\mathbb{R}$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ميل المستقيم ثابت وموجب، فهو يصعد دائماً.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ أي أن الدالة متزايدة في $\mathbb{R}$ بأكمله. ∎</div>

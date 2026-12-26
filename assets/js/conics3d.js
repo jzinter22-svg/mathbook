@@ -62,8 +62,8 @@ function ellipse(id, o){
     s.step(300, function(){ s.dot([0,0], GREEN, "C", 9, -8); });
     s.step(400, function(){ s.dot(on(a), RED, "V₁", 9, -9).dot(on(-a), RED, "V₂", Y?9:-9, Y?18:-9); });
     s.step(400, function(){ s.dot(off(b), BLUE, "B₁", 9, -9).dot(off(-b), BLUE, "B₂", Y?-9:9, Y?-9:18); });
-    s.step(1500, function(){ curve(s, function(t){ return [w*Math.cos(t), h*Math.sin(t)]; }, 0, 2*Math.PI); });
     s.step(400, function(){ s.dot(on(c), ORANGE).dot(on(-c), ORANGE).text(on(c), "F₁", RED, Y?9:0, Y?5:-10).text(on(-c), "F₂", RED, Y?9:0, Y?5:-10); });
+    s.step(1500, function(){ curve(s, function(t){ return [w*Math.cos(t), h*Math.sin(t)]; }, 0, 2*Math.PI); });
     if(o.P!=null) focalRadii(s, [o.P, h*Math.sqrt(1-o.P*o.P/w/w)], on(c), on(-c));
   });
 }
@@ -79,12 +79,12 @@ function hyperbola(id, o){
     s.step(300, function(){ s.dot([0,0], GREEN, "C", 9, -8); });
     s.step(400, function(){ s.dot(on(a), RED, "V₁", Y?9:-8, Y?17:-9).dot(on(-a), RED, "V₂", Y?9:8, -9); });
     s.step(400, function(){ s.dot(off(b), BLUE, "B₁", 9, -9).dot(off(-b), BLUE, "B₂", Y?-9:9, Y?-9:18); });
+    s.step(400, function(){ s.dot(on(c), ORANGE).dot(on(-c), ORANGE).text(on(c), "F₁", RED, 9, -8).text(on(-c), "F₂", RED, Y?9:-9, Y?17:-8); });
     s.step(800, function(){ s.line([[w,h],[-w,h],[-w,-h],[w,-h],[w,h]], FAINT, 1.8); });
     s.step(700, function(){ s.dash([-k*w,-k*h], [k*w,k*h], GREEN, 2.2).dash([-k*w,k*h], [k*w,-k*h], GREEN, 2.2); });
     [1,-1].forEach(function(g){
       s.step(900, function(){ curve(s, function(u){ var p=g*a*Math.cosh(u), q=b*Math.sinh(u); return Y?[q,p]:[p,q]; }, -t, t); });
     });
-    s.step(400, function(){ s.dot(on(c), ORANGE).dot(on(-c), ORANGE).text(on(c), "F₁", RED, 9, -8).text(on(-c), "F₂", RED, Y?9:-9, Y?17:-8); });
     if(o.P!=null) focalRadii(s, [o.P, h*Math.sqrt(o.P*o.P/w/w-1)], on(c), on(-c));
   });
 }

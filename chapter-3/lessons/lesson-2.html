@@ -73,18 +73,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex1a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية: $\sqrt{51}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\sqrt{51}$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> العدد $51$ ليس مربعاً كاملاً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القيمة التقريبية $=f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نبدأ من عدد قريب نعرف جذره، ثم نضيف تصحيحاً صغيراً. المشتقة تخبرنا كم تتغير الدالة عندما يتغير $x$ قليلاً.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex1a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض $y=\sqrt{x}$ ونختار قيمة قريبة من 51 يسهل استخراج جذرها: $x=49$</p>
+          <p class="calc-why"><b>لماذا؟</b> $49=7^2$ وهو أقرب مربع كامل. وكلما كان الفرق $\Delta x$ أصغر كان التقريب أدق.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta x = $ القيمة الأصلية $-$ القيمة المفروضة $= 51-49=2$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$y=\sqrt{49}=7$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا القيمة التي نبدأ منها: $7$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخرج مشتقة الدالة ونعوّض $x=49$</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب $\sqrt x=x^{\frac12}$ فتكون المشتقة $\frac12x^{-\frac12}=\frac{1}{2\sqrt x}$. ثم $1\div14=0.071$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=\sqrt{x}\Rightarrow y'=\dfrac{1}{2\sqrt{x}}$</div>
             <div class="calc-arrow">↓</div>
@@ -92,13 +101,21 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$y'=\dfrac{1}{14}=0.071$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $49$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجد التغيّر التقريبي $\Delta y=f'(x)\cdot\Delta x$ ثم القيمة التقريبية</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق موجب لأن $51$ أكبر من $49$، فالجذر أكبر قليلاً من $7$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y = 0.071\times2 = 0.142$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$\sqrt{51}=7+0.142=7.142$</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> مربع الناتج يجب أن يكون قريباً من $51$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (7.142)^2\approx51.008 \)</div>
           </div>
         </div></li>
       </ol>
@@ -112,18 +129,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex1b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية: $(8.35)^{\frac23}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $(8.35)^{\frac23}$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الأساس $8.35$ والأس $\frac23$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القيمة التقريبية $=f(a)+f'(a)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الأس $\frac23$ فيه جذر تكعيبي، فنبدأ من عدد قريب جذره التكعيبي معروف.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex1b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض $y=f(x)=x^{\frac23}$ ونختار $x=8$ (لأن $8=2^3$)، مع $a=8,\,b=8.35$</p>
+          <p class="calc-why"><b>لماذا؟</b> $3\times\frac23=2$ في الأس.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta x = b-a = 8.35-8=0.35$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$f(x)=8^{\frac23}=(2^3)^{\frac23}=2^2=4$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $4$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجد المشتقة ونعوّض $x=8$</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس ونطرح منه واحداً. والأس السالب ينقل المقدار إلى المقام: $x^{-\frac13}=\frac{1}{\sqrt[3]{x}}$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=\dfrac23x^{\frac23-1}=\dfrac23x^{-\frac13}$</div>
             <div class="calc-arrow">↓</div>
@@ -131,9 +157,11 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$f'(8)=\dfrac{2}{3\times2}=\dfrac13=0.333$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $8$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجد $\Delta y$ ثم القيمة التقريبية</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في مقدار الزيادة، ثم نجمع مع $4$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y = 0.333\times0.35$</div>
             <div class="calc-arrow">↓</div>
@@ -143,6 +171,7 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$(8.35)^{\frac23}=4.116$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتج أكبر من $4$ قليلاً لأن $8.35$ أكبر من $8$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $(8.35)^{\frac23}\approx4.116$. ∎</div>
@@ -155,26 +184,38 @@
         <button class="neu-btn" data-reveal-steps="steps-ex2">إظهار الحل</button>
       </div>
       <div class="example-problem">مكعب طول ضلعه $3.98\,cm$، جد حجمه بصورة تقريبية.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حجم المكعب بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> طول الضلع $3.98\,cm$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حجم المكعب $y=x^3$، والقيمة التقريبية $=y+y'\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> تكعيب $3.98$ يدوياً طويل، أما تكعيب $4$ فسهل، والفرق بينهما صغير.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex2">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض حجم المكعب $y$، وطول الضلع $x\,cm$؛ فحجم المكعب = مكعب طول الضلع</p>
+          <p class="calc-why"><b>لماذا؟</b> نحوّل الجملة إلى دالة حتى نستطيع اشتقاقها.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$y=x^3$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نختار $x=4$ (قريب من 3.98 وسهل التكعيب)</p>
+          <p class="calc-why"><b>لماذا؟</b> $3.98$ أصغر من $4$ فالفرق سالب.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta x = 3.98-4=-0.02$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$y=(4)^3=64$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $64$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجد المشتقة $y'=3x^2$ ونعوّض $x=4$</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $3$ ونطرح منه واحداً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$y'(4)=3\times(4)^2=3\times16=48$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند الضلع $4$.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نجد $\Delta y$ ثم الحجم التقريبي</p>
+          <p class="calc-why"><b>لماذا؟</b> التغير سالب، فالحجم أصغر من $64$ قليلاً. وهذا منطقي لأن الضلع أصغر من $4$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y=y'\cdot\Delta x=48\times(-0.02)=-0.96$</div>
             <div class="calc-arrow">↓</div>
@@ -192,10 +233,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex3">إظهار الحل</button>
       </div>
       <div class="example-problem">حديقة دائرية مساحتها $(35\pi)\,m^2$، فما طول نصف قطرها بصورة تقريبية؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> نصف قطر الحديقة بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> مساحة الدائرة $35\pi\,m^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $A=\pi r^2$، ثم القيمة التقريبية $=y+y'\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نصل أولاً إلى نصف القطر من قانون المساحة، فيظهر جذر لا نعرف قيمته، فنقرّبه بالتفاضلات.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex3">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض مساحة الدائرة $A$ ونصف قطرها $r$؛ مساحة الدائرة = النسبة الثابتة $\times$ مربّع نصف القطر</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ الجذر الموجب فقط لأن نصف القطر طول.</p>
           <div class="calc-flow">
             <div class="calc-line">$A=\pi r^2$</div>
             <div class="calc-arrow">↓</div>
@@ -206,6 +254,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نفرض $y=\sqrt{x}$ ونختار $x=36$ (أقرب مربّع كامل)</p>
+          <p class="calc-why"><b>لماذا؟</b> $36=6^2$ أقرب مربع كامل إلى $35$. والفرق سالب لأن $35&lt;36$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta x = 35-36=-1$</div>
             <div class="calc-arrow">↓</div>
@@ -214,18 +263,27 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجد المشتقة $y'=\dfrac{1}{2\sqrt{x}}$ ونعوّض $x=36$</p>
+          <p class="calc-why"><b>لماذا؟</b> $1\div12=0.083$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y'(36)=\dfrac{1}{2\sqrt{36}}=\dfrac{1}{2\times6}$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$y'(36)=\dfrac{1}{12}=0.083$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $36$.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نجد $\Delta y$ (الخطأ التقريبي) ثم القيمة التقريبية لطول نصف القطر</p>
+          <p class="calc-why"><b>لماذا؟</b> التغير سالب، فنصف القطر أصغر من $6$ قليلاً.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y=0.083\times(-1)=-0.083$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$y+\Delta y=6+(-0.083)=5.917\,m$</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> مربع الناتج يجب أن يكون قريباً من $35$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (5.917)^2\approx35.01 \)</div>
           </div>
         </div></li>
       </ol>
@@ -243,26 +301,37 @@
         <button class="neu-btn" data-reveal-steps="steps-ex4">إظهار الحل</button>
       </div>
       <div class="example-problem">غُطّيت كرة مصنوعة من الحديد الصلب قطرها $6\,cm$ بطبقة من السيراميك سمكها $0.2\,cm$. ما حجم السيراميك اللازم بصورة تقريبية؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حجم طبقة السيراميك بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> قطر الكرة $6\,cm$، وسمك الطبقة $0.2\,cm$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حجم الكرة $\frac{4\pi}{3}x^3$، وحجم الطبقة $\approx\Delta y=f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> عند إضافة الطبقة يزداد نصف القطر قليلاً، فيزداد الحجم. وحجم الطبقة هو مقدار هذه الزيادة.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex4">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض حجم الكرة $y$، ونصف قطرها $x$؛ حجم الكرة = $\frac43\times$ النسبة الثابتة $\times$ مكعب نصف القطر</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب الحجم دالة في نصف القطر، لأن نصف القطر هو الذي يتغير.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$y=\dfrac{4\pi}{3}x^3$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نصف القطر الأصلي = القطر ÷ 2، أي $x=\dfrac{6}{2}=3\,cm$، وسمك السيراميك معطى مباشرة في السؤال</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة فيها نصف القطر لا القطر. والسمك يضاف إلى نصف القطر من كل جهة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$x=3\,cm \quad,\quad \Delta x=0.2$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجد مشتقة الدالة ونعوّض $x=3$ وتربيعها</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac43\times3=4$ بعد إنزال الأس، ثم $4\times9=36$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=4\pi x^2$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$f'(3)=4\pi\times(3)^2=36\pi$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند نصف القطر $3$.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">حجم السيراميك (طبقة رقيقة) يساوي التغيّر التقريبي $\Delta y$ نفسه</p>
+          <p class="calc-why"><b>لماذا؟</b> المطلوب الزيادة فقط، فلا نجمعها مع حجم الكرة الأصلي.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta y = y'\cdot\Delta x = 36\pi\times0.2=7.2\pi\,cm^3$</div></div>
         </div></li>
       </ol>
@@ -276,6 +345,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex5">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كانت $f(x)=x^3+x^2-3x+4$، جد باستخدام التفاضلات قيمة تقريبية للمقدار $f(2.003)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $f(2.003)$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^3+x^2-3x+4$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f(x+\Delta x)\approx f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعويض بالعدد $2$ سهل، والفرق $0.003$ صغير جداً فالتقريب دقيق.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex5">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -287,9 +362,11 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$y=8+4-6+4=10$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $10$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">باشتقاق الدالة ثم بتعويض $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نشتق كل حد وحده، ومشتقة الثابت $4$ تساوي صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line">$y'=3x^2+2x-3$</div>
             <div class="calc-arrow">↓</div>
@@ -300,6 +377,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجد التغيّر التقريبي $\Delta y$ ثم القيمة التقريبية</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في الفرق الصغير ونضيفه إلى $10$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y=y'\cdot\Delta x=13\times0.003=0.039$</div>
             <div class="calc-arrow">↓</div>
@@ -340,22 +418,32 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $f(x)=x^5+3x^{\frac13}+2$ فجد $f(1.01)$ بصورة تقريبية باستخدام التفاضلات.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $f(1.01)$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^5+3x^{\frac13}+2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f(x+\Delta x)\approx f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل قوى العدد $1$ تساوي $1$، فالتعويض به سهل، والفرق صغير.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq1">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار $x=1$، فتكون $\Delta x=1.01-1=0.01$</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f(1)=(1)^5+3(1)^{\frac13}+2=1+3+2=6$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $6$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الدالة ونعوّض $x=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $3\times\frac13=1$، والأس $\frac13-1=-\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=5x^4+x^{-\frac23}$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$f'(1)=5(1)+1=6$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $1$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$\Delta y=f'(x)\Delta x$ ثم القيمة التقريبية</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في الفرق ثم نضيفه إلى $6$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y=6\times0.01=0.06$</div>
             <div class="calc-arrow">↓</div>
@@ -373,6 +461,12 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $f(x)=3x^2+5x+3$ فجد $f(3.02)$ بصورة تقريبية باستخدام التفاضلات.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $f(3.02)$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=3x^2+5x+3$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f(x+\Delta x)\approx f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $3$ عدد صحيح قريب جداً من $3.02$.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq2">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -382,9 +476,11 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$f(3)=27+15+3=45$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $45$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الدالة ونعوّض $x=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $3x^2$ هي $6x$، ومشتقة $5x$ هي $5$، ومشتقة الثابت صفر.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=6x+5$</div>
             <div class="calc-arrow">↓</div>
@@ -393,10 +489,17 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$\Delta y=f'(x)\Delta x$ ثم القيمة التقريبية</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في الفرق ثم نضيفه إلى $45$.</p>
           <div class="calc-flow">
             <div class="calc-line">$\Delta y=23\times0.02=0.46$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$f(3.02)\approx45+0.46=45.46$</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> التعويض المباشر يعطي ناتجاً قريباً جداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3(3.02)^2+5(3.02)+3=45.4612 \)</div>
           </div>
         </div></li>
       </ol>
@@ -410,10 +513,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية قيمة: $\sqrt[3]{26}+\sqrt{26}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة تقريبية للمجموع</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt[3]{26}+\sqrt{26}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القيمة التقريبية $=f(x)+f'(x)\cdot\Delta x$ لكل جذر</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجذران مختلفان، فلكل واحد دالة وعدد قريب خاص به. نقرّب كل جذر وحده ثم نجمع.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq3a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$\sqrt[3]{26}$: نختار $x=27$، $\Delta x=-1$؛ &nbsp; $\sqrt{26}$: نختار $x=25$، $\Delta x=1$</p>
+          <p class="calc-note">نقرّب $\sqrt[3]{26}$: نختار $x=27$ لأن $27=3^3$، فيكون $\Delta x=26-27=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $27^{\frac23}=(\sqrt[3]{27})^2=3^2=9$، و$1\div27=0.037$. والتغير سالب لأن $26$ أصغر من $27$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=x^{\frac13}\Rightarrow y'=\dfrac{1}{3x^{\frac23}}$</div>
             <div class="calc-arrow">↓</div>
@@ -421,8 +531,11 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line">$\sqrt[3]{26}\approx3+0.037\times(-1)=2.963$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي الجذر الثاني.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقرّب $\sqrt{26}$: نختار $x=25$ لأن $25=5^2$، فيكون $\Delta x=26-25=1$، ثم نجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $1\div10=0.1$، والتغير موجب لأن $26$ أكبر من $25$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=\sqrt{x}\Rightarrow y'(25)=\dfrac{1}{2\sqrt{25}}=0.1$</div>
             <div class="calc-arrow">↓</div>
@@ -442,10 +555,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية قيمة: $\sqrt[4]{\dfrac{17}{81}}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة تقريبية للجذر الرابع</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt[4]{\frac{17}{81}}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt[4]{\frac ab}=\frac{\sqrt[4]a}{\sqrt[4]b}$، ثم التقريب بالتفاضلات</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المقام $81=3^4$ جذره الرابع معروف تماماً، فلا نحتاج إلى تقريب إلا البسط.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq3b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بما أن $81=3^4$ فإن $\sqrt[4]{\frac{17}{81}}=\dfrac{\sqrt[4]{17}}{3}$؛ نقرّب $\sqrt[4]{17}$ باختيار $x=16$، $\Delta x=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $16=2^4$ فجذره الرابع $2$، و$16^{\frac34}=2^3=8$. ثم نقسم الناتج على $3$ في النهاية.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=x^{\frac14}\Rightarrow y'=\dfrac{1}{4x^{\frac34}}$</div>
             <div class="calc-arrow">↓</div>
@@ -467,10 +587,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3c">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية قيمة: $(25)^{\frac13}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $(25)^{\frac13}$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الجذر التكعيبي للعدد $25$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القيمة التقريبية $=f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $27=3^3$ أقرب مكعب كامل إلى $25$.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq3c">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$(25)^{\frac13}$: نختار $x=27$، $\Delta x=25-27=-2$</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $x^{\frac13}$ هي $\frac{1}{3x^{\frac23}}$، و$27^{\frac23}=3^2=9$. والتغير سالب لأن $25&lt;27$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y'(27)=\dfrac{1}{3(9)}=0.037$</div>
             <div class="calc-arrow">↓</div>
@@ -490,10 +617,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3d">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية قيمة: $\sqrt{36.6}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\sqrt{36.6}$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> العدد $36.6$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القيمة التقريبية $=f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $36=6^2$ أقرب مربع كامل.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq3d">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$\sqrt{36.6}$: نختار $x=36$، $\Delta x=0.6$</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $\sqrt x$ هي $\frac{1}{2\sqrt x}$، و$1\div12=0.083$. والتغير موجب لأن $36.6>36$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y'(36)=\dfrac{1}{2\sqrt{36}}=0.083$</div>
             <div class="calc-arrow">↓</div>
@@ -513,10 +647,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3e">إظهار الحل</button>
       </div>
       <div class="example-problem">جد باستخدام التفاضلات وبصورة تقريبية قيمة: $(33)^{-\frac15}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $(33)^{-\frac15}$ بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الأساس $33$ والأس $-\frac15$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القيمة التقريبية $=f(x)+f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $32=2^5$ جذره الخامس معروف، والأس السالب يعني المقلوب.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq3e">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$(33)^{-\frac15}$: نختار $x=32=2^5$، $\Delta x=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $32^{-\frac15}=\frac{1}{\sqrt[5]{32}}=\frac12$. والأس الجديد $-\frac15-1=-\frac65$، و$32^{\frac65}=2^6=64$. والمشتقة سالبة لأن الدالة تتناقص.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=x^{-\frac15}\Rightarrow y(32)=\dfrac12=0.5$</div>
             <div class="calc-arrow">↓</div>
@@ -538,18 +679,28 @@
         <button class="neu-btn" data-reveal-steps="steps-pq4">إظهار الحل</button>
       </div>
       <div class="example-problem">في إحدى الورش صُنعت كرة مجوفة من الحديد بقطر $18\,cm$، فإذا كان سمك الحديد المستخدم $0.1\,cm$، فجد بصورة تقريبية وباستخدام التفاضلات حجم الحديد وحجم الكرة؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حجم الحديد بصورة تقريبية، وحجم الكرة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> القطر $18\,cm$ وسمك الحديد $0.1\,cm$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حجم الكرة $\frac{4\pi}{3}x^3$، وحجم الطبقة $\approx f'(x)\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحديد طبقة رقيقة، فحجمها هو التغير في حجم الكرة عندما يتغير نصف القطر بمقدار السمك.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq4">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نصف القطر الخارجي $x=\dfrac{18}{2}=9\,cm$، وسمك الحديد $\Delta x=0.1\,cm$، وحجم الكرة $y=\dfrac{4\pi}{3}x^3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم القطر على $2$. ثم $9^2=81$ و$4\times81=324$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$y'(x)=4\pi x^2 \Rightarrow y'(9)=4\pi(81)=324\pi$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند نصف القطر $9$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">حجم الحديد (الطبقة الرقيقة) يساوي التغيّر التقريبي</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في السمك.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta y=324\pi\times0.1=32.4\pi\,cm^3$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">وحجم الكرة نفسها (نصف قطرها 9، عدد صحيح تماماً) يُحسب مباشرة دون تقريب</p>
+          <p class="calc-why"><b>لماذا؟</b> $729\div3=243$ و$243\times4=972$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$y=\dfrac{4\pi}{3}(9)^3=\dfrac{4\pi}{3}(729)=972\pi\,cm^3$</div></div>
         </div></li>
       </ol>
@@ -563,14 +714,23 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5">إظهار الحل</button>
       </div>
       <div class="example-problem">مكعب حجمه $26\,cm^3$، جد بصورة تقريبية وباستخدام التفاضلات طول ضلع المكعب؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> طول ضلع المكعب بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجم المكعب $26\,cm^3$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> طول الضلع $=\sqrt[3]{\text{الحجم}}$، والقيمة التقريبية $=y+y'\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحجم مكعب الضلع، فالضلع هو الجذر التكعيبي للحجم. و$26$ قريب من المكعب الكامل $27$.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq5">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض طول الضلع $y=x^{\frac13}$ حيث $x$ يمثّل الحجم؛ نختار $x=27$ (لأن $3^3=27$)</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق سالب لأن $26&lt;27$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta x=26-27=-1 \quad,\quad y=\sqrt[3]{27}=3$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $3$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجد المشتقة ونعوّض $x=27$</p>
+          <p class="calc-why"><b>لماذا؟</b> $27^{\frac23}=3^2=9$، و$1\div27=0.037$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y'(27)=\dfrac{1}{3(27)^{\frac23}}=\dfrac{1}{3(9)}$</div>
             <div class="calc-arrow">↓</div>
@@ -579,6 +739,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$\Delta y=y'\cdot\Delta x$ ثم طول الضلع التقريبي</p>
+          <p class="calc-why"><b>لماذا؟</b> التغير سالب، فالضلع أصغر من $3$ قليلاً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta y=0.037\times(-1)=-0.037 \Rightarrow$ طول الضلع $\approx3-0.037=2.963\,cm$</div></div>
         </div></li>
       </ol>
@@ -592,18 +753,28 @@
         <button class="neu-btn" data-reveal-steps="steps-pq6">إظهار الحل</button>
       </div>
       <div class="example-problem">صنعت حلقة دائرية مجوفة من الصفيح، وقيس نصف قطرها فوُجد من الخارج أنه $10.05\,cm$ ونصف قطرها من الداخل $10\,cm$؛ جد بصورة تقريبية وباستخدام التفاضلات مساحة الحلقة الدائرية.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مساحة الحلقة بصورة تقريبية</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> نصف القطر الخارجي $10.05\,cm$ والداخلي $10\,cm$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مساحة الدائرة $\pi x^2$، ومساحة الحلقة $\approx y'\cdot\Delta x$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحلقة هي الزيادة في مساحة الدائرة عندما يزداد نصف القطر من $10$ إلى $10.05$.</p>
+      </div>
       <div class="hidden-steps" id="steps-pq6">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض مساحة الدائرة $y=\pi x^2$، ونختار $x=10$ (نصف القطر الداخلي)</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta x=10.05-10=0.05$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $\Delta x$ هو عرض الحلقة.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نجد المشتقة ونعوّض $x=10$</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$y'(x)=2\pi x \Rightarrow y'(10)=20\pi$</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير المساحة عند نصف القطر $10$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">مساحة الحلقة الرقيقة تساوي التغيّر التقريبي $\Delta y$</p>
+          <p class="calc-why"><b>لماذا؟</b> $20\times0.05=1$، فيبقى $\pi$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta y=20\pi\times0.05=\pi\,cm^2$</div></div>
         </div></li>
       </ol>

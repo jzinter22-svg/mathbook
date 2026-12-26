@@ -52,33 +52,48 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">الشكل 16-5 — $m\angle ABC=90°$، $\overleftrightarrow{AB}\parallel(X)$؛ $A',B',C'$ مساقط $A,B,C$ على $(X)$</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\angle ABC$ قائمة في $B$، $\overleftrightarrow{AB}\parallel(X)$، $\overrightarrow{A'B'}$ مسقط $\overleftrightarrow{AB}$ على $(X)$، $\overrightarrow{B'C'}$ مسقط $\overleftrightarrow{BC}$ على $(X)$</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> $\overleftrightarrow{A'B'}\perp\overleftrightarrow{B'C'}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف المسقط، وخواص التوازي، والمستقيم العمودي على مستقيمين متقاطعين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نريد أن نثبت أن $\overleftrightarrow{A'B'}$ عمودي على مستوٍ يحتوي $\overleftrightarrow{B'C'}$، فيكون عمودياً عليه.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\angle ABC$ قائمة في $B$، $\overleftrightarrow{AB}\parallel(X)$، $\overrightarrow{A'B'}$ مسقط $\overleftrightarrow{AB}$ على $(X)$، $\overrightarrow{B'C'}$ مسقط $\overleftrightarrow{BC}$ على $(X)$</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">من تعريف المسقط: $\overrightarrow{AA'},\overrightarrow{BB'},\overrightarrow{CC'}$ كلها أعمدة على $(X)$ (مسقط قطعة مستقيم هو المحدد بأثري عمودي طرفيها)</p>
+          <p class="calc-why"><b>لماذا؟</b> المسقط يتحدد بأعمدة نازلة من النقاط، فنكتب ما يعطيه التعريف.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AA'}\perp(X)\,,\ \overrightarrow{BB'}\perp(X)\,,\ \overrightarrow{CC'}\perp(X) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن الأعمدة الثلاثة على المستوي نفسه، فهي متوازية فيما بينها (المستقيمان العموديان على مستوٍ واحد متوازيان)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AA'}\parallel\overrightarrow{BB'}\parallel\overrightarrow{CC'} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المتوازيات تحدد مستويات نعمل داخلها.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">المتوازيان $\overrightarrow{AA'},\overrightarrow{BB'}$ يعيّنان مستوياً وحيداً $(Y)$، والمتوازيان $\overrightarrow{BB'},\overrightarrow{CC'}$ يعيّنان مستوياً وحيداً $(Z)$ (لكل مستقيمين متوازيين مستوٍ وحيد يحتويهما)، وبما أن $\overleftrightarrow{AB}\parallel(X)$ (معطى) <span class="ar-safe">و</span> $\overrightarrow{A'B'}=(X)\cap(Y)$</p>
+          <p class="calc-why"><b>لماذا؟</b> نحتاج أن ننقل التعامد من الزاوية الأصلية إلى المسقطين، والتوازي هو الذي ينقله.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overleftrightarrow{AB}\parallel\overleftrightarrow{A'B'} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $\overleftrightarrow{A'B'}$ له اتجاه $\overleftrightarrow{AB}$ نفسه.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">(إذا وازى مستقيم مستوياً معلوماً فإنه يوازي جميع المستقيمات الناتجة من تقاطع هذا المستوي مع أي مستوٍ آخر يحوي ذلك المستقيم)، وكذلك $\overrightarrow{A'B'}\perp\overrightarrow{BB'}$ (المستقيم العمودي على مستوٍ يكون عمودياً على كل مستقيم فيه)</p>
+          <p class="calc-why"><b>لماذا؟</b> $\overrightarrow{BB'}$ عمودي على $(X)$ فهو عمودي على $\overleftrightarrow{A'B'}$، وبما أن $\overleftrightarrow{AB}$ يوازيه فهو عمودي على $\overrightarrow{BB'}$ أيضاً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AB}\perp\overrightarrow{BB'} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> أول تعامد نحتاجه.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">لكن $\overrightarrow{AB}\perp\overrightarrow{BC}$ (لأن $m\angle ABC=90°$ معطى)؛ فـ $\overrightarrow{BB'}$ عمودي على مستقيمين متقاطعين ($AB,BC$) عند $B$، إذن $(Z)\perp\overrightarrow{AB}$ (المستقيم العمودي على مستقيمين متقاطعين من نقطة تقاطعهما يكون عمودياً على مستويهما، وهنا نطبّق العلاقة على المستوي $(Z)$ الحاوي لـ $BB',CC'$)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (Z)\perp\overrightarrow{A'B'} \)</div></div>
+          <p class="calc-note">لكن $\overrightarrow{AB}\perp\overrightarrow{BC}$ (لأن $m\angle ABC=90°$ معطى)، و$\overrightarrow{AB}\perp\overrightarrow{BB'}$ من الخطوة السابقة؛ فـ $\overrightarrow{AB}$ عمودي على المستقيمين المتقاطعين $\overrightarrow{BC},\overrightarrow{BB'}$ عند $B$، إذن هو عمودي على مستويهما $(Z)$. وبما أن $\overleftrightarrow{A'B'}\parallel\overleftrightarrow{AB}$ فهو عمودي على $(Z)$ أيضاً</p>
+          <p class="calc-why"><b>لماذا؟</b> المستقيم العمودي على مستقيمين متقاطعين عمودي على مستويهما، وما يوازي عموداً على مستوٍ يكون عمودياً عليه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \overrightarrow{AB}\perp(Z) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \overrightarrow{A'B'}\perp(Z) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المسقط الأول عمودي على المستوي الذي يحتوي المسقط الثاني.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">بما أن $\overrightarrow{B'C'}\subseteq(Z)$، فإن المستقيم العمودي على مستوٍ يكون عمودياً على كل مستقيم فيه</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{A'B'}\perp\overrightarrow{B'C'} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المسقطان متعامدان، وهو المطلوب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تم إثبات $\overleftrightarrow{A'B'}\perp\overleftrightarrow{B'C'}$. و. هـ. م ∎</div>
@@ -94,44 +109,57 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">الشكل 17-5 — $\Delta ABC$ متساوي الساقين قائم على $(X)$ بزاوية 60°؛ $D$ مسقط $A$؛ $\Delta BCD$ (الوردي) هو مسقط $\Delta ABC$</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\overleftrightarrow{BC}\subseteq(X)$، قياس الزاوية الزوجية بين $(ABC)$ <span class="ar-safe">و</span> $(X)$ = $60°$، $AB=AC=13\,cm$، $BC=10\,cm$</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مسقط $\Delta ABC$ على $(X)$ ومساحته</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مبرهنة الأعمدة الثلاثة، ثم فيثاغورس وجيب التمام، ثم مساحة المثلث</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المسقط مثلث قاعدته $BC$ معلومة، وينقصنا ارتفاعه $ED$. نصل إليه من ارتفاع المثلث الأصلي والزاوية $60°$.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\overleftrightarrow{BC}\subseteq(X)$، قياس الزاوية الزوجية بين $(ABC)$ <span class="ar-safe">و</span> $(X)$ = $60°$، $AB=AC=13\,cm$، $BC=10\,cm$</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نرسم $\overrightarrow{AD}\perp(X)$ من $A$ (يمكن رسم عمود وحيد من نقطة معلومة على مستوٍ معلوم)</p>
+          <p class="calc-why"><b>لماذا؟</b> مسقط $A$ هو موقع العمود النازل منها. أما $B$ و$C$ فهما في $(X)$ فمسقط كل منهما نفسه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AD}\perp(X) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إذن $\overleftrightarrow{CD}$ مسقط $\overleftrightarrow{AC}$، <span class="ar-safe">و</span> $\overleftrightarrow{BD}$ مسقط $\overleftrightarrow{AB}$، <span class="ar-safe">و</span> $\overleftrightarrow{BC}$ مسقط نفسها (لأنها محتواة في $(X)$)؛ إذن $\Delta BCD$ هو مسقط $\Delta ABC$ على $(X)$</p>
+          <p class="calc-why"><b>لماذا؟</b> مسقط كل ضلع يصل بين مسقطي طرفيه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \Delta BCD = \) <span class="ar-safe">مسقط</span> \(\Delta ABC\)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا المسقط، وبقيت مساحته.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">في $(ABC)$ نرسم $\overrightarrow{AE}\perp\overleftrightarrow{BC}$ عند $E$؛ وبما أن $AB=AC$ (معطى)، فإن $E$ منتصف $BC$ (العمود النازل من رأس مثلث متساوي الساقين على القاعدة ينصفها)</p>
+          <p class="calc-why"><b>لماذا؟</b> الزاوية الزوجية تُقاس من عمود على الحرف $\overleftrightarrow{BC}$. و$\dfrac{10}{2}=5$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( BE=EC=5\,cm \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> حصلنا على ضلع نستعمله في فيثاغورس.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">بمبرهنة الأعمدة الثلاثة (بما أن مسقط $\overrightarrow{AE}$ هو $\overrightarrow{DE}$ <span class="ar-safe">و</span> $\overrightarrow{AE}\perp\overleftrightarrow{BC}$): $\overrightarrow{ED}\perp\overleftrightarrow{BC}$، إذن الزاوية $DEA$ هي الزاوية المستوية العائدة للزاوية الزوجية على الحرف $\overleftrightarrow{BC}$، وقياسها $60°$ (معطى)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( m\angle DEA = 60° \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا أين تقع الزاوية $60°$: بين الارتفاعين $AE$ و$ED$.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">في $\Delta AEB$ القائم في $E$: نجد $AE$ بفيثاغورس</p>
+          <p class="calc-why"><b>لماذا؟</b> $AB$ هو الوتر، فنطرح مربع الضلع القائم من مربع الوتر: $13^2=169$ و$5^2=25$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( AE=\sqrt{AB^2-BE^2}=\sqrt{169-25}=\sqrt{144} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( AE=12\,cm \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ارتفاع المثلث الأصلي $12$.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">في $\Delta AED$ القائم في $D$ (لأن $AD\perp(X)$): نجد $ED$</p>
+          <p class="calc-why"><b>لماذا؟</b> $ED$ مجاور للزاوية و$AE$ وتر، فالنسبة بينهما جيب التمام. نضرب الطرفين في $12$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \cos60°=\dfrac{ED}{AE} \Rightarrow \dfrac12=\dfrac{ED}{12} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( ED=6\,cm \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ارتفاع المسقط.</p>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">مساحة $\Delta BCD$: قاعدتها $BC=10\,cm$ وارتفاعها $ED=6\,cm$ (لأن $ED\perp BC$)</p>
+          <p class="calc-why"><b>لماذا؟</b> مساحة المثلث نصف القاعدة في الارتفاع: $\dfrac12\times60=30$.</p>
           <div class="calc-flow">
             <div class="calc-line"><span class="ar-safe">المساحة</span>\(=\dfrac12\times BC\times ED=\dfrac12\times10\times6\)</div>
             <div class="calc-arrow">↓</div>
@@ -175,25 +203,33 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">$\overleftrightarrow{AB}\parallel(X)$؛ $A',B'$ مساقط $A,B$؛ المطلوب إثبات $AB=A'B'$ <span class="ar-safe">و</span> $AB\parallel A'B'$</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\overleftrightarrow{AB}\parallel(X)$، $\overrightarrow{AA'}\perp(X)$، $\overrightarrow{BB'}\perp(X)$ ($A',B'\in(X)$)</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> $AB=A'B'$ (<span class="ar-safe">و</span> $AB\parallel A'B'$)</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> خواص التوازي، ثم خواص متوازي الأضلاع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لإثبات تساوي قطعتين وتوازيهما معاً يكفي أن نثبت أنهما ضلعان متقابلان في متوازي أضلاع.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\overleftrightarrow{AB}\parallel(X)$، $\overrightarrow{AA'}\perp(X)$، $\overrightarrow{BB'}\perp(X)$ ($A',B'\in(X)$)</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pr1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بما أن $\overrightarrow{AA'}\perp(X)$ <span class="ar-safe">و</span> $\overrightarrow{BB'}\perp(X)$، فهما متوازيان (المستقيمان العموديان على مستوٍ واحد متوازيان)؛ إذن $A,A',B',B$ نقاط مستوية (تقع في مستوي المتوازيين $AA',BB'$)، ليكن هذا المستوي $(Z)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $A'$ و$B'$ مسقطا الطرفين، فالقطعتان النازلتان عمودان على مستوٍ واحد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AA'}\parallel\overrightarrow{BB'} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> أول زوج من الأضلاع المتوازية.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن $\overleftrightarrow{AB}\parallel(X)$ (معطى) <span class="ar-safe">و</span> $\overrightarrow{A'B'}=(X)\cap(Z)$، فإن $\overleftrightarrow{AB}\parallel\overleftrightarrow{A'B'}$ (المستقيم الموازي لمستوٍ يوازي تقاطع ذلك المستوي مع أي مستوٍ آخر يحويه)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overleftrightarrow{AB}\parallel\overleftrightarrow{A'B'} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الزوج الثاني من الأضلاع المتوازية، وهو أيضاً نصف المطلوب.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">في المستوي $(Z)$: الشكل الرباعي $ABB'A'$ له ضلعان متقابلان متوازيان ($AA'\parallel BB'$ من الخطوة 1) وضلعان آخران متوازيان ($AB\parallel A'B'$ من الخطوة 2)؛ إذن هو متوازي أضلاع</p>
+          <p class="calc-why"><b>لماذا؟</b> هذا هو تعريف متوازي الأضلاع: كل ضلعين متقابلين متوازيان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( ABB'A' \) <span class="ar-safe">متوازي أضلاع</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">وفي متوازي الأضلاع، الضلعان المتقابلان متساويان في الطول</p>
+          <p class="calc-why"><b>لماذا؟</b> $AB$ و$A'B'$ ضلعان متقابلان في الشكل.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( AB=A'B' \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تحقق المطلوبان: التساوي والتوازي.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تم إثبات $AB=A'B'$ <span class="ar-safe">و</span> $\overleftrightarrow{AB}\parallel\overleftrightarrow{A'B'}$. و. هـ. م ∎</div>
@@ -209,29 +245,37 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">$(X)\parallel(Y)$ يقطعهما مستقيم واحد عند $P,Q$؛ المطلوب إثبات تساوي زاويتي الميل عند $P$ وعند $Q$</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $(X)\parallel(Y)$، مستقيم $l$ يقطع $(X)$ في $P$ <span class="ar-safe">و</span> $(Y)$ في $Q$</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> زاوية ميل $l$ على $(X)$ = زاوية ميل $l$ على $(Y)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> زاوية الميل هي الزاوية بين المستقيم ومسقطه، ثم خاصية الزاويتين المتناظرتين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا أثبتنا أن مسقطي المستقيم على المستويين متوازيان صارت زاويتا الميل متناظرتين فتتساويان.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $(X)\parallel(Y)$، مستقيم $l$ يقطع $(X)$ في $P$ <span class="ar-safe">و</span> $(Y)$ في $Q$</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pr2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لتكن $A$ نقطة على $l$؛ نرسم $\overrightarrow{AC}\perp(X)$ ($C\in(X)$). بما أن $(X)\parallel(Y)$، فإن $\overrightarrow{AC}\perp(Y)$ أيضاً (المستقيم العمودي على أحد مستويين متوازيين عمودي على الآخر)</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ $A$ خارج المنطقة المحصورة بين المستويين. زاوية الميل تحتاج المسقط، والمسقط يحتاج عموداً، فنرسم عموداً واحداً يخدم المستويين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AC}\perp(X)\,,\quad \overrightarrow{AC}\perp(Y) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">من نقطة $A$ لا يوجد إلا عمود وحيد على $(Y)$؛ وبما أن امتداد $\overrightarrow{AC}$ يقطع $(Y)$ في نقطة نسمّيها $D$، فإن $D$ هي أيضاً مسقط $A$ على $(Y)$ — أي أن $C,A,D$ تقع على استقامة واحدة (العمود نفسه)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C, A, D \) <span class="ar-safe">على استقامة واحدة</span></div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نقطة واحدة وعمود واحد يعطيان المسقطين معاً.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">المستقيمان $l$ <span class="ar-safe">و</span> $\overleftrightarrow{CAD}$ يتقاطعان عند $A$، فيحدّدان مستوياً وحيداً $(Z)$؛ وبما أن $(Z)\cap(X)$ يمر بـ $P,C$ وهو مسقط $l$ على $(X)$، <span class="ar-safe">و</span> $(Z)\cap(Y)$ يمر بـ $Q,D$ وهو مسقط $l$ على $(Y)$، فكل الأشكال (المستقيم، مسقطاه، والعمود) تقع في المستوي المستوي $(Z)$</p>
+          <p class="calc-why"><b>لماذا؟</b> العمل في مستوٍ واحد يسمح باستعمال خواص المستقيمات المتوازية المعروفة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( l,\ \overleftrightarrow{PC},\ \overleftrightarrow{QD} \subseteq (Z) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">بما أن $(X)\parallel(Y)$ ويقطعهما المستوي الثالث $(Z)$، فإن تقاطعيهما معه متوازيان: $\overleftrightarrow{PC}\parallel\overleftrightarrow{QD}$ (خاصية: مستويان متوازيان يقطعهما مستوٍ ثالث في مستقيمين متوازيين)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overleftrightarrow{PC}\parallel\overleftrightarrow{QD} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المسقطان متوازيان، وهذا مفتاح الحل.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">الآن نعمل بالكامل داخل المستوي المسطّح $(Z)$: $l$ مستقيم واحد يقطع مستقيمين متوازيين ($PC,QD$)؛ فالزاوية بين $l$ <span class="ar-safe">و</span> $PC$ عند $P$ (وهي زاوية ميل $l$ على $X$) تساوي الزاوية بين $l$ <span class="ar-safe">و</span> $QD$ عند $Q$ (وهي زاوية ميل $l$ على $Y$) بخاصية الزوايا المتناظرة لمستقيمين متوازيين يقطعهما قاطع</p>
+          <p class="calc-why"><b>لماذا؟</b> $l$ قاطع لمستقيمين متوازيين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \theta_X = \theta_Y \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> زاويتا الميل متساويتان.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تم إثبات أن زاوية ميل $l$ على $(X)$ تساوي زاوية ميله على $(Y)$. و. هـ. م ∎</div>
@@ -247,24 +291,30 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">$l_1\parallel l_2$، كلاهما مائل على $(X)$؛ المطلوب إثبات تساوي زاويتَي الميل</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $l_1\parallel l_2$، كلاهما مائل على $(X)$</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> زاوية ميل $l_1$ على $(X)$ = زاوية ميل $l_2$ على $(X)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> العمودان على مستوٍ واحد متوازيان، والزاويتان اللتان أضلاعهما متوازية متساويتان</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> زاوية الميل متممة للزاوية بين المستقيم والعمود، فإذا تساوت الزاويتان مع العمود تساوى الميلان.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $l_1\parallel l_2$، كلاهما مائل على $(X)$</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pr3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لتكن $A_1\in l_1$، $A_2\in l_2$؛ نرسم $\overrightarrow{A_1H_1}\perp(X)$، $\overrightarrow{A_2H_2}\perp(X)$ (أعمدة على المستوي من كل نقطة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نحتاج عموداً على المستوي من نقطة على كل مستقيم حتى يتكون مثلث قائم فيه زاوية الميل.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{A_1H_1}\perp(X)\,,\quad \overrightarrow{A_2H_2}\perp(X) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن كلا العمودين عمودي على المستوي نفسه $(X)$، فهما متوازيان (المستقيمان العموديان على مستوٍ واحد متوازيان)، وبما أن $l_1\parallel l_2$ (معطى)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{A_1H_1}\parallel\overrightarrow{A_2H_2}\,,\quad l_1\parallel l_2 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> كل ضلع في الشكل الأول يوازي نظيره في الشكل الثاني.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">إذن زاوية الميل عند $A_1$ (بين $l_1$ والعمود $A_1H_1$) وزاوية الميل عند $A_2$ (بين $l_2$ والعمود $A_2H_2$) محصورتان بين ضلعين متوازيين على التوالي في كل زاوية؛ والزاويتان اللتان أضلاعهما على التوازي (كل ضلع مع نظيره) متساويتان</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \angle(l_1,A_1H_1) = \angle(l_2,A_2H_2) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تساوت الزاويتان عند الرأسين.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">ومتمم كل من هاتين الزاويتين إلى 90° هو بالضبط زاوية الميل المطلوبة على $(X)$ (لأن العمود على $(X)$ يتمم زاوية الميل إلى الزاوية القائمة في المثلث القائم)</p>
+          <p class="calc-why"><b>لماذا؟</b> مجموع الزاويتين الحادتين في المثلث القائم $90°$، فإذا طرحنا مقدارين متساويين من $90°$ بقي ناتجان متساويان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \theta_1 = 90° - \angle(l_1,A_1H_1) = 90° - \angle(l_2,A_2H_2) = \theta_2 \)</div></div>
         </div></li>
       </ol>
@@ -281,24 +331,30 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">$\overrightarrow{AH}\perp(X)$ مشترك؛ $AB>AC$؛ المطلوب إثبات $\theta_B<\theta_C$</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $A\notin(X)$، مائلان $\overrightarrow{AB},\overrightarrow{AC}$ ($B,C\in(X)$)، $AB>AC$</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> زاوية ميل $AB$ (وهي $\theta_B=\angle ABH$) أصغر من زاوية ميل $AC$ (وهي $\theta_C=\angle ACH$)</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sin\theta=\dfrac{\text{المقابل}}{\text{الوتر}}$ في المثلث القائم</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المائلان يشتركان في العمود $AH$. والجيب يربط هذا العمود المشترك بطول كل مائل.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $A\notin(X)$، مائلان $\overrightarrow{AB},\overrightarrow{AC}$ ($B,C\in(X)$)، $AB>AC$</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pr4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نرسم $\overrightarrow{AH}\perp(X)$ ($H$ مسقط $A$، وهو نفسه لكلا المائلين لأن العمود من $A$ على $(X)$ وحيد)</p>
+          <p class="calc-why"><b>لماذا؟</b> العمود من نقطة إلى مستوٍ وحيد، لذلك يشترك المثلثان في الضلع $AH$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{AH}\perp(X) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">في $\Delta AHB$ القائم في $H$: $\sin\theta_B=\dfrac{AH}{AB}$؛ وفي $\Delta AHC$ القائم في $H$: $\sin\theta_C=\dfrac{AH}{AC}$ (الضلع $AH$ مقابل الزاوية، والمائل هو الوتر في كل مثلث)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \sin\theta_B=\dfrac{AH}{AB}\,,\qquad \sin\theta_C=\dfrac{AH}{AC} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> زاوية الميل صارت مرتبطة بطول المائل.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بما أن $AB>AC$ (معطى) <span class="ar-safe">و</span> $AH$ ثابت مشترك، فإن القسمة على العدد الأكبر ($AB$) تعطي ناتجاً أصغر</p>
+          <p class="calc-why"><b>لماذا؟</b> عندما يثبت البسط ويكبر المقام يصغر الكسر، مثل $\dfrac{6}{3}=2$ و$\dfrac{6}{2}=3$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{AH}{AB} < \dfrac{AH}{AC} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">أي أن $\sin\theta_B<\sin\theta_C$، وبما أن دالة الجيب متزايدة على $(0°,90°)$، فإن هذا يعني مباشرة</p>
+          <p class="calc-why"><b>لماذا؟</b> في الزوايا الحادة كلما كبرت الزاوية كبر جيبها، فالجيب الأصغر لزاوية أصغر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \theta_B < \theta_C \)</div></div>
         </div></li>
       </ol>
@@ -315,21 +371,27 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">معطى $\theta_B<\theta_C$؛ المطلوب إثبات $AB>AC$ (عكس السؤال السابق)</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $A\notin(X)$، مائلان $\overrightarrow{AB},\overrightarrow{AC}$، زاوية ميل $AB$ (وهي $\theta_B$) أصغر من زاوية ميل $AC$ (وهي $\theta_C$)</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> $AB>AC$ (أي: صاحب الزاوية الأصغر هو المائل الأطول)</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sin\theta=\dfrac{\text{المقابل}}{\text{الوتر}}$، والجيب يزداد مع الزاوية الحادة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> هذا عكس السؤال 4: هناك عرفنا الأطول ووصلنا إلى الزاوية، وهنا نعرف الزاوية ونصل إلى الطول.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $A\notin(X)$، مائلان $\overrightarrow{AB},\overrightarrow{AC}$، زاوية ميل $AB$ (وهي $\theta_B$) أصغر من زاوية ميل $AC$ (وهي $\theta_C$)</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pr5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">كما في السؤال السابق: $\overrightarrow{AH}\perp(X)$ العمود المشترك، وفي المثلثين القائمين $AHB,AHC$</p>
+          <p class="calc-why"><b>لماذا؟</b> العمود المشترك $AH$ يسمح بالمقارنة بين المثلثين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \sin\theta_B=\dfrac{AH}{AB}\,,\qquad \sin\theta_C=\dfrac{AH}{AC} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن $\theta_B<\theta_C$ (معطى) ودالة الجيب متزايدة على $(0°,90°)$</p>
+          <p class="calc-why"><b>لماذا؟</b> الزاوية الأصغر جيبها أصغر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \sin\theta_B < \sin\theta_C \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بالتعويض: $\dfrac{AH}{AB}<\dfrac{AH}{AC}$؛ وبما أن $AH$ ثابت موجب مشترك، فضرب طرفي المتباينة بـ $\dfrac{AB\cdot AC}{AH}$ (وهو موجب) يعطي</p>
+          <p class="calc-why"><b>لماذا؟</b> البسطان متساويان، فالكسر الأصغر هو صاحب المقام الأكبر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( AC < AB \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $AB$ هو المائل الأطول.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تم إثبات $AB>AC$: صاحب زاوية الميل الأصغر ($AB$) هو المائل الأطول. و. هـ. م ∎</div>
@@ -345,32 +407,41 @@
       <div class="sol-split"><div class="sol-main">
       <p class="diagram-caption" style="margin-top:0">$\overrightarrow{PH}$ مسقط $\overrightarrow{PA}$ (زاوية الميل $\theta$)؛ $\overrightarrow{PM}$ أي مستقيم آخر في $(X)$ من $P$ (زاوية $\varphi$)؛ المطلوب إثبات $\theta<\varphi$</p>
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
-        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\overrightarrow{AP}$ مائل على $(X)$ عند $P$، $\overrightarrow{AH}\perp(X)$، $\overrightarrow{PH}$ مسقط $\overrightarrow{AP}$ (زاوية الميل $\theta=\angle APH$)، $\overrightarrow{PM}$ أي مستقيم آخر في $(X)$ من $P$ (يصنع زاوية $\varphi=\angle APM$)</p>
         <p style="margin:.2rem 0"><b>🎯 المطلوب إثباته:</b> $\theta<\varphi$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مبرهنة الأعمدة الثلاثة، ثم جيب التمام في مثلثين قائمين وترهما واحد</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نقارن الزاويتين من خلال ضلعين مجاورين هما $PH$ و$PK$، لأن الوتر $AP$ مشترك.</p>
+        <p style="margin:.2rem 0"><b>📋 المعطيات:</b> $\overrightarrow{AP}$ مائل على $(X)$ عند $P$، $\overrightarrow{AH}\perp(X)$، $\overrightarrow{PH}$ مسقط $\overrightarrow{AP}$ (زاوية الميل $\theta=\angle APH$)، $\overrightarrow{PM}$ أي مستقيم آخر في $(X)$ من $P$ (يصنع زاوية $\varphi=\angle APM$)</p>
       </div>
       <ol class="steps hidden-steps" id="steps-pr6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">في المستوي $(X)$ نرسم $\overrightarrow{HK}\perp\overrightarrow{PM}$ عند $K$ (عمود من $H$ على $PM$ داخل المستوي)</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد مثلثاً قائماً فيه الزاوية $\varphi$، فنبدأ بعمود على $\overrightarrow{PM}$. وإذا كانت $\varphi$ قائمة أو منفرجة فالمطلوب واضح، لأن $\theta$ حادة. لذلك نأخذ $\varphi$ حادة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{HK}\perp\overrightarrow{PM} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن $\overrightarrow{AH}\perp(X)$ فهو عمودي على $\overrightarrow{PM}$ أيضاً (المستقيم العمودي على مستوٍ عمودي على كل مستقيم فيه)؛ إذن $\overrightarrow{PM}$ عمودي على مستقيمين متقاطعين ($AH,HK$) عند $H$، فهو عمودي على مستويهما $(AHK)$، وبالتالي عمودي على $\overrightarrow{AK}$ (مبرهنة الأعمدة الثلاثة: مسقط $AK$ هو $HK\perp PM$ ⟹ المائل $AK\perp PM$)</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{PM}\perp\overrightarrow{AK} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المثلث $APK$ قائم في $K$ وفيه الزاوية $\varphi$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">في المثلث المسطّح $APM$ (تقع $A,P,M$ في مستوٍ واحد لأن $A,H,K$ محددة <span class="ar-safe">و</span> $M$ على $PM$): $AK$ ارتفاع من $A$ على $PM$؛ في المثلث القائم $APK$ (قائم في $K$): $PK=AP\cos\varphi$</p>
+          <p class="calc-why"><b>لماذا؟</b> $PK$ مجاور للزاوية $\varphi$ و$AP$ وتر، فالضلع المجاور يساوي الوتر في جيب التمام.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( PK = AP\cos\varphi \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">وبالمثل في المثلث القائم $APH$ (قائم في $H$): $PH=AP\cos\theta$</p>
+          <p class="calc-why"><b>لماذا؟</b> $PH$ مجاور للزاوية $\theta$ والوتر هو نفسه $AP$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( PH = AP\cos\theta \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار الضلعان قابلين للمقارنة.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">في المثلث $HKP$ (داخل المستوي $X$)، الزاوية في $K$ قائمة ($HK\perp PM$)؛ إذن $PH$ هو وتر هذا المثلث القائم <span class="ar-safe">و</span> $PK$ أحد ضلعيه؛ والوتر أطول من أي ضلع قائم آخر</p>
+          <p class="calc-why"><b>لماذا؟</b> الوتر يقابل أكبر زاوية في المثلث القائم فهو أطول أضلاعه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( PH > PK \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">بالتعويض: $AP\cos\theta > AP\cos\varphi$، وبما أن $AP>0$، فإن $\cos\theta>\cos\varphi$؛ وبما أن دالة جيب التمام متناقصة على $(0°,90°)$، فإن هذا يعني</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم الطرفين على $AP$ الموجب. وفي الزوايا الحادة كلما كبرت الزاوية صغر جيب تمامها، فالأكبر جيب تمام له الزاوية الأصغر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \theta < \varphi \)</div></div>
         </div></li>
       </ol>

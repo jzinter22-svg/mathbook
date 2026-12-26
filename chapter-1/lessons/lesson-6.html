@@ -91,23 +91,33 @@
       <div class="example-problem">مثّل العملية الآتية هندسياً بشكل أرجاند: $(1+2i)+(3-4i)$.</div>
       <div class="sol-split"><div class="sol-main">
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> رسم العددين ومجموعهما في شكل أرجاند</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_1=1+2i$ و$z_2=3-4i$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجمع جبرياً أولاً، ثم نمثّل الجمع هندسياً بقاعدة متوازي الأضلاع (جمع المتجهات)</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> العدد $a+bi$ يقابله سهم من نقطة الأصل إلى $(a,b)$. وجمع العددين هو السير على السهم الأول ثم على ما يساوي السهم الثاني.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex1g">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجمع العددين جبرياً أولاً، لنعرف مسبقاً أين يجب أن ينتهي القطر</p>
+          <p class="calc-why"><b>لماذا؟</b> الحساب يعطينا هدفاً نتأكد به من صحة الرسم: $1+3=4$، و$2-4=-2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (1+2i)+(3-4i)=4-2i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القطر يجب أن ينتهي عند $(4,-2)$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحدد نقطتي العددين المعطيين على المستوي المركب</p>
+          <p class="calc-why"><b>لماذا؟</b> الجزء الحقيقي هو البعد على المحور الأفقي، والتخيلي هو البعد على المحور العمودي.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_1(1,2)\,,\qquad P_2(3,-4) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> لدينا ضلعا متوازي الأضلاع.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكمل متوازي الأضلاع الذي ضلعاه $\overrightarrow{OP_1}$ و $\overrightarrow{OP_2}$ (بخطين متقطعين موازيين لهما من $P_1$ و $P_2$)؛ قطره الخارج من $O$ يمثّل الناتج $P_3$</p>
+          <p class="calc-why"><b>لماذا؟</b> الضلع المقابل يساوي السهم الثاني ويوازيه، فيمثّل إضافة $z_2$ إلى نهاية $z_1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{OP_1}+\overrightarrow{OP_2}=\overrightarrow{OP_3} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القطر يصل من البداية إلى نهاية السير، أي إلى المجموع.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نقرأ إحداثيي $P_3$ من الرسم ونقارنهما بالناتج الجبري</p>
+          <p class="calc-why"><b>لماذا؟</b> اتفاق الرسم مع الحساب يؤكد أن النقاط عُيّنت في أماكنها الصحيحة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_3(4,-2) \quad\Leftrightarrow\quad 4-2i \quad ✓ \)</div></div>
         </div></li>
       </ol>
@@ -123,23 +133,33 @@
       <div class="example-problem">مثّل العملية الآتية هندسياً بشكل أرجاند: $(5-2i)-(2-3i)$.</div>
       <div class="sol-split"><div class="sol-main">
       <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> رسم العددين وفرقهما في شكل أرجاند</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_1=5-2i$ و$z_2=2-3i$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $z_1-z_2=z_1+(-z_2)$، فنمثّل الطرح كجمع مع النظير الجمعي (المتجه المدوَّر $180°$)</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة متوازي الأضلاع تخص الجمع، فنحوّل الطرح إلى جمع حتى نستعملها.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex2g">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نطرح جبرياً أولاً، لنعرف مسبقاً أين يجب أن ينتهي القطر</p>
+          <p class="calc-why"><b>لماذا؟</b> $5-2=3$، و$-2-(-3)=-2+3=1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (5-2i)-(2-3i)=3+i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القطر يجب أن ينتهي عند $(3,1)$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكتب الطرح كجمع مع النظير الجمعي لـ $z_2=2-3i$، ونحدد النقطتين</p>
+          <p class="calc-why"><b>لماذا؟</b> $-z_2=-2+3i$، فنرسم $(-2,3)$ بدل $(2,-3)$: السهم نفسه في الاتجاه المعاكس.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_1(5,-2)\,,\qquad -P_2(-2,3) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار لدينا سهمان نجمعهما.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكمل متوازي الأضلاع الذي ضلعاه $\overrightarrow{OP_1}$ و $\overrightarrow{O(-P_2)}$؛ قطره الخارج من $O$ يمثّل ناتج الطرح $P_3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع $z_1$ مع $-z_2$ بالقاعدة نفسها المستعملة في الجمع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \overrightarrow{OP_1}+\overrightarrow{O(-P_2)}=\overrightarrow{OP_3} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القطر هو ناتج الطرح.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نقرأ إحداثيي $P_3$ من الرسم ونقارنهما بالناتج الجبري</p>
+          <p class="calc-why"><b>لماذا؟</b> إحداثيا نهاية القطر هما الجزء الحقيقي والجزء التخيلي للناتج.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_3(3,1) \quad\Leftrightarrow\quad 3+i \quad ✓ \)</div></div>
         </div></li>
       </ol>
@@ -176,11 +196,24 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1a">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب النظير الجمعي للعدد المركب $z_1=1+4i$، ثم مثّله مع نظيره في شكل أرجاند.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النظير الجمعي للعدد، ثم رسم العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_1=1+4i$، وتمثله النقطة $(1,4)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> النظير الجمعي للعدد $a+bi$ هو $-a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> النظير الجمعي هو العدد الذي مجموعه مع $z_1$ يساوي صفراً، فلا بد من تغيير إشارة الجزأين.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">النظير الجمعي (نغيّر إشارة الجزءين معاً)</p>
+          <p class="calc-why"><b>لماذا؟</b> نرسم $z_1$ عند $(1,4)$ ونظيره عند $(-1,-4)$. السهمان على استقامة واحدة وباتجاهين متعاكسين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -z_1=-1-4i \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجمع العدد مع نظيره</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (1+4i)+(-1-4i)=0 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $-z_1=-1-4i$؛ العدد ونظيره متماثلان بالانعكاس حول نقطة الأصل $O$ (دوران $180°$). ∎</div>
@@ -193,11 +226,24 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1b">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب النظير الجمعي للعدد المركب $z_2=-2+2i$، ثم مثّله مع نظيره في شكل أرجاند.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النظير الجمعي للعدد، ثم رسم العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_2=-2+2i$، وتمثله النقطة $(-2,2)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> النظير الجمعي للعدد $a+bi$ هو $-a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مجموع العدد ونظيره صفر، فتتغير إشارة كل جزء إلى عكسها.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">النظير الجمعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $-(-2)=+2$، و$-(+2i)=-2i$. نرسم النظير عند $(2,-2)$ في الربع المقابل.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -z_2=2-2i \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نجمع العدد مع نظيره</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (-2+2i)+(2-2i)=0 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $-z_2=2-2i$. ∎</div>
@@ -210,10 +256,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1c">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب النظير الجمعي للعدد المركب $z_3=-3i$، ثم مثّله مع نظيره في شكل أرجاند.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النظير الجمعي للعدد، ثم رسم العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_3=-3i=0-3i$، وتمثله النقطة $(0,-3)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> النظير الجمعي للعدد $a+bi$ هو $-a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجزء الحقيقي صفر ونظير الصفر صفر، فلا تتغير إلا إشارة الجزء التخيلي.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">النظير الجمعي</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد تخيلي بحت فيقع على المحور العمودي. نرسم النظير عند $(0,3)$ على المحور نفسه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -z_3=3i \)</div></div>
         </div></li>
       </ol>
@@ -227,10 +280,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2a">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب مرافق العدد المركب $z_1=3+5i$، ثم مثّله مع مرافقه في شكل أرجاند.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مرافق العدد، ثم رسم العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_1=3+5i$، وتمثله النقطة $(3,5)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مرافق $a+bi$ هو $a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المرافق يحفظ الجزء الحقيقي، فتبقى النقطة على المسافة نفسها يميناً وتنقلب من فوق المحور إلى تحته.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المرافق (نغيّر إشارة الجزء التخيلي فقط)</p>
+          <p class="calc-why"><b>لماذا؟</b> نرسم $(3,5)$ و$(3,-5)$. المحور الحقيقي كأنه مرآة بينهما.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z_1=3-5i \)</div></div>
         </div></li>
       </ol>
@@ -244,10 +304,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2b">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب مرافق العدد المركب $z_2=-4+3i$، ثم مثّله مع مرافقه في شكل أرجاند.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مرافق العدد، ثم رسم العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_2=-4+3i$، وتمثله النقطة $(-4,3)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مرافق $a+bi$ هو $a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المرافق لا يمس الجزء الحقيقي حتى لو كان سالباً.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المرافق</p>
+          <p class="calc-why"><b>لماذا؟</b> يبقى $-4$ كما هو، وتتغير إشارة $3i$ فقط. نرسم المرافق عند $(-4,-3)$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z_2=-4-3i \)</div></div>
         </div></li>
       </ol>
@@ -261,10 +328,17 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2c">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب مرافق العدد المركب $z_3=i$، ثم مثّله مع مرافقه في شكل أرجاند.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مرافق العدد، ثم رسم العددين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z_3=i=0+1i$، وتمثله النقطة $(0,1)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مرافق $a+bi$ هو $a-bi$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> عندما يكون الجزء الحقيقي صفراً يتساوى المرافق مع النظير الجمعي.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المرافق</p>
+          <p class="calc-why"><b>لماذا؟</b> نغيّر إشارة $1i$ فيصبح $-1i$. نرسم المرافق عند $(0,-1)$ على المحور التخيلي.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z_3=-i \)</div></div>
         </div></li>
       </ol>
@@ -278,11 +352,19 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3">إظهار الحل</button>
       </div>
       <div class="example-problem">إذا كان $z=6-2i$، فمثّل على المستوي المركب بشكل أرجاند: $z,\; \bar z,\; (-z)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> رسم $z$ ومرافقه ونظيره في شكل واحد</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $z=6-2i$، وتمثله النقطة $(6,-2)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\bar z$: نغيّر إشارة الجزء التخيلي فقط. و$-z$: نغيّر إشارة الجزأين.</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعريفان متقاربان ويُخلط بينهما كثيراً، ورسمهما معاً يوضح الفرق.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحسب المرافق والنظير الجمعي</p>
+          <p class="calc-why"><b>لماذا؟</b> في المرافق يبقى $6$ وتصبح $-2$ موجبة. وفي النظير تتغير الإشارتان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \bar z=6+2i\,,\qquad -z=-6+2i \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نعيّن النقاط $(6,-2)$ و$(6,2)$ و$(-6,2)$.</p>
         </div></li>
       </ol>
       <div class="callout tip" style="margin-top:.8rem">

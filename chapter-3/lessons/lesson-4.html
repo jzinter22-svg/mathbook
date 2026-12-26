@@ -73,10 +73,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex9a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد النهايات العظمى والصغرى المحلية ومناطق التزايد والتناقص للدالة $f(x)=16-6x-3x^2$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات المحلية ومناطق التزايد والتناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=16-6x-3x^2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> إذا تغيرت إشارة $f'$ من $+$ إلى $-$ فالنهاية عظمى، ومن $-$ إلى $+$ فالنهاية صغرى</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> عند القمة يتوقف الصعود ويبدأ النزول، وعند القاع يحدث العكس. وإشارة المشتقة تكشف ذلك.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex9a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجد المشتقة الأولى ونجعلها تساوي صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $-6$ تغيّر الإشارات ولا تغيّر الجذر.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=-6-6x$</div>
             <div class="calc-arrow">↓</div>
@@ -84,13 +91,17 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line">$x=-1$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> النقطة الوحيدة التي يمكن أن تكون فيها نهاية.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نختبر قيمة $x$ على خط الأعداد: إشارة $f'(x)$: &nbsp; $+\;+\;+\;(-1)\;-\;-\;-$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجرّب $x=-2$: $f'(-2)=-6+12=6>0$، ونجرّب $x=0$: $f'(0)=-6&lt;0$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">الإشارة تتغيّر من $+$ إلى $-$ حول $x=-1$ ⇐ نهاية عظمى محلية</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صعود ثم نزول، فهي قمة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نستخرج قيمة $y$ عندما $x=-1$ بتعويض قيمة $x$ في الدالة</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض في الدالة الأصلية لا في المشتقة، لأن الدالة هي التي تعطي ارتفاع النقطة. و$(-1)^2=1$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=f(-1)=16-6(-1)-3(-1)^2$</div>
             <div class="calc-arrow">↓</div>
@@ -99,6 +110,7 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">النقطة $(-1,19)$ تمثّل نهاية عظمى محلية؛ ومناطق التزايد والتناقص</p>
+          <p class="calc-why"><b>لماذا؟</b> الإشارة الموجبة يسار $-1$ والسالبة يمينه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">مناطق التزايد: $\{x:x<-1,x\in\mathbb{R}\}$ &nbsp;،&nbsp; مناطق التناقص: $\{x:x>-1,x\in\mathbb{R}\}$</div></div>
         </div></li>
       </ol>
@@ -112,10 +124,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex9b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد النهايات العظمى والصغرى المحلية ومناطق التزايد والتناقص للدالة $f(x)=2x^3-9x^2-24x-12$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النهايات المحلية ومناطق التزايد والتناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=2x^3-9x^2-24x-12$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد $f'(x)=0$، ثم نختبر الإشارة، ثم نعوّض في الدالة الأصلية</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> للمشتقة جذران، فيمكن أن توجد نهايتان. والإشارة تخبرنا بنوع كل واحدة.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex9b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نستخرج المشتقة الأولى للدالة ونجعلها صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> بعد القسمة على $6$ نبحث عن عددين ضربهما $-4$ ومجموعهما $-3$: هما $-4$ و$+1$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=6x^2-18x-24$</div>
             <div class="calc-arrow">↓</div>
@@ -125,9 +144,11 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">$x=4$ <span class="ar-safe">أو</span> $x=-1$</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الجذران يقسمان خط الأعداد إلى ثلاث فترات.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نمثّل القيمتين المستخرجتين على خط الأعداد ونأخذ قيمة من كل فترة (نختار $x=-2,0,5$) ونعوّضها في المشتقة لمعرفة إشارتها فقط</p>
+          <p class="calc-why"><b>لماذا؟</b> يكفي عدد واحد من كل فترة، لأن الإشارة لا تتغير داخل الفترة الواحدة.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(-2)=6(-2)^2-18(-2)-24=+36$</div>
             <div class="calc-line">$f'(0)=6(0)^2-18(0)-24=-24$</div>
@@ -138,6 +159,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">عند $x=-1$ الإشارة تتغيّر من $+$ إلى $-$ (نهاية عظمى)؛ عند $x=4$ الإشارة تتغيّر من $-$ إلى $+$ (نهاية صغرى). نعوّض في الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-1)^3=-1$، و$-24\times(-1)=+24$. و$2\times64=128$، و$9\times16=144$، و$24\times4=96$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=f(-1)$</div>
             <div class="calc-line">$y=2(-1)^3-9(-1)^2-24(-1)-12$</div>
@@ -159,10 +181,17 @@
         <button class="neu-btn" data-reveal-steps="steps-ex10">إظهار الحل</button>
       </div>
       <div class="example-problem">جد النقاط على المنحني $f(x)=2x^3-3x^2-12x+2$ والتي يكون فيها المماس موازياً لمحور السينات.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> النقاط التي يكون عندها المماس أفقياً</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=2x^3-3x^2-12x+2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> المماس الموازي لمحور السينات ميله صفر، أي $f'(x)=0$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المستقيم الأفقي لا يصعد ولا ينزل، فميله صفر، والميل هو المشتقة.</p>
+      </div>
       <div class="hidden-steps" id="steps-ex10">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">يكون المماس موازياً لمحور السينات عندما يكون ميل المماس صفراً، أي أن مشتقة الدالة تساوي صفراً لأن ميل المماس هو مشتقة الدالة عند تلك النقطة</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $6$ تبسّط المعادلة. ثم عددان ضربهما $-2$ ومجموعهما $-1$: هما $-2$ و$+1$.</p>
           <div class="calc-flow">
             <div class="calc-line">$f'(x)=6x^2-6x-12$</div>
             <div class="calc-arrow">↓</div>
@@ -173,6 +202,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إما &nbsp; $x-2=0 \Rightarrow x=2$ &nbsp; أو &nbsp; $x+1=0 \Rightarrow x=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> المطلوب نقطة، والنقطة لها إحداثيان، فنجد $y$ من الدالة الأصلية: $2\times8=16$ و$3\times4=12$.</p>
           <div class="calc-flow">
             <div class="calc-line">نعوّض قيمة $x=2$ في الدالة الأصلية</div>
             <div class="calc-line">$y=f(2)=2(2)^3-3(2)^2-12(2)+2$</div>
@@ -184,6 +214,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الآن نعوّض قيمة $x=-1$ في الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> $2(-1)=-2$، و$-3(1)=-3$، و$-12(-1)=+12$.</p>
           <div class="calc-flow">
             <div class="calc-line">$y=f(-1)$</div>
             <div class="calc-line">$y=2(-1)^3-3(-1)^2-12(-1)+2$</div>

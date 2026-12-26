@@ -63,45 +63,54 @@
     <ol class="steps hidden-steps" id="deriv-ellipse-x" style="margin-top:1rem">
       <li class="step"><span class="step-dot">1</span><div class="step-body">
         <p class="calc-note">نطبّق قانون المسافة ونعزل أحد الجذرين قبل التربيع</p>
+          <p class="calc-why"><b>لماذا؟</b> التعريف: مجموع بعدي أية نقطة عن البؤرتين يساوي $2a$. ونعزل جذراً واحداً لأن تربيع مجموع جذرين يترك جذراً معقداً.</p>
         <div class="calc-flow">
           <div class="calc-line">\( \sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2} = 2a \)</div>
           <div class="calc-arrow">↓ نعزل الجذر الأول وننقل الآخر</div>
           <div class="calc-line calc-box">\( \sqrt{(x-c)^2+y^2} = 2a-\sqrt{(x+c)^2+y^2} \)</div>
         </div>
       </div></li>
-      <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
         <p class="calc-note">نربّع الطرفين ونحذف $y^2$ المشتركة من الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> $(2a-m)^2=4a^2-4am+m^2$. وبعد الاختصار يبقى $-2xc$ يساراً و$+2xc$ يميناً، فنجمعهما في طرف واحد: $-4xc$.</p>
         <div class="calc-flow">
           <div class="calc-line">\( (x-c)^2+y^2 = 4a^2-4a\sqrt{(x+c)^2+y^2}+(x+c)^2+y^2 \)</div>
           <div class="calc-arrow">↓ نفتح الأقواس ونحذف $x^2,c^2$ المشتركة</div>
           <div class="calc-line calc-box">\( -4xc-4a^2 = -4a\sqrt{(x+c)^2+y^2} \)</div>
         </div>
-      </div></li>
-      <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي جذر واحد فقط.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
         <p class="calc-note">نقسم الطرفين على $-4$ ثم نربّع مرة ثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $-4$ تجعل الحدود موجبة وأصغر. والتربيع الثاني يزيل الجذر الأخير.</p>
         <div class="calc-flow">
           <div class="calc-line">\( a\sqrt{(x+c)^2+y^2} = xc+a^2 \)</div>
           <div class="calc-arrow">↓ نربّع الطرفين</div>
           <div class="calc-line">\( a^2x^2+2a^2xc+a^2c^2+a^2y^2 = x^2c^2+2a^2xc+a^4 \)</div>
         </div>
-      </div></li>
-      <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة بلا جذور.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
         <p class="calc-note">نحذف $2a^2xc$ المشتركة ونجمع حدود $x^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع حدود $x^2$ و$y^2$ في طرف والأعداد الثابتة في الطرف الآخر، ثم نُخرج $a^2-c^2$ عاملاً مشتركاً.</p>
         <div class="calc-flow">
           <div class="calc-line">\( a^2x^2-x^2c^2+a^2y^2 = a^4-a^2c^2 \)</div>
           <div class="calc-arrow">↓</div>
           <div class="calc-line calc-box">\( x^2(a^2-c^2)+a^2y^2 = a^2(a^2-c^2) \quad \cdots(1) \)</div>
         </div>
-      </div></li>
-      <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقدار $a^2-c^2$ تكرر مرتين، فيستحق رمزاً خاصاً به.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
         <p class="calc-note">بما أن $a>c>0$ دائماً فإن $a^2-c^2>0$؛ نفرض $b^2=a^2-c^2$ ونعوّض في (1)، ثم نقسم الطرفين على $a^2b^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $a^2-c^2$ موجب فيمكن أن يكون مربعاً لطول، ونسمي هذا الطول $b$.</p>
         <div class="calc-flow">
           <div class="calc-line">\( x^2b^2+a^2y^2 = a^2b^2 \)</div>
           <div class="calc-arrow">↓ نقسم على $a^2b^2$</div>
           <div class="calc-line calc-box">\( \dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1 \quad \cdots (5\text{-}2) \)</div>
         </div>
-      </div></li>
-    </ol>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة قصيرة نقرأ منها $a$ و$b$ مباشرة، وكذلك العلاقة $c^2=a^2-b^2$.</p>
+        </div></li>
+      </ol>
 
     <div class="callout tip fade-up" style="margin-top:1rem">
       <span class="icon">💬</span>
@@ -146,50 +155,69 @@
         <button class="neu-btn" data-reveal-steps="steps-ex18">إظهار الحل</button>
       </div>
       <div class="example-problem">قطع ناقص معادلته $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. جد إحداثيي رأسيه وبؤرتيه وقطبيه، وطول كل من محوريه والمسافة بين بؤرتيه، ومقدار اختلافه المركزي، ثم استخرج مساحته ومحيطه، وارسمه.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط، والرسم</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل المطلوب يُحسب من ثلاثة أعداد فقط: $a$ و$b$ و$c$. فنبدأ بها.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex18">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بالمقارنة مع $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ (البؤرتان على $X$ لأن $25>16$)</p>
+          <p class="calc-why"><b>لماذا؟</b> في القطع الناقص $a$ دائماً أكبر من $b$، فالمقام الأكبر هو $a^2$. وهو تحت $x^2$، فالمحور الكبير على $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a^2=25\Rightarrow a=5 \)</div><div class="calc-line calc-box">\( b^2=16\Rightarrow b=4 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نأخذ الجذر الموجب لأن $a$ و$b$ طولان.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note"><b>المركز:</b> لا توجد حدود من الدرجة الأولى في $x,y$ في المعادلة، إذن المركز نقطة الأصل</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C(0,0) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> من المركز نقيس كل المسافات الباقية.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note"><b>الرأسان:</b> على المحور الكبير ($X$) عند $(\pm a,0)$</p>
+          <p class="calc-why"><b>لماذا؟</b> الرأس يبعد عن المركز $a$ على المحور الكبير، يميناً ويساراً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(5,0) \)</div><div class="calc-line calc-box">\( V_2(-5,0) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>القطبان:</b> على المحور الصغير ($Y$) عند $(0,\pm b)$</p>
+          <p class="calc-why"><b>لماذا؟</b> القطب يبعد عن المركز $b$ على المحور الآخر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( B_1(0,4) \)</div><div class="calc-line calc-box">\( B_2(0,-4) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>البؤرتان:</b> $c^2=a^2-b^2=25-16=9 \Rightarrow c=3$؛ البؤرتان على المحور الكبير عند $(\pm c,0)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $a$ معلوم و$b$ معلوم، فنطرح المربعين ثم نأخذ الجذر. والبؤرتان دائماً على المحور الكبير بين الرأسين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( F_1(3,0) \)</div><div class="calc-line calc-box">\( F_2(-3,0) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>أطوال المحاور:</b> المحور الكبير $2a$، الصغير $2b$، والمسافة بين البؤرتين $2c$</p>
+          <p class="calc-why"><b>لماذا؟</b> المحور يمتد في جهتي المركز، فطوله ضعف البعد عن المركز.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=10 \)</div><div class="calc-line calc-box">\( 2b=8 \)</div><div class="calc-line calc-box">\( 2c=6 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>الاختلاف المركزي:</b> $e=\dfrac{c}{a}$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم بعد البؤرة على بعد الرأس.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( e=\dfrac35=0.6<1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتج أصغر من $1$، وهذا شرط القطع الناقص.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note"><b>المساحة والمحيط:</b> $A=ab\pi$</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( A=5\times4\times\pi=20\pi \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المساحة بالوحدات المربعة.</p>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">$P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض $a^2=25$ و$b^2=16$ مباشرة، فلا حاجة إلى تربيع جديد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{25+16}{2}}=2\sqrt{\dfrac{41}{2}}\,\pi \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المحيط بوحدات الطول.</p>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> الرؤوس والأقطاب أربع نقاط يمر بها المنحني، أما البؤرتان فداخله ولا يمر بهما.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $C(0,0)$، $V_1(5,0),V_2(-5,0)$، $B_1(0,4),B_2(0,-4)$، $F_1(3,0),F_2(-3,0)$؛ $2a=10,\,2b=8,\,2c=6$؛ $e=0.6$؛ $A=20\pi$، $P=2\sqrt{\tfrac{41}{2}}\,\pi$. ∎</div>
-      </div><div class="sol-fig" id="fig-ex18"></div></div>
+      </div><div data-draw="0,1,2,3,4,4,4,4,4,5" class="sol-fig" id="fig-ex18"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -198,50 +226,73 @@
         <button class="neu-btn" data-reveal-steps="steps-ex19">إظهار الحل</button>
       </div>
       <div class="example-problem">قطع ناقص معادلته $25x^2+9y^2=225$. جد إحداثيي رأسيه وبؤرتيه وقطبيه، وطول كل من محوريه والمسافة بين بؤرتيه، ومقدار اختلافه المركزي، ثم استخرج مساحته ومحيطه، وارسمه.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط، والرسم</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $25x^2+9y^2=225$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الصورة القياسية طرفها الأيمن $1$، فلا نقرأ $a$ و$b$ قبل القسمة على $225$.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex19">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $225$: $\dfrac{x^2}{9}+\dfrac{y^2}{25}=1$. بالمقارنة مع $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$ (البؤرتان على $Y$ لأن $25>9$)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a^2=25\Rightarrow a=5 \)</div><div class="calc-line calc-box">\( b^2=9\Rightarrow b=3 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد على $225$ ثم نختصر: $\dfrac{225}{25}=9$ و$\dfrac{225}{9}=25$. المقام الأكبر تحت $y^2$، فالمحور الكبير على $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{25x^2}{225}+\dfrac{9y^2}{225}=\dfrac{225}{225} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \dfrac{x^2}{9}+\dfrac{y^2}{25}=1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a^2=25\Rightarrow a=5 \)</div>
+            <div class="calc-line calc-box">\( b^2=9\Rightarrow b=3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note"><b>المركز:</b> لا توجد حدود من الدرجة الأولى، إذن المركز نقطة الأصل</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C(0,0) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> من المركز نقيس كل المسافات الباقية.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note"><b>الرأسان:</b> على المحور الكبير ($Y$ هنا) عند $(0,\pm a)$</p>
+          <p class="calc-why"><b>لماذا؟</b> المحور الكبير عمودي هنا، فالعدد $5$ يوضع في الإحداثي $y$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,5) \)</div><div class="calc-line calc-box">\( V_2(0,-5) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>القطبان:</b> على المحور الصغير ($X$ هنا) عند $(\pm b,0)$</p>
+          <p class="calc-why"><b>لماذا؟</b> المحور الصغير أفقي، فالعدد $3$ يوضع في الإحداثي $x$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( B_1(3,0) \)</div><div class="calc-line calc-box">\( B_2(-3,0) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>البؤرتان:</b> $c^2=a^2-b^2=25-9=16 \Rightarrow c=4$؛ البؤرتان على المحور الكبير عند $(0,\pm c)$</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرتان دائماً على المحور الكبير، أي على $Y$ مثل الرأسين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( F_1(0,4) \)</div><div class="calc-line calc-box">\( F_2(0,-4) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>أطوال المحاور:</b> المحور الكبير $2a$، الصغير $2b$، والمسافة بين البؤرتين $2c$</p>
+          <p class="calc-why"><b>لماذا؟</b> المحور يمتد في جهتي المركز، فطوله ضعف البعد عن المركز.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=10 \)</div><div class="calc-line calc-box">\( 2b=6 \)</div><div class="calc-line calc-box">\( 2c=8 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>الاختلاف المركزي:</b> $e=\dfrac{c}{a}$</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( e=\dfrac45=0.8<1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> أصغر من $1$ كما يجب في القطع الناقص. وهو أكبر من مثال 18، فهذا القطع أكثر استطالة.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note"><b>المساحة والمحيط:</b> $A=ab\pi$</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( A=5\times3\times\pi=15\pi \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المساحة بالوحدات المربعة.</p>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">$P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{25+9}{2}=\dfrac{34}{2}=17$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{25+9}{2}}=2\sqrt{17}\,\pi \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> نصل الرؤوس والأقطاب بمنحنٍ أملس، والشكل ممتد إلى الأعلى والأسفل.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $C(0,0)$، $V_1(0,5),V_2(0,-5)$، $B_1(3,0),B_2(-3,0)$، $F_1(0,4),F_2(0,-4)$؛ $2a=10,\,2b=6,\,2c=8$؛ $e=0.8$؛ $A=15\pi$، $P=2\sqrt{17}\,\pi$. ∎</div>
-      </div><div class="sol-fig" id="fig-ex19"></div></div>
+      </div><div data-draw="0,1,2,3,4,4,4,4,4,5" class="sol-fig" id="fig-ex19"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -250,18 +301,40 @@
         <button class="neu-btn" data-reveal-steps="steps-ex20">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وإحداثيا قطبيه $B_1(3,0),\,B_2(-3,0)$ وإحداثيا بؤرتيه $F_1(0,10),\,F_2(0,-10)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> القطبان $(\pm3,0)$ والبؤرتان $(0,\pm10)$ والمركز $(0,0)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، والمعادلة $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$ عندما تكون البؤرتان على $Y$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المعادلة تحتاج $a^2$ و$b^2$ فقط. القطبان يعطيان $b$، ومن البؤرتين نصل إلى $a$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex20">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">من البؤرتين: $c=10 \Rightarrow c^2=100$؛ من القطبين: $b=3 \Rightarrow b^2=9$</p>
+          <p class="calc-why"><b>لماذا؟</b> بعد البؤرة عن المركز هو $c$، وبعد القطب عن المركز هو $b$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( c^2=100 \)</div><div class="calc-line calc-box">\( b^2=9 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي $a^2$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخرج $a^2$ من $c^2=a^2-b^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 100=a^2-9 \Rightarrow a^2=109 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نضيف $9$ إلى الطرفين. ولا نحتاج $a$ نفسه لأن المعادلة فيها $a^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 100=a^2-9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2=100+9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a^2=109 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">البؤرتان تقعان على المحور $Y$ فنستخدم الصيغة $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $109$ يوضع تحت المتغير الذي تقع البؤرتان على محوره، أي تحت $y^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{9}+\dfrac{y^2}{109}=1 \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نستخرج البؤرة من المعادلة الناتجة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=109-9=100\Rightarrow c=10 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{9}+\dfrac{y^2}{109}=1$. ∎</div>
@@ -273,18 +346,39 @@
         <button class="neu-btn" data-reveal-steps="steps-ex21">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وإحداثيا بؤرتيه $F_1(16,0),\,F_2(-16,0)$، وإحداثيا رأسيه $V_1(25,0),\,V_2(-25,0)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> البؤرتان $(\pm16,0)$ والرأسان $(\pm25,0)$ والمركز $(0,0)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، والمعادلة $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ عندما تكون البؤرتان على $X$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المعادلة تحتاج $a^2$ و$b^2$. الرأسان يعطيان $a$، ومن البؤرتين نصل إلى $b$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex21">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">من البؤرتين: $c=16 \Rightarrow c^2=256$؛ من الرأسين: $a=25 \Rightarrow a^2=625$</p>
+          <p class="calc-why"><b>لماذا؟</b> بعد البؤرة عن المركز هو $c$، وبعد الرأس عن المركز هو $a$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( c^2=256 \)</div><div class="calc-line calc-box">\( a^2=625 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخرج $b^2$ من $c^2=a^2-b^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 256=625-b^2 \Rightarrow b^2=369 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نريد $b^2$ وحده وموجباً، فنضيفه إلى الطرفين ونطرح $256$ منهما.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 256=625-b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=625-256 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b^2=369 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">البؤرتان والرأسان على المحور $X$ فنستخدم الصيغة $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $625$ يوضع تحت $x^2$ لأن البؤرتين على المحور $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{625}+\dfrac{y^2}{369}=1 \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نستخرج البؤرة من المعادلة الناتجة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=625-369=256\Rightarrow c=16 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{625}+\dfrac{y^2}{369}=1$. ∎</div>
@@ -296,22 +390,47 @@
         <button class="neu-btn" data-reveal-steps="steps-ex22">إظهار الحل</button>
       </div>
       <div class="example-problem">اكتب معادلة القطع الناقص الذي مركزه نقطة الأصل وبؤرتاه يقعان على المحور $X$، إذا علمت أن أحد رأسيه يبعد عن بؤرتيه بمقدار $2,\,8$ وحدة على الترتيب وينطبق محوره على المحورين الإحداثيين.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أحد الرأسين يبعد عن البؤرتين $2$ و$8$، والبؤرتان على $X$، والمركز $(0,0)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\overline{PF_1}+\overline{PF_2}=2a$، ثم $c^2=a^2-b^2$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الرأس نقطة على القطع، فمجموع بعديه عن البؤرتين يساوي $2a$ حسب التعريف.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex22">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بعدا أي رأس عن البؤرتين مجموعهما دائماً $2a$ (بُعد كامل المحور الكبير)</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم $10$ على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=2+8=10 \Rightarrow a=5 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا بعد الرأس عن المركز.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">أقرب بؤرة للرأس تبعد عنه $a-c$، والأبعد تبعد $a+c$؛ نستخدم الأقرب</p>
+          <p class="calc-why"><b>لماذا؟</b> المسافة من المركز إلى الرأس $a$، ومن المركز إلى البؤرة $c$، والفرق بينهما هو البعد عن البؤرة القريبة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a-c=2 \Rightarrow c=5-2=3 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نستخرج $b^2$ من $c^2=a^2-b^2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 9=25-b^2 \Rightarrow b^2=16 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نربّع $c$ و$a$، ثم نعزل $b^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3^2=5^2-b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 9=25-b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=25-9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b^2=16 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">البؤرتان على $X$ فنستخدم $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $25$ تحت $x^2$ لأن البؤرتين على $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{25}+\dfrac{y^2}{16}=1 \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نحسب بعدي الرأس $(5,0)$ عن البؤرتين $(3,0)$ و$(-3,0)$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 5-3=2\,,\qquad 5+3=8 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. ∎</div>
@@ -323,18 +442,33 @@
         <button class="neu-btn" data-reveal-steps="steps-ex23">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي يقطع من المحور $Y$ جزءاً طوله $20$ وحدة، ومن المحور $X$ جزءاً طوله $10$ وحدات.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الجزء المقطوع من $Y$ طوله $20$، ومن $X$ طوله $10$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> طول المحور الكبير $2a$ وطول المحور الصغير $2b$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجزء الذي يقطعه القطع من كل محور هو طول محور القطع نفسه. والأطول هو المحور الكبير.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex23">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الجزء المقطوع من $Y$ أكبر من الجزء المقطوع من $X$، لذلك بؤرتا القطع تنتميان إلى المحور $Y$</p>
+          <p class="calc-why"><b>لماذا؟</b> $20>10$ فالمحور الكبير على $Y$. نقسم على $2$ ثم نربّع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=20 \Rightarrow a=10 \Rightarrow a^2=100 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الجزء المقطوع من $X$ يعطي طول المحور الصغير</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على $2$ ثم نربّع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2b=10 \Rightarrow b=5 \Rightarrow b^2=25 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">البؤرتان على $Y$ فنستخدم $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $100$ يوضع تحت $y^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{25}+\dfrac{y^2}{100}=1 \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نضع $x=0$ فنجد نقطتي التقاطع مع $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{y^2}{100}=1\Rightarrow y=\pm10 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{100}=1$. ∎</div>
@@ -346,22 +480,38 @@
         <button class="neu-btn" data-reveal-steps="steps-ex24">إظهار الحل</button>
       </div>
       <div class="example-problem">قطع ناقص معادلته $\dfrac{x^2}{45}+\dfrac{y^2}{20}=1$. أثبت أن النقطة $P(3,4)$ تنتمي له، ثم جد طولي نصفي القطرين البؤريين للنقطة $P$ (أي المسافتين من $P$ إلى كل بؤرة).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن $P$ على القطع، ثم بعداها عن البؤرتين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\dfrac{x^2}{45}+\dfrac{y^2}{20}=1$ والنقطة $P(3,4)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> النقطة على المنحني إذا حققت معادلته، وقانون البعد بين نقطتين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعويض يكفي لإثبات الانتماء. أما البعدان فيحتاجان إحداثيات البؤرتين أولاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex24">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نعوّض $x=3,y=4$ في المعادلة للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> نختصر الكسرين: $\dfrac{9}{45}=\dfrac15$ و$\dfrac{16}{20}=\dfrac45$.</p>
           <div class="calc-flow"><div class="calc-line">\( \dfrac{3^2}{45}+\dfrac{4^2}{20} = \dfrac{9}{45}+\dfrac{16}{20} = \dfrac15+\dfrac45 \)</div>
           <div class="calc-arrow">↓</div>
           <div class="calc-line calc-box">\( =\dfrac55=1 \quad ✓ \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الطرفان متساويان، فالنقطة على القطع.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخرج بؤرتي القطع: $a^2=45,\,b^2=20 \Rightarrow c^2=45-20=25 \Rightarrow c=5$</p>
+          <p class="calc-why"><b>لماذا؟</b> $45>20$ فالبؤرتان على $X$. ونحتاج $c$ لا $c^2$، فنأخذ الجذر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( F_1(5,0) \)</div><div class="calc-line calc-box">\( F_2(-5,0) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحسب $\overline{PF_1}$ و $\overline{PF_2}$ بقانون المسافة</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح إحداثيات البؤرة من إحداثيات $P$. و$3-(-5)=3+5=8$. ثم نبسّط: $\sqrt{20}=\sqrt{4\times5}$ و$\sqrt{80}=\sqrt{16\times5}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \overline{PF_1}=\sqrt{(3-5)^2+4^2}=\sqrt{4+16}=\sqrt{20}=2\sqrt5 \)</div>
             <div class="calc-line">\( \overline{PF_2}=\sqrt{(3+5)^2+4^2}=\sqrt{64+16}=\sqrt{80}=4\sqrt5 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> مجموع البعدين يجب أن يساوي $2a$، و$a=\sqrt{45}=3\sqrt5$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2\sqrt5+4\sqrt5=6\sqrt5=2a \)</div>
           </div>
         </div></li>
       </ol>
@@ -416,17 +566,30 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1a">إظهار الحل</button>
       </div>
       <div class="example-problem">جد إحداثيات الرأسين والبؤرتين والقطبين وطول كل من المحورين والمسافة بين البؤرتين ومقدار الاختلاف المركزي ثم استخرج المساحة والمحيط للقطع الناقص: $4x^2+36y^2=144$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $4x^2+36y^2=144$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نجعل الطرف الأيمن $1$ حتى نقرأ $a^2$ و$b^2$، ومنهما كل المطلوب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $144$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{36}+\dfrac{y^2}{4}=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد: $\dfrac{4}{144}=\dfrac{1}{36}$ و$\dfrac{36}{144}=\dfrac14$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{4x^2}{144}+\dfrac{36y^2}{144}=\dfrac{144}{144} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \dfrac{x^2}{36}+\dfrac{y^2}{4}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$36>4$ فالبؤرتان على $X$: $a^2=36\Rightarrow a=6$، $b^2=4\Rightarrow b=2$، $c^2=36-4=32\Rightarrow c=4\sqrt2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأكبر $36$ تحت $x^2$، فالرأسان والبؤرتان على $X$ والقطبان على $Y$. و$\sqrt{32}=\sqrt{16\times2}=4\sqrt2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(6,0) \)</div><div class="calc-line calc-box">\( V_2(-6,0) \)</div><div class="calc-line calc-box">\( B_1(0,2) \)</div><div class="calc-line calc-box">\( B_2(0,-2) \)</div><div class="calc-line calc-box">\( F_1(4\sqrt2,0) \)</div><div class="calc-line calc-box">\( F_2(-4\sqrt2,0) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الأطوال والاختلاف المركزي والمساحة والمحيط</p>
+          <p class="calc-why"><b>لماذا؟</b> نضاعف $a,b,c$ لنجد الأطوال، ونختصر $e$ على $2$، ونعوّض في قانوني المساحة والمحيط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=12 \)</div><div class="calc-line calc-box">\( 2b=4 \)</div><div class="calc-line calc-box">\( 2c=8\sqrt2 \)</div><div class="calc-line calc-box">\( e=\dfrac{4\sqrt2}{6}=\dfrac{2\sqrt2}{3}\approx0.94 \)</div><div class="calc-line calc-box">\( A=12\pi \)</div><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{36+4}{2}}=2\sqrt{20}\,\pi \)</div></div>
         </div></li>
       </ol>
@@ -439,17 +602,30 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1b">إظهار الحل</button>
       </div>
       <div class="example-problem">جد إحداثيات الرأسين والبؤرتين والقطبين وطول كل من المحورين والمسافة بين البؤرتين ومقدار الاختلاف المركزي ثم استخرج المساحة والمحيط للقطع الناقص: $3x^2+2y^2=24$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $3x^2+2y^2=24$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نجعل الطرف الأيمن $1$ حتى نقرأ $a^2$ و$b^2$، ومنهما كل المطلوب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $24$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{8}+\dfrac{y^2}{12}=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد: $\dfrac{3}{24}=\dfrac18$ و$\dfrac{2}{24}=\dfrac{1}{12}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{3x^2}{24}+\dfrac{2y^2}{24}=\dfrac{24}{24} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \dfrac{x^2}{8}+\dfrac{y^2}{12}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$12>8$ فالبؤرتان على $Y$: $a^2=12\Rightarrow a=2\sqrt3$، $b^2=8\Rightarrow b=2\sqrt2$، $c^2=12-8=4\Rightarrow c=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأكبر $12$ تحت $y^2$، فالرأسان والبؤرتان على $Y$. و$\sqrt{12}=\sqrt{4\times3}$ و$\sqrt8=\sqrt{4\times2}$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,2\sqrt3) \)</div><div class="calc-line calc-box">\( V_2(0,-2\sqrt3) \)</div><div class="calc-line calc-box">\( B_1(2\sqrt2,0) \)</div><div class="calc-line calc-box">\( B_2(-2\sqrt2,0) \)</div><div class="calc-line calc-box">\( F_1(0,2) \)</div><div class="calc-line calc-box">\( F_2(0,-2) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الأطوال والاختلاف المركزي والمساحة والمحيط</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2}{2\sqrt3}=\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$، والمساحة: $2\sqrt3\times2\sqrt2=4\sqrt6$، وتحت جذر المحيط $\dfrac{20}{2}=10$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=4\sqrt3 \)</div><div class="calc-line calc-box">\( 2b=4\sqrt2 \)</div><div class="calc-line calc-box">\( 2c=4 \)</div><div class="calc-line calc-box">\( e=\dfrac{2}{2\sqrt3}=\dfrac{\sqrt3}{3}\approx0.58 \)</div><div class="calc-line calc-box">\( A=4\sqrt6\,\pi \)</div><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{12+8}{2}}=2\sqrt{10}\,\pi \)</div></div>
         </div></li>
       </ol>
@@ -462,17 +638,30 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1c">إظهار الحل</button>
       </div>
       <div class="example-problem">جد إحداثيات الرأسين والبؤرتين والقطبين وطول كل من المحورين والمسافة بين البؤرتين ومقدار الاختلاف المركزي ثم استخرج المساحة والمحيط للقطع الناقص: $25x^2+16y^2=400$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $25x^2+16y^2=400$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نجعل الطرف الأيمن $1$ حتى نقرأ $a^2$ و$b^2$، ومنهما كل المطلوب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $400$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{16}+\dfrac{y^2}{25}=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد: $\dfrac{25}{400}=\dfrac{1}{16}$ و$\dfrac{16}{400}=\dfrac{1}{25}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{25x^2}{400}+\dfrac{16y^2}{400}=\dfrac{400}{400} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \dfrac{x^2}{16}+\dfrac{y^2}{25}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$25>16$ فالبؤرتان على $Y$: $a^2=25\Rightarrow a=5$، $b^2=16\Rightarrow b=4$، $c^2=25-16=9\Rightarrow c=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأكبر $25$ تحت $y^2$، فالرأسان والبؤرتان على $Y$ والقطبان على $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,5) \)</div><div class="calc-line calc-box">\( V_2(0,-5) \)</div><div class="calc-line calc-box">\( B_1(4,0) \)</div><div class="calc-line calc-box">\( B_2(-4,0) \)</div><div class="calc-line calc-box">\( F_1(0,3) \)</div><div class="calc-line calc-box">\( F_2(0,-3) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الأطوال والاختلاف المركزي والمساحة والمحيط</p>
+          <p class="calc-why"><b>لماذا؟</b> $5\times4=20$ للمساحة، وتحت جذر المحيط $\dfrac{25+16}{2}=\dfrac{41}{2}$ ولا يتبسط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=10 \)</div><div class="calc-line calc-box">\( 2b=8 \)</div><div class="calc-line calc-box">\( 2c=6 \)</div><div class="calc-line calc-box">\( e=\dfrac35=0.6 \)</div><div class="calc-line calc-box">\( A=20\pi \)</div><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{25+16}{2}}=2\sqrt{\dfrac{41}{2}}\,\pi \)</div></div>
         </div></li>
       </ol>
@@ -485,17 +674,30 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1d">إظهار الحل</button>
       </div>
       <div class="example-problem">جد إحداثيات الرأسين والبؤرتين والقطبين وطول كل من المحورين والمسافة بين البؤرتين ومقدار الاختلاف المركزي ثم استخرج المساحة والمحيط للقطع الناقص: $6x^2+4y^2=24$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $6x^2+4y^2=24$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نجعل الطرف الأيمن $1$ حتى نقرأ $a^2$ و$b^2$، ومنهما كل المطلوب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $24$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{4}+\dfrac{y^2}{6}=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد: $\dfrac{6}{24}=\dfrac14$ و$\dfrac{4}{24}=\dfrac16$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{6x^2}{24}+\dfrac{4y^2}{24}=\dfrac{24}{24} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \dfrac{x^2}{4}+\dfrac{y^2}{6}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$6>4$ فالبؤرتان على $Y$: $a^2=6\Rightarrow a=\sqrt6$، $b^2=4\Rightarrow b=2$، $c^2=6-4=2\Rightarrow c=\sqrt2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأكبر $6$ تحت $y^2$، فالرأسان والبؤرتان على $Y$. و$6$ و$2$ ليسا مربعين كاملين فنتركهما تحت الجذر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,\sqrt6) \)</div><div class="calc-line calc-box">\( V_2(0,-\sqrt6) \)</div><div class="calc-line calc-box">\( B_1(2,0) \)</div><div class="calc-line calc-box">\( B_2(-2,0) \)</div><div class="calc-line calc-box">\( F_1(0,\sqrt2) \)</div><div class="calc-line calc-box">\( F_2(0,-\sqrt2) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الأطوال والاختلاف المركزي والمساحة والمحيط</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{\sqrt2}{\sqrt6}=\sqrt{\dfrac26}=\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$، وتحت جذر المحيط $\dfrac{10}{2}=5$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=2\sqrt6 \)</div><div class="calc-line calc-box">\( 2b=4 \)</div><div class="calc-line calc-box">\( 2c=2\sqrt2 \)</div><div class="calc-line calc-box">\( e=\dfrac{\sqrt2}{\sqrt6}=\dfrac{\sqrt3}{3}\approx0.58 \)</div><div class="calc-line calc-box">\( A=2\sqrt6\,\pi \)</div><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{6+4}{2}}=2\sqrt5\,\pi \)</div></div>
         </div></li>
       </ol>
@@ -508,21 +710,36 @@
         <button class="neu-btn" data-reveal-steps="steps-pq1">إظهار الحل</button>
       </div>
       <div class="example-problem">جد إحداثيات الرأسين والبؤرتين والقطبين وطول كل من المحورين والمسافة بين البؤرتين ومقدار الاختلاف المركزي للقطع الناقص $x^2+4y^2=16$، ثم استخرج المساحة والمحيط.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الرؤوس والأقطاب والبؤر، أطوال المحاور، $e$، المساحة، المحيط</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $x^2+4y^2=16$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، $e=\dfrac ca$، $A=ab\pi$، $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نجعل الطرف الأيمن $1$ حتى نقرأ $a^2$ و$b^2$، ومنهما كل المطلوب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $16$ لنحصل على الصورة القياسية</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{16}+\dfrac{y^2}{4}=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد: $x^2$ يبقى فوق $16$، و$\dfrac{4}{16}=\dfrac14$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{x^2}{16}+\dfrac{4y^2}{16}=\dfrac{16}{16} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \dfrac{x^2}{16}+\dfrac{y^2}{4}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$16>4$ فالبؤرتان على $X$: $a^2=16\Rightarrow a=4$، $b^2=4\Rightarrow b=2$، $c^2=16-4=12\Rightarrow c=2\sqrt3$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأكبر $16$ تحت $x^2$، فالرأسان والبؤرتان على $X$. و$\sqrt{12}=\sqrt{4\times3}=2\sqrt3$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(4,0) \)</div><div class="calc-line calc-box">\( V_2(-4,0) \)</div><div class="calc-line calc-box">\( B_1(0,2) \)</div><div class="calc-line calc-box">\( B_2(0,-2) \)</div><div class="calc-line calc-box">\( F_1(2\sqrt3,0) \)</div><div class="calc-line calc-box">\( F_2(-2\sqrt3,0) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الأطوال والاختلاف المركزي</p>
+          <p class="calc-why"><b>لماذا؟</b> نضاعف $a,b,c$ لنجد الأطوال، ثم نختصر $e$ على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=8 \)</div><div class="calc-line calc-box">\( 2b=4 \)</div><div class="calc-line calc-box">\( 2c=4\sqrt3 \)</div><div class="calc-line calc-box">\( e=\dfrac{2\sqrt3}{4}=\dfrac{\sqrt3}{2}\approx0.87 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $e&lt;1$ كما يجب.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">المساحة $A=ab\pi$ والمحيط $P=2\pi\sqrt{\dfrac{a^2+b^2}{2}}$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{16+4}{2}=10$ تحت جذر المحيط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( A=4\times2\times\pi=8\pi \)</div><div class="calc-line calc-box">\( P=2\pi\sqrt{\dfrac{16+4}{2}}=2\sqrt{10}\,\pi \)</div></div>
         </div></li>
       </ol>
@@ -535,26 +752,41 @@
         <button class="neu-btn" data-reveal-steps="steps-pq2">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل ويمر بنقطتي تقاطع المستقيم الذي معادلته $8x+4y=16$ مع المحورين الإحداثيين، وارسمه.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص ورسمه</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> يمر بنقطتي تقاطع المستقيم $8x+4y=16$ مع المحورين، والمركز $(0,0)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $y=0$ على المحور $X$، و$x=0$ على المحور $Y$، ثم الصورة القياسية</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نقطتا التقاطع تعطينا بعدي القطع عن المركز على المحورين، أي $a$ و$b$ مباشرة.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">تقاطع المستقيم مع المحور $X$ (عند $y=0$) ومع المحور $Y$ (عند $x=0$)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=0 \Rightarrow x=2 \;\; (2,0) \)</div><div class="calc-line calc-box">\( x=0 \Rightarrow y=4 \;\; (0,4) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> عند $y=0$: $8x=16$، نقسم على $8$. وعند $x=0$: $4y=16$، نقسم على $4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=0:\quad 8x=16\Rightarrow x=\dfrac{16}{8}=2 \)</div>
+            <div class="calc-line calc-box">\( (2,0) \)</div>
+            <div class="calc-line">\( x=0:\quad 4y=16\Rightarrow y=\dfrac{16}{4}=4 \)</div>
+            <div class="calc-line calc-box">\( (0,4) \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">هاتان النقطتان تقعان على المحورين مباشرة، فهما رأس وقطب القطع؛ بما أن $4>2$ فالمحور الكبير على $Y$</p>
+          <p class="calc-why"><b>لماذا؟</b> القطع الذي مركزه الأصل يقطع المحورين عند الرؤوس والأقطاب فقط. والأبعد عن المركز هو الرأس.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a=4 \)</div><div class="calc-line calc-box">\( b=2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نستخدم الصورة $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$ (بؤرتان على $Y$)</p>
+          <p class="calc-why"><b>لماذا؟</b> $a^2=16$ تحت $y^2$ لأن المحور الكبير على $Y$، و$b^2=4$ تحت $x^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{4}+\dfrac{y^2}{16}=1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=4,\,b=2$، بؤرتان على $Y$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> $c^2=16-4=12$ فتكون البؤرتان $(0,\pm2\sqrt3)$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{4}+\dfrac{y^2}{16}=1$؛ راجع الرسم المجاور. ∎</div>
-      </div><div class="sol-fig" id="fig-pq2"></div></div>
+      </div><div data-draw="0,3,3,5" class="sol-fig" id="fig-pq2"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -563,26 +795,53 @@
         <button class="neu-btn" data-reveal-steps="steps-pq3">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وبؤرتاه تنتميان إلى المحور $X$، والمسافة بين بؤرتيه تساوي $6$ وحدات ومجموع طولي محوريه يساوي $18$ وحدة، ثم ارسمه.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص ورسمه</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $2c=6$ ومجموع طولي المحورين $18$، والبؤرتان على $X$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2=(a-b)(a+b)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لدينا مجموع $a$ و$b$. والفرق بين مربعين يعطينا الفرق $a-b$، ومن المجموع والفرق نجد العددين.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$2c=6 \Rightarrow c=3$، و $2a+2b=18 \Rightarrow a+b=9$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم طرفي كل معادلة على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( c=3 \)</div><div class="calc-line calc-box">\( a+b=9 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة أولى بين $a$ و$b$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">من $c^2=a^2-b^2=(a-b)(a+b)$ نجد $a-b$</p>
+          <p class="calc-why"><b>لماذا؟</b> $c^2=9$ و$a+b=9$، نقسم الطرفين على $9$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 9=(a-b)(9) \Rightarrow a-b=1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة ثانية بين $a$ و$b$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحل النظام $a+b=9,\;a-b=1$ آنياً</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a=5 \)</div><div class="calc-line calc-box">\( b=4 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نجمع المعادلتين فيُختصر $b$: $2a=10$، ثم نعوّض لنجد $b=9-5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (a+b)+(a-b)=9+1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2a=10 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=9-5=4 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب المعادلة</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرتان على $X$ فيوضع $a^2=25$ تحت $x^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{x^2}{25}+\dfrac{y^2}{16}=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=5,\,b=4$، بؤرتان على $X$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> $c=3$ فالبؤرتان $(\pm3,0)$، والمنحني يمر بالرؤوس والأقطاب.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. ∎</div>
-      </div><div class="sol-fig" id="fig-pq3"></div></div>
+      </div><div data-draw="0,0,3,3,5" class="sol-fig" id="fig-pq3"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -591,18 +850,41 @@
         <button class="neu-btn" data-reveal-steps="steps-pq4">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وطول محوره الكبير $20$ وحدة، ومحيط المثلث المحدد ببؤرتيه ونقطة $h(x,y)$ تنتمي للقطع يساوي $32$ وحدة، إذا علمت أن بؤرتيه تنتميان إلى المحور $X$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $2a=20$، ومحيط المثلث $hF_1F_2$ يساوي $32$، والبؤرتان على $X$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\overline{hF_1}+\overline{hF_2}=2a$، و$b^2=a^2-c^2$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> ضلعا المثلث المنطلقان من $h$ مجموعهما $2a$ أينما وقعت $h$ على القطع، فلا نحتاج معرفة موقعها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$2a=20 \Rightarrow a=10$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم $20$ على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a=10 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">محيط المثلث $= \overline{hF_1}+\overline{hF_2}+\overline{F_1F_2} = 2a+2c$ (لأن مجموع البعدين لأي نقطة على القطع يساوي $2a$ دوماً)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 20+2c=32 \Rightarrow c=6 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $20$ من الطرفين ثم نقسم على $2$. والضلع الثالث هو المسافة بين البؤرتين $2c$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \overline{hF_1}+\overline{hF_2}+\overline{F_1F_2}=2a+2c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 20+2c=32 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2c=12 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c=6 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$b^2=a^2-c^2=100-36=64$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $100$ تحت $x^2$ لأن البؤرتين على $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{100}+\dfrac{y^2}{64}=1 \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نحسب محيط المثلث</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2a+2c=20+12=32 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{100}+\dfrac{y^2}{64}=1$. ∎</div>
@@ -614,26 +896,36 @@
         <button class="neu-btn" data-reveal-steps="steps-pq5">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وطول محوره الصغير المنطبق على المحور $Y$ يساوي $6$ وحدات ويمر بالنقطة $(5,0)$، وارسمه.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص ورسمه</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> المحور الصغير على $Y$ وطوله $6$، ويمر بالنقطة $(5,0)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> طول المحور الصغير $2b$، والرأسان $(\pm a,0)$ عندما يكون المحور الكبير على $X$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحتاج $a$ و$b$ فقط، والسؤال يعطي كل واحد منهما مباشرة.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المحور الصغير منطبق على $Y$ ⟵ المحور الكبير على $X$ (بؤرتاه على $X$)؛ $2b=6 \Rightarrow b=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> المحوران متعامدان، فإذا كان الصغير على $Y$ فالكبير على $X$. ثم نقسم $6$ على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( b=3 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">النقطة $(5,0)$ تقع على المحور $X$ عند $y=0$، فهي أحد الرأسين $V(\pm a,0)$</p>
+          <p class="calc-why"><b>لماذا؟</b> القطع يقطع المحور $X$ في رأسيه فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a=5 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بؤرتا القطع على $X$ فنستخدم $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $5^2=25$ تحت $x^2$، و$3^2=9$ تحت $y^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{25}+\dfrac{y^2}{9}=1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=5,\,b=3$، بؤرتان على $X$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> $c^2=25-9=16$ فتكون البؤرتان $(\pm4,0)$.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$؛ راجع الرسم المجاور. ∎</div>
-      </div><div class="sol-fig" id="fig-pq5"></div></div>
+      </div><div data-draw="0,3,3,5" class="sol-fig" id="fig-pq5"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -642,26 +934,37 @@
         <button class="neu-btn" data-reveal-steps="steps-pq6">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وإحدى بؤرتيه هي بؤرة القطع المكافئ الذي معادلته $x^2=8y$، وطول محوره الكبير يساوي $16$ وحدة، ثم ارسمه.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص ورسمه</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> إحدى بؤرتيه بؤرة $x^2=8y$، وطول محوره الكبير $16$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بؤرة $x^2=4ay$ هي $(0,a)$، ثم $b^2=a^2-c^2$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> القطع المكافئ يعطينا البؤرة، أي $c$ للقطع الناقص والمحور الذي تقع عليه.</p>
+      </div>
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بؤرة القطع المكافئ $x^2=8y$: نقارن مع $x^2=4ay$</p>
+          <p class="calc-why"><b>لماذا؟</b> نساوي المعاملين ونقسم على $4$. و$a$ هنا خاص بالقطع المكافئ وليس $a$ القطع الناقص.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 4a=8 \Rightarrow a=2 \Rightarrow \text{بؤرة المكافئ}=F(0,2) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إذن بؤرة القطع الناقص $(0,2)$ تقع على المحور $Y$، فـ $c=2$ لهذا القطع؛ وطول محوره الكبير $2a=16 \Rightarrow a=8$</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرة $(0,2)$ على $Y$ وتبعد وحدتين عن المركز. ثم نقسم $16$ على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( c=2 \)</div><div class="calc-line calc-box">\( a=8 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا $a$ و$c$ وبقي $b$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$b^2=a^2-c^2=64-4=60$؛ بؤرتا القطع الناقص على $Y$ فنستخدم $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $64$ تحت $y^2$ لأن البؤرتين على $Y$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{60}+\dfrac{y^2}{64}=1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرسم:</b> $a=8,\,b=2\sqrt{15}\approx7.75$، بؤرتان على $Y$؛ نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونصل بمنحنٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> $a$ و$b$ متقاربان جداً، لذلك يظهر القطع قريباً من الدائرة.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{60}+\dfrac{y^2}{64}=1$. ∎</div>
-      </div><div class="sol-fig" id="fig-pq6"></div></div>
+      </div><div data-draw="0,1,3,5" class="sol-fig" id="fig-pq6"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -670,21 +973,31 @@
         <button class="neu-btn" data-reveal-steps="steps-pq7">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة القطع الناقص الذي مركزه نقطة الأصل وبؤرتاه تنتميان إلى المحور $Y$ وطول محوره الكبير يساوي $6$ وحدات، والبعد بين بؤرتيه يساوي $4$ وحدات.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة القطع الناقص</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $2a=6$ و$2c=4$، والبؤرتان على $Y$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $c^2=a^2-b^2$، والمعادلة $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المعادلة تحتاج $a^2$ و$b^2$. الأول من طول المحور، والثاني من العلاقة بعد معرفة $c$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-pq7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">من طول المحور الكبير نستخرج $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على $2$ ثم نربّع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=6 \Rightarrow a=3 \Rightarrow a^2=9 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">من البعد بين البؤرتين نستخرج $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على $2$ ثم نربّع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2c=4 \Rightarrow c=2 \Rightarrow c^2=4 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نستخرج $b^2$ من العلاقة الأساسية $c^2=a^2-b^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نرتب العلاقة ليبقى $b^2$ وحده في طرف.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( b^2=a^2-c^2=9-4=5 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">بما أن البؤرتين تنتميان إلى المحور $Y$، يكون المحور الكبير على $Y$؛ نكتب المعادلة بالصورة $\dfrac{x^2}{b^2}+\dfrac{y^2}{a^2}=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الأكبر $9$ يوضع تحت $y^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{5}+\dfrac{y^2}{9}=1 \)</div></div>
         </div></li>
       </ol>
