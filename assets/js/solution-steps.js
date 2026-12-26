@@ -99,7 +99,7 @@ function solution(open){
     open.textContent=on?"إخفاء الحل":showText;open.setAttribute("aria-expanded",on);
     steps.forEach(function(x,i){x.classList.toggle("later",i>=k);x.classList.toggle("now",n>1&&i===k-1);});
     if(n>1){
-      count.textContent=k===n?"اكتمل الحل ("+n+" خطوات)":"الخطوة "+k+" من "+n;prev.disabled=k<=1;next.disabled=whole.disabled=k===n;
+      count.textContent=k===n?"اكتمل الحل":"الخطوة "+k+" من "+n;prev.disabled=k<=1;next.disabled=whole.disabled=k===n;
     }
     if(on)card.dispatchEvent(new CustomEvent("solutionstep",{detail:{k:k,n:n}}));
     later();if(move&&k)show(steps[k-1]);
