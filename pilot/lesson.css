@@ -53,7 +53,7 @@ body,body:has(.book-bar){background:var(--desk);padding-bottom:62px}
 .site-header .neu-icon-btn{background:var(--leather);color:var(--cream);border-color:var(--gold);box-shadow:none}
 main.container{box-sizing:border-box;max-width:none;min-height:calc(100vh - 124px);padding:.9rem 1rem 1.6rem;background:var(--bg)}
 .fade-up{opacity:1!important;transform:none!important}
-.pg{display:grid;gap:14px}.cols,.side{display:contents}.pg>*{margin:0!important;min-width:0}
+.pg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.cols,.side{display:contents}.cols>*,.side>*{min-width:0}.pg>*{margin:0!important;min-width:0}
 .pg-title{font-size:1.65rem;font-weight:900;line-height:1.5;text-align:center;color:var(--text-primary)}
 .pg-title::after{content:"";display:block;height:2px;margin-top:.2rem;background:linear-gradient(90deg,transparent,var(--gold) 30% 70%,transparent)}
 .pg .hero{padding:.7rem 1rem!important;border:1.5px solid var(--gold);text-align:start}

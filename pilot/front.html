@@ -296,7 +296,7 @@ var SHAPE={
   var x=-1.6*Math.sin(2*Math.PI*k),m=-2*x,d="",i,q=function(a,b){return (92+30*a).toFixed(1)+" "+(108-20*b).toFixed(1);},e=1/Math.sqrt(1+sq(m)*4/9);
   for(i=-20;i<=20;i++)d+=(i>-20?"L":"M")+q(i/10,4-sq(i/10));
   return axes(8,164,6,120,92,108)+L(d,2.4)+'<g class="hi">'+L("M"+q(x-e*1.1,4-x*x-m*e*1.1)+"L"+q(x+e*1.1,4-x*x+m*e*1.1),2.2)+'</g><circle class="hi" cx="'+(92+30*x)+'" cy="'+(108-20*(4-x*x))+'" r="3.8" fill="currentColor"/>'+
-   Tx(140,40,"y = 4 − x²")+Tx(92,136,k?"m = "+(Math.abs(m)<.05?"0":m.toFixed(1).replace("-","−")):"f ′(x) = 0");}},
+   Tx(142,24,"y = 4 − x²")+Tx(92,136,k?"m = "+(Math.abs(m)<.05?"0":m.toFixed(1).replace("-","−")):"f ′(x) = 0");}},
  ellipse:{box:"0 0 170 140",ms:8000,draw:function(k){ /* the two distances always add up to 2a */
   var a=2*Math.PI*k+1.1,x=85+62*Math.cos(a),y=60-38*Math.sin(a);
   return '<ellipse cx="85" cy="60" rx="62" ry="38" '+G+'stroke-width="2.4"/>'+L("M14 60H156",.8,'stroke-dasharray="3 4"')+'<g class="hi">'+L("M36 60L"+x+" "+y+"L134 60",1.8)+'</g><circle cx="36" cy="60" r="3" fill="currentColor"/><circle cx="134" cy="60" r="3" fill="currentColor"/><circle class="hi" cx="'+x+'" cy="'+y+'" r="4" fill="currentColor"/>'+
