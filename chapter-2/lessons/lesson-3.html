@@ -65,30 +65,52 @@
           <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا المستقيم الذي نقيس منه $\overline{PM}$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نأخذ أية نقطة $P(x,y)$ على القطع وننزل $\overline{MP}$ عموداً على الدليل، وحسب التعريف $\overline{PF}=\overline{PM}$</p>
-          <p class="calc-why"><b>لماذا؟</b> $M$ تحت $P$ مباشرة على الدليل فإحداثياها $(x,-3)$. وطرح $-3$ يصبح $y+3$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{(x-0)^2+(y-3)^2} = \sqrt{(x-x)^2+(y+3)^2} \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة فيها $x$ و$y$ فقط.</p>
+          <p class="calc-note">نأخذ نقطة $P(x,y)$ على القطع وننزل العمود $\overline{MP}$ على الدليل</p>
+          <p class="calc-why"><b>لماذا؟</b> هذا هو تعريف القطع المكافئ. و$M$ تحت $P$ مباشرة على الدليل فإحداثياها $(x,-3)$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$\overline{PF}=\overline{PM}$</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نربّع الطرفين ونبسّط</p>
-          <p class="calc-why"><b>لماذا؟</b> التربيع يزيل الجذرين. ثم نطرح $y^2$ و$9$ من الطرفين، وننقل $-6y$ فيصبح $+6y$.</p>
+          <p class="calc-note">نكتب البعدين بقانون المسافة</p>
+          <p class="calc-why"><b>لماذا؟</b> طرح $-3$ يصبح $y+3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \sqrt{(x-0)^2+(y-3)^2} = \sqrt{(x-x)^2+(y+3)^2} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة فيها $x$ و$y$ فقط.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نربّع الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> التربيع يزيل الجذرين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2+(y-3)^2=(y+3)^2 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نفكّ الأقواس</p>
+          <div class="calc-flow">
             <div class="calc-line">\( x^2+y^2-6y+9=y^2+6y+9 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نحذف الحدود المشتركة</p>
+          <p class="calc-why"><b>لماذا؟</b> $y^2$ و$9$ موجودان في الطرفين.</p>
+          <div class="calc-flow">
             <div class="calc-line">\( x^2-6y=6y \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">ننقل $-6y$ إلى الطرف الآخر ونجمع</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( x^2=12y \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذه علاقة تحققها كل نقطة على القطع.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> البؤرة فوق الرأس، والقطع يفتح دائماً نحو بؤرته، فالفتحة إلى الأعلى.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step check"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> النقطة $(6,3)$ تحقق المعادلة لأن $36=12\times3$. نقيس بعديها</p>
           <div class="calc-flow">
             <div class="calc-line">\( \overline{PF}=\sqrt{36+0}=6 \)</div>
@@ -97,7 +119,7 @@
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $x^2=12y$، ومعادلة الدليل $y=-3$. ∎</div>
-      </div><div data-draw="4,8,8,8" class="sol-fig" id="fig-ex1"></div></div>
+      </div><div data-draw="4,4,8,8,8,8,8,8,8" class="sol-fig" id="fig-ex1"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -125,23 +147,39 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{(x-0)^2+(y+\sqrt5)^2} = \sqrt{(x-x)^2+(y-\sqrt5)^2} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نربّع الطرفين ونبسّط</p>
-          <p class="calc-why"><b>لماذا؟</b> $(\sqrt5)^2=5$ في الطرفين فيُختصر، ومثله $y^2$. ثم ننقل $2\sqrt5y$ فيصبح سالباً: $-2\sqrt5y-2\sqrt5y=-4\sqrt5y$.</p>
+          <p class="calc-note">نربّع الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> التربيع يزيل الجذرين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2+(y+\sqrt5)^2=(y-\sqrt5)^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x^2+y^2+2\sqrt5y+5=y^2-2\sqrt5y+5 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x^2=-4\sqrt5y \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+          <p class="calc-note">نفكّ الأقواس</p>
+          <p class="calc-why"><b>لماذا؟</b> $(\sqrt5)^2=5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2+y^2+2\sqrt5y+5=y^2-2\sqrt5y+5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نحذف الحدود المشتركة</p>
+          <p class="calc-why"><b>لماذا؟</b> $y^2$ و$5$ موجودان في الطرفين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2+2\sqrt5\,y=-2\sqrt5\,y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">ننقل $2\sqrt5\,y$ إلى الطرف الآخر ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2=-4\sqrt5y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> البؤرة تحت الرأس، فالفتحة إلى الأسفل. وهذا يوافق الإشارة السالبة في المعادلة.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $x^2=-4\sqrt5\,y$، ومعادلة الدليل $y=\sqrt5$. ∎</div>
-      </div><div data-draw="4,8,8,8" class="sol-fig" id="fig-ex2"></div></div>
+      </div><div data-draw="4,8,8,8,8,8,8" class="sol-fig" id="fig-ex2"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -169,21 +207,32 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{(x+2\sqrt3)^2+y^2} = \sqrt{(x-2\sqrt3)^2+(y-y)^2} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نربّع الطرفين ونبسّط</p>
-          <p class="calc-why"><b>لماذا؟</b> نربّع: $(2\sqrt3)^2=12$ والحد الأوسط $2\times2\sqrt3\,x=4\sqrt3\,x$. نطرح $x^2$ و$12$ من الطرفين، ثم ننقل $4\sqrt3x$ فيصبح سالباً.</p>
+          <p class="calc-note">نربّع الطرفين ونفكّ الأقواس</p>
+          <p class="calc-why"><b>لماذا؟</b> $(2\sqrt3)^2=12$، والحد الأوسط $2\times2\sqrt3x=4\sqrt3x$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2+4\sqrt3x+12+y^2=x^2-4\sqrt3x+12 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( y^2=-8\sqrt3x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+          <p class="calc-note">نحذف الحدود المشتركة</p>
+          <p class="calc-why"><b>لماذا؟</b> $x^2$ و$12$ موجودان في الطرفين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4\sqrt3\,x+y^2=-4\sqrt3\,x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">ننقل $4\sqrt3\,x$ إلى الطرف الآخر ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y^2=-8\sqrt3x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> البؤرة يسار الرأس، فالفتحة إلى اليسار.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $y^2=-8\sqrt3\,x$، ومعادلة الدليل $x=2\sqrt3$. ∎</div>
-      </div><div data-draw="4,8,8,8" class="sol-fig" id="fig-ex3"></div></div>
+      </div><div data-draw="4,8,8,8,8,8" class="sol-fig" id="fig-ex3"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -211,19 +260,30 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{(x-1)^2+y^2} = \sqrt{(x+1)^2+(y-y)^2} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نربّع الطرفين ونبسّط</p>
-          <p class="calc-why"><b>لماذا؟</b> نطرح $x^2$ و$1$ من الطرفين، ثم ننقل $-2x$ فيصبح $+2x$: $2x+2x=4x$.</p>
+          <p class="calc-note">نربّع الطرفين ونفكّ الأقواس</p>
+          <p class="calc-why"><b>لماذا؟</b> التربيع يزيل الجذرين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-2x+1+y^2=x^2+2x+1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( y^2=4x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+          <p class="calc-note">نحذف الحدود المشتركة</p>
+          <p class="calc-why"><b>لماذا؟</b> $x^2$ و$1$ موجودان في الطرفين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -2x+y^2=2x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">ننقل $-2x$ إلى الطرف الآخر ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y^2=4x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> البؤرة يمين الرأس، فالفتحة إلى اليمين.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step check"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> النقطة $(1,2)$ تحقق المعادلة لأن $4=4\times1$. نقيس بعديها</p>
           <div class="calc-flow">
             <div class="calc-line">\( \overline{PF}=\sqrt{0+4}=2 \)</div>
@@ -232,7 +292,7 @@
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $y^2=4x$، ومعادلة الدليل $x=-1$. ∎</div>
-      </div><div data-draw="4,8,8,8" class="sol-fig" id="fig-ex4"></div></div>
+      </div><div data-draw="4,8,8,8,8,8,8" class="sol-fig" id="fig-ex4"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -367,15 +427,25 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( a=\dfrac{1}{2\sqrt2} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض ونبسّط</p>
-          <p class="calc-why"><b>لماذا؟</b> نختصر $\dfrac42=2$، ثم $\dfrac{2}{\sqrt2}=\dfrac{\sqrt2\times\sqrt2}{\sqrt2}=\sqrt2$.</p>
+          <p class="calc-note">نعوّض قيمة $a$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x^2=-\dfrac{4}{2\sqrt2}y \Rightarrow x^2=-\dfrac{2}{\sqrt2}y \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x^2=-\sqrt2\,y \)</div>
+            <div class="calc-line">\( x^2=-\dfrac{4}{2\sqrt2}y \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نختصر $\dfrac42$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2=-\dfrac{2}{\sqrt2}y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نبسّط الجذر في المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2}{\sqrt2}=\dfrac{\sqrt2\times\sqrt2}{\sqrt2}=\sqrt2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2=-\sqrt2\,y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكتب معادلة الدليل</p>
           <p class="calc-why"><b>لماذا؟</b> البؤرة تحت الرأس، فالدليل فوقه.</p>
           <div class="calc-flow">
@@ -402,22 +472,40 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex9">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">معادلة الدليل $3-2y=0 \Rightarrow y=\dfrac32$، إذن البؤرة $F\!\left(0,-\dfrac32\right)$ (الجزء السالب من $Y$) فنستخدم $x^2=-4ay$</p>
-          <p class="calc-why"><b>لماذا؟</b> نرتب معادلة الدليل ليبقى $y$ وحده: ننقل $3$ ثم نقسم الطرفين على $-2$. الدليل فوق الرأس فالبؤرة تحته.</p>
+          <p class="calc-note">ننقل $3$ إلى الطرف الآخر في معادلة الدليل</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد $y$ وحده.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3-2y=0 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( -2y=-3 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $-2$</p>
+          <div class="calc-flow">
             <div class="calc-line">\( \dfrac{-2y}{-2}=\dfrac{-3}{-2} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( y=\dfrac32 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجد البؤرة وقيمة $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> الدليل فوق الرأس، فالبؤرة تحته وعلى البعد نفسه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$F\!\left(0,-\dfrac32\right)$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( a=\dfrac32 \)</div>
           </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نختار الصورة القياسية</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرة على الجزء السالب من $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2=-4ay \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الفتحة إلى الأسفل و$a=\dfrac32$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$</p>
           <p class="calc-why"><b>لماذا؟</b> $4\times\dfrac32=6$، والإشارة سالبة لأن الفتحة إلى الأسفل.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x^2=-4\left(\dfrac32\right)y \Rightarrow x^2=-6y \)</div></div>
@@ -440,21 +528,39 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex10">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">معادلة الدليل $5x+2=0 \Rightarrow x=-\dfrac25$، إذن البؤرة $F\!\left(\dfrac25,0\right)$ (الجزء الموجب من $X$) فنستخدم $y^2=4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> نطرح $2$ من الطرفين ثم نقسم على $5$ ليبقى $x$ وحده. الدليل يسار الرأس فالبؤرة يمينه.</p>
+          <p class="calc-note">ننقل $2$ إلى الطرف الآخر في معادلة الدليل</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد $x$ وحده.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 5x+2=0 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( 5x=-2 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $5$</p>
+          <div class="calc-flow">
             <div class="calc-line">\( \dfrac{5x}{5}=\dfrac{-2}{5} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( x=-\dfrac25 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجد البؤرة وقيمة $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> الدليل يسار الرأس، فالبؤرة يمينه وعلى البعد نفسه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$F\!\left(\dfrac25,0\right)$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( a=\dfrac25 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نختار الصورة القياسية</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرة على الجزء الموجب من $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y^2=4ax \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$</p>
           <p class="calc-why"><b>لماذا؟</b> $4\times\dfrac25=\dfrac85$، والإشارة موجبة لأن الفتحة إلى اليمين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y^2=4\left(\dfrac25\right)x \Rightarrow y^2=\dfrac85x \)</div></div>
@@ -482,9 +588,25 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( x=-7 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">البؤرة تنتمي للجزء الموجب من $X$ (مقابل دليل سالب)، فنستخدم $y^2=4ax$ مع $a=7$</p>
-          <p class="calc-why"><b>لماذا؟</b> $x=-a=-7$ يعني $a=7$. والدليل يسار الرأس فالفتحة إلى اليمين.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y^2=4(7)x \Rightarrow y^2=28x \)</div></div>
+          <p class="calc-note">نختار الصورة القياسية ونحدد $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> الدليل يسار الرأس فالفتحة إلى اليمين، و$x=-a=-7$ يعني $a=7$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y^2=4ax \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=7 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض قيمة $a$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y^2=4(7)x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y^2=28x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $y^2=28x$. ∎</div>
@@ -509,9 +631,26 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( y=\dfrac{\sqrt3}{2} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">البؤرة تنتمي للجزء السالب من $Y$ (مقابل دليل موجب)، فنستخدم $x^2=-4ay$ مع $a=\dfrac{\sqrt3}{2}$</p>
-          <p class="calc-why"><b>لماذا؟</b> الدليل فوق الرأس فالفتحة إلى الأسفل. و$4\times\dfrac{\sqrt3}{2}=2\sqrt3$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x^2=(-4)\left(\dfrac{\sqrt3}{2}\right)y \Rightarrow x^2=-2\sqrt3\,y \)</div></div>
+          <p class="calc-note">نختار الصورة القياسية ونحدد $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> الدليل فوق الرأس، فالبؤرة تحته والفتحة إلى الأسفل.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2=-4ay \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=\dfrac{\sqrt3}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض قيمة $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4\times\dfrac{\sqrt3}{2}=2\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2=(-4)\left(\dfrac{\sqrt3}{2}\right)y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2=-2\sqrt3\,y \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $x^2=-2\sqrt3\,y$. ∎</div>
@@ -531,28 +670,41 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex13">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">دليل يوازي $X$ ⟵ البؤرة على $Y$، فالصورة $x^2=-4ay$ (لأن إحداثي $y$ للنقطة سالب)</p>
+          <p class="calc-note">نختار الصورة القياسية</p>
           <p class="calc-why"><b>لماذا؟</b> دليل أفقي يعني أن محور القطع هو $Y$. والنقطة تحت الرأس لأن $y=-2$، فالقطع يفتح إلى الأسفل.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (5)^2=-4a(-2) \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة فيها $a$ فقط.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2=-4ay \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحل لإيجاد $a$</p>
-          <p class="calc-why"><b>لماذا؟</b> $5^2=25$ و$-4\times(-2)=8$. نقسم الطرفين على $8$ ليبقى $a$ وحده.</p>
+          <p class="calc-note">نعوّض النقطة $(5,-2)$</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على القطع فإحداثياها يحققان المعادلة.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (5)^2=-4a(-2) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة فيها $a$ فقط.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب المربع والضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> $-4\times(-2)=8$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 25=8a \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $8$</p>
+          <div class="calc-flow">
             <div class="calc-line">\( \dfrac{25}{8}=\dfrac{8a}{8} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( a=\dfrac{25}{8} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$</p>
           <p class="calc-why"><b>لماذا؟</b> $4\times\dfrac{25}{8}=\dfrac{25}{2}$ بعد الاختصار على $4$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x^2=-4\left(\dfrac{25}{8}\right)y \Rightarrow x^2=-\dfrac{25}{2}y \)</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نعوّض النقطة في المعادلة</p>
           <div class="calc-flow">
             <div class="calc-line">\( -\dfrac{25}{2}\times(-2)=25=5^2 \)</div>
@@ -581,22 +733,26 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( (-1)^2=-4a(-1) \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحل لإيجاد $a$</p>
-          <p class="calc-why"><b>لماذا؟</b> $(-1)^2=1$ و$-4\times(-1)=4$. نقسم الطرفين على $4$.</p>
+          <p class="calc-note">نحسب المربع والضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> $-4\times(-1)=4$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 1=4a \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
             <div class="calc-line">\( \dfrac14=\dfrac{4a}{4} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( a=\dfrac14 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$</p>
           <p class="calc-why"><b>لماذا؟</b> $4\times\dfrac14=1$، وتبقى الإشارة السالبة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y^2=-4\times\dfrac14x \Rightarrow y^2=-x \)</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نعوّض النقطة في المعادلة</p>
           <div class="calc-flow">
             <div class="calc-line">\( (-1)^2=1\,,\qquad -(-1)=1 \)</div>
@@ -620,22 +776,44 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex15">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">النقطتان متناظرتان حول الجزء الموجب من المحور $X$، فالبؤرة تنتمي إليه ونستخدم $y^2=4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> لهما $x$ نفسه موجباً و$y$ متعاكس. وتكفي نقطة واحدة لأن مربع $\sqrt2$ ومربع $-\sqrt2$ متساويان.</p>
-          <div class="calc-flow"><div class="calc-line">نعوّض إحدى النقطتين $x=2\sqrt2,\,y=\sqrt2$</div>
-          <div class="calc-line calc-box">\( (\sqrt2)^2=4a\times2\sqrt2 \)</div></div>
+          <p class="calc-note">نختار الصورة القياسية</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطتان لهما $x$ نفسه موجباً و$y$ متعاكس، فهما متناظرتان حول الجزء الموجب من المحور $X$ والبؤرة عليه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y^2=4ax \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحل لإيجاد $a$</p>
-          <p class="calc-why"><b>لماذا؟</b> $(\sqrt2)^2=2$ و$4\times2\sqrt2=8\sqrt2$. نقسم الطرفين على $8\sqrt2$ ثم نختصر على $2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2=8\sqrt2\,a \Rightarrow a=\dfrac{2}{8\sqrt2}=\dfrac{1}{4\sqrt2} \)</div></div>
+          <p class="calc-note">نعوّض إحدى النقطتين: $x=2\sqrt2,\,y=\sqrt2$</p>
+          <p class="calc-why"><b>لماذا؟</b> تكفي نقطة واحدة لأن مربع $\sqrt2$ ومربع $-\sqrt2$ متساويان.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (\sqrt2)^2=4a\times2\sqrt2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب المربع والضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> $(\sqrt2)^2=2$ و$4\times2\sqrt2=8\sqrt2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2=8\sqrt2\,a \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $8\sqrt2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a=\dfrac{2}{8\sqrt2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نختصر الكسر على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=\dfrac{1}{4\sqrt2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$</p>
           <p class="calc-why"><b>لماذا؟</b> $4$ في البسط مع $4$ في المقام تُختصر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y^2=4\times\dfrac{1}{4\sqrt2}x \Rightarrow y^2=\dfrac{x}{\sqrt2} \)</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نعوّض $x=2\sqrt2$ في المعادلة</p>
           <div class="calc-flow">
             <div class="calc-line">\( y^2=\dfrac{2\sqrt2}{\sqrt2}=2=(\sqrt2)^2 \)</div>
@@ -660,21 +838,35 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex16">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نرتّب المعادلة (نضرب الطرفين بـ 8)</p>
-          <p class="calc-why"><b>لماذا؟</b> ننقل حد $y^2$ إلى الطرف الآخر، ثم نضرب الطرفين في $8$ لإزالة الكسر.</p>
+          <p class="calc-note">ننقل حد $y^2$ إلى الطرف الآخر</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x-\dfrac18y^2=0 \Rightarrow x=\dfrac18y^2 \quad (\times8) \)</div>
+            <div class="calc-line">\( x-\dfrac18y^2=0 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( y^2=8x \)</div>
+            <div class="calc-line">\( x=\dfrac18y^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بالمقارنة مع $y^2=4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> معامل $x$ في معادلتنا $8$ وفي القياسية $4a$، فهما متساويان. نقسم الطرفين على $4$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 4a=8 \Rightarrow a=2 \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> $a$ يعطي البؤرة والدليل معاً.</p>
+          <p class="calc-note">نضرب الطرفين في $8$</p>
+          <p class="calc-why"><b>لماذا؟</b> لنتخلص من الكسر.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y^2=8x \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">بالمقارنة مع $y^2=4ax$</p>
+          <p class="calc-why"><b>لماذا؟</b> معامل $x$ في معادلتنا $8$ وفي القياسية $4a$، فهما متساويان.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 4a=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=2 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $a$ يعطي البؤرة والدليل معاً.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">البؤرة $F(2,0)$ والدليل $x=-2$؛ نبني جدول قيم من $y^2=8x$</p>
           <p class="calc-why"><b>لماذا؟</b> معامل $x$ موجب فالبؤرة يمين الرأس. ونختار قيماً سهلة لـ $x$: عند $x=2$ يكون $y^2=16$ فيكون $y=\pm4$.</p>
           <div class="neu-inset" style="padding:0;overflow-x:auto;margin-top:.4rem">
@@ -695,7 +887,7 @@
         <span class="icon">💡</span>
         <span><b>ملاحظة:</b> $a$ دائمًا موجبة لأنها بُعد. وللتحقق من الرسم: عند النقطة $P(2,4)$ يكون $\overline{PF}=\overline{PM}=4$.</span>
       </div>
-      </div><div data-draw="1,1,8" class="sol-fig" id="ex16Fig"></div></div>
+      </div><div data-draw="0,1,1,1,8" class="sol-fig" id="ex16Fig"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -720,15 +912,23 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نقارن مع $x^2=-4ay$</p>
-          <p class="calc-why"><b>لماذا؟</b> معامل $y$ هنا $-16$ وفي القياسية $-4a$. نقسم الطرفين على $-4$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( -4a=-16 \Rightarrow a=4 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> معامل $y$ هنا $-16$ وفي القياسية $-4a$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( -4a=-16 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $-4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">البؤرة $F(0,-a)$ والدليل $y=a$ لهذه الصورة</p>
           <p class="calc-why"><b>لماذا؟</b> القطع يفتح إلى الأسفل فالبؤرة تحت الرأس والدليل فوقه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( F(0,-4),\qquad y=4 \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نبني جدول قيم من المعادلة $x^2=-16y \Rightarrow y=-\dfrac{x^2}{16}$</p>
           <p class="calc-why"><b>لماذا؟</b> نختار قيماً يقبل مربعها القسمة على $16$: عند $x=\pm4$ يكون $y=-1$، وعند $x=\pm8$ يكون $y=-4$.</p>
           <div class="neu-inset" style="padding:0;overflow-x:auto;margin-top:.4rem">
@@ -738,13 +938,13 @@
             </table>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> نصل النقاط بمنحنٍ أملس يمر بالرأس ويفتح نحو البؤرة.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F(0,-4)$، الدليل $y=4$، والقطع يفتح نحو الأسفل. ∎</div>
-      </div><div data-draw="1,1,4,5,8" class="sol-fig" id="fig-ex17"></div></div>
+      </div><div data-draw="1,1,1,4,5,8" class="sol-fig" id="fig-ex17"></div></div>
     </div>
   </section>
 
@@ -785,31 +985,40 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نرتّب على الصورة القياسية $x^2=-4y$، فنقارن مع $x^2=-4ay$</p>
-          <p class="calc-why"><b>لماذا؟</b> ننقل $4y$ فتصبح إشارته سالبة، ثم نساوي المعاملين ونقسم على $4$.</p>
+          <p class="calc-note">ننقل $4y$ إلى الطرف الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد $x^2$ وحده.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2+4y=0 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( x^2=-4y \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4a=4 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقارن مع $x^2=-4ay$</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملان متساويان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4a=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكتب البؤرة والدليل</p>
           <p class="calc-why"><b>لماذا؟</b> الإشارة السالبة مع $y$ تعني فتحة إلى الأسفل، فالبؤرة تحت الرأس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(0,-1)\,,\qquad y=1 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F(0,-1)$، الدليل $y=1$. ∎</div>
-      </div><div data-draw="1,4,8" class="sol-fig" id="fig-pq1a"></div></div>
+      </div><div data-draw="0,0,1,4,8" class="sol-fig" id="fig-pq1a"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -827,31 +1036,46 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نرتّب على الصورة القياسية $y^2=6x$، فنقارن مع $y^2=4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> نضيف $6x$ إلى الطرفين، ثم نساوي المعاملين ونقسم على $4$ ونختصر.</p>
+          <p class="calc-note">ننقل $-6x$ إلى الطرف الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد $y^2$ وحده.</p>
           <div class="calc-flow">
             <div class="calc-line">\( y^2-6x=0 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( y^2=6x \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4a=6 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=\dfrac64=\dfrac32 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقارن مع $y^2=4ax$</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملان متساويان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4a=6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a=\dfrac64 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نختصر الكسر</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=\dfrac32 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكتب البؤرة والدليل</p>
           <p class="calc-why"><b>لماذا؟</b> معامل $x$ موجب، ففتحة القطع إلى اليمين والبؤرة يمين الرأس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F\left(\tfrac32,0\right)\,,\qquad x=-\tfrac32 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F\!\left(\tfrac32,0\right)$، الدليل $x=-\tfrac32$. ∎</div>
-      </div><div data-draw="1,4,8" class="sol-fig" id="fig-pq1b"></div></div>
+      </div><div data-draw="0,0,0,1,4,8" class="sol-fig" id="fig-pq1b"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -870,28 +1094,32 @@
       <ol class="steps hidden-steps" id="steps-pq1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقارن مع $x^2=-4ay$</p>
-          <p class="calc-why"><b>لماذا؟</b> نساوي المعاملين ونقسم الطرفين على $4$.</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملان متساويان.</p>
           <div class="calc-flow">
             <div class="calc-line">\( -4a=-24 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $-4$</p>
+          <div class="calc-flow">
             <div class="calc-line">\( \dfrac{-4a}{-4}=\dfrac{-24}{-4} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( a=6 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكتب البؤرة والدليل</p>
           <p class="calc-why"><b>لماذا؟</b> الفتحة إلى الأسفل، فالبؤرة تحت الرأس والدليل فوقه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(0,-6)\,,\qquad y=6 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F(0,-6)$، الدليل $y=6$. ∎</div>
-      </div><div data-draw="1,4,8" class="sol-fig" id="fig-pq1c"></div></div>
+      </div><div data-draw="0,1,4,8" class="sol-fig" id="fig-pq1c"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -910,28 +1138,32 @@
       <ol class="steps hidden-steps" id="steps-pq1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقارن مع $y^2=4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> نساوي المعاملين ونقسم الطرفين على $4$.</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملان متساويان.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 4a=20 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
             <div class="calc-line">\( \dfrac{4a}{4}=\dfrac{20}{4} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( a=5 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكتب البؤرة والدليل</p>
           <p class="calc-why"><b>لماذا؟</b> الفتحة إلى اليمين، فالبؤرة يمين الرأس والدليل يساره.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(5,0)\,,\qquad x=-5 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F(5,0)$، الدليل $x=-5$. ∎</div>
-      </div><div data-draw="1,4,8" class="sol-fig" id="fig-pq1d"></div></div>
+      </div><div data-draw="0,1,4,8" class="sol-fig" id="fig-pq1d"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -949,29 +1181,37 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نقارن مع $x^2=4ay$</p>
-          <p class="calc-why"><b>لماذا؟</b> نكتب $x^2=1y$ حتى يظهر المعامل، ثم نقسم على $4$.</p>
+          <p class="calc-note">نُظهر المعامل</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى نقارن مع الصورة القياسية.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2=1y \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4a=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=\dfrac14 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقارن مع $x^2=4ay$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4a=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=\dfrac14 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكتب البؤرة والدليل</p>
           <p class="calc-why"><b>لماذا؟</b> معامل $y$ موجب، فالفتحة إلى الأعلى والبؤرة فوق الرأس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F\left(0,\tfrac14\right)\,,\qquad y=-\tfrac14 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F\!\left(0,\tfrac14\right)$، الدليل $y=-\tfrac14$. ∎</div>
-      </div><div data-draw="1,4,8" class="sol-fig" id="fig-pq1e"></div></div>
+      </div><div data-draw="0,0,1,4,8" class="sol-fig" id="fig-pq1e"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -989,33 +1229,45 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq1f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نرتّب على الصورة القياسية $x^2=-y$، فنقارن مع $x^2=-4ay$</p>
-          <p class="calc-why"><b>لماذا؟</b> نضيف $x^2$ إلى الطرفين فيصبح موجباً وحده في طرف.</p>
+          <p class="calc-note">ننقل $-x^2$ إلى الطرف الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> فيصبح موجباً وحده في طرف.</p>
           <div class="calc-flow">
             <div class="calc-line">\( -x^2-y=0 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( -y=x^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x^2=-1y \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4a=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=\dfrac14 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نكتب المعادلة بالصورة القياسية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2=-1y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقارن مع $x^2=-4ay$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4a=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=\dfrac14 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكتب البؤرة والدليل</p>
           <p class="calc-why"><b>لماذا؟</b> معامل $y$ سالب، فالفتحة إلى الأسفل والبؤرة تحت الرأس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F\left(0,-\tfrac14\right)\,,\qquad y=\tfrac14 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني؛ وعند أية نقطة $P$ عليه يكون $\overline{PF}=\overline{PM}$</p>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نعيّن الرأس $O$ والبؤرة $F$ والدليل، ثم نرسم المنحني</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ البؤرة $F\!\left(0,-\tfrac14\right)$، الدليل $y=\tfrac14$. ∎</div>
-      </div><div data-draw="1,4,8" class="sol-fig" id="fig-pq1f"></div></div>
+      </div><div data-draw="0,0,0,1,4,8" class="sol-fig" id="fig-pq1f"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -1038,16 +1290,20 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض $(2,1)$</p>
-          <p class="calc-why"><b>لماذا؟</b> $2^2=4$. نقسم الطرفين على $4$.</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على القطع فإحداثياها يحققان المعادلة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2)^2=4a(1) \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( 4=4a \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$ في المعادلة</p>
           <p class="calc-why"><b>لماذا؟</b> $a$ هو المجهول الوحيد في الصورة القياسية.</p>
           <div class="calc-flow">
@@ -1056,7 +1312,7 @@
             <div class="calc-line calc-box">\( x^2=4y \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نعوّض النقطة الثانية $(-2,1)$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (-2)^2=4=4(1) \)</div>
@@ -1080,20 +1336,33 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">رأس القطع نقطة الأصل وبؤرته على المحور $X$، فالصورتان الممكنتان هما $y^2=4ax$ (فتحة يمين) أو $y^2=-4ax$ (فتحة يسار)؛ بما أن النقطة التي يمر بها القطع إحداثيها السيني سالب ($x=-3$)، فلا بد أن يفتح القطع نحو اليسار</p>
-          <p class="calc-why"><b>لماذا؟</b> القطع لا يمر بنقاط في الجهة المعاكسة لفتحته، فالنقطة ذات $x$ السالب تعني فتحة إلى اليسار.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y^2=-4ax \)</div></div>
+          <p class="calc-note">نحدد جهة الفتحة ونختار الصورة القياسية</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرة على المحور $X$، فالفتحة يميناً أو يساراً. والنقطة $(-3,\sqrt2)$ في الجهة السالبة، والقطع لا يمر بنقاط في الجهة المعاكسة لفتحته، فالفتحة إلى اليسار.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y^2=-4ax \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض إحداثيي النقطة $(-3,\sqrt2)$ في هذه الصورة لإيجاد $a$</p>
-          <p class="calc-why"><b>لماذا؟</b> $-4\times(-3)=12$ و$(\sqrt2)^2=2$. نقسم الطرفين على $12$ ونختصر.</p>
+          <p class="calc-note">نعوّض إحداثيي النقطة $(-3,\sqrt2)$</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على القطع فإحداثياها يحققان المعادلة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (\sqrt2)^2=-4a(-3) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( 2=12a \Rightarrow a=\dfrac16 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب المربع والضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> $-4\times(-3)=12$ و$(\sqrt2)^2=2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2=12a \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $12$ ونختصر</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=\dfrac16 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$ في $y^2=-4ax$</p>
           <p class="calc-why"><b>لماذا؟</b> $4\times\dfrac16=\dfrac46=\dfrac23$، وتبقى الإشارة السالبة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y^2=-4\left(\dfrac16\right)x \Rightarrow y^2=-\dfrac23x \)</div></div>
@@ -1193,22 +1462,30 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">قطع مكافئ رأسه نقطة الأصل ومحوره أحد المحورين الإحداثيين له صورتان ممكنتان فقط: $y^2=kx$ أو $x^2=my$. نختبر الصورة الأولى بتعويض النقطتين وحساب النسبة $k=y^2/x$</p>
-          <p class="calc-why"><b>لماذا؟</b> لو كان $y^2=kx$ صحيحاً لكانت $\dfrac{y^2}{x}$ ثابتة عند كل نقطة على القطع.</p>
+          <p class="calc-note">نختبر الصورة الأولى $y^2=kx$: نحسب $k=\dfrac{y^2}{x}$ للنقطتين</p>
+          <p class="calc-why"><b>لماذا؟</b> الرأس في الأصل والمحور أحد المحورين الإحداثيين، فلا توجد إلا صورتان: $y^2=kx$ أو $x^2=my$. ولو كانت الأولى صحيحة لكانت النسبة ثابتة.</p>
           <div class="calc-flow">
             <div class="calc-line">للنقطة $(-3,-4)$: \( k=\dfrac{(-4)^2}{-3}=-\dfrac{16}{3} \)</div>
+            <div class="calc-arrow">↓</div>
             <div class="calc-line">للنقطة $(-2,3)$: \( k=\dfrac{(3)^2}{-2}=-\dfrac{9}{2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">النسبتان غير متساويتين $\left(-\dfrac{16}{3}\neq-\dfrac{9}{2}\right)$، إذن الصورة $y^2=kx$ لا تحقق النقطتين معاً؛ نختبر الصورة الثانية بحساب $m=x^2/y$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{16}{3}\approx5.33$ و$\dfrac92=4.5$ مختلفتان، فننتقل إلى الاحتمال الثاني بالطريقة نفسها.</p>
+          <p class="calc-note">نستنتج: النسبتان مختلفتان</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{16}{3}\approx5.33$ و$\dfrac92=4.5$، فالصورة الأولى لا تحقق النقطتين معاً.</p>
           <div class="calc-flow">
-            <div class="calc-line">للنقطة $(-3,-4)$: \( m=\dfrac{(-3)^2}{-4}=-\dfrac{9}{4} \)</div>
-            <div class="calc-line">للنقطة $(-2,3)$: \( m=\dfrac{(-2)^2}{3}=\dfrac{4}{3} \)</div>
+            <div class="calc-line">\( -\dfrac{16}{3}\neq-\dfrac92 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نختبر الصورة الثانية $x^2=my$: نحسب $m=\dfrac{x^2}{y}$</p>
+          <div class="calc-flow">
+            <div class="calc-line">للنقطة $(-3,-4)$: \( m=\dfrac{(-3)^2}{-4}=-\dfrac{9}{4} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">للنقطة $(-2,3)$: \( m=\dfrac{(-2)^2}{3}=\dfrac{4}{3} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">النسبتان أيضاً غير متساويتين</p>
           <p class="calc-why"><b>لماذا؟</b> إحدى النسبتين سالبة والأخرى موجبة: النقطة الأولى تحت الرأس والثانية فوقه، والقطع لا يفتح إلى الجهتين معاً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( -\dfrac94 \neq \dfrac43 \)</div></div>

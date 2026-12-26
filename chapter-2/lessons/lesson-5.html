@@ -67,33 +67,58 @@
     <div class="sol-split"><div class="sol-main">
     <ol class="steps hidden-steps" id="deriv-hyp-x" style="margin-top:1rem">
       <li class="step"><span class="step-dot">1</span><div class="step-body">
-        <p class="calc-note">نطبّق قانون المسافة، ونعزل أحد الجذرين ثم نربّع الطرفين مرتين متتاليتين (بنفس أسلوب القطع الناقص)</p>
-          <p class="calc-why"><b>لماذا؟</b> التعريف هنا فيه فرق البعدين لا مجموعهما، والإشارة $\pm$ تشمل فرعي القطع. ونعزل جذراً قبل التربيع كما فعلنا في القطع الناقص.</p>
-        <div class="calc-flow">
-          <div class="calc-line">\( d_1-d_2=\pm2a \Rightarrow \sqrt{(x-c)^2+y^2}=\pm2a+\sqrt{(x+c)^2+y^2} \)</div>
-          <div class="calc-arrow">↓ نربّع، نحذف $y^2$ المشتركة، ونفتح الأقواس</div>
-          <div class="calc-line">\( -4xc-4a^2 = \pm4a\sqrt{(x+c)^2+y^2} \)</div>
-        </div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي جذر واحد فقط.</p>
+          <p class="calc-note">نكتب تعريف القطع الزائد</p>
+          <p class="calc-why"><b>لماذا؟</b> هنا فرق البعدين لا مجموعهما، والإشارة $\pm$ تشمل فرعي القطع.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( d_1-d_2=\pm2a \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-        <p class="calc-note">نقسم على $-4$ ثم نربّع الطرفين مرة ثانية ونبسّط</p>
-          <p class="calc-why"><b>لماذا؟</b> التربيع الثاني يزيل الجذر الأخير، ومربع $\pm$ موجب في الحالتين.</p>
-        <div class="calc-flow">
-          <div class="calc-line">\( xc+a^2 = \pm a\sqrt{(x+c)^2+y^2} \)</div>
-          <div class="calc-arrow">↓ نربّع، نحذف $2a^2xc$ المشتركة</div>
-          <div class="calc-line calc-box">\( x^2(a^2-c^2)+a^2y^2 = a^2(a^2-c^2) \quad \cdots(1) \)</div>
-        </div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> وصلنا إلى المعادلة (1) نفسها التي ظهرت في القطع الناقص.</p>
+          <p class="calc-note">نطبّق قانون المسافة ونعزل أحد الجذرين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{(x-c)^2+y^2}=\pm2a+\sqrt{(x+c)^2+y^2} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-        <p class="calc-note">من الشكل الهندسي نلاحظ أن $c>a>0$ دائماً في القطع الزائد، وبالتالي $a^2-c^2<0$؛ نفرض $b^2=c^2-a^2$ أي $a^2-c^2=-b^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> الفرق الوحيد عن القطع الناقص أن $c$ أكبر من $a$، فالمقدار $a^2-c^2$ سالب. لذلك نضع $b^2=c^2-a^2$.</p>
-        <div class="calc-flow">
-          <div class="calc-line">\( -x^2b^2+a^2y^2 = -a^2b^2 \)</div>
-          <div class="calc-arrow">↓ نقسم الطرفين على $-a^2b^2$</div>
-          <div class="calc-line calc-box">\( \dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1 \quad \cdots (7\text{-}2) \)</div>
-        </div>
+          <p class="calc-note">نربّع الطرفين ونحذف الحدود المشتركة</p>
+          <p class="calc-why"><b>لماذا؟</b> كما فعلنا في القطع الناقص.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -4xc-4a^2 = \pm4a\sqrt{(x+c)^2+y^2} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي جذر واحد فقط.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $-4$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( xc+a^2 = \pm a\sqrt{(x+c)^2+y^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نربّع مرة ثانية ونبسّط</p>
+          <p class="calc-why"><b>لماذا؟</b> التربيع الثاني يزيل الجذر الأخير، ومربع $\pm$ موجب في الحالتين.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2(a^2-c^2)+a^2y^2 = a^2(a^2-c^2) \quad \cdots(1) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> وصلنا إلى المعادلة (1) نفسها التي ظهرت في القطع الناقص.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نفرض $b^2=c^2-a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> في القطع الزائد $c>a>0$ دائماً، فالمقدار $a^2-c^2$ سالب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2-c^2=-b^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض في (1)</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( -x^2b^2+a^2y^2 = -a^2b^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $-a^2b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1 \quad \cdots (7\text{-}2) \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> تظهر إشارة الطرح في المعادلة، والعلاقة $c^2=a^2+b^2$.</p>
         </div></li>
       </ol>
@@ -148,56 +173,84 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex25">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بالمقارنة مع $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ (بؤرتان على $X$)</p>
-          <p class="calc-why"><b>لماذا؟</b> $a^2$ هو مقام الحد الموجب دائماً، حتى لو كان أصغر من $b^2$. والحد الموجب هنا فيه $x$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a^2=16\Rightarrow a=4 \)</div><div class="calc-line calc-box">\( b^2=36\Rightarrow b=6 \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> المحور الحقيقي على $X$.</p>
+          <p class="calc-note">نقارن مع $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$: مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى لو كان أصغر من $b^2$. والحد الموجب فيه $x$، فالبؤرتان على $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a^2=16 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=4 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( b^2=36 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=6 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المحور الحقيقي على $X$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note"><b>المركز:</b> لا توجد حدود من الدرجة الأولى في $x,y$ في المعادلة، إذن المركز نقطة الأصل</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C(0,0) \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> من المركز نقيس كل المسافات الباقية.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note"><b>الرأسان:</b> على المحور الحقيقي ($X$) عند $(\pm a,0)$</p>
           <p class="calc-why"><b>لماذا؟</b> الرأس يبعد عن المركز $a$ على المحور الحقيقي، والمنحني يبدأ منه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(4,0) \)</div><div class="calc-line calc-box">\( V_2(-4,0) \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>القطبان:</b> على المحور المرافق ($Y$) عند $(0,\pm b)$</p>
           <p class="calc-why"><b>لماذا؟</b> القطب يبعد عن المركز $b$ على المحور المرافق، والمنحني لا يمر به.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( B_1(0,6) \)</div><div class="calc-line calc-box">\( B_2(0,-6) \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note"><b>البؤرتان:</b> $c^2=a^2+b^2=16+36=52 \Rightarrow c=2\sqrt{13}$؛ البؤرتان على المحور الحقيقي عند $(\pm c,0)$</p>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>البؤرتان:</b> نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
           <p class="calc-why"><b>لماذا؟</b> $\sqrt{52}=\sqrt{4\times13}=2\sqrt{13}$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( F_1(2\sqrt{13},0) \)</div><div class="calc-line calc-box">\( F_2(-2\sqrt{13},0) \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=16+36=52 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=2\sqrt{13} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور الحقيقي عند $(\pm c,0)$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(2\sqrt{13},0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(-2\sqrt{13},0) \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> البؤرة أبعد من الرأس لأن $c>a$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note"><b>أطوال المحاور:</b> المحور الحقيقي $2a$، المرافق $2b$، والمسافة بين البؤرتين $2c$</p>
           <p class="calc-why"><b>لماذا؟</b> المحور يمتد في جهتي المركز، فطوله ضعف البعد عن المركز.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=8 \)</div><div class="calc-line calc-box">\( 2b=12 \)</div><div class="calc-line calc-box">\( 2c=4\sqrt{13} \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">7</span><div class="step-body">
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>الاختلاف المركزي:</b> $e=\dfrac{c}{a}$</p>
           <p class="calc-why"><b>لماذا؟</b> نختصر على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( e=\dfrac{2\sqrt{13}}{4}=\dfrac{\sqrt{13}}{2}\approx1.8>1 \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتج أكبر من $1$، وهذا شرط القطع الزائد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">8</span><div class="step-body">
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note"><b>المستقيمان المحاذيان:</b> بؤرتان على $X$: $y=\pm\dfrac{b}{a}x$</p>
           <p class="calc-why"><b>لماذا؟</b> نقسم $b$ على $a$ ثم نختصر $\dfrac64$ على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y=\pm\dfrac{6}{4}x \Rightarrow y=\pm\dfrac32x \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الفرعان يقتربان من هذين المستقيمين ولا يلمسانهما.</p>
         </div></li>
-        <li class="step"><span class="step-dot">9</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> المحاذيان هما قطرا المستطيل، لذلك نرسم المستطيل أولاً ثم الفرعين.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $C(0,0)$، $V_1(4,0),V_2(-4,0)$، $B_1(0,6),B_2(0,-6)$، $F_1(2\sqrt{13},0),F_2(-2\sqrt{13},0)$؛ $2a=8,\,2b=12,\,2c=4\sqrt{13}$؛ $e\approx1.8$؛ المستقيمان المحاذيان $y=\pm\tfrac32x$. ∎</div>
-      </div><div data-draw="0,1,2,3,4,4,4,6,8" class="sol-fig" id="fig-ex25"></div></div>
+      </div><div data-draw="0,0,1,2,3,3,3,4,4,4,6,8" class="sol-fig" id="fig-ex25"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -215,61 +268,96 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex26">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نقسم الطرفين على $81$: $\dfrac{y^2}{9}-\dfrac{x^2}{9}=1$. بالمقارنة مع $\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1$ (بؤرتان على $Y$)</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{9}{81}=\dfrac19$. والحد الموجب فيه $y$، فالمحور الحقيقي على $Y$.</p>
+          <p class="calc-note">نقسم الطرفين على $81$</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{9y^2}{81}-\dfrac{9x^2}{81}=\dfrac{81}{81} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( \dfrac{y^2}{9}-\dfrac{x^2}{9}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a^2=9\Rightarrow a=3 \)</div>
-            <div class="calc-line calc-box">\( b^2=9\Rightarrow b=3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{9}{81}=\dfrac19$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{y^2}{9}-\dfrac{x^2}{9}=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقارن مع $\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1$: مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالمحور الحقيقي والبؤرتان على $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a^2=9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( b^2=9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note"><b>المركز:</b> لا توجد حدود من الدرجة الأولى، إذن المركز نقطة الأصل</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C(0,0) \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> من المركز نقيس كل المسافات الباقية.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>الرأسان:</b> على المحور الحقيقي ($Y$ هنا) عند $(0,\pm a)$</p>
           <p class="calc-why"><b>لماذا؟</b> المحور الحقيقي عمودي هنا، فالعدد $3$ يوضع في الإحداثي $y$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,3) \)</div><div class="calc-line calc-box">\( V_2(0,-3) \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>القطبان:</b> على المحور المرافق ($X$ هنا) عند $(\pm b,0)$</p>
           <p class="calc-why"><b>لماذا؟</b> المحور المرافق أفقي، فالعدد $3$ يوضع في الإحداثي $x$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( B_1(3,0) \)</div><div class="calc-line calc-box">\( B_2(-3,0) \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note"><b>البؤرتان:</b> $c^2=a^2+b^2=9+9=18 \Rightarrow c=3\sqrt2$؛ البؤرتان على المحور الحقيقي عند $(0,\pm c)$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\sqrt{18}=\sqrt{9\times2}=3\sqrt2$. والبؤرتان على محور الرأسين نفسه.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( F_1(0,3\sqrt2) \)</div><div class="calc-line calc-box">\( F_2(0,-3\sqrt2) \)</div></div>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note"><b>البؤرتان:</b> نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=9+9=18 \)</div>
+          </div>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{18}=\sqrt{9\times2}=3\sqrt2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=3\sqrt2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور الحقيقي عند $(0,\pm c)$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(0,3\sqrt2) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(0,-3\sqrt2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note"><b>أطوال المحاور:</b> المحور الحقيقي $2a$، المرافق $2b$، والمسافة بين البؤرتين $2c$</p>
           <p class="calc-why"><b>لماذا؟</b> المحوران متساويان لأن $a=b$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2a=6 \)</div><div class="calc-line calc-box">\( 2b=6 \)</div><div class="calc-line calc-box">\( 2c=6\sqrt2 \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">7</span><div class="step-body">
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note"><b>الاختلاف المركزي:</b> $e=\dfrac{c}{a}$</p>
           <p class="calc-why"><b>لماذا؟</b> في القطع الزائد $c>a$، لذلك يجب أن يكون الناتج أكبر من $1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( e=\dfrac{3\sqrt2}{3}=\sqrt2\approx1.4>1 \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> أكبر من $1$ كما يجب في القطع الزائد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">8</span><div class="step-body">
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note"><b>المستقيمان المحاذيان:</b> بؤرتان على $Y$: $y=\pm\dfrac{a}{b}x$</p>
           <p class="calc-why"><b>لماذا؟</b> البؤرتان على $Y$ فتنقلب النسبة وتصبح $\dfrac ab$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y=\pm\dfrac33x \Rightarrow y=\pm x \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> المستقيمان متعامدان لأن $a=b$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">9</span><div class="step-body">
-          <p class="calc-note"><b>الرسم:</b> نعيّن $C,V_1,V_2,B_1,B_2,F_1,F_2$ ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note"><b>الرسم:</b> نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> نرسم المستطيل، وهو مربع هنا، ثم قطريه، ثم الفرعين إلى الأعلى والأسفل.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $C(0,0)$، $V_1(0,3),V_2(0,-3)$، $B_1(3,0),B_2(-3,0)$، $F_1(0,3\sqrt2),F_2(0,-3\sqrt2)$؛ $2a=6,\,2b=6,\,2c=6\sqrt2$؛ $e\approx1.4$؛ المستقيمان المحاذيان $y=\pm x$ (قطع زائد متساوي الأضلاع). ∎</div>
-      </div><div data-draw="0,1,2,3,4,4,4,6,8" class="sol-fig" id="fig-ex26"></div></div>
+      </div><div data-draw="0,0,0,0,1,2,3,3,3,4,4,4,6,8" class="sol-fig" id="fig-ex26"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -286,27 +374,42 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex27">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">من الرأسين والبؤرتين على المحور $X$</p>
+          <p class="calc-note">من الرأسين نجد $a$</p>
           <p class="calc-why"><b>لماذا؟</b> مربع الجذر هو العدد الذي تحته.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a=\sqrt{10} \Rightarrow a^2=10 \)</div><div class="calc-line calc-box">\( c=\sqrt{18} \Rightarrow c^2=18 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=\sqrt{10} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a^2=10 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نستخرج $b^2$ من $c^2=a^2+b^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> نطرح $10$ من الطرفين.</p>
+          <p class="calc-note">من البؤرتين نجد $c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( c=\sqrt{18} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c^2=18 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض في $c^2=a^2+b^2$</p>
           <div class="calc-flow">
             <div class="calc-line">\( 18=10+b^2 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">ننقل $10$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
             <div class="calc-line">\( b^2=18-10 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( b^2=8 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">البؤرتان على $X$ فنستخدم $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$</p>
           <p class="calc-why"><b>لماذا؟</b> الحد الموجب هو $x^2$ لأن البؤرتين على $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{10}-\dfrac{y^2}{8}=1 \)</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نستخرج البؤرة من المعادلة الناتجة</p>
           <div class="calc-flow">
             <div class="calc-line">\( c^2=10+8=18\Rightarrow c=\sqrt{18} \)</div>
@@ -331,24 +434,83 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-ex28">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نستخرج $a,b,c$</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$ فالمحور الحقيقي على $X$. و$64+36=100$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a^2=64\Rightarrow a=8 \)</div><div class="calc-line calc-box">\( b^2=36\Rightarrow b=6 \)</div><div class="calc-line calc-box">\( c^2=a^2+b^2=100\Rightarrow c=10 \)</div></div>
+          <p class="calc-note">مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$ فالمحور الحقيقي على $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a^2=64 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=8 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">أي أن رأسي القطع الزائد $V_1(8,0),V_2(-8,0)$ وقطبيه $B_1(0,6),B_2(0,-6)$ وبؤرتيه $F_1(10,0),F_2(-10,0)$</p>
-          <p class="calc-why"><b>لماذا؟</b> $a$ و$c$ على المحور $X$، و$b$ على المحور $Y$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(8,0) \)</div><div class="calc-line calc-box">\( V_2(-8,0) \)</div><div class="calc-line calc-box">\( B_1(0,6) \)</div><div class="calc-line calc-box">\( B_2(0,-6) \)</div><div class="calc-line calc-box">\( F_1(10,0) \)</div><div class="calc-line calc-box">\( F_2(-10,0) \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> ست نقاط نعيّنها على الورقة.</p>
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( b^2=36 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=6 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نرسم مستطيلاً يمر بالرأسين والقطبين أضلاعه توازي المحورين الإحداثيين، ثم نرسم قطري المستطيل ممتدين خارج حدوده فيكونان المستقيمين المحاذيين لمنحني القطع الزائد، ونرسم المنحني يميناً ويساراً بمحاذاة قطري المستطيل</p>
+          <p class="calc-note">نجد $c^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=a^2+b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c^2=64+36=100 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( c=10 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $X$</p>
+          <p class="calc-why"><b>لماذا؟</b> $a$ و$c$ على المحور $X$، و$b$ على المحور $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(8,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(-8,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(0,6) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(0,-6) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(10,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(-10,0) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ست نقاط نعيّنها على الورقة.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المار بالرأسين والقطبين</p>
+          <div class="calc-flow">
+            <div class="calc-line">أضلاعه توازي المحورين: عرضه $2a=16$ وارتفاعه $2b=12$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نمدّ قطري المستطيل: هما المستقيمان المحاذيان</p>
           <p class="calc-why"><b>لماذا؟</b> المستطيل عرضه $2a=16$ وارتفاعه $2b=12$. وميل قطره $\dfrac68=\dfrac34$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=\pm\dfrac{6}{8}x=\pm\dfrac34x \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\pm\dfrac{6}{8}x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=\pm\dfrac34x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نرسم فرعي المنحني يميناً ويساراً بمحاذاة القطرين</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ راجع الرسم المجاور. ∎</div>
-      </div><div data-draw="0,4,8" class="sol-fig" id="fig-ex28"></div></div>
+      </div><div data-draw="0,0,0,0,0,0,4,4,4,8" class="sol-fig" id="fig-ex28"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -367,32 +529,96 @@
       <ol class="steps hidden-steps" id="steps-ex29">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $225$</p>
-          <p class="calc-why"><b>لماذا؟</b> نختصر كل كسر: $\dfrac{9}{225}=\dfrac{1}{25}$ و$\dfrac{25}{225}=\dfrac19$.</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{9y^2}{225}-\dfrac{25x^2}{225}=\dfrac{225}{225} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( \dfrac{y^2}{25}-\dfrac{x^2}{9}=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نستخرج $a,b,c$ (بؤرتان على $Y$)</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$. و$25+9=34$ وليس مربعاً كاملاً فنتركه تحت الجذر.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a^2=25\Rightarrow a=5 \)</div><div class="calc-line calc-box">\( b^2=9\Rightarrow b=3 \)</div><div class="calc-line calc-box">\( c^2=a^2+b^2=34\Rightarrow c=\sqrt{34} \)</div></div>
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{9}{225}=\dfrac{1}{25}$ و$\dfrac{25}{225}=\dfrac19$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{y^2}{25}-\dfrac{x^2}{9}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">أي أن رأسي القطع الزائد $V_1(0,5),V_2(0,-5)$ وقطبيه $B_1(3,0),B_2(-3,0)$ وبؤرتيه $F_1(0,\sqrt{34}),F_2(0,-\sqrt{34})$</p>
-          <p class="calc-why"><b>لماذا؟</b> $a$ و$c$ على المحور $Y$، و$b$ على المحور $X$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,5) \)</div><div class="calc-line calc-box">\( V_2(0,-5) \)</div><div class="calc-line calc-box">\( B_1(3,0) \)</div><div class="calc-line calc-box">\( B_2(-3,0) \)</div><div class="calc-line calc-box">\( F_1(0,\sqrt{34}) \)</div><div class="calc-line calc-box">\( F_2(0,-\sqrt{34}) \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> $\sqrt{34}\approx5.8$ لتعيينها على الرسم.</p>
+          <p class="calc-note">مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالبؤرتان على $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a^2=25 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=5 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نرسم مستطيلاً يمر بالرأسين والقطبين، ثم قطريه الممتدين هما المستقيمان المحاذيان، ونرسم المنحني نحو الأعلى والأسفل بمحاذاتهما</p>
-          <p class="calc-why"><b>لماذا؟</b> الفرعان يبدآن من الرأسين $(0,5)$ و$(0,-5)$ ويقتربان من المحاذيين.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=\pm\dfrac{a}{b}x=\pm\dfrac53x \)</div></div>
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( b^2=9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=a^2+b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c^2=25+9=34 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $34$ ليس مربعاً كاملاً فنتركه تحت الجذر.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( c=\sqrt{34} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $Y$</p>
+          <p class="calc-why"><b>لماذا؟</b> $a$ و$c$ على المحور $Y$، و$b$ على المحور $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(0,5) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(0,-5) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(3,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(-3,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(0,\sqrt{34}) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(0,-\sqrt{34}) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $\sqrt{34}\approx5.8$ لتعيينها على الرسم.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المار بالرأسين والقطبين</p>
+          <div class="calc-flow">
+            <div class="calc-line">عرضه $2b=6$ وارتفاعه $2a=10$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نمدّ قطري المستطيل: هما المستقيمان المحاذيان</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\pm\dfrac{a}{b}x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=\pm\dfrac53x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نرسم فرعي المنحني إلى الأعلى والأسفل بمحاذاة القطرين</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ رأسا القطع $(0,\pm5)$، قطباه $(\pm3,0)$، بؤرتاه $(0,\pm\sqrt{34})$، ومستقيماه المحاذيان $y=\pm\tfrac53x$. ∎</div>
-      </div><div data-draw="0,0,4,8" class="sol-fig" id="fig-ex29"></div></div>
+      </div><div data-draw="0,0,0,0,0,0,0,0,4,4,4,8" class="sol-fig" id="fig-ex29"></div></div>
     </div>
 
   </section>
@@ -451,22 +677,96 @@
       <ol class="steps hidden-steps" id="steps-pq1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $10$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2}{10}=\dfrac15$.</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{2x^2}{10}-\dfrac{y^2}{10}=\dfrac{10}{10} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( \dfrac{x^2}{5}-\dfrac{y^2}{10}=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بؤرتان على $X$: $a^2=5\Rightarrow a=\sqrt5$، $b^2=10\Rightarrow b=\sqrt{10}$، $c^2=5+10=15\Rightarrow c=\sqrt{15}$</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$، فالرأسان والبؤرتان على $X$ والقطبان على $Y$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(\sqrt5,0) \)</div><div class="calc-line calc-box">\( V_2(-\sqrt5,0) \)</div><div class="calc-line calc-box">\( B_1(0,\sqrt{10}) \)</div><div class="calc-line calc-box">\( B_2(0,-\sqrt{10}) \)</div><div class="calc-line calc-box">\( F_1(\sqrt{15},0) \)</div><div class="calc-line calc-box">\( F_2(-\sqrt{15},0) \)</div></div>
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2}{10}=\dfrac15$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{x^2}{5}-\dfrac{y^2}{10}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الأطوال والاختلاف المركزي والمستقيمان المحاذيان</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{\sqrt{15}}{\sqrt5}=\sqrt{\dfrac{15}{5}}=\sqrt3$، و$\dfrac ba=\dfrac{\sqrt{10}}{\sqrt5}=\sqrt2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a=2\sqrt5 \)</div><div class="calc-line calc-box">\( 2b=2\sqrt{10} \)</div><div class="calc-line calc-box">\( 2c=2\sqrt{15} \)</div><div class="calc-line calc-box">\( e=\dfrac{\sqrt{15}}{\sqrt5}=\sqrt3\approx1.73 \)</div><div class="calc-line calc-box">\( y=\pm\sqrt2\,x \)</div></div>
+          <p class="calc-note">مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$، فالرأسان والبؤرتان على $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2=5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=\sqrt5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=10 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b=\sqrt{10} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=5+10=15 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=\sqrt{15} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(\sqrt5,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(-\sqrt5,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(0,\sqrt{10}) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(0,-\sqrt{10}) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(\sqrt{15},0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(-\sqrt{15},0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">الأطوال: نضاعف $a$ و$b$ و$c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2a=2\sqrt5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2b=2\sqrt{10} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2c=2\sqrt{15} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">الاختلاف المركزي: $e=\dfrac ca$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{\sqrt{15}}{\sqrt5}=\sqrt{\dfrac{15}{5}}=\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( e=\dfrac{\sqrt{15}}{\sqrt5} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( e=\sqrt3\approx1.73 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">المستقيمان المحاذيان: $y=\pm\dfrac bax$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{\sqrt{10}}{\sqrt5}=\sqrt2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\sqrt2\,x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ راجع القيم أعلاه. ∎</div>
@@ -487,22 +787,96 @@
       <ol class="steps hidden-steps" id="steps-pq1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $12$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{3}{12}=\dfrac14$.</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{y^2}{12}-\dfrac{3x^2}{12}=\dfrac{12}{12} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( \dfrac{y^2}{12}-\dfrac{x^2}{4}=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بؤرتان على $Y$: $a^2=12\Rightarrow a=2\sqrt3$، $b^2=4\Rightarrow b=2$، $c^2=12+4=16\Rightarrow c=4$</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالرأسان والبؤرتان على $Y$. و$\sqrt{12}=\sqrt{4\times3}=2\sqrt3$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,2\sqrt3) \)</div><div class="calc-line calc-box">\( V_2(0,-2\sqrt3) \)</div><div class="calc-line calc-box">\( B_1(2,0) \)</div><div class="calc-line calc-box">\( B_2(-2,0) \)</div><div class="calc-line calc-box">\( F_1(0,4) \)</div><div class="calc-line calc-box">\( F_2(0,-4) \)</div></div>
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{3}{12}=\dfrac14$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{y^2}{12}-\dfrac{x^2}{4}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الأطوال والاختلاف المركزي والمستقيمان المحاذيان</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{4}{2\sqrt3}=\dfrac{2}{\sqrt3}=\dfrac{2\sqrt3}{3}$ بضرب البسط والمقام في $\sqrt3$، و$\dfrac ab=\dfrac{2\sqrt3}{2}=\sqrt3$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a=4\sqrt3 \)</div><div class="calc-line calc-box">\( 2b=4 \)</div><div class="calc-line calc-box">\( 2c=8 \)</div><div class="calc-line calc-box">\( e=\dfrac{4}{2\sqrt3}=\dfrac{2\sqrt3}{3}\approx1.15 \)</div><div class="calc-line calc-box">\( y=\pm\sqrt3\,x \)</div></div>
+          <p class="calc-note">مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالرأسان والبؤرتان على $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2=12 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=2\sqrt3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b=2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=12+4=16 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(0,2\sqrt3) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(0,-2\sqrt3) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(2,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(-2,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(0,4) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(0,-4) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">الأطوال: نضاعف $a$ و$b$ و$c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2a=4\sqrt3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2b=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2c=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">الاختلاف المركزي: $e=\dfrac ca$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{4}{2\sqrt3}=\dfrac{2}{\sqrt3}=\dfrac{2\sqrt3}{3}$: نضرب البسط والمقام في $\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( e=\dfrac{4}{2\sqrt3} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( e=\dfrac{2\sqrt3}{3}\approx1.15 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">المستقيمان المحاذيان: $y=\pm\dfrac abx$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2\sqrt3}{2}=\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\sqrt3\,x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ راجع القيم أعلاه. ∎</div>
@@ -523,22 +897,93 @@
       <ol class="steps hidden-steps" id="steps-pq1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $400$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{16}{400}=\dfrac{1}{25}$ و$\dfrac{25}{400}=\dfrac{1}{16}$.</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{16x^2}{400}-\dfrac{25y^2}{400}=\dfrac{400}{400} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( \dfrac{x^2}{25}-\dfrac{y^2}{16}=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بؤرتان على $X$: $a^2=25\Rightarrow a=5$، $b^2=16\Rightarrow b=4$، $c^2=25+16=41\Rightarrow c=\sqrt{41}$</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$، فالرأسان والبؤرتان على $X$. و$41$ ليس مربعاً كاملاً.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(5,0) \)</div><div class="calc-line calc-box">\( V_2(-5,0) \)</div><div class="calc-line calc-box">\( B_1(0,4) \)</div><div class="calc-line calc-box">\( B_2(0,-4) \)</div><div class="calc-line calc-box">\( F_1(\sqrt{41},0) \)</div><div class="calc-line calc-box">\( F_2(-\sqrt{41},0) \)</div></div>
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{16}{400}=\dfrac{1}{25}$ و$\dfrac{25}{400}=\dfrac{1}{16}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{x^2}{25}-\dfrac{y^2}{16}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الأطوال والاختلاف المركزي والمستقيمان المحاذيان</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac ba=\dfrac45$ لأن البؤرتين على $X$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a=10 \)</div><div class="calc-line calc-box">\( 2b=8 \)</div><div class="calc-line calc-box">\( 2c=2\sqrt{41} \)</div><div class="calc-line calc-box">\( e=\dfrac{\sqrt{41}}{5}\approx1.28 \)</div><div class="calc-line calc-box">\( y=\pm\dfrac45x \)</div></div>
+          <p class="calc-note">مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$، فالرأسان والبؤرتان على $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2=25 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=16 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=25+16=41 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $41$ ليس مربعاً كاملاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=\sqrt{41} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(5,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(-5,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(0,4) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(0,-4) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(\sqrt{41},0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(-\sqrt{41},0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">الأطوال: نضاعف $a$ و$b$ و$c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2a=10 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2b=8 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2c=2\sqrt{41} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">الاختلاف المركزي: $e=\dfrac ca$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( e=\dfrac{\sqrt{41}}{5}\approx1.28 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">المستقيمان المحاذيان: $y=\pm\dfrac bax$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\dfrac45x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ راجع القيم أعلاه. ∎</div>
@@ -559,22 +1004,93 @@
       <ol class="steps hidden-steps" id="steps-pq1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $28$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{7}{28}=\dfrac14$ و$\dfrac{4}{28}=\dfrac17$.</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{7y^2}{28}-\dfrac{4x^2}{28}=\dfrac{28}{28} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( \dfrac{y^2}{4}-\dfrac{x^2}{7}=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بؤرتان على $Y$: $a^2=4\Rightarrow a=2$، $b^2=7\Rightarrow b=\sqrt7$، $c^2=4+7=11\Rightarrow c=\sqrt{11}$</p>
-          <p class="calc-why"><b>لماذا؟</b> $a^2=4$ أصغر من $b^2=7$، وهذا مسموح في القطع الزائد لأن $a^2$ هو مقام الحد الموجب.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(0,2) \)</div><div class="calc-line calc-box">\( V_2(0,-2) \)</div><div class="calc-line calc-box">\( B_1(\sqrt7,0) \)</div><div class="calc-line calc-box">\( B_2(-\sqrt7,0) \)</div><div class="calc-line calc-box">\( F_1(0,\sqrt{11}) \)</div><div class="calc-line calc-box">\( F_2(0,-\sqrt{11}) \)</div></div>
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{7}{28}=\dfrac14$ و$\dfrac{4}{28}=\dfrac17$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{y^2}{4}-\dfrac{x^2}{7}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الأطوال والاختلاف المركزي والمستقيمان المحاذيان</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac ab=\dfrac{2}{\sqrt7}=\dfrac{2\sqrt7}{7}$ بضرب البسط والمقام في $\sqrt7$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a=4 \)</div><div class="calc-line calc-box">\( 2b=2\sqrt7 \)</div><div class="calc-line calc-box">\( 2c=2\sqrt{11} \)</div><div class="calc-line calc-box">\( e=\dfrac{\sqrt{11}}{2}\approx1.66 \)</div><div class="calc-line calc-box">\( y=\pm\dfrac{2\sqrt7}{7}x \)</div></div>
+          <p class="calc-note">مقام الحد الموجب هو $a^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالرأسان والبؤرتان على $Y$. وهنا $a<b$، وهذا مسموح في القطع الزائد.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">مقام الحد السالب هو $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=7 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b=\sqrt7 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=4+7=11 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=\sqrt{11} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(0,2) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(0,-2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(\sqrt7,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(-\sqrt7,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(0,\sqrt{11}) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(0,-\sqrt{11}) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">الأطوال: نضاعف $a$ و$b$ و$c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2a=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2b=2\sqrt7 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2c=2\sqrt{11} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">الاختلاف المركزي: $e=\dfrac ca$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( e=\dfrac{\sqrt{11}}{2}\approx1.66 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">المستقيمان المحاذيان: $y=\pm\dfrac abx$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2}{\sqrt7}=\dfrac{2\sqrt7}{7}$: نضرب البسط والمقام في $\sqrt7$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\dfrac{2\sqrt7}{7}x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ راجع القيم أعلاه. ∎</div>
@@ -595,26 +1111,91 @@
       <ol class="steps hidden-steps" id="steps-pq1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على $16$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{8}{16}=\dfrac12$ في الحدين.</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد أن يكون الطرف الأيمن $1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{8x^2}{16}-\dfrac{8y^2}{16}=\dfrac{16}{16} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( \dfrac{x^2}{2}-\dfrac{y^2}{2}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( a^2=b^2=2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=b=\sqrt2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">$c^2=a^2+b^2=4 \Rightarrow c=2$</p>
-          <p class="calc-why"><b>لماذا؟</b> $2+2=4$. والحد الموجب فيه $x$، فالرأسان والبؤرتان على $X$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1(\sqrt2,0) \)</div><div class="calc-line calc-box">\( V_2(-\sqrt2,0) \)</div><div class="calc-line calc-box">\( B_1(0,\sqrt2) \)</div><div class="calc-line calc-box">\( B_2(0,-\sqrt2) \)</div><div class="calc-line calc-box">\( F_1(2,0) \)</div><div class="calc-line calc-box">\( F_2(-2,0) \)</div></div>
+          <p class="calc-note">نختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{8}{16}=\dfrac12$ في الحدين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{x^2}{2}-\dfrac{y^2}{2}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الأطوال والاختلاف المركزي والمستقيمان المحاذيان</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{2}{\sqrt2}=\sqrt2$، و$\dfrac ba=\dfrac{\sqrt2}{\sqrt2}=1$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a=2\sqrt2 \)</div><div class="calc-line calc-box">\( 2b=2\sqrt2 \)</div><div class="calc-line calc-box">\( 2c=4 \)</div><div class="calc-line calc-box">\( e=\dfrac{2}{\sqrt2}=\sqrt2>1 \)</div><div class="calc-line calc-box">\( y=\pm x \)</div></div>
+          <p class="calc-note">نقرأ $a^2$ و$b^2$ من المقامين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2=b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2=2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=b \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=\sqrt2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=2+2=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $X$</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$، فالرأسان والبؤرتان على $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1(\sqrt2,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2(-\sqrt2,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1(0,\sqrt2) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2(0,-\sqrt2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1(2,0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2(-2,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">الأطوال: نضاعف $a$ و$b$ و$c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2a=2\sqrt2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2b=2\sqrt2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2c=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">الاختلاف المركزي: $e=\dfrac ca$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( e=\dfrac{2}{\sqrt2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( e=\sqrt2>1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">المستقيمان المحاذيان: $y=\pm\dfrac bax$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{\sqrt2}{\sqrt2}=1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ قطع زائد متساوي الأضلاع ($a=b$)؛ مستقيماه المحاذيان $y=\pm x$ متعامدان. ∎</div>
@@ -635,26 +1216,87 @@
       <ol class="steps hidden-steps" id="steps-pq1f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب المعامل $4$ على شكل مقام</p>
-          <p class="calc-why"><b>لماذا؟</b> الضرب في $4$ يساوي القسمة على $\dfrac14$. والحد الموجب فيه $y$، فالمحور الحقيقي على $Y$.</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $4$ يساوي القسمة على $\dfrac14$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 4y^2=\dfrac{y^2}{1/4} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( \dfrac{y^2}{1/4}-\dfrac{x^2}{1/4}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( a^2=b^2=\dfrac14 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a=b=\dfrac12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">$c^2=a^2+b^2=\dfrac12 \Rightarrow c=\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2}$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac14+\dfrac14=\dfrac12$، و$\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2}$ بضرب البسط والمقام في $\sqrt2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( V_1\!\left(0,\tfrac12\right) \)</div><div class="calc-line calc-box">\( V_2\!\left(0,-\tfrac12\right) \)</div><div class="calc-line calc-box">\( B_1\!\left(\tfrac12,0\right) \)</div><div class="calc-line calc-box">\( B_2\!\left(-\tfrac12,0\right) \)</div><div class="calc-line calc-box">\( F_1\!\left(0,\tfrac{\sqrt2}{2}\right) \)</div><div class="calc-line calc-box">\( F_2\!\left(0,-\tfrac{\sqrt2}{2}\right) \)</div></div>
+          <p class="calc-note">نقرأ $a^2$ و$b^2$ من المقامين</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالمحور الحقيقي على $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2=b^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2=\dfrac14 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=b \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=\dfrac12 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الأطوال والاختلاف المركزي والمستقيمان المحاذيان</p>
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=\dfrac14+\dfrac14=\dfrac12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب البسط والمقام في $\sqrt2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب الرأسين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V_1\!\left(0,\tfrac12\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V_2\!\left(0,-\tfrac12\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نكتب القطبين على المحور $X$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( B_1\!\left(\tfrac12,0\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B_2\!\left(-\tfrac12,0\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرتين على المحور $Y$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( F_1\!\left(0,\tfrac{\sqrt2}{2}\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( F_2\!\left(0,-\tfrac{\sqrt2}{2}\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">الأطوال: نضاعف $a$ و$b$ و$c$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2a=1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2b=1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2c=\sqrt2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">الاختلاف المركزي: $e=\dfrac ca$</p>
           <p class="calc-why"><b>لماذا؟</b> نقسم على $\dfrac12$ أي نضرب في $2$: $\dfrac{\sqrt2}{2}\times2=\sqrt2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a=1 \)</div><div class="calc-line calc-box">\( 2b=1 \)</div><div class="calc-line calc-box">\( 2c=\sqrt2 \)</div><div class="calc-line calc-box">\( e=\dfrac{\sqrt2/2}{1/2}=\sqrt2>1 \)</div><div class="calc-line calc-box">\( y=\pm x \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( e=\dfrac{\sqrt2/2}{1/2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( e=\sqrt2>1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">المستقيمان المحاذيان: $y=\pm\dfrac abx$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm x \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="callout tip fade-up" style="margin-top:.6rem">
@@ -678,31 +1320,52 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$2c=8 \Rightarrow c=4$؛ وتساوي طولي المحورين يعني $a=b$</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم $8$ على $2$. و$2a=2b$ يعني $a=b$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( c=4 \)</div><div class="calc-line calc-box">\( a=b \)</div></div>
+          <p class="calc-note">نقسم المسافة بين البؤرتين على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2c=8 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c=4 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض في $c^2=a^2+b^2=2a^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> نضع $a^2$ مكان $b^2$، ثم نقسم الطرفين على $2$.</p>
+          <p class="calc-note">المحوران متساويان</p>
           <div class="calc-flow">
-            <div class="calc-line">\( c^2=a^2+a^2 \)</div>
+            <div class="calc-line">\( 2a=2b \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 16=2a^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( \dfrac{16}{2}=\dfrac{2a^2}{2} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a^2=8=b^2 \)</div>
+            <div class="calc-line calc-box">\( a=b \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضع $a^2$ مكان $b^2$ في العلاقة $c^2=a^2+b^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> لأن $a=b$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=a^2+a^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نعوّض $c=4$ ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 16=2a^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{16}{2}=\dfrac{2a^2}{2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2=8 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a^2=b^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نكتب المعادلة</p>
           <p class="calc-why"><b>لماذا؟</b> الحد الموجب هو $x^2$ لأن البؤرتين على $X$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^2}{8}-\dfrac{y^2}{8}=1 \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نستخرج المسافة بين البؤرتين</p>
           <div class="calc-flow">
             <div class="calc-line">\( c^2=8+8=16\Rightarrow c=4\Rightarrow 2c=8 \)</div>
@@ -726,22 +1389,42 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">البؤرتان على $Y$: $c=10$؛ $2a=12 \Rightarrow a=6$</p>
-          <p class="calc-why"><b>لماذا؟</b> بعد البؤرة عن المركز $10$. ونقسم $12$ على $2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( c=10 \)</div><div class="calc-line calc-box">\( a=6 \)</div></div>
+          <p class="calc-note">من البؤرتين نجد $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> بعد البؤرة عن المركز $10$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( c=10 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">$b^2=c^2-a^2=100-36=64$</p>
-          <p class="calc-why"><b>لماذا؟</b> نرتب العلاقة ليبقى $b^2$ وحده. والحد الموجب هو $y^2$ لأن البؤرتين على $Y$.</p>
+          <p class="calc-note">من طول المحور الحقيقي نجد $a$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2a=12 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض في $c^2=a^2+b^2$</p>
           <div class="calc-flow">
             <div class="calc-line">\( 100=36+b^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">ننقل $36$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=100-36 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( b^2=100-36=64 \)</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=64 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب المعادلة</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب هو $y^2$ لأن البؤرتين على $Y$.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{y^2}{36}-\dfrac{x^2}{64}=1 \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+        <li class="step check"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نستخرج البؤرة من المعادلة الناتجة</p>
           <div class="calc-flow">
             <div class="calc-line">\( c^2=36+64=100\Rightarrow c=10 \)</div>
@@ -765,26 +1448,80 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq4x">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بؤرة القطع المكافئ $y^2=20x$: نقارن مع $y^2=4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> نساوي المعاملين ونقسم على $4$. و$a$ هنا خاص بالقطع المكافئ.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 4a=20 \Rightarrow a=5 \Rightarrow \text{بؤرة المكافئ}=(5,0) \)</div></div>
-        </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">إذن $c=5$ للقطع الزائد؛ نرتّب معادلته على الصورة القياسية بقسمة الطرفين على $225$</p>
-          <p class="calc-why"><b>لماذا؟</b> القسمة على $225$ تجعل الطرف الأيمن $1$. و$\dfrac{16x^2}{225}=\dfrac{x^2}{225/16}$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{225/16}-\dfrac{y^2}{225/A}=1 \Rightarrow a^2=\dfrac{225}{16} \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا $a^2$، وصار $b^2=\dfrac{225}{A}$.</p>
-        </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نستخرج $b^2$ من $c^2=a^2+b^2$، ثم $A$ من $b^2=225/A$</p>
-          <p class="calc-why"><b>لماذا؟</b> نوحد المقام: $25=\dfrac{400}{16}$. ثم من $b^2=\dfrac{225}{A}$ يكون $A=\dfrac{225}{b^2}$، والقسمة على كسر هي ضرب في مقلوبه. ونختصر على $25$.</p>
+          <p class="calc-note">نقارن $y^2=20x$ مع $y^2=4ax$</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملان متساويان. و$a$ هنا خاص بالقطع المكافئ.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( b^2=c^2-a^2=25-\dfrac{225}{16}=\dfrac{400-225}{16}=\dfrac{175}{16} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( A=\dfrac{225}{b^2}=\dfrac{225\times16}{175}=\dfrac{144}{7} \)</div>
+            <div class="calc-line calc-box">\( 4a=20 \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نكتب بؤرة القطع المكافئ</p>
+          <p class="calc-why"><b>لماذا؟</b> هي بؤرة القطع الزائد أيضاً، فيكون فيه $c=5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \text{بؤرة المكافئ}=(5,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم طرفي معادلة القطع الزائد على $225$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $225$ تجعل الطرف الأيمن $1$. و$\dfrac{16x^2}{225}=\dfrac{x^2}{225/16}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{x^2}{225/16}-\dfrac{y^2}{225/A}=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نقرأ $a^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a^2=\dfrac{225}{16} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا $a^2$، وصار $b^2=\dfrac{225}{A}$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض في $b^2=c^2-a^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=c^2-a^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=25-\dfrac{225}{16} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نوحّد المقامين</p>
+          <p class="calc-why"><b>لماذا؟</b> $25=\dfrac{400}{16}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=\dfrac{400-225}{16} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نطرح</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=\dfrac{175}{16} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجد $A$ من $b^2=\dfrac{225}{A}$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=\dfrac{225}{b^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نضرب في مقلوب الكسر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على كسر هي ضرب في مقلوبه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=\dfrac{225\times16}{175} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نختصر على $25$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( A=\dfrac{144}{7} \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نجمع المربعين</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{225}{16}+\dfrac{175}{16}=\dfrac{400}{16}=25=5^2 \)</div>
@@ -812,28 +1549,81 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بؤرة القطع المكافئ $y^2=-16x$: نقارن مع $y^2=-4ax$</p>
-          <p class="calc-why"><b>لماذا؟</b> نطرح $16x$ من الطرفين: $y^2=-16x$. السالب يعني أن البؤرة يسار الرأس.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 4a=16 \Rightarrow a=4 \Rightarrow \text{بؤرة المكافئ}=(-4,0) \)</div></div>
+          <p class="calc-note">ننقل $16x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y^2=-16x \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">إذن $c=4$ للقطع الزائد (بؤرتاه على $X$)؛ نعوّض النقطة $(6,2\sqrt2)$ في $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ مع $b^2=16-a^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> نستبدل $b^2$ بـ $16-a^2$ ليبقى مجهول واحد. ثم نضرب كل حد في $a^2(16-a^2)$ لإزالة الكسرين. ونرفض $48$ لأن $b^2=16-48$ يكون سالباً.</p>
+          <p class="calc-note">نقارن مع $y^2=-4ax$</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملان متساويان.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \dfrac{36}{a^2}-\dfrac{8}{16-a^2}=1 \)</div>
+            <div class="calc-line calc-box">\( 4a=16 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 36(16-a^2)-8a^2=a^2(16-a^2) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 576-44a^2=16a^2-(a^2)^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( (a^2)^2-60a^2+576=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( (a^2-12)(a^2-48)=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( a^2=12\;\text{ (نقبل) أو }\;a^2=48\;\text{ (نرفض)} \)</div>
+            <div class="calc-line calc-box">\( a=4 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نكتب بؤرة القطع المكافئ</p>
+          <p class="calc-why"><b>لماذا؟</b> السالب يعني أن البؤرة يسار الرأس.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \text{بؤرة المكافئ}=(-4,0) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجد $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> البؤرة مشتركة بين القطعين، و$c^2=a^2+b^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب $b^2$ بدلالة $a^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b^2=16-a^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض النقطة $(6,2\sqrt2)$ في معادلة القطع الزائد</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على القطع، وبقي مجهول واحد هو $a^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{36}{a^2}-\dfrac{8}{16-a^2}=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نضرب كل حد في $a^2(16-a^2)$</p>
+          <p class="calc-why"><b>لماذا؟</b> لنتخلص من الكسرين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 36(16-a^2)-8a^2=a^2(16-a^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نفك الأقواس ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 576-44a^2=16a^2-(a^2)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">ننقل كل الحدود إلى طرف واحد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (a^2)^2-60a^2+576=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> عددان ضربهما $576$ ومجموعهما $-60$: هما $-12$ و$-48$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (a^2-12)(a^2-48)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نختار القيمة المناسبة</p>
+          <p class="calc-why"><b>لماذا؟</b> نرفض $48$ لأن $b^2=16-48$ يكون سالباً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a^2=12\;\text{ (نقبل) أو }\;a^2=48\;\text{ (نرفض)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">$b^2=16-12=4$</p>
           <p class="calc-why"><b>لماذا؟</b> الحد الموجب هو $x^2$ لأن البؤرتين على $X$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{12}-\dfrac{y^2}{4}=1 \)</div></div>
@@ -862,26 +1652,70 @@
           <p class="calc-so"><b>بماذا يفيدنا؟</b> نقرأ $a^2=12$ و$b^2=4$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض $x=6$ لإيجاد $K$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{36}{12}=3$. نطرح $1$ من الطرفين ثم نضرب في $4$. و$\sqrt8=2\sqrt2$.</p>
+          <p class="calc-note">نعوّض $x=6$</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على القطع فإحداثياها يحققان المعادلة. و$\dfrac{36}{12}=3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{36}{12}-\dfrac{K^2}{4}=1 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( 3-\dfrac{K^2}{4}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( \dfrac{K^2}{4}=2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( K^2=8 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( K=\pm2\sqrt2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">البؤرة اليمنى: $a^2=12,\,b^2=4 \Rightarrow c^2=16 \Rightarrow c=4$، فالبؤرة اليمنى $F_1(4,0)$</p>
-          <p class="calc-why"><b>لماذا؟</b> $12+4=16$. ثم قانون البعد بين $P$ و$F_1$، ومربع $\pm2\sqrt2$ يساوي $8$ في الحالتين. و$\sqrt{12}=2\sqrt3$.</p>
+          <p class="calc-note">ننقل الحدود لنعزل الكسر</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \overline{PF_1}=\sqrt{(6-4)^2+(2\sqrt2)^2}=\sqrt{4+8}=\sqrt{12} \)</div>
+            <div class="calc-line">\( \dfrac{K^2}{4}=2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب الطرفين في $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( K^2=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt8=2\sqrt2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( K=\pm2\sqrt2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$ من العلاقة $c^2=a^2+b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=12+4=16 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب البؤرة اليمنى</p>
+          <div class="calc-flow">
+            <div class="calc-line">$F_1(4,0)$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نعوّض في قانون المسافة</p>
+          <p class="calc-why"><b>لماذا؟</b> مربع $\pm2\sqrt2$ يساوي $8$ في الحالتين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \overline{PF_1}=\sqrt{(6-4)^2+(2\sqrt2)^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نحسب ما تحت الجذر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \overline{PF_1}=\sqrt{4+8} \)</div>
             <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \overline{PF_1}=\sqrt{12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نبسّط الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{12}=\sqrt{4\times3}$.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( \overline{PF_1}=2\sqrt3 \)</div>
           </div>
         </div></li>
@@ -904,22 +1738,45 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq7a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نستخرج $a,b,c$ والمستقيمين المحاذيين</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$. و$c^2=9+4=13$.</p>
+          <p class="calc-note">نجد $a$ و$b$ من المقامين</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $x$، فالبؤرتان على $X$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( a^2=9\Rightarrow a=3 \)</div>
-            <div class="calc-line">\( b^2=4\Rightarrow b=2 \)</div>
-            <div class="calc-line">\( c^2=9+4=13\Rightarrow c=\sqrt{13} \)</div>
-            <div class="calc-line calc-box">\( y=\pm\dfrac23x \)</div>
+            <div class="calc-line">\( a^2=9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b=2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعيّن الرأسين والقطبين والبؤرتين، ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+          <p class="calc-note">نجد $c^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=9+4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( c^2=13 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=\sqrt{13} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب المستقيمين المحاذيين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\dfrac23x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> المستطيل عرضه $6$ وارتفاعه $4$. والفرعان يبدآن من الرأسين إلى اليمين واليسار.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $V(\pm3,0)$، $B(0,\pm2)$، $F(\pm\sqrt{13},0)$، والمستقيمان $y=\pm\tfrac23x$. ∎</div>
-      </div><div data-draw="4,8" class="sol-fig" id="fig-pq7a"></div></div>
+      </div><div data-draw="0,0,0,4,8" class="sol-fig" id="fig-pq7a"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -937,22 +1794,45 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq7b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نستخرج $a,b,c$ والمستقيمين المحاذيين (بؤرتان على $Y$)</p>
-          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالمحور الحقيقي على $Y$. و$c^2=25+4=29$.</p>
+          <p class="calc-note">نجد $a$ و$b$ من المقامين</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالبؤرتان على $Y$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( a^2=25\Rightarrow a=5 \)</div>
-            <div class="calc-line">\( b^2=4\Rightarrow b=2 \)</div>
-            <div class="calc-line">\( c^2=25+4=29\Rightarrow c=\sqrt{29} \)</div>
-            <div class="calc-line calc-box">\( y=\pm\dfrac52x \)</div>
+            <div class="calc-line">\( a^2=25 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a=5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b=2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعيّن الرأسين والقطبين والبؤرتين، ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+          <p class="calc-note">نجد $c^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=25+4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( c^2=29 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c=\sqrt{29} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب المستقيمين المحاذيين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\dfrac52x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> المستطيل عرضه $4$ وارتفاعه $10$. والفرعان يبدآن من الرأسين إلى الأعلى والأسفل.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $V(0,\pm5)$، $B(\pm2,0)$، $F(0,\pm\sqrt{29})$، والمستقيمان $y=\pm\tfrac52x$. ∎</div>
-      </div><div data-draw="4,8" class="sol-fig" id="fig-pq7b"></div></div>
+      </div><div data-draw="0,0,0,4,8" class="sol-fig" id="fig-pq7b"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -970,17 +1850,45 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq7c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نقسم على $9$ ثم نستخرج $a,b,c$ والمستقيمين المحاذيين</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد على $9$، و$\dfrac{9y^2}{9}=y^2=\dfrac{y^2}{1}$. ثم $c^2=9+1=10$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{9}-\dfrac{y^2}{1}=1 \)</div><div class="calc-line calc-box">\( a=3 \)</div><div class="calc-line calc-box">\( b=1 \)</div><div class="calc-line calc-box">\( c=\sqrt{10} \)</div><div class="calc-line calc-box">\( y=\pm\dfrac13x \)</div></div>
+          <p class="calc-note">نقسم الطرفين على $9$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{9y^2}{9}=y^2=\dfrac{y^2}{1}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{x^2}{9}-\dfrac{y^2}{1}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعيّن الرأسين والقطبين والبؤرتين، ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+          <p class="calc-note">نجد $a$ و$b$ من المقامين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=9+1=10 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( c=\sqrt{10} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب المستقيمين المحاذيين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\dfrac13x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> المستطيل عرضه $6$ وارتفاعه $2$، لذلك المحاذيان قليلا الميل.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $V(\pm3,0)$، $B(0,\pm1)$، $F(\pm\sqrt{10},0)$، والمستقيمان $y=\pm\tfrac13x$. ∎</div>
-      </div><div data-draw="4,8" class="sol-fig" id="fig-pq7c"></div></div>
+      </div><div data-draw="0,0,0,0,4,8" class="sol-fig" id="fig-pq7c"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -998,17 +1906,47 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq7d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نقسم على $25$ ثم نستخرج $a,b,c$ والمستقيمين المحاذيين (بؤرتان على $Y$)</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{5}{25}=\dfrac15$. ثم $c^2=25+5=30$، و$\dfrac ab=\dfrac{5}{\sqrt5}=\sqrt5$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{y^2}{25}-\dfrac{x^2}{5}=1 \)</div><div class="calc-line calc-box">\( a=5 \)</div><div class="calc-line calc-box">\( b=\sqrt5 \)</div><div class="calc-line calc-box">\( c=\sqrt{30} \)</div><div class="calc-line calc-box">\( y=\pm\sqrt5\,x \)</div></div>
+          <p class="calc-note">نقسم الطرفين على $25$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{5}{25}=\dfrac15$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{y^2}{25}-\dfrac{x^2}{5}=1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعيّن الرأسين والقطبين والبؤرتين، ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+          <p class="calc-note">نجد $a$ و$b$ من المقامين</p>
+          <p class="calc-why"><b>لماذا؟</b> الحد الموجب فيه $y$، فالبؤرتان على $Y$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( b=\sqrt5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجد $c^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( c^2=25+5=30 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( c=\sqrt{30} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب المستقيمين المحاذيين</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac ab=\dfrac{5}{\sqrt5}=\sqrt5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\pm\sqrt5\,x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> الفرعان يبدآن من الرأسين $(0,\pm5)$ إلى الأعلى والأسفل.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $V(0,\pm5)$، $B(\pm\sqrt5,0)$، $F(0,\pm\sqrt{30})$، والمستقيمان $y=\pm\sqrt5\,x$. ∎</div>
-      </div><div data-draw="4,8" class="sol-fig" id="fig-pq7d"></div></div>
+      </div><div data-draw="0,0,0,0,4,8" class="sol-fig" id="fig-pq7d"></div></div>
     </div>
 
     <div class="example exercise-card fade-up">
@@ -1026,27 +1964,37 @@
       <div class="sol-split"><div class="sol-main">
       <ol class="steps hidden-steps" id="steps-pq8">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">القطبان على $Y$ ⟵ البؤرتان والرأسان على $X$؛ $b=3$، $2c=10 \Rightarrow c=5$</p>
-          <p class="calc-why"><b>لماذا؟</b> القطبان على المحور المرافق، والرأسان والبؤرتان على المحور العمودي عليه.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( b=3 \)</div><div class="calc-line calc-box">\( c=5 \)</div></div>
+          <p class="calc-note">من القطبين نجد $b$</p>
+          <p class="calc-why"><b>لماذا؟</b> القطبان على $Y$، فالرأسان والبؤرتان على $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( b=3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">من البعد بين البؤرتين نجد $c$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2c=10 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c=5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$a^2=c^2-b^2=25-9=16 \Rightarrow a=4$</p>
           <p class="calc-why"><b>لماذا؟</b> نرتب العلاقة $c^2=a^2+b^2$ ليبقى $a^2$ وحده. والحد الموجب هو $x^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{x^2}{16}-\dfrac{y^2}{9}=1 \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">المستقيمان المحاذيان $y=\pm\dfrac{b}{a}x$</p>
           <p class="calc-why"><b>لماذا؟</b> نعوّض $b=3$ و$a=4$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y=\pm\dfrac34x \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نعيّن الرأسين والقطبين والبؤرتين، ونرسم المستطيل المحوري والمستقيمين المحاذيين ثم فرعي المنحني</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نرسم المستطيل المحوري وقطريه، ثم فرعي المنحني</p>
           <p class="calc-why"><b>لماذا؟</b> المستطيل عرضه $8$ وارتفاعه $6$، وقطراه هما المحاذيان.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ المعادلة $\dfrac{x^2}{16}-\dfrac{y^2}{9}=1$، والمستقيمان المحاذيان $y=\pm\tfrac34x$. ∎</div>
-      </div><div data-draw="1,4,6,8" class="sol-fig" id="fig-pq8"></div></div>
+      </div><div data-draw="0,1,4,6,8" class="sol-fig" id="fig-pq8"></div></div>
     </div>
   </section>
 
