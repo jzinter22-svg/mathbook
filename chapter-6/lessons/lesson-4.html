@@ -121,9 +121,11 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex12">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">السحب دون إرجاع، لذا عدد عناصر المجتمع يتناقص بعد كل سحبة؛ عند أول سحبة كان 7، وبعد سحب 2 كرة تبقى 5</p>
-          <p class="calc-why"><b>لماذا؟</b> نسحب $2$ من $7$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( C^7_2 \)</div></div>
+          <p class="calc-note">السحبة الأولى: كرتان من $7$</p>
+          <p class="calc-why"><b>لماذا؟</b> السحب دون إرجاع، فعدد الكرات يتناقص بعد كل سحبة.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^7_2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">عند السحبة الثانية يراد سحب 3 كرات من الكرات الخمس المتبقية</p>
@@ -136,9 +138,23 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( C^2_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">بمبدأ العدّ الأساسي نضرب عدد طرق كل سحبة</p>
-          <p class="calc-why"><b>لماذا؟</b> السحبات متتابعة، ولكل نتيجة سحبة كل نتائج السحبة التالية. و$C^7_2=\frac{7\times6}{2}=21$ و$C^5_3=\frac{5\times4\times3}{3\times2\times1}=10$.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^7_2\times C^5_3\times C^2_2 = 21\times10\times1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =210 \)</div></div>
+          <p class="calc-note">نحسب كل توافيق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^7_2=\dfrac{7\times6}{2}=21 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^5_3=\dfrac{5\times4\times3}{3\times2\times1}=10 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^2_2=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نضرب بمبدأ العدّ الأساسي</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل نتيجة سحبة كل نتائج السحبة التالية.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^7_2\times C^5_3\times C^2_2 = 21\times10\times1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( C^7_2\times C^5_3\times C^2_2=210 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ عدد طرق السحب = 210 طريقة. ∎</div>
@@ -162,9 +178,11 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex13">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">الجوائز مختلفة (الترتيب مهم: من يفوز بالأولى يختلف عمّن يفوز بالثانية)، ويمكن لنفس الطالب الفوز بأكثر من جائزة (إرجاع)، فهذا سحب مع الترتيب ومع الإرجاع</p>
-          <p class="calc-why"><b>لماذا؟</b> $n=10$ لأننا نختار من الطلاب، و$r=3$ لأن الجوائز ثلاث.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n^r=10^3 \)</div></div>
+          <p class="calc-note">نحدد نوع السحب ونكتب القانون</p>
+          <p class="calc-why"><b>لماذا؟</b> الجوائز مختلفة فالترتيب مهم، ويمكن للطالب الفوز بأكثر من جائزة فالسحب مع الإرجاع. $n=10$ طلاب و$r=3$ جوائز.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n^r=10^3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب الناتج</p>
@@ -189,9 +207,11 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex14">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">الآن لا يمكن لنفس الطالب الفوز بأكثر من جائزة (بدون إرجاع)، لكن الجوائز ما زالت مختلفة (مع الترتيب)</p>
-          <p class="calc-why"><b>لماذا؟</b> $n=10$ و$r=3$ كما في المثال السابق، والذي تغير هو الإرجاع.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( P^{n}_r=P^{10}_3 \)</div></div>
+          <p class="calc-note">نحدد نوع السحب ونكتب القانون</p>
+          <p class="calc-why"><b>لماذا؟</b> الجوائز مختلفة فالترتيب مهم، ولا يفوز الطالب بأكثر من جائزة فالسحب بدون إرجاع. $n=10$ و$r=3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( P^{n}_r=P^{10}_3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب $P(10,3)$</p>
@@ -220,9 +240,11 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex15">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">التكرار مسموح (إرجاع) والترتيب مهم (شفرة)، وعدد حروف اللغة العربية 28 حرفاً</p>
-          <p class="calc-why"><b>لماذا؟</b> $n=28$ لأننا نختار من الحروف، و$r=4$ لأن الشفرة أربعة حروف.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n^r=28^4 \)</div></div>
+          <p class="calc-note">نحدد نوع السحب ونكتب القانون</p>
+          <p class="calc-why"><b>لماذا؟</b> الترتيب مهم في الشفرة والتكرار مسموح. $n=28$ عدد الحروف، و$r=4$ لأن الشفرة أربعة حروف.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n^r=28^4 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب الناتج</p>
@@ -250,14 +272,25 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex16">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">لم تُذكر طريقة السحب، فيُعتبر السحب دون إرجاع ودون ترتيب؛ نختار قطعة واحدة (r=1) من كل صنف</p>
-          <p class="calc-why"><b>لماذا؟</b> «واحدة» تعني $r=1$ في كل صنف.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( C^{12}_1\times C^5_1\times C^8_1 \)</div></div>
+          <p class="calc-note">نختار قطعة واحدة من كل صنف</p>
+          <p class="calc-why"><b>لماذا؟</b> لم تُذكر طريقة السحب، فيُعتبر دون إرجاع ودون ترتيب. و«واحدة» تعني $r=1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^{12}_1\times C^5_1\times C^8_1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">$C(n,1)=n$ دائماً (اختيار عنصر واحد من $n$ له $n$ طريقة)</p>
+          <p class="calc-note">نعوّض $C^n_1=n$</p>
+          <p class="calc-why"><b>لماذا؟</b> اختيار عنصر واحد من $n$ له $n$ طريقة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 12\times5\times8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
           <p class="calc-why"><b>لماذا؟</b> لكل رواية $5$ مجلات، ولكل منها $8$ جرائد.</p>
-          <div class="calc-flow"><div class="calc-line">\( 12\times5\times8 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =480 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( =480 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ عدد الطرق = 480 طريقة. ∎</div>
@@ -280,19 +313,39 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex17">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">لم تُذكر طريقة السحب (دون إرجاع ودون ترتيب)؛ نوزّع الألعاب على مراحل: 3 للطفل الأصغر من أصل 9</p>
-          <p class="calc-why"><b>لماذا؟</b> نبدأ بالطفل الأصغر، وأمامنا كل الألعاب.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( C^9_3 \)</div></div>
+          <p class="calc-note">نختار $3$ ألعاب للطفل الأصغر من $9$</p>
+          <p class="calc-why"><b>لماذا؟</b> لم تُذكر طريقة السحب، فيُعتبر دون إرجاع ودون ترتيب. ونوزّع الألعاب على مراحل.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^9_3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">يتبقى 6 ألعاب؛ نختار 2 للطفل الثاني، ثم 2 للثالث من الأربع المتبقية، ثم 2 للرابع من الاثنتين الأخيرتين</p>
-          <p class="calc-why"><b>لماذا؟</b> $9-3=6$ ثم $6-2=4$ ثم $4-2=2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( C^6_2\times C^4_2\times C^2_2 \)</div></div>
+          <p class="calc-note">نختار لعبتين لكل طفل من الباقي</p>
+          <p class="calc-why"><b>لماذا؟</b> يتناقص عدد الألعاب: $9-3=6$ ثم $6-2=4$ ثم $4-2=2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^6_2\times C^4_2\times C^2_2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب كل توافيق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^9_3=\dfrac{9\times8\times7}{3\times2\times1}=84 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^6_2=15 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^4_2=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^2_2=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نضرب الجميع</p>
-          <p class="calc-why"><b>لماذا؟</b> لكل اختيار لطفل كل اختيارات الطفل التالي. و$C^9_3=\frac{9\times8\times7}{3\times2\times1}=84$.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^9_3\times C^6_2\times C^4_2\times C^2_2=84\times15\times6\times1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =7560 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> لكل اختيار لطفل كل اختيارات الطفل التالي.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^9_3\times C^6_2\times C^4_2\times C^2_2=84\times15\times6\times1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =7560 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ عدد طرق التوزيع = 7560 طريقة. ∎</div>
@@ -316,14 +369,30 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex18">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">(a) المجموع فردي فقط عندما يكون أحد الرقمين فردياً والآخر زوجياً؛ يوجد 5 أرقام فردية و5 أرقام زوجية بين 1 و10</p>
-          <p class="calc-why"><b>لماذا؟</b> الفردية: $1,3,5,7,9$. والزوجية: $2,4,6,8,10$. لكل عدد فردي $5$ أعداد زوجية.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 5^2 = 25 \)</div></div>
+          <p class="calc-note">(a) نختار عدداً فردياً وعدداً زوجياً</p>
+          <p class="calc-why"><b>لماذا؟</b> المجموع فردي فقط عندما يكون أحد الرقمين فردياً والآخر زوجياً. الفردية: $1,3,5,7,9$. والزوجية: $2,4,6,8,10$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 5^2 = 25 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">(b) يمكن حساب عدد طرق الوقوع باستخدام القانون $C^{n+r-1}_r$ لكون السحب بدون ترتيب لكن مع الإرجاع</p>
-          <p class="calc-why"><b>لماذا؟</b> $n=5$ و$r=1$ في كل نوع: $5+1-1=5$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( C^{5+1-1}_1\times C^{5+1-1}_1=C^5_1\times C^5_1=5\times5=25 \)</div></div>
+          <p class="calc-note">(b) نعوّض في القانون $C^{n+r-1}_r$</p>
+          <p class="calc-why"><b>لماذا؟</b> السحب بدون ترتيب ومع الإرجاع. و$n=5$ و$r=1$ في كل نوع: $5+1-1=5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{5+1-1}_1\times C^{5+1-1}_1=C^5_1\times C^5_1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{5+1-1}_1\times C^{5+1-1}_1=5\times5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^{5+1-1}_1\times C^{5+1-1}_1=25 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="callout tip" style="margin-top:.8rem"><span class="icon">💬</span><span>لاحظ أن النتيجة واحدة في كلتا الحالتين، بسبب كون سحب ورقة واحدة فقط من كل مجموعة (الفردية والزوجية) فلا يصبح هناك أي معنى للترتيب والإرجاع.</span></div>
@@ -365,9 +434,18 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مجموع الأشخاص 14، نختار 5 منهم دون ترتيب (اللجنة لا تفرّق بين المناصب)</p>
-          <p class="calc-why"><b>لماذا؟</b> $8+6=14$ و$5!=120$.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^{14}_5=\dfrac{14\times13\times12\times11\times10}{5!} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =2002 \)</div></div>
+          <p class="calc-note">نختار $5$ من $14$ شخصاً دون ترتيب</p>
+          <p class="calc-why"><b>لماذا؟</b> $8+6=14$، واللجنة لا تفرّق بين المناصب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{14}_5=\dfrac{14\times13\times12\times11\times10}{5!} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <p class="calc-why"><b>لماذا؟</b> $5!=120$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^{14}_5=2002 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 2002 طريقة. ∎</div>
@@ -384,9 +462,25 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نختار 3 من الرجال الثمانية و2 من السيدات الست، ثم نضرب</p>
-          <p class="calc-why"><b>لماذا؟</b> $C^8_3=\frac{8\times7\times6}{3\times2\times1}=56$ و$C^6_2=\frac{6\times5}{2}=15$. ونضرب لأننا نختار الرجال والسيدات معاً.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^8_3\times C^6_2=56\times15 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =840 \)</div></div>
+          <p class="calc-note">نختار الرجال</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^8_3=\dfrac{8\times7\times6}{3\times2\times1}=56 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نختار السيدات</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^6_2=\dfrac{6\times5}{2}=15 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> نختار الرجال والسيدات معاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^8_3\times C^6_2=56\times15 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( C^8_3\times C^6_2=840 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 840 طريقة. ∎</div>
@@ -403,9 +497,21 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">إما 5 رجال فقط، أو 5 سيدات فقط — حدثان متنافيان فنجمع</p>
-          <p class="calc-why"><b>لماذا؟</b> $C^8_5=C^8_3=56$ و$C^6_5=C^6_1=6$.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^8_5+C^6_5=56+6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =62 \)</div></div>
+          <p class="calc-note">نعدّ لجان الرجال ولجان السيدات</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^8_5=56 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^6_5=6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> «إما … أو» وهما حدثان متنافيان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^8_5+C^6_5=56+6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( C^8_5+C^6_5=62 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 62 طريقة. ∎</div>
@@ -427,9 +533,22 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( C^8_3 C^6_2 + C^8_4 C^6_1 + C^8_5 C^6_0 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحسب كل حد ونجمع</p>
-          <p class="calc-why"><b>لماذا؟</b> $56\times15=840$ و$70\times6=420$ و$56\times1=56$.</p>
-          <div class="calc-flow"><div class="calc-line">\( 840+420+56 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =1316 \)</div></div>
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 56\times15=840 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 70\times6=420 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 56\times1=56 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 840+420+56 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =1316 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 1316 طريقة. ∎</div>
@@ -451,9 +570,24 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( C^8_0C^6_5+C^8_1C^6_4+C^8_2C^6_3+C^8_3C^6_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحسب كل حد ونجمع</p>
-          <p class="calc-why"><b>لماذا؟</b> $1\times6=6$ و$8\times15=120$ و$28\times20=560$ و$56\times15=840$.</p>
-          <div class="calc-flow"><div class="calc-line">\( 6+120+560+840 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =1526 \)</div></div>
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 1\times6=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 8\times15=120 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 28\times20=560 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 56\times15=840 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 6+120+560+840 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =1526 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 1526 طريقة. ∎</div>
@@ -470,14 +604,29 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p1f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مع 5 أعضاء فقط، «2 رجال على الأقل و2 نساء على الأقل» لا يحققها إلا توزيعان: (2 رجال، 3 نساء) أو (3 رجال، 2 نساء)</p>
-          <p class="calc-why"><b>لماذا؟</b> أربعة رجال تترك سيدة واحدة فقط، وهذا يخالف الشرط الثاني.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( C^8_2C^6_3+C^8_3C^6_2 \)</div></div>
+          <p class="calc-note">نكتب التوزيعين الممكنين</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعضاء خمسة فقط. وأربعة رجال تترك سيدة واحدة، وهذا يخالف الشرط الثاني.</p>
+          <div class="calc-flow">
+            <div class="calc-line">رجلان و$3$ نساء، أو $3$ رجال وامرأتان</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( C^8_2C^6_3+C^8_3C^6_2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحسب ونجمع</p>
-          <p class="calc-why"><b>لماذا؟</b> $28\times20=560$ و$56\times15=840$.</p>
-          <div class="calc-flow"><div class="calc-line">\( 560+840 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =1400 \)</div></div>
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 28\times20=560 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 56\times15=840 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 560+840 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =1400 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 1400 طريقة. ∎</div>
@@ -515,9 +664,17 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نختار واحدة من العشر الحمراء وواحدة من الخمس البيضاء</p>
+          <p class="calc-note">نختار واحدة من الحمراء وواحدة من البيضاء</p>
           <p class="calc-why"><b>لماذا؟</b> $C^n_1=n$ دائماً.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^{10}_1\times C^5_1=10\times5 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =50 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{10}_1\times C^5_1=10\times5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^{10}_1\times C^5_1=50 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 50 طريقة. ∎</div>
@@ -534,9 +691,21 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">إما حمراوان أو بيضاوان — حدثان متنافيان فنجمع</p>
-          <p class="calc-why"><b>لماذا؟</b> $\frac{10\times9}{2}=45$ و$\frac{5\times4}{2}=10$.</p>
-          <div class="calc-flow"><div class="calc-line">\( C^{10}_2+C^5_2=45+10 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =55 \)</div></div>
+          <p class="calc-note">نعدّ أزواج كل لون</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{10}_2=\dfrac{10\times9}{2}=45 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^5_2=\dfrac{5\times4}{2}=10 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> إما حمراوان أو بيضاوان، وهما حدثان متنافيان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{10}_2+C^5_2=45+10 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( C^{10}_2+C^5_2=55 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 55 طريقة. ∎</div>
@@ -555,9 +724,15 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مضاعفات 5 من 1 إلى 50: $5,10,15,\dots,50$</p>
+          <p class="calc-note">نعدّ مضاعفات $5$ حتى $50$</p>
           <p class="calc-why"><b>لماذا؟</b> في كل خمسة أعداد متتالية مضاعف واحد للعدد $5$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=50\div5=10 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">$5,10,15,\dots,50$</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( n(E)=50\div5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( n(E)=10 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 10 طرق. ∎</div>
@@ -593,9 +768,11 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p3c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">القسمة على 5 و7 معاً تعني القسمة على $5\times7=35$؛ مضاعفات 35 حتى 50: فقط $35$ (لأن $70>50$)</p>
-          <p class="calc-why"><b>لماذا؟</b> نبحث عن العدد المشترك بين قائمتي الفقرتين (a) و(b).</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=1 \)</div></div>
+          <p class="calc-note">نعدّ مضاعفات $35$ حتى $50$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $5$ و$7$ معاً تعني القسمة على $5\times7=35$. والمضاعف التالي $70$ أكبر من $50$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(E)=1 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ طريقة واحدة فقط (العدد 35). ∎</div>
@@ -631,9 +808,17 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p3e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">الأعداد الأوّلية من 1 إلى 50: $2,3,5,7,11,13,17,19,23,29,31,37,41,43,47$</p>
+          <p class="calc-note">نكتب الأعداد الأولية</p>
           <p class="calc-why"><b>لماذا؟</b> العدد $1$ ليس أولياً، والعدد $2$ هو الزوجي الوحيد الأولي.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=15 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">$2,3,5,7,11,13,17,19,23,29,31,37,41,43,47$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نعدّها</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(E)=15 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 15 طريقة. ∎</div>
@@ -652,14 +837,31 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p4a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">عدد الطلاب أكبر بواحد، فيجب أن يبدأ الدخول بطالب وينتهي بطالب: ذكر، أنثى، ذكر، أنثى، ذكر، أنثى، ذكر</p>
-          <p class="calc-why"><b>لماذا؟</b> لو بدأنا بطالبة لاحتجنا إلى أربع طالبات، وعندنا ثلاث فقط.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">نمط واحد فقط ممكن</div></div>
+          <p class="calc-note">نحدد نمط الدخول</p>
+          <p class="calc-why"><b>لماذا؟</b> عدد الطلاب أكبر بواحد. ولو بدأنا بطالبة لاحتجنا إلى أربع طالبات، وعندنا ثلاث فقط.</p>
+          <div class="calc-flow">
+            <div class="calc-line">ذكر، أنثى، ذكر، أنثى، ذكر، أنثى، ذكر</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">نمط واحد فقط ممكن</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نرتّب الطلاب الأربعة في مواضعهم الأربعة، والطالبات الثلاث في مواضعهن الثلاثة</p>
-          <p class="calc-why"><b>لماذا؟</b> لكل ترتيب للطلاب كل ترتيبات الطالبات. و$4!=24$ و$3!=6$.</p>
-          <div class="calc-flow"><div class="calc-line">\( 4!\times3!=24\times6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =144 \)</div></div>
+          <p class="calc-note">نعدّ ترتيبات الطلاب وترتيبات الطالبات</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل فئة مواضعها المحددة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4!=24 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3!=6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل ترتيب للطلاب كل ترتيبات الطالبات.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4!\times3!=24\times6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 4!\times3!=144 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 144 طريقة. ∎</div>
@@ -676,14 +878,26 @@
       </div>
       <ol class="steps hidden-steps" id="steps-p4b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">الأعداد متساوية الآن، فيوجد نمطان ممكنان للتعاقب: يبدأ بطالب أو يبدأ بطالبة</p>
-          <p class="calc-why"><b>لماذا؟</b> في كل نمط ثلاثة مواقع للطلاب وثلاثة للطالبات.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">نمطان: (ذكر أولاً) أو (أنثى أولاً)</div></div>
+          <p class="calc-note">نحدد أنماط الدخول</p>
+          <p class="calc-why"><b>لماذا؟</b> العددان متساويان، فيمكن أن نبدأ بطالب أو بطالبة. وفي كل نمط ثلاثة مواقع للطلاب وثلاثة للطالبات.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">نمطان: (ذكر أولاً) أو (أنثى أولاً)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">لكل نمط: نرتّب 3 طلاب في مواضعهم و3 طالبات في مواضعهن، ثم نضرب في عدد الأنماط</p>
-          <p class="calc-why"><b>لماذا؟</b> $3!=6$ و$6\times6=36$. ونضرب في $2$ لأن النمطين لهما العدد نفسه من الطرق.</p>
-          <div class="calc-flow"><div class="calc-line">\( 2\times(3!\times3!)=2\times36 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =72 \)</div></div>
+          <p class="calc-note">نعدّ الترتيبات في النمط الواحد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3!\times3!=6\times6=36 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضرب في عدد الأنماط</p>
+          <p class="calc-why"><b>لماذا؟</b> النمطان لهما العدد نفسه من الطرق.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2\times(3!\times3!)=2\times36 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2\times(3!\times3!)=72 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ 72 طريقة. ∎</div>

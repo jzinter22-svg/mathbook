@@ -148,19 +148,31 @@
 
       <ol class="steps hidden-steps" id="steps-ex10">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نُعامل الشخصين المتجاورين كوحدة واحدة «ملتصقة»؛ ولهما طريقتان لترتيب أنفسهما داخل هذه الوحدة (من يجلس يمين الآخر)</p>
-          <p class="calc-why"><b>لماذا؟</b> الأول على يمين الثاني، أو الثاني على يمين الأول.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2!=2\times1=2 \)</div></div>
+          <p class="calc-note">نعدّ ترتيبات الشخصين المتجاورين فيما بينهما</p>
+          <p class="calc-why"><b>لماذا؟</b> نعاملهما وحدة واحدة «ملتصقة»: الأول على يمين الثاني، أو الثاني على يمين الأول.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2!=2\times1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2!=2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">الآن لدينا 5 «وحدات» حول المائدة (الوحدة الملتصقة + 4 أشخاص آخرين)؛ عدد ترتيباتهم حول مائدة مستديرة هو $4!$ (تثبيت وحدة واحدة كمرجع للدوران)</p>
-          <p class="calc-why"><b>لماذا؟</b> دوران كل الجالسين معاً لا يعطي ترتيباً جديداً، فنثبت واحداً ونرتب الأربعة الباقين.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 4!=4\times3\times2\times1=24 \)</div></div>
+          <p class="calc-note">نعدّ ترتيبات الوحدات الخمس حول المائدة</p>
+          <p class="calc-why"><b>لماذا؟</b> الوحدة الملتصقة مع $4$ أشخاص. ودوران كل الجالسين معاً لا يعطي ترتيباً جديداً، فنثبت واحداً ونرتب الأربعة الباقين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4!=4\times3\times2\times1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 4!=24 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">بمبدأ العدّ الأساسي نضرب عدد طرق ترتيب الوحدات في عدد طرق ترتيب الشخصين داخل وحدتهما</p>
+          <p class="calc-note">نضرب عددي الطرق بمبدأ العدّ الأساسي</p>
           <p class="calc-why"><b>لماذا؟</b> لكل ترتيب حول المائدة طريقتان لجلوس الشخصين.</p>
-          <div class="calc-flow"><div class="calc-line">\( 24\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =48 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( 24\times2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( =48 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ عدد طرق الجلوس الكلية = 48 طريقة. ∎</div>
@@ -190,34 +202,73 @@
 
       <ol class="steps hidden-steps" id="steps-ex11">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">لا يهم ترتيب حل الأسئلة (لم يُشترط ذلك)؛ فاختيار 8 من 10 هو توافيق $C^{10}_8$</p>
-          <p class="calc-why"><b>لماذا؟</b> الأعداد من $8$ إلى $3$ مشتركة بين البسط والمقام فتختصر، ويبقى $\frac{10\times9}{2\times1}$.</p>
+          <p class="calc-note">نكتب قانون التوافيق: نختار $8$ من $10$</p>
+          <p class="calc-why"><b>لماذا؟</b> ترتيب حل الأسئلة لا يهم.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( C^{10}_8=\dfrac{P(10,8)}{8!}=\dfrac{10\times9\times8\times7\times6\times5\times4\times3}{8\times7\times6\times5\times4\times3\times2\times1} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( =\dfrac{10\times9}{2} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =45 \)</div>
+            <div class="calc-line">\( C^{10}_8=\dfrac{P(10,8)}{8!} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">إذا كانت الأسئلة الثلاثة الأولى إجبارية، يبقى للطالب اختيار 5 أسئلة فقط من السبعة المتبقية</p>
-          <p class="calc-why"><b>لماذا؟</b> ثلاثة أسئلة محسومة، فيبقى $8-3=5$ أسئلة من $10-3=7$. والأعداد من $5$ إلى $3$ تختصر.</p>
+          <p class="calc-note">نعوّض</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعداد من $8$ إلى $3$ مشتركة بين البسط والمقام.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( C^{7}_5=\dfrac{P(7,5)}{5!}=\dfrac{7\times6\times5\times4\times3}{5\times4\times3\times2\times1} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( =\dfrac{7\times6}{2} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =21 \)</div>
+            <div class="calc-line">\( C^{10}_8=\dfrac{10\times9\times8\times7\times6\times5\times4\times3}{8\times7\times6\times5\times4\times3\times2\times1} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الشرط الآن يقسّم الورقة لمجموعتين: 4 من الأسئلة الخمسة الأولى تُختار بـ$C^5_4$، والأربعة الباقية من الإجابة (8-4=4) تُختار من الأسئلة الخمسة الأخيرة بـ$C^5_4$ أيضاً</p>
-          <p class="calc-why"><b>لماذا؟</b> «و» بين المجموعتين تعني الضرب: لكل اختيار من الأولى كل اختيارات الثانية. و$C^5_4=5$.</p>
+          <p class="calc-note">نختصر المشترك</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{10}_8=\dfrac{10\times9}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^{10}_8=45 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">الأسئلة الثلاثة الأولى إجبارية: نختار $5$ من $7$</p>
+          <p class="calc-why"><b>لماذا؟</b> ثلاثة أسئلة محسومة، فيبقى $8-3=5$ أسئلة من $10-3=7$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{7}_5=\dfrac{P(7,5)}{5!} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعداد من $5$ إلى $3$ مشتركة بين البسط والمقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{7}_5=\dfrac{7\times6\times5\times4\times3}{5\times4\times3\times2\times1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختصر المشترك</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^{7}_5=\dfrac{7\times6}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( C^{7}_5=21 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نختار $4$ من الخمسة الأولى و$4$ من الخمسة الأخيرة</p>
+          <p class="calc-why"><b>لماذا؟</b> المجموعة الثانية تكمل الإجابة: $8-4=4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( C^5_4=5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( C^5_4=5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نضرب العددين</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل اختيار من الأولى كل اختيارات الثانية.</p>
           <div class="calc-flow">
             <div class="calc-line">\( C^5_4\times C^5_4 = 5\times5 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =25 \)</div>
+            <div class="calc-line calc-box">\( C^5_4\times C^5_4=25 \)</div>
           </div>
         </div></li>
       </ol>

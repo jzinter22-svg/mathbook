@@ -121,18 +121,25 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">فضاء العيّنة: صورة $H$ أو كتابة $T$</p>
+          <p class="calc-note">نكتب فضاء العيّنة: صورة أو كتابة</p>
           <p class="calc-why"><b>لماذا؟</b> نكتب كل النواتج الممكنة أولاً.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( S=\{H,T\}\,,\quad n(S)=2 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( S=\{H,T\} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( n(S)=2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">رمي القطعة مرة واحدة يُسمّى <b>محاولة</b>، لأنه إجراء التجربة مرة واحدة</p>
-          <p class="calc-why"><b>لماذا؟</b> المحاولة هي الفعل نفسه قبل أن نعرف النتيجة.</p>
+          <p class="calc-note">رمي القطعة مرة واحدة يُسمّى <b>محاولة</b></p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">والنتيجة التي تظهر تُسمّى <b>حادثة بسيطة</b>، لأنها تحتوي عنصراً واحداً فقط من $S$</p>
-          <p class="calc-why"><b>لماذا؟</b> لا يمكن أن يظهر الوجهان معاً، فالنتيجة عنصر واحد.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \{H\} \)</div><div class="calc-line calc-box">\( \{T\} \)</div></div>
+          <p class="calc-note">النتيجة التي تظهر تُسمّى <b>حادثة بسيطة</b></p>
+          <p class="calc-why"><b>لماذا؟</b> تحتوي عنصراً واحداً فقط من $S$، إذ لا يمكن أن يظهر الوجهان معاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \{H\} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \{T\} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ رمي القطعة مرة واحدة = محاولة، والوجه الظاهر ($\{H\}$ أو $\{T\}$) = حادثة بسيطة. ∎</div>
@@ -152,9 +159,13 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">فضاء العيّنة لهذه التجربة هو أصناف الدم الأربعة الممكنة</p>
+          <p class="calc-note">نكتب فضاء العيّنة: أصناف الدم الأربعة</p>
           <p class="calc-why"><b>لماذا؟</b> لا يوجد صنف خامس في السؤال.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( S=\{A,B,AB,O\}\,,\quad n(S)=4 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( S=\{A,B,AB,O\} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( n(S)=4 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">فحص عيّنة الدم مرة واحدة هو تكرار واحد للتجربة تحت شروط ثابتة</p>
@@ -162,9 +173,11 @@
           <div class="calc-flow"><div class="calc-line calc-box">فحص الدم مرة واحدة = <span class="ar-safe">محاولة</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">أي نتيجة وحيدة تظهر من الفحص (مثلاً $\{A\}$) هي مجموعة جزئية من $S$ عنصرها واحد</p>
-          <p class="calc-why"><b>لماذا؟</b> للشخص صنف دم واحد فقط، فالنتيجة عنصر واحد.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">أي نتيجة اختبار = <span class="ar-safe">حادثة بسيطة</span></div></div>
+          <p class="calc-note">النتيجة التي تظهر مجموعة جزئية من عنصر واحد</p>
+          <p class="calc-why"><b>لماذا؟</b> للشخص صنف دم واحد فقط، مثل $\{A\}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">أي نتيجة اختبار = <span class="ar-safe">حادثة بسيطة</span></div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ الفحص = محاولة، وأي نتيجة له (مثل $\{A\}$) = حادثة بسيطة. ∎</div>
@@ -219,20 +232,38 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب الأحداث الثلاثة أولاً</p>
-          <p class="calc-why"><b>لماذا؟</b> نأخذ من $S$ العناصر التي تحقق كل شرط.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( E_1=\{2,3,5\}\,,\ E_2=\{1,3,5\}\,,\ E_3=\{2,4,6\} \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع الآن مقارنة المجموعات.</p>
+          <p class="calc-note">نكتب حدث العدد الأولي</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ من $S$ العناصر التي تحقق الشرط.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( E_1=\{2,3,5\} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نكتب حدث العدد الفردي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( E_2=\{1,3,5\} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نكتب حدث العدد الزوجي</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( E_3=\{2,4,6\} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع الآن مقارنة المجموعات.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نفحص تقاطع كل زوج: $E_2 \cap E_3$ (فردي وزوجي لا يشتركان أبداً)</p>
           <p class="calc-why"><b>لماذا؟</b> لا يوجد عدد فردي وزوجي في الوقت نفسه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_2\cap E_3=\varnothing \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">بينما $E_1\cap E_2$ و$E_1\cap E_3$ ليسا خاليين</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نفحص الزوجين الآخرين</p>
           <p class="calc-why"><b>لماذا؟</b> يكفي عنصر مشترك واحد ليكون الحدثان غير متنافيين. والعدد $2$ أولي وزوجي معاً.</p>
-          <div class="calc-flow"><div class="calc-line">\( E_1\cap E_2=\{3,5\}\neq\varnothing \)</div><div class="calc-line">\( E_1\cap E_3=\{2\}\neq\varnothing \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( E_1\cap E_2=\{3,5\}\neq\varnothing \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( E_1\cap E_3=\{2\}\neq\varnothing \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ الحدثان $E_2,E_3$ فقط متنافيان لأن $E_2\cap E_3=\varnothing$. ∎</div>
@@ -267,9 +298,11 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نسرد كل الاحتمالات الممكنة للونَي الوردتين المسحوبتين (بغض النظر عن ترتيب السحب)</p>
-          <p class="calc-why"><b>لماذا؟</b> نبدأ بالأزواج من لون واحد، ثم الأزواج من لونين، كي لا ننسى زوجاً. و«حمراء-صفراء» هي نفسها «صفراء-حمراء».</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء، حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
+          <p class="calc-note">نسرد كل الأزواج الممكنة للونَي الوردتين</p>
+          <p class="calc-why"><b>لماذا؟</b> الترتيب لا يهم، فـ«حمراء-صفراء» هي نفسها «صفراء-حمراء». نبدأ بالأزواج من لون واحد، ثم من لونين، كي لا ننسى زوجاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء، حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">حدث كون الوردتين بنفس اللون هو المجموعة الجزئية التي يتكرر فيها اللون</p>
@@ -282,9 +315,13 @@
           <div class="calc-flow"><div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">لاحظ أن $E_1\cap E_2=\varnothing$ لأن تقاطعهما مجموعة خالية — فهما حدثان منفصلان (متنافيان)</p>
+          <p class="calc-note">نستنتج: الحدثان متنافيان</p>
           <p class="calc-why"><b>لماذا؟</b> لا يمكن أن تكون الوردتان من لون واحد ومختلفتين معاً.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( E_1,E_2 \) <span class="ar-safe">متنافيان</span></div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( E_1\cap E_2=\varnothing \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( E_1,E_2 \) <span class="ar-safe">متنافيان</span></div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $n(S)=6$، $E_1$ (نفس اللون) و$E_2$ (لونان مختلفان) حدثان متنافيان لأن $E_1\cap E_2=\varnothing$. ∎</div>
@@ -319,9 +356,11 @@
           <div class="calc-flow"><div class="calc-line calc-box">\(E_1\) = <span class="ar-safe">{ ثلاثة جزائريون، ثلاثة مصريون، ثلاثة سوريون }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">«مصري واحد على الأقل» يشمل كل تركيبة فيها مصري واحد أو أكثر ضمن الثلاثة</p>
-          <p class="calc-why"><b>لماذا؟</b> الحالات المستبعدة هي التي لا يوجد فيها أي مصري.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ جزائري وسوري ومصري، سوريان ومصري، جزائريان ومصري، ثلاثة مصريين }</span></div></div>
+          <p class="calc-note">نكتب كل تركيبة فيها مصري واحد أو أكثر</p>
+          <p class="calc-why"><b>لماذا؟</b> هذا معنى «على الأقل». والحالات المستبعدة هي التي لا يوجد فيها أي مصري.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ جزائري وسوري ومصري، سوريان ومصري، جزائريان ومصري، ثلاثة مصريين }</span></div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">«سوري واحد على الأكثر» يشمل صفر سوريين أو سوري واحد فقط ضمن الثلاثة</p>
@@ -329,9 +368,11 @@
           <div class="calc-flow"><div class="calc-line calc-box">\(E_3\) = <span class="ar-safe">{ جزائري وسوري ومصري، مصريان وسوري، جزائريان وسوري، ثلاثة مصريين، ثلاثة جزائريين }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">اختيار أربعة طلاب مستحيل أصلاً لأن المطلوب اختيار ثلاثة فقط — لا توجد أي مجموعة تمثّله</p>
-          <p class="calc-why"><b>لماذا؟</b> الحدث الذي لا يمكن وقوعه نمثله بالمجموعة الخالية.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( E_4=\varnothing \)</div></div>
+          <p class="calc-note">اختيار أربعة طلاب مستحيل</p>
+          <p class="calc-why"><b>لماذا؟</b> المطلوب اختيار ثلاثة فقط، والحدث الذي لا يمكن وقوعه نمثله بالمجموعة الخالية.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( E_4=\varnothing \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -367,14 +408,30 @@
       <div id="ex9Table"></div>
       <ol class="steps hidden-steps" id="steps-ex9">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نطبّق قاعدة الضرب الديكارتي: كل نتيجة من $S_1$ تقترن بكل نتيجة من $S_2$</p>
+          <p class="calc-note">نقرن كل نتيجة من $S_1$ بكل نتيجة من $S_2$</p>
           <p class="calc-why"><b>لماذا؟</b> نثبت $H$ ونمر على أعداد النرد الستة، ثم نثبت $T$ ونكرر.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( S=\{(1,H),(2,H),(3,H),(4,H),(5,H),(6,H),(1,T),(2,T),(3,T),(4,T),(5,T),(6,T)\} \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( S=\{(1,H),(2,H),(3,H),(4,H),(5,H),(6,H),(1,T),(2,T),(3,T),(4,T),(5,T),(6,T)\} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحسب عدد عناصره من الضرب مباشرة</p>
+          <p class="calc-note">نطبّق قاعدة الضرب الديكارتي</p>
           <p class="calc-why"><b>لماذا؟</b> لكل عدد من الستة احتمالان للعملة.</p>
-          <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=6\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=12 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=n(S_1)\times n(S_2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=6\times2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(S)=12 \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> نعرف العدد دون كتابة الأزواج كلها.</p>
         </div></li>
       </ol>
@@ -419,14 +476,30 @@
       <div class="pw-row" id="tcChips"></div>
       <ol class="steps hidden-steps" id="steps-q1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">كل عملة لها نتيجتان $H,T$؛ نبني شجرة القرار للعملتين معاً (انظر أعلاه) فنحصل على 4 مسارات</p>
-          <p class="calc-why"><b>لماذا؟</b> $HT$ و$TH$ ناتجان مختلفان، لأن العملتين مختلفتان.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( S=\{HH,HT,TH,TT\} \)</div></div>
+          <p class="calc-note">نكتب مسارات شجرة القرار للعملتين</p>
+          <p class="calc-why"><b>لماذا؟</b> كل عملة لها نتيجتان، و$HT$ و$TH$ ناتجان مختلفان لأن العملتين مختلفتان.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( S=\{HH,HT,TH,TT\} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">أو بقاعدة الضرب الديكارتي مباشرة</p>
+          <p class="calc-note">نتحقق بقاعدة الضرب الديكارتي</p>
           <p class="calc-why"><b>لماذا؟</b> لكل وجه من الأولى وجهان من الثانية.</p>
-          <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=2\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=4 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=n(S_1)\times n(S_2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=2\times2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(S)=4 \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> العدد يوافق ما كتبناه.</p>
         </div></li>
       </ol>
@@ -446,14 +519,30 @@
       <div id="tdTable1"></div>
       <ol class="steps hidden-steps" id="steps-q1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">كل حجر نرد له 6 نتائج ممكنة؛ نقرن كل نتيجة من الحجر الأول بكل نتيجة من الحجر الثاني (الجدول أعلاه)</p>
+          <p class="calc-note">نقرن كل نتيجة من الحجر الأول بكل نتيجة من الثاني</p>
           <p class="calc-why"><b>لماذا؟</b> نكتب عدد الحجر الأول أولاً. و$(1,2)$ و$(2,1)$ زوجان مختلفان.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( S=\{(1,1),(1,2),\dots,(6,5),(6,6)\} \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( S=\{(1,1),(1,2),\dots,(6,5),(6,6)\} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بقاعدة الضرب الديكارتي</p>
+          <p class="calc-note">نطبّق قاعدة الضرب الديكارتي</p>
           <p class="calc-why"><b>لماذا؟</b> لكل عدد من الستة في الأول ستة أعداد في الثاني.</p>
-          <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=6\times6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=36 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=n(S_1)\times n(S_2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=6\times6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(S)=36 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ الجدول أعلاه يمثّل $S$ كاملاً (36 زوجاً)، $n(S)=36$. ∎</div>
@@ -475,14 +564,34 @@
       <div id="cdcT"></div>
       <ol class="steps hidden-steps" id="steps-q1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">هذه تجربة مركّبة من 3 مراحل: $S_1=\{H,T\}$ (عملة أولى)، $S_2=\{1,\dots,6\}$ (نرد)، $S_3=\{H,T\}$ (عملة ثانية)</p>
-          <p class="calc-why"><b>لماذا؟</b> نكتب عدد نواتج كل مرحلة وحدها.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n(S_1)=2\,,\ n(S_2)=6\,,\ n(S_3)=2 \)</div></div>
+          <p class="calc-note">نعدّ نواتج كل مرحلة وحدها</p>
+          <p class="calc-why"><b>لماذا؟</b> التجربة من ثلاث مراحل: عملة $\{H,T\}$، ثم نرد $\{1,\dots,6\}$، ثم عملة $\{H,T\}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S_1)=2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( n(S_2)=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( n(S_3)=2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعمم قاعدة الضرب الديكارتي لثلاث تجارب متتالية</p>
+          <p class="calc-note">نعمم قاعدة الضرب الديكارتي لثلاث مراحل</p>
           <p class="calc-why"><b>لماذا؟</b> لكل ناتج في مرحلة كل نواتج المرحلة التالية.</p>
-          <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)\times n(S_3)=2\times6\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=24 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=n(S_1)\times n(S_2)\times n(S_3) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=2\times6\times2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(S)=24 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $n(S)=24$ (الجدولان أعلاه معاً يمثلان $S$ كاملاً). ∎</div>
@@ -530,9 +639,11 @@
       </div></div>
       <ol class="steps hidden-steps" id="steps-q1e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">كل شخص مختار إما رجل (ر) أو امرأة (ن)؛ نصف تركيبة الثلاثة حسب عدد كل جنس فيها</p>
+          <p class="calc-note">نصف كل تركيبة بعدد الرجال (ر) والنساء (ن)</p>
           <p class="calc-why"><b>لماذا؟</b> نبدأ بثلاثة رجال، ثم ننقص رجلاً ونزيد امرأة في كل مرة.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ ررر، ررن، رنن، ننن }</span></div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ ررر، ررن، رنن، ننن }</span></div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $S$</p>
@@ -583,9 +694,11 @@
       </div>
       <ol class="steps hidden-steps" id="steps-q2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نبحث في $S$ (الفقرة 2a) عن كل ثلاثية فيها حرفا $T$ وحرف $H$ واحد بالضبط</p>
+          <p class="calc-note">نأخذ من $S$ كل ثلاثية فيها $T$ مرتان و$H$ مرة</p>
           <p class="calc-why"><b>لماذا؟</b> الصورة يمكن أن تظهر على القطعة الأولى أو الثانية أو الثالثة.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( E=\{HTT,THT,TTH\} \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( E=\{HTT,THT,TTH\} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
@@ -607,9 +720,11 @@
       </div>
       <ol class="steps hidden-steps" id="steps-q2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">«على الأقل واحد $T$» يعني كل النتائج ما عدا التي لا تحتوي $T$ إطلاقاً (أي $HHH$)</p>
-          <p class="calc-why"><b>لماذا؟</b> الناتج الوحيد الذي لا كتابة فيه هو ثلاث صور.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( E=S-\{HHH\} \)</div></div>
+          <p class="calc-note">نستبعد النواتج التي لا كتابة فيها</p>
+          <p class="calc-why"><b>لماذا؟</b> هذا معنى «على الأقل واحد». والناتج الوحيد الذي لا كتابة فيه هو ثلاث صور.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( E=S-\{HHH\} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نسرد عناصر $E$ من $S$ (الفقرة 2a) بإزالة $HHH$ فقط</p>
@@ -683,9 +798,13 @@
       <div id="tdTable3a"></div>
       <ol class="steps hidden-steps" id="steps-q3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">هذه نفس تجربة الفقرة 1b أعلاه: كل حجر له 6 نتائج، فنحصل على 36 زوجاً مرتباً (الجدول أعلاه)</p>
-          <p class="calc-why"><b>لماذا؟</b> لكل عدد من الستة في الأول ستة أعداد في الثاني.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( n(S)=6\times6=36 \)</div></div>
+          <p class="calc-note">نطبّق قاعدة الضرب الديكارتي</p>
+          <p class="calc-why"><b>لماذا؟</b> هذه تجربة الفقرة 1b نفسها: لكل عدد من الستة في الأول ستة أعداد في الثاني.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=6\times6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( n(S)=36 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $n(S)=36$. ∎</div>
@@ -784,9 +903,23 @@
       <div id="cdTable"></div>
       <ol class="steps hidden-steps" id="steps-q4a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$n(S_1)=2$ (عملة)، $n(S_2)=6$ (نرد)</p>
+          <p class="calc-note">نطبّق قاعدة الضرب الديكارتي</p>
           <p class="calc-why"><b>لماذا؟</b> للعملة صفان في الجدول، وفي كل صف ستة أعداد.</p>
-          <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=2\times6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=12 \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=n(S_1)\times n(S_2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نعوّض</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n(S)=2\times6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( n(S)=12 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $n(S)=12$ (الجدول أعلاه). ∎</div>
