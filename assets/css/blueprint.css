@@ -5,7 +5,7 @@
 :root,:root[data-colour]{
   --shadow-light:transparent;
   --accent-purple:var(--line); --accent-purple-2:var(--line); --accent-blue:var(--line); --accent-blue-2:var(--line);
-  --accent-orange:var(--mark); --accent-pink:#95485d; --accent-green:#28603f; --accent-red:#b0503f;
+  --accent-orange:var(--mark); --accent-pink:#95485d; --accent-green:#28603f; --accent-red:#a04534;
   --radius-lg:4px; --radius-md:4px; --radius-sm:3px;
 }
 :root,:root[data-colour="sage"]{
@@ -297,3 +297,6 @@ main .section>:is(h2,h3,.lead){background:var(--bg);width:fit-content;border-rad
   .sol-card .step,.sol-card .step.later{display:grid!important;opacity:1;animation:none}
   body:has(.lesson-bar){padding-bottom:0}
 }
+/* a derivation is a section of its own: one solid card */
+main section.sol-card{background:var(--surface);border:1.5px solid color-mix(in srgb,var(--ink) 45%,var(--surface));border-radius:4px;padding:1rem 1.25rem}
+main section.sol-card>.card.neu{border:0;padding:0;margin-bottom:.5rem}
