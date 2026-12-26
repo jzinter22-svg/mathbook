@@ -258,8 +258,10 @@ main .def-box,main .callout{font-size:1.1rem;line-height:1.95}
 .sol-card:not(.sol-done) .step:not(.now){color:var(--text-secondary)}
 .sol-card:not(.sol-done) .step:not(.now) :is(.calc-note,.calc-line){color:var(--text-secondary);font-weight:500}
 .sol-card:not(.sol-done) .step:not(.now) :is(.why-btn,.why-box){display:none}
-.sol-card .step:not(.now) .calc-line{font-size:1.1rem}
-.sol-card .step:not(.now) .calc-box{background:none}
+.sol-card .step:not(.now) .calc-line{font-size:1.05rem}
+.sol-card .step:not(.now) .calc-flow{margin-top:.2rem}
+.sol-card .step:not(.now) .calc-box{background:none;border-color:var(--shadow-dark);padding-block:.25rem}
+.sol-card .step:not(.now) .step-dot{background:none;color:var(--text-secondary);border:1.5px solid var(--shadow-dark)}
 .sol-bar{position:sticky;bottom:calc(var(--lesson-bar,0px) + 6px);z-index:5;align-items:center;flex-wrap:wrap;gap:.5rem;padding:.4rem;margin:.4rem 0 .8rem;background:var(--grid-line);border-radius:4px}
 .sol-done :is(.sol-next,.sol-whole){display:none}
 .sol-count{flex:1;text-align:center;font-weight:700;white-space:nowrap}
@@ -317,9 +319,9 @@ main .section>:is(h2,h3,.lead){background:var(--bg);width:fit-content;border-rad
 @media print{
   .lesson-bar,.sol-start,.sol-card .sol-bar,.sol-card .sol-mark{display:none!important}
   .by-part .off-part{display:block!important}
-  .sol-card :is(.sol-rule,.sol-tail,.steps),.sol-card .step.later{display:block!important}
-  .sol-card .step,.sol-card .step.later{display:grid!important;opacity:1;animation:none}
-  .sol-card .sol-info,.sol-card .step .why-box{display:block!important}.why-btn{display:none!important}
+  html .sol-card.sol-card.sol-card :is(.sol-rule,.sol-tail,.steps,.hidden-steps){display:block!important}
+  html .sol-card.sol-card .step{display:grid!important;opacity:1;animation:none}
+  html .sol-card.sol-card.sol-card :is(.sol-info,.why-box){display:block!important}.why-btn{display:none!important}
   .why-box .calc-why>b:first-child{display:inline}
   body:has(.lesson-bar){padding-bottom:0}
 }
