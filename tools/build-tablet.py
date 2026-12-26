@@ -44,14 +44,17 @@ def load_asset(path):
     return text
 
 
-def build():
+def book_pages():
     files = [ROOT / "index.html", ROOT / "home.html", *sorted(ROOT.glob("chapter-*/**/*.html"))]
-    keys = [f.relative_to(ROOT).as_posix() for f in files]
+    return {f.relative_to(ROOT).as_posix(): f.read_text(encoding="utf-8") for f in files}
+
+
+def build(sources, out):
+    keys = list(sources)
     assets, pages = {}, {}
 
-    for key, file in zip(keys, files):
+    for key, html in sources.items():
         folder = posixpath.dirname(key)
-        html = file.read_text(encoding="utf-8")
 
         def embed(match):
             path = posixpath.normpath(posixpath.join(folder, match[1]))
@@ -77,9 +80,9 @@ def build():
     data = json.dumps({"pages": pages, "assets": assets}, ensure_ascii=False).replace("<", "\\u003c")
     template = (ROOT / "tools/tablet-shell.html").read_text(encoding="utf-8")
     assert template.count("@@DATA@@") == 1
-    OUT.write_text(template.replace("@@DATA@@", data), encoding="utf-8", newline="\n")
-    print(f"{OUT.name}: {len(pages)} pages, {len(assets)} assets, {OUT.stat().st_size / 1e6:.1f} MB")
+    out.write_text(template.replace("@@DATA@@", data), encoding="utf-8", newline="\n")
+    print(f"{out.name}: {len(pages)} pages, {len(assets)} assets, {out.stat().st_size / 1e6:.1f} MB")
 
 
 if __name__ == "__main__":
-    build()
+    build(book_pages(), OUT)

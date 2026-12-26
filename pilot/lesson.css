@@ -1,0 +1,46 @@
+/* PILOT layer over the lesson pages: solution on the left, figure on the right after the
+   last step, one colour for each kind of content. Added by tools/build-pilot.py. */
+:root,:root[data-colour]{--q:#a02c28;--sol:#161a18;--note:#24557f;--res:#23693f;--law:#7a4a9a;--res-bg:#e3f0df;--law-bg:#efe8f3;--note-bg:#e2ebf2}
+:root[data-colour="night"]{--q:#f2a79d;--sol:#f3efe6;--note:#9cc6e8;--res:#8fd0a5;--law:#cfaee6;--res-bg:#29423a;--law-bg:#39343f;--note-bg:#2a3d48}
+.example .example-problem,.qpart-card .example-problem{color:var(--q);font-weight:700;border-inline-start-color:var(--q)}
+.sol-hints .op{display:none}
+
+/* the page is rtl, so the first column is the right one */
+.sol-split{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+.sol-split>.sol-fig{order:-1}
+.sol-split.no-fig,.sol-split.wait{grid-template-columns:minmax(0,1fr)}
+.sol-split.wait>.sol-fig{display:none}
+
+/* a step reads from the left: number, formula, then what was done to it */
+.sol-card .steps{container-type:inline-size}
+.sol-card .step{direction:ltr}
+.sol-card .step-body{direction:rtl}
+.sol-card .step-body:has(>.calc-flow){direction:ltr;display:grid;grid-template-columns:minmax(0,33rem) minmax(0,20rem);column-gap:1.2rem;align-items:center}
+.sol-card .step-body>*{direction:rtl;grid-column:2}
+.sol-card .step-body:has(>.calc-flow)>.calc-note{border-left:2px solid var(--shadow-dark);padding-left:1rem}
+.sol-card .step-body>.calc-flow{direction:ltr;grid-column:1;grid-row:1/span 3;justify-items:start;margin:0}
+.sol-card .step-body>.why-btn{justify-self:end;margin:.3rem 0 0}
+.sol-card .step-body>.why-box{grid-column:1/-1;grid-row:auto}
+.sol-card .calc-line:not(.calc-box){padding-right:8px}
+.sol-card .calc-flow .calc-arrow{padding-inline-start:1.2rem}
+.op{display:inline-block;direction:ltr;min-width:2.2em;margin-left:.6rem;padding:0 .55rem;text-align:center;border-radius:4px;background:var(--mark);color:#1c1408;font-weight:800}
+.step:not(.now) .op{background:none;color:inherit;border:1px solid var(--shadow-dark)}
+@container (max-width:640px){
+  .sol-card .step-body:has(>.calc-flow){grid-template-columns:minmax(0,1fr)}
+  .sol-card .step-body>*,.sol-card .step-body>.calc-flow{grid-column:1;grid-row:auto}
+  .sol-card .step-body:has(>.calc-flow)>.calc-note{border:0;padding:0}
+  .sol-card .step-body>.calc-flow{margin-top:.4rem}
+}
+.sol-card :is(.step,.step.now) .calc-line{color:var(--sol)}
+.sol-card .step .calc-box{border-color:var(--res)}
+.sol-card .step.now .calc-box{background:var(--surface);border-width:2px}
+
+/* result, law and note: three frames that cannot be confused */
+.exercise-final,:root[data-theme] .exercise-final{background:var(--res-bg);border:2.5px solid var(--res);color:var(--sol);font-weight:700}
+.sol-card .sol-rule{border:2px solid var(--law);background:var(--law-bg);color:var(--sol);border-radius:4px;padding:.5rem .9rem!important;margin:.4rem 0!important}
+.rule-box{border:2.5px solid var(--law)!important;background:var(--law-bg)!important}
+.why-box{border-color:var(--note);background:var(--note-bg);color:var(--note)}
+.why-box :is(.calc-why,.calc-so),.why-box b{color:var(--note)}
+.why-btn{border-color:var(--note);color:var(--note)}
+.why-btn[aria-expanded="true"]{background:var(--note);color:var(--surface)}
+.callout{background:var(--note-bg);color:var(--note)}
