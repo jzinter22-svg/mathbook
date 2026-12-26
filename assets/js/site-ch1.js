@@ -74,6 +74,7 @@
     var page = document.body.getAttribute("data-page");
     if(!nav || !LESSONS.some(function(l){ return !l.root && l.href === page; })) return;
     function check(){
+      if(!nav.offsetParent) return; /* hidden until the last part of the lesson */
       if(nav.getBoundingClientRect().top > window.innerHeight) return;
       window.removeEventListener("scroll", check);
       window.Ch4.markComplete(page);
@@ -247,25 +248,6 @@
     });
   }
 
-  function setupStepReveals(){
-    document.querySelectorAll("[data-reveal-steps]").forEach(function(btn){
-      btn.addEventListener("click", function(){
-        var target = document.getElementById(btn.getAttribute("data-reveal-steps"));
-        if(!target) return;
-        var already = target.classList.contains("shown");
-        if(already){
-          target.classList.remove("shown");
-          btn.textContent = btn.getAttribute("data-show-label") || "إظهار خطوات الحل";
-        } else {
-          target.classList.add("shown");
-          var steps = target.querySelectorAll(".step");
-          steps.forEach(function(s,i){ s.style.animationDelay = (i*0.15)+"s"; });
-          btn.textContent = btn.getAttribute("data-hide-label") || "إخفاء خطوات الحل";
-        }
-      });
-    });
-  }
-
   var BG_SYMBOLS = ["i","ℂ","z","ā","θ","r","∣z∣","a+bi","ℝ","√-1"];
   function buildMathBackground(){
     if(document.querySelector(".math-bg")) return;
@@ -308,7 +290,8 @@
     buildLessonNav();
     updateProgressUI();
     revealOnScroll();
-    setupStepReveals();
+    /* solutions step by step, lesson part by part: assets/js/solution-steps.js */
+    if(window.BookSteps) window.BookSteps.mount({key:STORAGE_KEY, page:document.body.getAttribute("data-page") || ""});
     completeAtLessonEnd();
     typesetOnceReady();
   }

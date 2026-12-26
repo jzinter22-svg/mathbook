@@ -9,19 +9,19 @@
   --radius-lg:4px; --radius-md:4px; --radius-sm:3px;
 }
 :root,:root[data-colour="sage"]{
-  --bg:#d9e3d8; --bg2:#cbd9cf; --surface:#eef3ea; --grid-line:#dde7da;
+  --bg:#d9e3d8; --bg2:#cbd9cf; --surface:#e7eee3; --grid-line:#dde7da;
   --text-primary:#223a31; --text-secondary:#465d52; --text-faint:#4a6054;
   --ink:#2c4b40; --on-ink:#f3f7f0; --line:#1e5f56; --mark:#c1924f; --mark-text:#7a4d14; --mark-soft:#efe5cd;
   --shadow-dark:#b4c6b8;
 }
 :root[data-colour="sand"]{
-  --bg:#e8dfcd; --bg2:#ddd1ba; --surface:#f6f0e2; --grid-line:#ebe2cf;
+  --bg:#e8dfcd; --bg2:#ddd1ba; --surface:#f1e9d8; --grid-line:#ebe2cf;
   --text-primary:#3b3226; --text-secondary:#625542; --text-faint:#61543f;
   --ink:#4d4030; --on-ink:#faf5ea; --line:#295a5f; --mark:#c08a56; --mark-text:#85481b; --mark-soft:#f1e1c6;
   --shadow-dark:#cdbfa4;
 }
 :root[data-colour="mist"]{
-  --bg:#d8e0e7; --bg2:#c8d3dd; --surface:#ecf1f4; --grid-line:#dbe4ea;
+  --bg:#d8e0e7; --bg2:#c8d3dd; --surface:#e5ebef; --grid-line:#dbe4ea;
   --text-primary:#26384a; --text-secondary:#40546a; --text-faint:#44576a;
   --ink:#33495e; --on-ink:#f2f6f9; --line:#235a7e; --mark:#be8f62; --mark-text:#7d4a1e; --mark-soft:#eee4d6;
   --shadow-dark:#b3c2ce;
@@ -62,7 +62,6 @@ body{background:linear-gradient(160deg,var(--bg),var(--bg2)) fixed var(--bg)}
 /* Steps along a dimension line */
 .step .step-dot{background:var(--ink);color:var(--on-ink);box-shadow:none}
 .step:not(:last-child) .step-dot::after{width:0;border-right:2px dashed var(--line);background:none;opacity:1}
-.calc-note{color:var(--line);font-size:.9rem}
 .calc-arrow{opacity:1}
 .calc-box{box-shadow:none;border:1.5px solid var(--line);background:var(--surface)}
 .exercise-final,:root[data-theme] .exercise-final{background:var(--mark-soft);border:2px solid var(--mark);border-radius:3px;color:var(--text-primary)}
@@ -129,8 +128,6 @@ svg text:not([direction]){direction:ltr}
 /* Question on top; worked solution on the right, its figure on the left (page is rtl). */
 .sol-split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.25rem;align-items:start}
 .sol-fig{position:sticky;top:calc(var(--header-h) + 12px);border:1.5px solid var(--ink);border-radius:4px;background:var(--surface);min-width:0;overflow:hidden}
-/* the result and the notes on it wait for "show solution" */
-.example .steps.hidden-steps:not(.shown)~:is(.exercise-final,.callout){display:none}
 /* tall vector arrows made each note a tiny vertical scroller with a grey bar */
 .step-body,.step-body p{overflow-y:hidden}
 .step-body p{padding-block:.3em}
@@ -154,13 +151,12 @@ svg text:not([direction]){direction:ltr}
 }
 @media (max-width:699.98px){.fig3d canvas{height:260px}}
 
-/* ===== Calmer frames: the page behind shows faintly through the cards ===== */
+/* ===== Calmer frames; cards are solid so no symbol drifts behind the text ===== */
 :is(.card.neu,.example,.hero,.sheet){border-width:1.5px;border-color:color-mix(in srgb,var(--ink) 45%,var(--surface))}
 .example{box-shadow:4px 4px 0 color-mix(in srgb,var(--mark) 60%,var(--bg))}
 .example.exercise-card{border-inline-start:6px solid var(--line)}
 .site-header{background:var(--bg);border-bottom-width:1.5px}
-:is(.hero,.sheet){background:color-mix(in srgb,var(--surface) 62%,transparent)}
-:is(.card.neu,.example){background:color-mix(in srgb,var(--surface) 76%,transparent)}
+:is(.hero,.sheet,.card.neu,.example,.qpart-card){background:var(--surface)}
 /* the drifting symbols */
 .sky{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;color:var(--line);direction:ltr;contain:strict}
 .sky i{position:absolute;left:var(--x);top:0;opacity:var(--o,.24);animation:sky-rise calc(var(--t)*var(--k,1.35)) linear calc(var(--d)*var(--k,1.35)) infinite;will-change:transform}
@@ -200,3 +196,104 @@ svg text:not([direction]){direction:ltr}
   .colour-list button{justify-content:flex-start;padding:0 .9rem 0 .6rem;border-radius:4px}
 }
 @media print{.colour-bar{display:none}}
+
+/* ===== Reading comfort in the lessons ===== */
+main.container{font-size:1.125rem}
+main .lead{font-size:1.1rem;max-width:62ch}
+main .def-box,main .callout{font-size:1.1rem;line-height:1.95}
+/* explanations in the text colour; colour is kept for results */
+.calc-note{color:var(--text-primary);font-size:1.1rem;font-weight:700;line-height:1.8;margin:0 0 .35rem}
+.calc-why,.calc-so{color:var(--text-primary);font-size:1.05rem;line-height:1.95;margin:0 0 .5rem}
+.calc-why b{color:var(--text-secondary)}
+.calc-so{margin:.4rem 0 .2rem}
+.calc-so b{color:var(--mark-text)}
+.calc-line{font-size:1.15rem}
+.calc-arrow{font-size:1.1rem;line-height:.9}
+.step.check .step-dot{background:var(--mark-soft);color:var(--mark-text);border:1.5px solid var(--mark)}
+/* fewer boxes inside boxes */
+.example .example-problem{border:0;border-inline-start:4px solid var(--mark);border-radius:0;padding:.3rem 1rem;font-size:1.2rem;line-height:2}
+:is(.example,.qpart-card,.sol-card) .neu-inset{border:0;background:none;padding:.2rem 1rem!important;margin-bottom:.6rem!important}
+.exercise-final{font-size:1.15rem}
+.step .step-dot{width:34px;height:34px}
+.step{grid-template-columns:34px 1fr}
+.step:not(:last-child) .step-dot::after{top:34px}
+
+/* ===== Solution, step by step (assets/js/solution-steps.js) ===== */
+.sol-card .sol-tail,.sol-card .sol-bar,.sol-card .sol-mark,.sol-card .sol-rule,.sol-card .step.later,.sol-card:not(.sol-on) .steps{display:none!important}
+.sol-card.sol-done .sol-tail{display:flex!important}
+.sol-card.sol-done .sol-tail:not(.callout){display:block!important}
+.sol-card:is(.sol-on,.with-rule) .sol-rule{display:block!important}
+.sol-card.sol-on .sol-bar{display:flex!important}
+.sol-card.sol-on .sol-bar:empty,.sol-start:empty,.sol-hints:empty{display:none!important}
+.sol-card.sol-on :is(.sol-try,.sol-hint,.sol-hints){display:none}
+.sol-card.sol-done .sol-mark{display:flex!important}
+.sol-row{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin:.6rem 0 .4rem}
+.sol-row .sol-try{color:var(--text-secondary);margin-inline-end:auto}
+.sol-card.sol-on .sol-row{justify-content:flex-end}
+.sol-hints{border-inline-start:4px solid var(--mark);padding:.1rem 1rem;margin:.6rem 0}
+.sol-hints p{margin:.3rem 0;overflow-x:auto;overflow-y:hidden}
+:is(.sol-row,.sol-bar,.sol-mark,.lesson-bar) .neu-btn{min-height:46px;padding:.3rem 1.1rem;font-size:1rem;box-shadow:none}
+.sol-row .sol-open{box-shadow:none}
+.sol-card.sol-on .sol-open{background:none;color:var(--text-primary);border-color:var(--shadow-dark)}
+/* the step being read; the ones before it stay readable but step back */
+.sol-card .step.now .step-dot{background:var(--mark);color:#1c1408}
+.sol-card .step{padding:.3rem 0}
+.sol-bar{position:sticky;bottom:calc(var(--lesson-bar,0px) + 6px);z-index:5;align-items:center;flex-wrap:wrap;gap:.5rem;padding:.4rem;margin:.4rem 0 .8rem;background:var(--grid-line);border-radius:4px}
+.sol-done :is(.sol-next,.sol-whole){display:none}
+.sol-count{flex:1;text-align:center;font-weight:700;white-space:nowrap}
+.sol-mark{flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--shadow-dark)}
+.sol-mark>span{color:var(--text-secondary);margin-inline-end:auto}
+.sol-pick[aria-pressed="true"]{background:var(--ink);color:var(--on-ink)}
+
+/* ===== Lesson, part by part ===== */
+.by-part{--lesson-bar:62px}
+.by-part .off-part,.by-part .site-footer{display:none!important}
+body:has(.lesson-bar){padding-bottom:62px}
+.by-part main .section,.by-part main .hero{margin-top:1rem;padding-top:0;padding-bottom:0}
+.by-part main .hero{padding:1rem 1.25rem}
+main .section>:is(h2,h3,.lead){background:var(--bg);width:fit-content;border-radius:4px}
+.by-part main .example{margin:1rem 0}
+.by-part .lesson-nav{padding:1rem 0}
+.lesson-bar{position:fixed;bottom:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:.6rem;min-height:62px;padding:.4rem 1.25rem;background:var(--bg);border-top:1.5px solid var(--ink)}
+.lesson-bar .neu-btn{flex:none;min-width:104px}
+.lesson-bar .part-menu{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:.8rem;border-color:var(--shadow-dark)}
+.part-now{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.part-of{flex:none;color:var(--text-secondary);font-weight:600}
+.lesson-bar [hidden]{display:none}
+.part-list{position:absolute;bottom:100%;right:50%;transform:translateX(50%);width:min(620px,calc(100vw - 1.5rem));max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain;padding:.8rem;background:var(--surface);border:1.5px solid var(--ink);border-radius:6px 6px 0 0}
+.part-list ol{list-style:none;margin:0;padding:0}
+.part-list .part-view{width:100%;margin-bottom:.4rem}
+.part-group{margin:.8rem .4rem .2rem;font-size:.95rem;font-weight:700;color:var(--mark-text)}
+.lesson-bar .part-item{display:flex;align-items:center;gap:.8rem;width:100%;text-align:start;border:0;background:none;font-weight:600;border-radius:4px}
+.part-num{flex:none;min-width:2em;text-align:center;color:var(--text-secondary)}
+.part-name{flex:1;min-width:0}
+.part-mark{flex:none;font-weight:900;color:var(--mark-text)}
+.lesson-bar .part-item[aria-current]{background:var(--ink);color:var(--on-ink)}
+.part-item[aria-current] :is(.part-num,.part-mark){color:inherit}
+:is(.sol-row,.sol-bar,.sol-mark,.lesson-bar) button:focus-visible{outline:3px solid var(--mark);outline-offset:1px}
+@media (min-width:1180px){.lesson-bar{right:290px}}
+/* a tablet lying down has little height: the header scrolls away with the page */
+@media (max-height:699.98px){.by-part .site-header{position:relative}.by-part .sol-fig{top:10px}}
+@media (max-width:600px){
+  main.container{font-size:1.05rem}
+  .lesson-bar{padding:.4rem .6rem;gap:.4rem}
+  .lesson-bar .neu-btn{min-width:0;padding:.3rem .7rem;font-size:.95rem}
+  .sol-bar .neu-btn{padding:.3rem .7rem;font-size:.92rem}
+  .sol-count{order:-1;flex:1 0 100%}
+  .sol-bar .sol-next{flex:1}
+  .sol-row .sol-try{flex:1 0 100%}
+  .calc-note,.calc-why,.calc-so{font-size:1rem}
+  .step .step-dot{width:26px;height:26px}
+  .step{grid-template-columns:26px 1fr}
+  .step:not(:last-child) .step-dot::after{top:26px}
+  .calc-line{font-size:.95rem}
+}
+@media (max-width:480px){.calc-line{font-size:.8rem}}
+@media (prefers-reduced-motion:reduce){.step{animation:none;opacity:1;transform:none}}
+@media print{
+  .lesson-bar,.sol-start,.sol-card .sol-bar,.sol-card .sol-mark{display:none!important}
+  .by-part .off-part{display:block!important}
+  .sol-card :is(.sol-rule,.sol-tail,.steps),.sol-card .step.later{display:block!important}
+  .sol-card .step,.sol-card .step.later{display:grid!important;opacity:1;animation:none}
+  body:has(.lesson-bar){padding-bottom:0}
+}

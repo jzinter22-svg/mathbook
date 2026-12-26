@@ -45,16 +45,24 @@ Scene.prototype={
     if(!s.flat)a[0]=((a[0]-to[0]+P)%(2*P)+2*P)%(2*P)-P+to[0];
     if(calm.matches){s.v=to.slice();return s.draw();}
     (function f(t){var k=lim((t-t0)/400,0,1);k=k*k*(3-2*k);s.v=[a[0]+(to[0]-a[0])*k,a[1]+(to[1]-a[1])*k];s.draw();if(k<1)s.tr=requestAnimationFrame(f);})(t0);},
-  play:function(){var s=this,t0=performance.now(),total=0;cancelAnimationFrame(s.pl);s.steps.forEach(function(q){total+=q;});
+  /* draws the visible steps again; from: the steps that were there already and stay still */
+  play:function(from){var s=this,t0=performance.now();cancelAnimationFrame(s.pl);
     if(calm.matches){s.T=1e9;return s.draw();}
-    (function f(t){var e=Math.max(0,t-t0);s.T=e;s.draw();if(e<total)s.pl=requestAnimationFrame(f);else{s.T=1e9;s.draw();}})(t0);},
-  show:function(){var s=this;cancelAnimationFrame(s.pl);s.T=1e9;s.seen(true);s.draw();},
+    (function f(t){var e=Math.max(0,t-t0),total=0;s.off=s.steps.map(function(q,i){if(s.on&&!s.on(i)||from&&from(i))return -1e6;total+=q;return total-q;});
+      s.T=e;s.draw();if(e<total||!s.steps.length&&e<500)s.pl=requestAnimationFrame(f);else{s.T=1e9;s.draw();}})(t0);},
+  show:function(){var s=this;s.seen(true);if(s.on)return;cancelAnimationFrame(s.pl);s.T=1e9;s.draw();},
+  /* follow the solution: which drawing steps belong to solution step k of n.
+     data-draw on the figure has one token per step: 3 = the first three, 1+4 = just these, +2 = only step 2, * = all */
+  follow:function(k,n){var s=this,L=(s.host.dataset.draw||"").split(","),t=L[k-1],old=s.on,was=s.k||0;
+    if(!s.host.dataset.draw)return;
+    s.k=k;s.on=k>=n||!t||t==="*"?function(){return true;}:t.indexOf("+")<0?function(i){return i<+t;}:function(i){return t.split("+").indexOf(String(i+1))>=0;};
+    if(k>was&&k<=was+1)s.play(old||function(){return false;});else{cancelAnimationFrame(s.pl);s.T=1e9;s.draw();}},
   /* while the solution is closed the figure takes no room at all: no empty card */
-  hide:function(){var s=this;cancelAnimationFrame(s.pl);s.zoom=1;s.v=s.home.slice();s.seen(false);},
+  hide:function(){var s=this;cancelAnimationFrame(s.pl);s.on=null;s.k=0;s.zoom=1;s.v=s.home.slice();s.seen(false);},
   seen:function(on){this.host.classList.toggle("on",on);var p=this.host.closest(".sol-split");if(p)p.classList.toggle("no-fig",!on);},
   /* one drawing step; spread: its parts appear one after another */
-  step:function(ms,fn,spread){var s=this,t=0,a=s.items.length,n;s.steps.forEach(function(q){t+=q;});fn();n=s.items.length-a;
-    for(var i=a;i<a+n;i++){var it=s.items[i],k=it.at!=null?it.at:spread?(i-a)/n:0,l=it.at!=null?it.len:spread?1/n:1;it.t0=t+k*ms;it.t1=t+(k+l)*ms;}
+  step:function(ms,fn,spread){var s=this,t=0,a=s.items.length,n;fn();n=s.items.length-a;
+    for(var i=a;i<a+n;i++){var it=s.items[i],k=it.at!=null?it.at:spread?(i-a)/n:0,l=it.at!=null?it.len:spread?1/n:1;it.st=s.steps.length;it.t0=t+k*ms;it.t1=t+(k+l)*ms;}
     s.steps.push(ms);return s;},
   add:function(t,p,o){o=o||{};o.t=t;o.p=p;this.items.push(o);return this;},
   face:function(p,c,a,o){return this.add("f",p,Object.assign({c:c,a:a==null?.4:a},o));},
@@ -112,9 +120,9 @@ Scene.prototype={
     }
     L.sort(function(a,b){return a.z-b.z;});
     var done=!s.flat;
-    L.forEach(function(e){var t=e.t,q=e.q,c=col(t.c),f=lim((s.T-t.t0)/(t.t1-t.t0||1),0,1);
+    L.forEach(function(e){var t=e.t,q=e.q,c=col(t.c),T=s.T-(s.off&&s.off[t.st]||0),f=lim((T-t.t0)/(t.t1-t.t0||1),0,1);
       if(!done&&!t.side){axes();done=true;}
-      if(s.T<=t.t0)return;
+      if(T<=t.t0||s.on&&t.st!=null&&!s.on(t.st))return;
       if(t.t==="f"){var b=1,sf=col("--surface"),mx=0;
         if(t.side){b=.62+.38*Math.abs(q[1][0]-q[0][0])/(Math.hypot(q[1][0]-q[0][0],q[1][1]-q[0][1])||1);mx=.4;}
         else if(e.n&&!t.flat){var n=e.n,u=[0,1,2].map(function(i){return n[1][i]-n[0][i];}),v=[0,1,2].map(function(i){return n[2][i]-n[0][i];}),N=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];b=.62+.38*Math.abs((N[0]*-.35+N[1]*.5+N[2]*.79)/(Math.hypot(N[0],N[1],N[2])||1));}
@@ -132,12 +140,15 @@ Scene.prototype={
 window.Scene3D=function(id,o){var h=document.getElementById(id);if(!h)return null;var s=new Scene(h,o);bind(s);return s;};
 /* The figure appears together with the solution, or at once where there is none. */
 function bind(s){
-  var card=s.host.closest(".example"),st=card&&card.querySelector(".hidden-steps");
+  var card=s.host.closest(".example"),sp=s.host.closest(".sol-split");
+  if(!card&&sp&&sp.querySelector(".hidden-steps"))card=s.host.closest("section");  /* a derivation */
+  var st=card&&card.querySelector(".hidden-steps");
+  if(card)card.addEventListener("solutionstep",function(e){s.follow(e.detail.k,e.detail.n);});
   if(!st||s.o.now)return s.show();  /* now: the figure belongs to the question itself */
   function sync(){if(st.classList.contains("shown"))s.show();else s.hide();}
   new MutationObserver(sync).observe(st,{attributes:true,attributeFilter:["class"]});sync();
 }
 function all(){scenes.forEach(function(s){s.draw();});}
-new MutationObserver(all).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+new MutationObserver(all).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme","data-colour"]});
 if(document.fonts)document.fonts.ready.then(all);
 })();
