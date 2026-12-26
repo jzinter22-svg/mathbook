@@ -32,7 +32,7 @@ button{font:inherit;cursor:pointer}
 /* cover: black cloth, gold print and brown leather, after the picture the owner chose.
    --u is one unit of it, so that it looks the same at every size. */
 #cover{container-type:size;transform-origin:100% 50%;backface-visibility:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:radial-gradient(120% 90% at 45% 30%,#24211c,#13110e 70%);color:var(--cream)}
-#cover *{--u:min(1cqw,.575cqh)}
+#cover *{--u:min(1cqw,.53cqh)}
 .spine{position:absolute;inset:0 0 0 auto;width:calc(8*var(--u));background:linear-gradient(270deg,#1d110a,#4a2e1d 30%,#2a1910 62%,#5a3a25 78%,#170d07 92%,transparent);z-index:3}
 #cover .land{position:absolute;inset:auto 0 0;width:100%;height:calc(20.5*var(--u))}
 #cover .frame{position:absolute;inset:calc(2.4*var(--u)) calc(10*var(--u)) calc(2.4*var(--u)) calc(2.4*var(--u));border:1.5px solid var(--gold);border-radius:2px;pointer-events:none}
@@ -44,11 +44,11 @@ button{font:inherit;cursor:pointer}
 #cover .ministry{font-size:max(10.5px,calc(2.75*var(--u)));line-height:1.5;padding-inline:calc(12*var(--u))}
 #cover .row{display:flex;align-items:center;justify-content:space-between;width:100%;direction:ltr}
 .shape{flex:none;padding:0;border:0;background:none;color:var(--gold);border-radius:8px;-webkit-tap-highlight-color:transparent}
-#cover .shape{width:calc(23*var(--u))}#cover .s5{width:calc(40*var(--u))}
+#cover .shape{width:calc(23*var(--u))}#cover .s2{width:calc(25*var(--u))}#cover .s5{width:calc(40*var(--u))}
 .shape svg{display:block;width:100%;height:auto;overflow:visible}
 .shape text{font:italic 13px "Times New Roman","Noto Serif",serif;fill:currentColor;direction:ltr}
 #cover .ministry i{display:none;font-style:normal}
-.crown{height:calc(15*var(--u));width:calc(34*var(--u))}
+.crown{height:calc(12*var(--u));width:calc(34*var(--u))}
 #cover h1{margin:0;font-weight:900;font-size:calc(17*var(--u));line-height:1.2;padding:0 .06em .12em;margin-bottom:-.12em;color:var(--gold);background:linear-gradient(180deg,#f6dfa2,#d4a24c 55%,#b98435);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 #cover .grade{font-weight:800;font-size:calc(6.3*var(--u));line-height:1.35}
 #cover .branch{font-size:max(11px,calc(3*var(--u)))}
@@ -62,7 +62,7 @@ button{font:inherit;cursor:pointer}
 .pi{width:calc(25*var(--u));height:calc(25*var(--u))}
 #cover .end{direction:rtl;align-items:flex-end;min-height:calc(13*var(--u))}
 /* the corner that opens the book */
-.turn{display:flex;align-items:flex-end;gap:calc(2*var(--u));padding:0;border:0;background:none;color:var(--cream);direction:ltr;text-align:right}
+.turn{display:flex;align-items:flex-end;gap:calc(4.6*var(--u));padding:0;border:0;background:none;color:var(--cream);direction:ltr;text-align:right}
 .turn i{flex:none;width:calc(13*var(--u));height:calc(13*var(--u));background:linear-gradient(45deg,var(--desk) 0 46%,#8a6230 50%,var(--gold) 54%,#f4e3bd 74%);border-radius:0 16px 0 0;box-shadow:3px -3px 8px rgba(0,0,0,.4);transform-origin:0 100%;animation:peel 2.6s ease-in-out infinite}
 .turn span{direction:rtl;font-weight:700;font-size:max(12px,calc(3.1*var(--u)));line-height:1.45}.turn small{display:block;font-weight:400;font-size:max(11px,.84em)}
 @keyframes peel{0%,60%,100%{transform:scale(1)}80%{transform:scale(1.22)}}
@@ -124,13 +124,14 @@ h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,t
   #cover .words{inset:calc(4*var(--u)) calc(12*var(--u)) calc(4*var(--u)) calc(4*var(--u))}
   #cover .ministry{padding:0}#cover .ministry br{display:none}#cover .ministry i{display:inline}
   #cover .row:not(.end){display:contents}.pi{display:none}
-  .crown{height:calc(9*var(--u))}#cover h1{font-size:calc(17*var(--u))}
+  .crown{height:calc(9*var(--u))}#cover h1{font-size:calc(15.5*var(--u))}
   #cover .who{display:grid;grid-template-columns:auto auto;gap:0 calc(3*var(--u));align-items:baseline;text-align:start;padding:calc(1*var(--u)) calc(5*var(--u))}
   #cover :is(.s1,.s2,.s3,.s4){position:absolute;width:calc(27*var(--u))}
-  #cover .s1,#cover .s2{top:10%}#cover .s3,#cover .s4{top:39%}#cover :is(.s3,.s4){width:calc(23*var(--u))}
+  /* below the corner ornament and above the gold wave; each has room for its whole movement */
+  #cover .s1{top:calc(17*var(--u))}#cover .s2{top:calc(14*var(--u));width:calc(25*var(--u))}
+  #cover :is(.s3,.s4){bottom:calc(19*var(--u));width:calc(23*var(--u))}
   #cover :is(.s1,.s3){left:4%}#cover :is(.s2,.s4){right:4%}
-  #cover .s5{width:calc(37*var(--u))}
-  #cover .land{height:calc(22*var(--u))}
+  #cover .s5{width:calc(33*var(--u));margin-top:calc(3*var(--u))}#cover .land{height:calc(21*var(--u))}
   #cover .end{position:absolute;inset:auto 0 0;pointer-events:none}#cover .end>*{pointer-events:auto}
   .in{padding:10px 18px 12px}h2{font-size:1.55rem}
   #welcome .in{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1.15fr) minmax(0,1fr);gap:10px 16px}
@@ -263,11 +264,12 @@ var SHAPE={
   var a=.034*(1+.8*Math.sin(2*Math.PI*k)),r=Math.min(52,Math.sqrt(78/a)),d="",i,x,t=-Math.cos(2*Math.PI*k)*r*.8;
   for(i=-20;i<=20;i++){x=r*i/20;d+=(i>-20?"L":"M")+(92+x).toFixed(1)+" "+(96-a*x*x).toFixed(1);}
   return axes(8,164,6,122,30,108)+L(d,2)+(k?dot(92+t,96-a*t*t):"")+Tx(100,136,"y = ax² + bx + c");}},
- triangle:{box:"12 14 146 126",ms:7000,draw:function(k){ /* 3, 4, 5: the two small squares together equal the large one */
+ triangle:{box:"4 -30 168 198",ms:7000,draw:function(k){ /* 3, 4, 5: the two small squares together equal the large one. The box holds the squares too; at rest the triangle is drawn larger */
   var g=Math.min(1,k*5,(1-k)*5),A=[56,38],B=[56,86],C=[120,86],f=function(p,q,n){var u=[q[0]+n[0]*g,q[1]+n[1]*g],v=[p[0]+n[0]*g,p[1]+n[1]*g];return '<path '+G.replace("none","currentColor")+'fill-opacity=".2" stroke-width="1.3" d="M'+p+"L"+q+"L"+u+"L"+v+'Z"/>';};
   g=g*g*(3-2*g);var o='opacity="'+g+'" text-anchor="middle"',h='opacity="'+(1-g)+'" text-anchor="middle"';
-  return (g?f(A,B,[-48,0])+f(B,C,[0,64])+f(A,C,[48,-64]):"")+L("M"+A+"L"+B+"L"+C+"Z",2)+L("M56 77h9v9",1.2)+
-   Tx(32,66,"3² = 9",o)+Tx(88,122,"4² = 16",o)+Tx(112,34,"5² = 25",o)+Tx(47,66,"a",h)+Tx(88,100,"b",h)+Tx(97,56,"c",h)+Tx(88,124,"a² + b² = c²",h)+Tx(88,163,"9 + 16 = 25",o);}},
+  var z=1.35-.35*g;
+  return '<g transform="translate(88 69) scale('+z+') translate(-88 '+(-69-14*(1-g))+')">'+(g?f(A,B,[-48,0])+f(B,C,[0,64])+f(A,C,[48,-64]):"")+L("M"+A+"L"+B+"L"+C+"Z",2)+L("M56 77h9v9",1.2)+
+   Tx(32,66,"3² = 9",o)+Tx(88,122,"4² = 16",o)+Tx(112,34,"5² = 25",o)+Tx(47,66,"a",h)+Tx(88,100,"b",h)+Tx(97,56,"c",h)+Tx(88,124,"a² + b² = c²",h)+Tx(88,163,"9 + 16 = 25",o)+"</g>";}},
  cube:{box:"0 0 170 140",ms:7000,draw:function(k){ /* one full turn; hidden edges stay dashed */
   var e=k*k*(3-2*k),y=.45+e*2*Math.PI,p=.38,cy=Math.cos(y),sy=Math.sin(y),cp=Math.cos(p),sp=Math.sin(p),V=[],o="",i,j;
   function P(q){var x=q[0]*cy+q[2]*sy,d=-q[0]*sy+q[2]*cy;return [85+34*x,60-34*(q[1]*cp-d*sp),q[1]*sp+d*cp];}
