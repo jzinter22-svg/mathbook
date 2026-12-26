@@ -66,50 +66,87 @@
       <ol class="steps hidden-steps" id="steps-ex1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نربّع الطرفين</p>
-          <p class="calc-why"><b>لماذا؟</b> التربيع يلغي الجذر. و$(yi)^2=y^2i^2=-y^2$ فينضم إلى الجزء الحقيقي.</p>
+          <p class="calc-why"><b>لماذا؟</b> التربيع يلغي الجذر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (x+yi)^2=5+12i \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نفكّ المربع ونفصل الجزءين</p>
+          <p class="calc-why"><b>لماذا؟</b> $(yi)^2=-y^2$ فينضم إلى الجزء الحقيقي.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( (x^2-y^2)+2xyi=5+12i \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صار الطرفان بالصيغة $a+bi$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">بتساوي عددين مركبين نحصل على معادلتين</p>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
           <p class="calc-why"><b>لماذا؟</b> الحقيقي يساوي الحقيقي، ومعامل $i$ يساوي معامل $i$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x^2-y^2=5 \quad(1)\,,\qquad 2xy=12 \quad(2) \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-y^2=5\quad(1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2xy=12\quad(2) \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلتان بمجهولين يمكن حلهما.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">من (2): نعزل $y$ بدلالة $x$</p>
           <p class="calc-why"><b>لماذا؟</b> نقسم طرفي المعادلة (2) على $2x$: $\dfrac{12}{2x}=\dfrac6x$. ولا يمكن أن يكون $x=0$ لأن $2xy=12$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y=\dfrac{6}{x} \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> إذا عوّضنا عن $y$ بقي مجهول واحد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نعوّض في (1) ونضرب بـ $x^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\left(\dfrac6x\right)^2=\dfrac{36}{x^2}$. ونضرب كل حد في $x^2$ حتى يختفي الكسر، ثم ننقل $5x^2$ إلى الطرف الأيسر فتتغير إشارته.</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعوّض $y$ في (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> $(\dfrac6x)^2=\dfrac{36}{x^2}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-\dfrac{36}{x^2}=5 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب كل حد في $x^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى يختفي الكسر.</p>
+          <div class="calc-flow">
             <div class="calc-line">\( x^4-36=5x^2 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">ننقل $5x^2$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( x^4-5x^2-36=0 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نحلل (معادلة تربيعية بدلالة $x^2$)</p>
           <p class="calc-why"><b>لماذا؟</b> نبحث عن عددين حاصل ضربهما $-36$ ومجموعهما $-5$: هما $-9$ و$+4$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (x^2-9)(x^2+4)=0 \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> حاصل الضرب صفر، فأحد القوسين صفر.</p>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
-          <p class="calc-note">$x^2-9=0 \Rightarrow x=\pm3$ (نقبل، لأن $x$ حقيقي)؛ عندما $x=3,\,y=6/3=2$؛ وعندما $x=-3,\,y=-2$</p>
-          <p class="calc-why"><b>لماذا؟</b> مربع العدد الحقيقي لا يكون سالباً، فالقوس الثاني لا يعطي حلاً. ثم نجد $y$ من $y=\dfrac6x$ لكل قيمة.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x^2+4=0 \Rightarrow x=\pm2i \) (يُهمل: \(x\) يجب أن يكون حقيقياً)</div></div>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">من العامل الأول نجد $x$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقبله لأن $x$ حقيقي.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-9=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x=\pm3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نرفض العامل الثاني</p>
+          <p class="calc-why"><b>لماذا؟</b> مربع العدد الحقيقي لا يكون سالباً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2+4=0 \Rightarrow x=\pm2i \) (يُهمل: \(x\) يجب أن يكون حقيقياً)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نجد $y$ من $y=\dfrac6x$</p>
+          <div class="calc-flow">
+            <div class="calc-line">$x=3$ يعطي $y=2$</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">$x=-3$ يعطي $y=-2$</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> كل زوج $(x,y)$ يعطي جذراً $x+yi$.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">7</span><div class="step-body">
+        <li class="step check"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نربّع الجذر الأول</p>
           <div class="calc-flow">
             <div class="calc-line">\( (3+2i)^2=9+12i+4i^2=5+12i \)</div>
@@ -155,25 +192,45 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض في القانون: $a=1,\,b=-6,\,c=13$</p>
-          <p class="calc-why"><b>لماذا؟</b> $-(-6)=6$، و$(-6)^2=36$ موجب، و$4\times1\times13=52$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x=\dfrac{-(-6)\pm\sqrt{(-6)^2-4(1)(13)}}{2(1)} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=\dfrac{6\pm\sqrt{36-52}}{2}=\dfrac{6\pm\sqrt{-16}}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب المربع والضرب تحت الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-6)^2=36$ موجب، و$4\times1\times13=52$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{6\pm\sqrt{36-52}}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نطرح تحت الجذر</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=\dfrac{6\pm\sqrt{-16}}{2} \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> المميز $-16$ سالب، فالجذران مركبان.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">$\sqrt{-16}=4i$، ونبسّط الكسر</p>
-          <p class="calc-why"><b>لماذا؟</b> نُخرج $2$ عاملاً مشتركاً من البسط كله ثم نختصره مع المقام.</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب جذر العدد السالب بدلالة $i$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{-16}=4i$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x=\dfrac{6\pm4i}{2}=\dfrac{2(3\pm2i)}{2} \)</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x=\dfrac{6\pm4i}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نُخرج $2$ عاملاً مشتركاً من البسط</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{2(3\pm2i)}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختصر $2$ مع المقام</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( x=3\pm2i \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> إشارة $\pm$ تعطي جذرين مترافقين.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نعوّض $x=3+2i$ في المعادلة، ومربعه $5+12i$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (5+12i)-6(3+2i)=5+12i-18-12i=-13 \)</div>
@@ -217,21 +274,36 @@
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو العدد الذي يوضع مع $x$ بإشارة سالبة.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">حاصل ضرب الجذرين: الجذران مترافقان بالصورة $(a+bi)(a-bi)$، وهذا الشكل هو فرق مربعين فيعطي دائماً $a^2-(bi)^2=a^2-b^2i^2=a^2+b^2$ (لأن $i^2=-1$). هنا $a=2,\,b=3$</p>
-          <p class="calc-why"><b>لماذا؟</b> المترافقان حاصل ضربهما حقيقي دائماً.</p>
+          <p class="calc-note">حاصل ضرب الجذرين: فرق مربعين</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذران مترافقان بالصورة $(a+bi)(a-bi)$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( (2+3i)(2-3i)=2^2-(3i)^2=4-9i^2 \)</div>
-            <div class="calc-arrow">↓ نعوّض $i^2=-1$</div>
-            <div class="calc-line calc-box">\( =4-9(-1)=4+9=13 \)</div>
+            <div class="calc-line">\( (2+3i)(2-3i)=2^2-(3i)^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (2+3i)(2-3i)=4-9i^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> فيصبح الناتج عدداً حقيقياً دائماً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (2+3i)(2-3i)=4-9(-1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (2+3i)(2-3i)=4+9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( (2+3i)(2-3i)=13 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الحد الثابت.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض في الصيغة $x^2-($ مج $)x+($ ضرب $)=0$</p>
           <p class="calc-why"><b>لماذا؟</b> الإشارة السالبة قبل المجموع جزء من القاعدة، فلا تنسها.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x^2-4x+13=0 \)</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نحسب المميز، فيجب أن يعيد لنا الجذرين</p>
           <div class="calc-flow">
             <div class="calc-line">\( x=\dfrac{4\pm\sqrt{16-52}}{2}=\dfrac{4\pm6i}{2}=2\pm3i \)</div>
@@ -261,25 +333,50 @@
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صار لدينا الجذران.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">مجموع الجذرين: الجزءان التخيليان متعاكسا الإشارة فيلغيان بعضهما ($-3i+3i=0$)، فيبقى ضعف الجزء الحقيقي فقط</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (4+3i)+(4-3i)=(4+4)+(3-3)i=8+0i=8 \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> المجموع عدد حقيقي كما توقعنا.</p>
-        </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">حاصل ضرب الجذرين: نفس صورة فرق المربعين $(a+bi)(a-bi)=a^2+b^2$ مع $a=4,\,b=3$</p>
-          <p class="calc-why"><b>لماذا؟</b> $-9i^2=+9$، فحاصل ضرب المترافقين موجب دائماً.</p>
+          <p class="calc-note">مجموع الجذرين</p>
           <div class="calc-flow">
-            <div class="calc-line">\( (4+3i)(4-3i)=4^2-(3i)^2=16-9i^2 \)</div>
-            <div class="calc-arrow">↓ نعوّض $i^2=-1$</div>
-            <div class="calc-line calc-box">\( =16-9(-1)=16+9=25 \)</div>
+            <div class="calc-line">\( (4+3i)+(4-3i)=(4+4)+(3-3)i \)</div>
           </div>
         </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <p class="calc-why"><b>لماذا؟</b> الجزءان التخيليان متعاكسا الإشارة فيُختصران.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (4+3i)+(4-3i)=8+0i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( (4+3i)+(4-3i)=8 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المجموع عدد حقيقي كما توقعنا.</p>
+        </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">حاصل ضرب الجذرين: فرق مربعين</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذران مترافقان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (4+3i)(4-3i)=4^2-(3i)^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (4+3i)(4-3i)=16-9i^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (4+3i)(4-3i)=16-9(-1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (4+3i)(4-3i)=16+9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( (4+3i)(4-3i)=25 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوّض المجموع والحاصل في الصيغة $x^2-($ مج $)x+($ ضرب $)=0$</p>
           <p class="calc-why"><b>لماذا؟</b> نضع المجموع بإشارة سالبة والضرب بإشارته كما هو.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x^2-8x+25=0 \)</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step check"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نحل المعادلة بالقانون</p>
           <div class="calc-flow">
             <div class="calc-line">\( x=\dfrac{8\pm\sqrt{64-100}}{2}=\dfrac{8\pm6i}{2}=4\pm3i \)</div>
@@ -303,11 +400,11 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">لأي معادلة تربيعية بالصورة $x^2+Bx+C=0$، مجموع جذريها يساوي $-B$ (لأن $A=1$ هنا). في معادلتنا $B=-(3-i)$، فنعوّض</p>
-          <p class="calc-why"><b>لماذا؟</b> القاعدة تأخذ عكس إشارة معامل $x$، وسالب السالب موجب.</p>
+          <p class="calc-note">نجد مجموع الجذرين من معامل $x$</p>
+          <p class="calc-why"><b>لماذا؟</b> في المعادلة $x^2+Bx+C=0$ مجموع الجذرين $-B$، وهنا $B=-(3-i)$، وسالب السالب موجب.</p>
           <div class="calc-flow">
             <div class="calc-line">مجموع الجذرين \( {}=-B=-\big[-(3-i)\big] \)</div>
-            <div class="calc-arrow">↓ سالب سالب يعطي موجباً</div>
+            <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">مجموع الجذرين \( {}=3-i \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا المجموع كاملاً دون معرفة $a$.</p>
@@ -318,13 +415,20 @@
           <div class="calc-flow"><div class="calc-line calc-box">\( z+(1+2i)=3-i \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نعزل $z$ بطرح $(1+2i)$ من الطرفين، أي نضيف نظيره الجمعي $-(1+2i)=-1-2i$</p>
-          <p class="calc-why"><b>لماذا؟</b> نطرح المقدار نفسه من الطرفين حتى يبقى $z$ وحده، والسالب يغيّر إشارة الجزأين.</p>
-          <div class="calc-flow"><div class="calc-line">\( z=(3-i)-(1+2i)=(3-i)+(-1-2i) \)</div></div>
+          <p class="calc-note">نعزل $z$ بطرح $(1+2i)$ من الطرفين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z=(3-i)-(1+2i) \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجمع الجزء الحقيقي مع الحقيقي، والتخيلي مع التخيلي</p>
-          <p class="calc-why"><b>لماذا؟</b> $3-1=2$، و$-1-2=-3$.</p>
+          <p class="calc-note">نكتب الطرح جمعاً مع النظير</p>
+          <p class="calc-why"><b>لماذا؟</b> السالب يغيّر إشارة الجزأين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z=(3-i)+(-1-2i) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجمع الحقيقي مع الحقيقي والتخيلي مع التخيلي</p>
           <div class="calc-flow">
             <div class="calc-line">\( z=(3-1)+(-i-2i) \)</div>
             <div class="calc-arrow">↓</div>
@@ -332,28 +436,33 @@
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الجذر الآخر، وبقي $a$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">لنفس المعادلة $x^2+Bx+C=0$، حاصل ضرب جذريها يساوي $C$ (لأن $A=1$). هنا $C=a$، والجذران هما $1+2i$ <span class="ar-safe">و</span> $2-3i$ (من الخطوة السابقة)</p>
-          <p class="calc-why"><b>لماذا؟</b> $a$ هو الحد الثابت، وهو حاصل ضرب الجذرين.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a=(1+2i)(2-3i) \)</div></div>
-        </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجد $a$ من حاصل ضرب الجذرين</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل ضرب جذري المعادلة يساوي حدها الثابت $a$، والجذران هما $1+2i$ و$2-3i$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=(1+2i)(2-3i) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نوزّع كل حد من القوس الأول على القوس الثاني (FOIL)</p>
           <p class="calc-why"><b>لماذا؟</b> كل حد من القوس الأول يُضرب في حدي القوس الثاني: أربعة نواتج.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a=1(2)+1(-3i)+2i(2)+2i(-3i) \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">7</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نبسّط كل حد على حدة</p>
           <p class="calc-why"><b>لماذا؟</b> $2i\times(-3i)=-6i^2$، فلا ننسى أن $i\times i=i^2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( a=2-3i+4i-6i^2 \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">8</span><div class="step-body">
-          <p class="calc-note">نستبدل $i^2=-1$، فيصبح الحد الأخير $-6i^2=-6(-1)=6$ (سالب في سالب يعطي موجباً)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a=2-3i+4i+6 \)</div></div>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-6i^2=-6(-1)=6$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( a=2-3i+4i+6 \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> تحول الحد الأخير إلى عدد حقيقي.</p>
         </div></li>
-        <li class="step"><span class="step-dot">9</span><div class="step-body">
-          <p class="calc-note">نجمع الجزء الحقيقي ($2+6$) مع الجزء التخيلي ($-3i+4i$) كلاً على حدة</p>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع الحقيقي مع الحقيقي والتخيلي مع التخيلي</p>
           <p class="calc-why"><b>لماذا؟</b> لا يُجمع العدد مع حد فيه $i$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( a=(2+6)+(-3+4)i \)</div>
@@ -361,7 +470,7 @@
             <div class="calc-line calc-box">\( a=8+i \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">10</span><div class="step-body">
+        <li class="step check"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نجمع الجذرين</p>
           <div class="calc-flow">
             <div class="calc-line">\( (1+2i)+(2-3i)=3-i \)</div>
@@ -389,31 +498,51 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نصيغ المعادلة ونحلل بفرق مكعبين ($8=2^3$)</p>
-          <p class="calc-why"><b>لماذا؟</b> نطرح $8$ من الطرفين ليصبح أحدهما صفراً، ثم نطبق القاعدة مع $a=x$ و$b=2$.</p>
+          <p class="calc-note">ننقل $8$ إلى الطرف الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> ليصبح أحد الطرفين صفراً.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x^3=8 \;\Rightarrow\; x^3-8=0 \)</div>
+            <div class="calc-line">\( x^3=8 \)</div>
             <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \; x^3-8=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نحلل بفرق مكعبين</p>
+          <p class="calc-why"><b>لماذا؟</b> $8=2^3$، فنطبق القاعدة مع $a=x$ و$b=2$.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( (x-2)(x^2+2x+4)=0 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> حاصل ضرب يساوي صفراً، فنساوي كل قوس بالصفر.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">العامل الأول: $x-2=0$</p>
           <p class="calc-why"><b>لماذا؟</b> نضيف $2$ إلى الطرفين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x=2 \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الجذر الحقيقي المعروف.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">العامل الثاني بالقانون: $a=1,b=2,c=4$</p>
-          <p class="calc-why"><b>لماذا؟</b> القوس الثاني تربيعي ولا يتحلل بأعداد حقيقية لأن مميزه سالب. و$\sqrt{-12}=\sqrt{4\times3}\,i=2\sqrt3\,i$، ثم نقسم كل حد على $2$.</p>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">العامل الثاني: نعوّض في القانون $a=1,\,b=2,\,c=4$</p>
+          <p class="calc-why"><b>لماذا؟</b> القوس تربيعي ولا يتحلل بأعداد حقيقية لأن مميزه سالب.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x=\dfrac{-2\pm\sqrt{4-16}}{2}=\dfrac{-2\pm\sqrt{-12}}{2} \)</div>
+            <div class="calc-line">\( x=\dfrac{-2\pm\sqrt{4-16}}{2} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=\dfrac{-2\pm2\sqrt3\,i}{2}=-1\pm\sqrt3\,i \)</div>
+            <div class="calc-line">\( x=\dfrac{-2\pm\sqrt{-12}}{2} \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نبسّط الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{-12}=\sqrt{4\times3}\,i=2\sqrt3i$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{-2\pm2\sqrt3\,i}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نقسم كل حد على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=-1\pm\sqrt3\,i \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نتأكد أن $x=-1+\sqrt3\,i$ يصفّر القوس الثاني، ومربعه $1-2\sqrt3\,i-3=-2-2\sqrt3\,i$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (-2-2\sqrt3\,i)+2(-1+\sqrt3\,i)+4=0 \)</div>
@@ -437,37 +566,69 @@
       </div>
       <ol class="steps hidden-steps" id="steps-ex7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نحوّل $8i$ إلى $-8i^3$ (لأن $i^3=-i$) لنكوّن فرق مكعبين</p>
-          <p class="calc-why"><b>لماذا؟</b> ننقل $-8i$ إلى الطرف الأيسر فتصبح موجبة، ثم نستبدل $i$ بـ $-i^3$.</p>
+          <p class="calc-note">ننقل $-8i$ إلى الطرف الآخر</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x^3=-8i \;\Rightarrow\; x^3+8i=0 \)</div>
+            <div class="calc-line">\( x^3=-8i \)</div>
             <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \; x^3+8i=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نستبدل $i$ بـ$-i^3$</p>
+          <p class="calc-why"><b>لماذا؟</b> لأن $i^3=-i$، فنحصل على فرق مكعبين.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( x^3-8i^3=0 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صار لدينا $x^3-(2i)^3$ وهو فرق مكعبين.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحلل بفرق مكعبين مع $a=x,\, b=2i$</p>
-          <p class="calc-why"><b>لماذا؟</b> نضع $2i$ مكان $b$: $ab=2xi$ و$b^2=4i^2=-4$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (x-2i)(x^2+2xi+4i^2)=0 \Rightarrow (x-2i)(x^2+2xi-4)=0 \)</div></div>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحلل بفرق مكعبين مع $a=x,\,b=2i$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (x-2i)(x^2+2xi+4i^2)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (x-2i)(x^2+2xi-4)=0 \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> قوس من الدرجة الأولى وقوس تربيعي.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">العامل الأول: $x-2i=0$</p>
           <p class="calc-why"><b>لماذا؟</b> نضيف $2i$ إلى الطرفين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x=2i \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">العامل الثاني بالقانون: $a=1,\,b=2i,\,c=-4$</p>
-          <p class="calc-why"><b>لماذا؟</b> معامل $x$ هنا مركب، والقانون يصلح أيضاً. $(2i)^2=-4$، و$-4(1)(-4)=+16$. ثم نقسم كل حد على $2$.</p>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">العامل الثاني: نعوّض في القانون $a=1,\,b=2i,\,c=-4$</p>
+          <p class="calc-why"><b>لماذا؟</b> معامل $x$ هنا مركب، والقانون يصلح أيضاً.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x=\dfrac{-2i\pm\sqrt{(2i)^2-4(1)(-4)}}{2}=\dfrac{-2i\pm\sqrt{-4+16}}{2} \)</div>
+            <div class="calc-line">\( x=\dfrac{-2i\pm\sqrt{(2i)^2-4(1)(-4)}}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نحسب ما تحت الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $(2i)^2=-4$، و$-4(1)(-4)=+16$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{-2i\pm\sqrt{-4+16}}{2} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=\dfrac{-2i\pm\sqrt{12}}{2}=\dfrac{-2i\pm2\sqrt3}{2}=\pm\sqrt3-i \)</div>
+            <div class="calc-line">\( x=\dfrac{-2i\pm\sqrt{12}}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نبسّط الجذر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{-2i\pm2\sqrt3}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نقسم كل حد على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=\pm\sqrt3-i \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> $\pm$ تعطي الجذرين الآخرين.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step check"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نكعّب الجذر الأول</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2i)^3=8i^3=-8i \)</div>
@@ -514,28 +675,56 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نبسّط الجذر المعطى أولاً بمربع الحدين $(a-b)^2=a^2-2ab+b^2$ مع $a=\sqrt3,\,b=i$</p>
-          <p class="calc-why"><b>لماذا؟</b> $(\sqrt3)^2=3$، والحد الأوسط $2ab$ لا يُنسى.</p>
-          <div class="calc-flow"><div class="calc-line">\( (\sqrt3-i)^2=(\sqrt3)^2-2(\sqrt3)(i)+i^2=3-2\sqrt3\,i+i^2 \)</div></div>
+          <p class="calc-note">نفكّ مربع الجذر المعطى</p>
+          <p class="calc-why"><b>لماذا؟</b> مربع فرق حدين مع $a=\sqrt3$ و$b=i$، والحد الأوسط $2ab$ لا يُنسى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (\sqrt3-i)^2=(\sqrt3)^2-2(\sqrt3)(i)+i^2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نستبدل $i^2=-1$ ونجمع الجزء الحقيقي ($3-1=2$)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (\sqrt3-i)^2=3-2\sqrt3\,i-1=2-2\sqrt3\,i \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> الجذر جاهز بالصيغة الاعتيادية.</p>
+          <p class="calc-note">نحسب كل حد</p>
+          <p class="calc-why"><b>لماذا؟</b> $(\sqrt3)^2=3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (\sqrt3-i)^2=3-2\sqrt3\,i+i^2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">بما أن المعاملات حقيقية، الجذر الآخر هو مرافق هذا الجذر (نغيّر إشارة الجزء التخيلي فقط)، فالجذران هما $2-2\sqrt3i$ <span class="ar-safe">و</span> $2+2\sqrt3i$</p>
-          <p class="calc-why"><b>لماذا؟</b> الجزءان التخيليان متعاكسان فيُختصران ويبقى $2+2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">مجموعهما \(=(2+2)+(-2\sqrt3+2\sqrt3)i=4\)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا يوضع مع $x$ بإشارة سالبة.</p>
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (\sqrt3-i)^2=3-2\sqrt3\,i-1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">حاصل ضربهما: صورة فرق مربعين $(a+bi)(a-bi)=a^2+b^2$ مع $a=2,\,b=2\sqrt3$</p>
-          <p class="calc-why"><b>لماذا؟</b> $(2\sqrt3)^2=2^2\times3=12$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">ضرب \(=2^2+(2\sqrt3)^2=4+4(3)=4+12=16\)</div></div>
+          <p class="calc-note">نجمع العددين الحقيقيين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (\sqrt3-i)^2=2-2\sqrt3\,i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الجذر جاهز بالصيغة الاعتيادية.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> المعاملات حقيقية، فالجذر الآخر هو مرافق الأول.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2+2\sqrt3\,i \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجمع الجذرين</p>
+          <p class="calc-why"><b>لماذا؟</b> الجزءان التخيليان متعاكسان فيُختصران ويبقى $2+2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">مجموعهما \(=(2+2)+(-2\sqrt3+2\sqrt3)i=4\)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا يوضع مع $x$ بإشارة سالبة.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نضرب الجذرين</p>
+          <p class="calc-why"><b>لماذا؟</b> مترافقان: $(a+bi)(a-bi)=a^2+b^2$. و$(2\sqrt3)^2=2^2\times3=12$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">ضرب \(=2^2+(2\sqrt3)^2=4+4(3)=4+12=16\)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الحد الثابت. نعوّض فنحصل على $x^2-4x+16=0$.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step check"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نحل المعادلة بالقانون</p>
           <div class="calc-flow">
             <div class="calc-line">\( x=\dfrac{4\pm\sqrt{16-64}}{2}=\dfrac{4\pm4\sqrt3\,i}{2}=2\pm2\sqrt3\,i \)</div>
@@ -559,41 +748,75 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">حاصل ضرب الجذرين يساوي الحد الثابت $=3+6i$، وأحد الجذرين $3i$؛ نفرض الجذر الآخر $z$، فيتحقق $3i\cdot z=3+6i$، أي</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم طرفي $3i\cdot z=3+6i$ على $3i$ ليبقى $z$ وحده.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( z=\dfrac{3+6i}{3i} \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي حساب قسمة عدد مركب.</p>
+          <p class="calc-note">حاصل ضرب الجذرين يساوي الحد الثابت</p>
+          <p class="calc-why"><b>لماذا؟</b> نفرض الجذر الآخر $z$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3i\cdot z=3+6i \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">المقام تخيلي بحت؛ لإزالة $i$ منه نضرب البسط والمقام في مرافقه $-3i$ (كسر يساوي 1، فلا يتغيّر العدد)</p>
-          <p class="calc-why"><b>لماذا؟</b> $i\times(-i)=1$، فيتحول المقام إلى عدد حقيقي.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( z=\dfrac{3+6i}{3i}\times\dfrac{-3i}{-3i} \)</div></div>
+          <p class="calc-note">نقسم الطرفين على $3i$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( z=\dfrac{3+6i}{3i} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي حساب قسمة عدد مركب.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نوزّع البسط: $(3+6i)(-3i)=3(-3i)+6i(-3i)$</p>
-          <p class="calc-why"><b>لماذا؟</b> $-18i^2=+18$ فيصبح حقيقياً ونكتبه أولاً.</p>
+          <p class="calc-note">نضرب البسط والمقام في $-3i$</p>
+          <p class="calc-why"><b>لماذا؟</b> مرافق $3i$ هو $-3i$، فيتحول المقام إلى عدد حقيقي.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( =-9i-18i^2 \)</div>
-            <div class="calc-arrow">↓ نستبدل $i^2=-1$: $-18i^2=-18(-1)=18$</div>
-            <div class="calc-line calc-box">\( =18-9i \)</div>
+            <div class="calc-line calc-box">\( z=\dfrac{3+6i}{3i}\times\dfrac{-3i}{-3i} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نوزّع البسط</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (3+6i)(-3i)=-9i-18i^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-18i^2=+18$ فنكتبه أولاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (3+6i)(-3i)=18-9i \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نوزّع المقام: $(3i)(-3i)=-9i^2$، ونستبدل $i^2=-1$</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (3i)(-3i)=-9(-1)=9 \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام عدد حقيقي ونستطيع القسمة عليه.</p>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">نقسم البسط الناتج على المقام الناتج (كل حد على حدة)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( z=\dfrac{18-9i}{9}=\dfrac{18}{9}-\dfrac{9}{9}i=2-i \)</div></div>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نقسم كل حد على المقام</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z=\dfrac{18-9i}{9} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( z=\dfrac{18}{9}-\dfrac{9}{9}i \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحسب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( z=2-i \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو الجذر الآخر، وبقي $h$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
-          <p class="calc-note">$h$ يساوي مجموع الجذرين (سالب معامل $z$ في المعادلة)؛ نجمع $3i$ مع الجذر الآخر $2-i$ الذي أوجدناه</p>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجد $h$ من مجموع الجذرين</p>
           <p class="calc-why"><b>لماذا؟</b> معامل $z$ هو $-h$، ومجموع الجذرين عكس إشارته، أي $h$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( h=3i+(2-i)=2+(3-1)i=2+2i \)</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( h=3i+(2-i) \)</div>
+          </div>
         </div></li>
-        <li class="step check"><span class="step-dot">7</span><div class="step-body">
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع المتشابه</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( h=2+(3-1)i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( h=2+2i \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نضرب الجذرين</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3i(2-i)=6i-3i^2=3+6i \)</div>
@@ -623,26 +846,57 @@
           <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا الجذرين: $r$ و$2r$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">حاصل ضرب الجذرين $(2r)(r)=2r^2$ يساوي الحد الثابت $k-\tfrac89i$؛ نحسب $r^2$ أولاً بمربع الحدين $(a-b)^2=a^2-2ab+b^2$ على $r=\dfrac{2-i}{3}$</p>
-          <p class="calc-why"><b>لماذا؟</b> المربع يشمل البسط والمقام. $4-1=3$ بعد وضع $i^2=-1$.</p>
+          <p class="calc-note">نحسب $r^2$: نربّع البسط والمقام</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل ضرب الجذرين $(2r)(r)=2r^2$ يساوي الحد الثابت، فنحتاج $r^2$ أولاً.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( r^2=\dfrac{(2-i)^2}{3^2}=\dfrac{2^2-2(2)(i)+i^2}{9}=\dfrac{4-4i+i^2}{9} \)</div>
-            <div class="calc-arrow">↓ نستبدل $i^2=-1$: $4+i^2=4-1=3$</div>
-            <div class="calc-line calc-box">\( r^2=\dfrac{3-4i}{9} \)</div>
+            <div class="calc-line">\( r^2=\dfrac{(2-i)^2}{3^2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نضرب $r^2$ في $2$ للحصول على $2r^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac69=\dfrac23$ بالقسمة على $3$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2r^2=2\times\dfrac{3-4i}{9}=\dfrac{6-8i}{9}=\dfrac23-\dfrac89 i \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا يساوي الحد الثابت.</p>
+          <p class="calc-note">نفكّ مربع البسط</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=\dfrac{2^2-2(2)(i)+i^2}{9} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( r^2=\dfrac{4-4i+i^2}{9} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نساوي هذا بالحد الثابت $k-\tfrac89i$: الجزء التخيلي متطابق فعلاً ($-\tfrac89i=-\tfrac89i$ ✓ تحقّق)، ونقارن الجزء الحقيقي لإيجاد $k$</p>
-          <p class="calc-why"><b>لماذا؟</b> تطابق الجزء التخيلي يؤكد أن حسابنا صحيح، والجزء الحقيقي يعطي $k$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( k=\dfrac23 \)</div></div>
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4-1=3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( r^2=\dfrac{3-4i}{9} \)</div>
+          </div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نضرب $r^2$ في $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2r^2=2\times\dfrac{3-4i}{9} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2r^2=\dfrac{6-8i}{9} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نفصل الكسر ونختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac69=\dfrac23$ بالقسمة على $3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2r^2=\dfrac23-\dfrac89 i \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا يساوي الحد الثابت.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نساوي بالحد الثابت</p>
+          <p class="calc-why"><b>لماذا؟</b> الجزء التخيلي متطابق $(-\dfrac89i)$، وهذا يؤكد صحة الحساب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( k-\dfrac89i=\dfrac23-\dfrac89i \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نقارن الجزء الحقيقي</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( k=\dfrac23 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نجمع الجذرين</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left(\tfrac23-\tfrac13i\right)+\left(\tfrac43-\tfrac23i\right)=2-i \)</div>
@@ -666,65 +920,123 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نحل المعادلة أولاً بالقانون</p>
-          <p class="calc-why"><b>لماذا؟</b> $4\times169=676$، و$100-676=-576$، و$\sqrt{576}=24$. ثم نقسم كل حد على $2$.</p>
+          <p class="calc-note">نعوّض في القانون</p>
+          <p class="calc-why"><b>لماذا؟</b> $4\times169=676$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x=\dfrac{-10\pm\sqrt{100-676}}{2}=\dfrac{-10\pm24i}{2} \)</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x=\dfrac{-10\pm\sqrt{100-676}}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نحسب الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $100-676=-576$، و$\sqrt{576}=24$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{-10\pm24i}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم كل حد على $2$</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( x=-5\pm12i \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الجذران $-5+12i$ و$-5-12i$، ونأخذ الأول.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نفكّ $(A+Bi)^2$ بمربع الحدين $(a+b)^2=a^2+2ab+b^2$ مع $a=A,\,b=Bi$، مع العلم أن $A,B\in\mathbb{R}$</p>
-          <p class="calc-why"><b>لماذا؟</b> $B^2i^2=-B^2$ فينضم إلى الجزء الحقيقي.</p>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نفكّ $(A+Bi)^2$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (A+Bi)^2=A^2+2ABi+B^2i^2 \)</div>
-            <div class="calc-arrow">↓ نستبدل $i^2=-1$، ونجمع الجزء الحقيقي $A^2+B^2i^2=A^2-B^2$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $B^2i^2=-B^2$ فينضم إلى الجزء الحقيقي.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( (A+Bi)^2=(A^2-B^2)+2ABi \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صار المربع بالصيغة $a+bi$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نساوي هذا بالجذر $-5+12i$ (من الخطوة 1). عدد مركب يساوي آخر فقط إذا تساوى جزآهما الحقيقي والتخيلي كلٌّ على حدة</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( A^2-B^2=-5 \;\;(1)\,,\qquad 2AB=12 \;\;(2) \)</div></div>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نساوي بالجذر $-5+12i$</p>
+          <p class="calc-why"><b>لماذا؟</b> عددان مركبان متساويان إذا تساوى جزآهما الحقيقيان وجزآهما التخيليان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A^2-B^2=-5\quad(1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2AB=12\quad(2) \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلتان بمجهولين، كما في المثال 23.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">من (2): نعزل $B$ بدلالة $A$ (بقسمة الطرفين على $2A$)</p>
           <p class="calc-why"><b>لماذا؟</b> $\dfrac{12}{2A}=\dfrac6A$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( B=\dfrac6A \)</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> نعوّض في (1) فيبقى مجهول واحد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">نعوّض في (1) لنحصل على معادلة بمتغيّر واحد $A$</p>
-          <p class="calc-why"><b>لماذا؟</b> نضرب كل حد في $A^2$ حتى يختفي الكسر، ثم نجمع الحدود في طرف واحد.</p>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض $B$ في (1)</p>
           <div class="calc-flow">
-            <div class="calc-line">\( A^2-\left(\dfrac6A\right)^2=-5 \Rightarrow A^2-\dfrac{36}{A^2}=-5 \)</div>
-            <div class="calc-arrow">↓ نضرب الطرفين في $A^2$ لإزالة الكسر</div>
-            <div class="calc-line calc-box">\( A^4-36=-5A^2 \;\Rightarrow\; A^4+5A^2-36=0 \)</div>
+            <div class="calc-line">\( A^2-\left(\dfrac6A\right)^2=-5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( A^2-\dfrac{36}{A^2}=-5 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
-          <p class="calc-note">هذه معادلة تربيعية بدلالة $A^2$؛ نحللها إلى عاملين (عددان حاصل ضربهما $-36$ ومجموعهما $5$ هما $9,-4$)</p>
-          <p class="calc-why"><b>لماذا؟</b> $9\times(-4)=-36$ و$9-4=5$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (A^2+9)(A^2-4)=0 \)</div></div>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نضرب كل حد في $A^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى يختفي الكسر.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( A^4-36=-5A^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">ننقل كل الحدود إلى طرف واحد</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \; A^4+5A^2-36=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين بدلالة $A^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> عددان ضربهما $-36$ ومجموعهما $5$: هما $9$ و$-4$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (A^2+9)(A^2-4)=0 \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> حاصل الضرب صفر، فأحد القوسين صفر.</p>
         </div></li>
-        <li class="step"><span class="step-dot">7</span><div class="step-body">
-          <p class="calc-note">من $A^2+9=0$: لا يوجد حل حقيقي لأن $A^2$ لا يساوي عدداً سالباً أبداً ($A\in\mathbb{R}$)، فنرفضه. من $A^2-4=0$: نقبل $A=\pm2$</p>
-          <p class="calc-why"><b>لماذا؟</b> $A^2=4$ يعطي قيمتين لأن $2^2=(-2)^2=4$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( A=2 \) أو \( A=-2 \)</div></div>
-        </div></li>
-        <li class="step"><span class="step-dot">8</span><div class="step-body">
-          <p class="calc-note">نستخدم $B=\dfrac6A$ (من الخطوة 4) لإيجاد $B$ المقابلة لكل قيمة لـ $A$</p>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نرفض العامل الأول</p>
+          <p class="calc-why"><b>لماذا؟</b> $A$ حقيقي، ومربع العدد الحقيقي لا يكون سالباً.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( A=2 \Rightarrow B=\dfrac62=3 \)</div>
-            <div class="calc-line calc-box">\( A=-2 \Rightarrow B=\dfrac{6}{-2}=-3 \)</div>
+            <div class="calc-line">\( A^2=-9 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">من العامل الثاني نجد $A$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^2=(-2)^2=4$ فتوجد قيمتان.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A^2=4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( A=2 \) أو \( A=-2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نجد $B$ من $B=\dfrac6A$ عند $A=2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( B=\dfrac62 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( B=3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نجد $B$ عند $A=-2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( A=-2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( B=\dfrac{6}{-2} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( B=-3 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> كل قيمة لـ $A$ لها قيمة واحدة لـ $B$.</p>
         </div></li>
-        <li class="step check"><span class="step-dot">9</span><div class="step-body">
+        <li class="step check"><span class="step-dot">16</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نربّع $2+3i$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2+3i)^2=4+12i+9i^2=-5+12i \)</div>
@@ -748,27 +1060,48 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نجمع حدود $z$ في طرف واحد</p>
-          <p class="calc-why"><b>لماذا؟</b> نضيف $zi$ إلى الطرفين ونطرح $i$ منهما، ثم نُخرج $z$ عاملاً مشتركاً.</p>
+          <p class="calc-note">ننقل حدود $z$ إلى طرف واحد</p>
+          <p class="calc-why"><b>لماذا؟</b> نضيف $zi$ إلى الطرفين ونطرح $i$ منهما.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2z+i=3-zi \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line">\( 2z+zi=3-i \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نُخرج $z$ عاملاً مشتركاً</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( z(2+i)=3-i \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي قسمة الطرفين على $2+i$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعزل $z$ بالقسمة على $(2+i)$ (نضرب بمرافقه)</p>
-          <p class="calc-why"><b>لماذا؟</b> المقام: $2^2+1^2=5$، والبسط: $6-1=5$ حقيقي و$-3-2=-5$ معامل $i$. ثم نقسم كل حد على $5$.</p>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم على $(2+i)$ ونضرب في مرافقه</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى يصبح المقام حقيقياً.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( z=\dfrac{3-i}{2+i}\times\dfrac{2-i}{2-i}=\dfrac{6-3i-2i+i^2}{5} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( z=\dfrac{5-5i}{5}=1-i \)</div>
+            <div class="calc-line">\( z=\dfrac{3-i}{2+i}\times\dfrac{2-i}{2-i} \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نفكّ الأقواس</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام: $2^2+1^2=5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z=\dfrac{6-3i-2i+i^2}{5} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$ ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z=\dfrac{5-5i}{5} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نقسم كل حد على $5$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( z=1-i \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نعوّض $z=1-i$ في الطرفين</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2(1-i)+i=2-i \)</div>
@@ -792,40 +1125,84 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq6a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نربّع الطرفين، ثم بتساوي عددين مركبين نحصل على معادلتين</p>
-          <p class="calc-why"><b>لماذا؟</b> $(yi)^2=-y^2$ ينضم إلى الجزء الحقيقي، ثم نساوي كل جزء بنظيره.</p>
+          <p class="calc-note">نربّع الطرفين</p>
           <div class="calc-flow">
             <div class="calc-line">\( (x+yi)^2=1+\sqrt3i \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( (x^2-y^2)+2xyi=1+\sqrt3i \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x^2-y^2=1\;(1)\,,\qquad 2xy=\sqrt3\;(2) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">من (2): نعزل $y$ بدلالة $x$، ونعوّض في (1) ثم نضرب في $4x^2$</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم (2) على $2x$. مربع $\dfrac{\sqrt3}{2x}$ هو $\dfrac{3}{4x^2}$، ولإزالة هذا الكسر نضرب كل حد في $4x^2$ لا في $x^2$ فقط.</p>
+          <p class="calc-note">نفكّ المربع ونفصل الجزءين</p>
+          <p class="calc-why"><b>لماذا؟</b> $(yi)^2=-y^2$ ينضم إلى الجزء الحقيقي.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( y=\dfrac{\sqrt3}{2x} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x^2-\dfrac{3}{4x^2}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4x^4-3=4x^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( 4x^4-4x^2-3=0 \)</div>
+            <div class="calc-line">\( (x^2-y^2)+2xyi=1+\sqrt3i \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-y^2=1\quad(1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2xy=\sqrt3\quad(2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم (2) على $2x$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\dfrac{\sqrt3}{2x} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعوّض $y$ في (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> مربع $\dfrac{\sqrt3}{2x}$ هو $\dfrac{3}{4x^2}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-\dfrac{3}{4x^2}=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب كل حد في $4x^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> لنتخلص من الكسر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x^4-3=4x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">ننقل كل الحدود إلى طرف واحد</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 4x^4-4x^2-3=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نحلل (معادلة تربيعية بدلالة $x^2$)</p>
           <p class="calc-why"><b>لماذا؟</b> الحدان الطرفيان: $2x^2\times2x^2=4x^4$ و$-3\times1=-3$، والأوسط: $2x^2-6x^2=-4x^2$. ونرفض السالب لأن $x$ حقيقي.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( (2x^2-3)(2x^2+1)=0 \;\Rightarrow\; x^2=\tfrac32 \) (نقبل، $x$ حقيقي) أو \( x^2=-\tfrac12 \) (نرفض)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">من $x^2=\tfrac32$ نجد $y^2=\tfrac{3}{4x^2}=\tfrac12$؛ وبما أن $2xy=\sqrt3>0$ فإن $x,y$ متماثلا الإشارة</p>
-          <p class="calc-why"><b>لماذا؟</b> $\sqrt{\dfrac32}=\dfrac{\sqrt3}{\sqrt2}=\dfrac{\sqrt6}{2}$ بضرب البسط والمقام في $\sqrt2$، وبالمثل $\sqrt{\dfrac12}=\dfrac{\sqrt2}{2}$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x=\pm\dfrac{\sqrt6}{2}\,,\quad y=\pm\dfrac{\sqrt2}{2} \) (بنفس الإشارة معاً)</div></div>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجد $x$ من $x^2=\dfrac32$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{\dfrac32}=\dfrac{\sqrt3}{\sqrt2}=\dfrac{\sqrt6}{2}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\pm\dfrac{\sqrt6}{2} \)</div>
+          </div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجد $y^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y^2=\dfrac{3}{4x^2}=\dfrac12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\pm\dfrac{\sqrt2}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نحدد الإشارتين</p>
+          <p class="calc-why"><b>لماذا؟</b> $2xy=\sqrt3$ موجب، فإشارتا $x$ و$y$ متماثلتان.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=\pm\dfrac{\sqrt6}{2}\,,\quad y=\pm\dfrac{\sqrt2}{2} \) (بنفس الإشارة معاً)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نربّع الجذر الموجب</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac64-\dfrac24+2\cdot\dfrac{\sqrt6}{2}\cdot\dfrac{\sqrt2}{2}i=1+\dfrac{\sqrt{12}}{2}i=1+\sqrt3\,i \)</div>
@@ -849,40 +1226,86 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq6b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نبسّط الكسر أولاً بضرب مرافق المقام</p>
-          <p class="calc-why"><b>لماذا؟</b> البسط: $14-14i+2i-2i^2=16-12i$، والمقام $1+1=2$، ثم نقسم كل حد على $2$.</p>
+          <p class="calc-note">نضرب الكسر في مرافق المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام: $1+1=2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{14+2i}{1+i}\times\dfrac{1-i}{1-i}=\dfrac{14-14i+2i-2i^2}{2} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( =\dfrac{16-12i}{2} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =8-6i \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نفرض $x+yi=\sqrt{8-6i}$، نربّع الطرفين، فبتساوي عددين مركبين نحصل على معادلتين</p>
-          <p class="calc-why"><b>لماذا؟</b> الحقيقي يساوي الحقيقي، ومعامل $i$ يساوي معامل $i$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x^2-y^2=8\;(1)\,,\qquad 2xy=-6\;(2) \)</div></div>
+          <p class="calc-note">نستبدل $i^2=-1$ ونجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{14+2i}{1+i}\times\dfrac{1-i}{1-i}=\dfrac{16-12i}{2} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">من (2): $y=-\dfrac{3}{x}$؛ نعوّض في (1) بعد الضرب في $x^2$ ونحلل</p>
-          <p class="calc-why"><b>لماذا؟</b> $\left(-\dfrac3x\right)^2=\dfrac{9}{x^2}$. وعند التحليل نبحث عن عددين ضربهما $-9$ ومجموعهما $-8$: $-9$ و$1$.</p>
+          <p class="calc-note">نقسم كل حد على $2$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x^2-\dfrac{9}{x^2}=8 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x^4-8x^2-9=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( (x^2-9)(x^2+1)=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x^2=9\;\text{ (نقبل) أو }\;x^2=-1\;\text{ (نرفض)} \)</div>
+            <div class="calc-line calc-box">\( \dfrac{14+2i}{1+i}\times\dfrac{1-i}{1-i}=8-6i \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">من $x^2=9$: $x=\pm3$؛ وبما أن $xy=-3$ فإن $x,y$ متضادا الإشارة، فمن $y=-3/x$: عندما $x=3,\,y=-1$، وعندما $x=-3,\,y=1$</p>
-          <p class="calc-why"><b>لماذا؟</b> لكل $x$ قيمة واحدة لـ $y$، فالجذران $3-i$ و$-3+i$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{8-6i}=\pm(3-i) \)</div></div>
+          <p class="calc-note">نفرض $x+yi=\sqrt{8-6i}$ ونربّع الطرفين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x^2-y^2)+2xyi=8-6i \)</div>
+          </div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-y^2=8\quad(1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2xy=-6\quad(2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجد $y$ من (2)</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=-\dfrac3x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض في (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-\dfrac3x)^2=\dfrac{9}{x^2}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-\dfrac{9}{x^2}=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نضرب في $x^2$ وننقل الحدود</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^4-8x^2-9=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> عددان ضربهما $-9$ ومجموعهما $-8$: هما $-9$ و$1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x^2-9)(x^2+1)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نختار القيمة المناسبة</p>
+          <p class="calc-why"><b>لماذا؟</b> $x$ حقيقي فمربعه لا يكون سالباً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2=9\;\text{ (نقبل) أو }\;x^2=-1\;\text{ (نرفض)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نجد $x$ ثم $y$ من $y=-\dfrac3x$</p>
+          <div class="calc-flow">
+            <div class="calc-line">$x=3$ يعطي $y=-1$</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">$x=-3$ يعطي $y=1$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نكتب الجذرين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \sqrt{8-6i}=\pm(3-i) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نربّع $3-i$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (3-i)^2=9-6i+i^2=8-6i \)</div>
@@ -906,40 +1329,87 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq6c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نبسّط الكسر أولاً بضرب مرافق المقام</p>
-          <p class="calc-why"><b>لماذا؟</b> البسط: $164-82i+22i-11i^2=175-60i$، والمقام $4+1=5$، ثم نقسم كل حد على $5$.</p>
+          <p class="calc-note">نضرب الكسر في مرافق المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام: $4+1=5$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{82+11i}{2+i}\times\dfrac{2-i}{2-i}=\dfrac{164-82i+22i-11i^2}{5} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( =\dfrac{175-60i}{5} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =35-12i \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نفرض $x+yi=\sqrt{35-12i}$، نربّع الطرفين، فبتساوي عددين مركبين نحصل على معادلتين</p>
-          <p class="calc-why"><b>لماذا؟</b> الحقيقي يساوي الحقيقي، ومعامل $i$ يساوي معامل $i$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( x^2-y^2=35\;(1)\,,\qquad 2xy=-12\;(2) \)</div></div>
+          <p class="calc-note">نستبدل $i^2=-1$ ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $-11i^2=+11$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{82+11i}{2+i}\times\dfrac{2-i}{2-i}=\dfrac{175-60i}{5} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">من (2): $y=-\dfrac{6}{x}$؛ نعوّض في (1) بعد الضرب في $x^2$ ونحلل</p>
-          <p class="calc-why"><b>لماذا؟</b> $\left(-\dfrac6x\right)^2=\dfrac{36}{x^2}$. وعند التحليل نبحث عن عددين ضربهما $-36$ ومجموعهما $-35$: $-36$ و$1$.</p>
+          <p class="calc-note">نقسم كل حد على $5$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x^2-\dfrac{36}{x^2}=35 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x^4-35x^2-36=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( (x^2-36)(x^2+1)=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x^2=36\;\text{ (نقبل) أو }\;x^2=-1\;\text{ (نرفض)} \)</div>
+            <div class="calc-line calc-box">\( \dfrac{82+11i}{2+i}\times\dfrac{2-i}{2-i}=35-12i \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">من $x^2=36$: $x=\pm6$؛ وبما أن $xy=-6$ فإن $x,y$ متضادا الإشارة، فمن $y=-6/x$: عندما $x=6,\,y=-1$، وعندما $x=-6,\,y=1$</p>
-          <p class="calc-why"><b>لماذا؟</b> لكل $x$ قيمة واحدة لـ $y$، فالجذران $6-i$ و$-6+i$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{35-12i}=\pm(6-i) \)</div></div>
+          <p class="calc-note">نفرض $x+yi=\sqrt{35-12i}$ ونربّع الطرفين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x^2-y^2)+2xyi=35-12i \)</div>
+          </div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-y^2=35\quad(1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2xy=-12\quad(2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجد $y$ من (2)</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=-\dfrac6x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض في (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-\dfrac6x)^2=\dfrac{36}{x^2}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-\dfrac{36}{x^2}=35 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نضرب في $x^2$ وننقل الحدود</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^4-35x^2-36=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> عددان ضربهما $-36$ ومجموعهما $-35$: هما $-36$ و$1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x^2-36)(x^2+1)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نختار القيمة المناسبة</p>
+          <p class="calc-why"><b>لماذا؟</b> $x$ حقيقي فمربعه لا يكون سالباً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2=36\;\text{ (نقبل) أو }\;x^2=-1\;\text{ (نرفض)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نجد $x$ ثم $y$ من $y=-\dfrac6x$</p>
+          <div class="calc-flow">
+            <div class="calc-line">$x=6$ يعطي $y=-1$</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">$x=-6$ يعطي $y=1$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نكتب الجذرين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \sqrt{35-12i}=\pm(6-i) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نربّع $6-i$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (6-i)^2=36-12i+i^2=35-12i \)</div>
@@ -963,35 +1433,108 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نبسّط $x+yi$ بضرب مرافق المقام</p>
-          <p class="calc-why"><b>لماذا؟</b> البسط: $14-7i-8i+4i^2=10-15i$، والمقام $4+1=5$. ثم نقارن الحقيقي بالحقيقي والتخيلي بالتخيلي.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{(7-4i)(2-i)}{5}=\dfrac{10-15i}{5}=2-3i \;\Rightarrow\; x=2,\,y=-3 \)</div></div>
+          <p class="calc-note">نضرب الكسر في مرافق المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط: $14-7i-8i+4i^2$، والمقام: $4+1=5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{(7-4i)(2-i)}{5}=\dfrac{10-15i}{5} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نحسب $2x-yi=2(2)-(-3)i=4+3i$؛ نفرض $m+ni=\sqrt{4+3i}$، نربّع الطرفين، فبتساوي عددين مركبين</p>
-          <p class="calc-why"><b>لماذا؟</b> $-(-3)=+3$، انتبه للإشارتين. واخترنا الرمزين $m,n$ لأن $x,y$ صارا معلومين.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( m^2-n^2=4\;(1)\,,\qquad 2mn=3\;(2) \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> مسألة جذر تربيعي مثل المثال 23.</p>
+          <p class="calc-note">نقسم كل حد على $5$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \dfrac{(7-4i)(2-i)}{5}=2-3i \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">من (2): $n=\dfrac{3}{2m}$؛ نعوّض في (1) بعد الضرب في $4m^2$ ونحلل (بدلالة $u=m^2$)</p>
-          <p class="calc-why"><b>لماذا؟</b> $\left(\dfrac{3}{2m}\right)^2=\dfrac{9}{4m^2}$، لذلك نضرب في $4m^2$. ونرفض السالب لأن $m$ حقيقي.</p>
+          <p class="calc-note">نقرأ $x$ و$y$ بالمقارنة</p>
           <div class="calc-flow">
-            <div class="calc-line">\( m^2-\dfrac{9}{4m^2}=4 \)</div>
+            <div class="calc-line">\( x=2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4m^4-16m^2-9=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( (2m^2-9)(2m^2+1)=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( m^2=\tfrac92\;\text{ (نقبل) أو }\;m^2=-\tfrac12\;\text{ (نرفض)} \)</div>
+            <div class="calc-line calc-box">\( y=-3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">من $m^2=\tfrac92$ نجد $n^2=\tfrac{9}{4m^2}=\tfrac12$؛ وبما أن $2mn=3>0$ فإن $m,n$ متماثلا الإشارة</p>
-          <p class="calc-why"><b>لماذا؟</b> $\dfrac{9}{4\times\frac92}=\dfrac{9}{18}=\dfrac12$. و$\sqrt{\dfrac92}=\dfrac{3}{\sqrt2}=\dfrac{3\sqrt2}{2}$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt{4+3i}=\pm\left(\dfrac{3\sqrt2}{2}+\dfrac{\sqrt2}{2}i\right) \)</div></div>
+          <p class="calc-note">نحسب ما تحت الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> انتبه: $-(-3)=+3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2x-yi=2(2)-(-3)i=4+3i \)</div>
+          </div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نفرض $m+ni=\sqrt{4+3i}$ ونربّع الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> اخترنا الرمزين $m,n$ لأن $x,y$ صارا معلومين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (m^2-n^2)+2mni=4+3i \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نساوي الحقيقي بالحقيقي والتخيلي بالتخيلي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( m^2-n^2=4\quad(1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2mn=3\quad(2) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> مسألة جذر تربيعي مثل المثال 23.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نجد $n$ من (2)</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n=\dfrac{3}{2m} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض في (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> $(\dfrac{3}{2m})^2=\dfrac{9}{4m^2}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( m^2-\dfrac{9}{4m^2}=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نضرب في $4m^2$ وننقل الحدود</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4m^4-16m^2-9=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (2m^2-9)(2m^2+1)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نختار القيمة المناسبة</p>
+          <p class="calc-why"><b>لماذا؟</b> $m$ حقيقي فمربعه لا يكون سالباً.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( m^2=\tfrac92\;\text{ (نقبل) أو }\;m^2=-\tfrac12\;\text{ (نرفض)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نجد $m$ من $m^2=\dfrac92$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{\dfrac92}=\dfrac{3}{\sqrt2}=\dfrac{3\sqrt2}{2}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( m=\pm\dfrac{3\sqrt2}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نجد $n^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n^2=\dfrac{9}{4m^2}=\dfrac{9}{18}=\dfrac12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( n=\pm\dfrac{\sqrt2}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نكتب الجذرين</p>
+          <p class="calc-why"><b>لماذا؟</b> $2mn=3$ موجب، فإشارتا $m$ و$n$ متماثلتان.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \sqrt{4+3i}=\pm\left(\dfrac{3\sqrt2}{2}+\dfrac{\sqrt2}{2}i\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">16</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نربّع الجذر الموجب</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{18}{4}-\dfrac24+2\cdot\dfrac{3\sqrt2}{2}\cdot\dfrac{\sqrt2}{2}i=4+3i \)</div>
@@ -1015,21 +1558,55 @@
       </div>
       <ol class="steps hidden-steps" id="steps-pq8">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب $-64i=64i^3$ (لأن $i^3=-i$)، فيصبح فرق مكعبين $x^3-64i^3=0$</p>
-          <p class="calc-why"><b>لماذا؟</b> مع $a=x$ و$b=4i$: $ab=4xi$ و$b^2=16i^2=-16$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (x-4i)(x^2+4xi+16i^2)=0 \Rightarrow (x-4i)(x^2+4xi-16)=0 \)</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> قوس من الدرجة الأولى وقوس تربيعي.</p>
+          <p class="calc-note">نكتب المعادلة فرق مكعبين</p>
+          <p class="calc-why"><b>لماذا؟</b> $i^3=-i$، فيكون $-64i=64i^3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^3=-64i \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x^3-64i^3=0 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">العامل الأول: $x=4i$. العامل الثاني بالقانون: $a=1,b=4i,c=-16$</p>
-          <p class="calc-why"><b>لماذا؟</b> $(4i)^2=-16$ و$-4(1)(-16)=+64$، و$\sqrt{48}=\sqrt{16\times3}=4\sqrt3$. ثم نقسم كل حد على $2$.</p>
+          <p class="calc-note">نحلل مع $a=x,\,b=4i$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x=\dfrac{-4i\pm\sqrt{-16+64}}{2}=\dfrac{-4i\pm4\sqrt3}{2} \)</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( (x-4i)(x^2+4xi+16i^2)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نستبدل $i^2=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $16i^2=-16$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (x-4i)(x^2+4xi-16)=0 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> قوس من الدرجة الأولى وقوس تربيعي.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">من العامل الأول</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=4i \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">العامل الثاني: نعوّض في القانون $a=1,\,b=4i,\,c=-16$</p>
+          <p class="calc-why"><b>لماذا؟</b> $(4i)^2=-16$ و$-4(1)(-16)=+64$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{-4i\pm\sqrt{-16+64}}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نبسّط الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{48}=\sqrt{16\times3}=4\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{-4i\pm4\sqrt3}{2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نقسم كل حد على $2$</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( x=\pm2\sqrt3-2i \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">3</span><div class="step-body">
+        <li class="step check"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نكعّب الجذر الأول</p>
           <div class="calc-flow">
             <div class="calc-line">\( (4i)^3=64i^3=-64i \)</div>
