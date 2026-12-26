@@ -80,16 +80,20 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مساحة المنطقة بين $f(x)=x^2-4$ والمحور السيني</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2-4$، لا فترة محددة</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f(x)=0$ لإيجاد الحدود → تكامل → قيمة مطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المنحني يحصر مع المحور منطقة مغلقة بين نقطتي التقاطع، والتكامل يجمع مساحة الشرائح بينهما.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex33">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجعل $f(x)=0$ لإيجاد نقاط التقاطع مع المحور</p>
+          <p class="calc-why"><b>لماذا؟</b> على المحور السيني يكون $y=0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-4=0 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> جذور المعادلة هي حدود التكامل.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحلل بفرق مربعين: $a^2-b^2=(a-b)(a+b)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4=2^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-4=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -98,18 +102,22 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">خاصية حاصل الضرب الصفري: نحل كل عامل</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العاملين صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x-2=0\Rightarrow x=2 \,,\qquad x+2=0\Rightarrow x=-2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">دالة تربيعية، جذران فقط — فترة واحدة متصلة</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد جذر آخر بينهما، فلا يغيّر المنحني جهته.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [-2,\,2] \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تكامل واحد يكفي.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل حداً حداً بقاعدة الأس $\int x^n dx=\tfrac{x^{n+1}}{n+1}$</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int x^2\,dx=\dfrac{x^{3}}{3} \)</div>
             <div class="calc-line">\( \displaystyle\int (-4)\,dx=-4x \)</div>
@@ -117,24 +125,28 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نجمع، ونكتب التكامل المحدد بالمبرهنة الأساسية</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز يعني: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{-2}^{2}(x^2-4)\,dx=\left[\frac{x^3}{3}-4x\right]_{-2}^{2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوّض الحد الأعلى $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^3=8$ و$4\times2=8$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(2)=\dfrac{2^3}{3}-4(2)=\dfrac83-8 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نعوّض الحد الأدنى $x=-2$ (احذر إشارة $(-2)^3$)</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-2)^3=-8$، و$-4\times(-2)=+8$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(-2)=\dfrac{(-2)^3}{3}-4(-2)=\dfrac{-8}{3}+8 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نطرح $F(2)-F(-2)$ ونوزّع إشارة السالب</p>
+          <p class="calc-why"><b>لماذا؟</b> السالب أمام القوس يغيّر إشارة كل حد داخله.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left(\dfrac83-8\right)-\left(\dfrac{-8}{3}+8\right) \)</div>
             <div class="calc-arrow">↓</div>
@@ -143,6 +155,7 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نجمع الكسور، ثم الأعداد الصحيحة، ثم نوحّد المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> $16=\frac{48}{3}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( =\dfrac{16}{3}-16=\dfrac{16}{3}-\dfrac{48}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -151,6 +164,7 @@
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">التكامل سالب — نأخذ القيمة المطلقة لنحصل على المساحة</p>
+          <p class="calc-why"><b>لماذا؟</b> المنحني تحت المحور في هذه الفترة، لذلك ظهر التكامل سالباً. والمساحة لا تكون سالبة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A=\left|\dfrac{-32}{3}\right|=\dfrac{32}{3}\,(unit)^2 \) ∎</div>
           </div>
@@ -161,7 +175,7 @@
         <span>لا تكتب $\dfrac{-32}{3}$ كجواب نهائي — خذ القيمة المطلقة دائماً قبل إعلان المساحة.</span>
       </div>
       <div class="exercise-final">✓ $A=\dfrac{32}{3}\,(unit)^2$</div>
-      </div><div class="sol-fig" id="fig33"></div></div>
+      </div><div data-draw="+3,+3,3,3,3,3,3,3,3,4,*" class="sol-fig" id="fig33"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -175,16 +189,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مساحة المنطقة بين $f(x)=3x^3-12x$ والمحور السيني</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=3x^3-12x$ (تكعيبية فردية)، لا فترة محددة</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تقاطعات $f(x)=0$ → تجزئة إن لزم → تكامل كل جزء → قيم مطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا كان جزء من المنحني فوق المحور وجزء تحته، يلغي أحدهما الآخر في التكامل. لذلك نحسب كل جزء وحده.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex34">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجعل $f(x)=0$ لإيجاد نقاط التقاطع</p>
+          <p class="calc-why"><b>لماذا؟</b> على المحور السيني يكون $y=0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3x^3-12x=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نخرج العامل المشترك $3x$، ثم نحلل فرق المربعين</p>
+          <p class="calc-why"><b>لماذا؟</b> $3x$ موجود في الحدين، و$4=2^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3x(x^2-4)=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -193,18 +210,22 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">خاصية حاصل الضرب الصفري على العوامل الثلاثة</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العوامل صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0\,,\quad x=2\,,\quad x=-2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ثلاث نقاط تقاطع.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">$x=0$ تقع داخل $[-2,2]$ — نجزّئ الفترة هناك</p>
+          <p class="calc-why"><b>لماذا؟</b> عند كل تقاطع قد ينتقل المنحني من فوق المحور إلى تحته.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [-2,\,0] \quad \text{و} \quad [0,\,2] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل حداً حداً لإيجاد الدالة المقابلة</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 3x^3\,dx=\dfrac{3x^4}{4}\,,\qquad \int (-12x)\,dx=-6x^2 \)</div>
             <div class="calc-arrow">↓</div>
@@ -213,6 +234,7 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">التكامل الأول على $[-2,0]$: نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-2)^4=16$ و$(-2)^2=4$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(0)=0 \)</div>
             <div class="calc-line">\( F(-2)=\dfrac{3(16)}{4}-6(4)=12-24=-12 \)</div>
@@ -220,12 +242,14 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نطرح لنحصل على $A_1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الناتج موجب، فالمنحني فوق المحور في هذه الفترة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A_1=F(0)-F(-2)=0-(-12)=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">التكامل الثاني على $[0,2]$ بنفس $F(x)$: نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة المقابلة نفسها تصلح للفترتين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(2)=\dfrac{3(16)}{4}-6(4)=-12 \)</div>
             <div class="calc-line">\( F(0)=0 \)</div>
@@ -233,12 +257,14 @@
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نطرح لنحصل على $A_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الناتج سالب، فالمنحني تحت المحور في هذه الفترة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A_2=F(2)-F(0)=-12-0=-12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة لكل جزء ثم نجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> المساحة الكلية مجموع مساحتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A=|A_1|+|A_2|=|12|+|-12|=24\,(unit)^2 \) ∎</div>
           </div>
@@ -249,7 +275,7 @@
         <span>لا تجمع $A_1+A_2$ جبرياً أولاً — يعطي صفراً خاطئاً؛ خذ القيمة المطلقة لكل جزء قبل الجمع.</span>
       </div>
       <div class="exercise-final">✓ $A=|12|+|-12|=24\,(unit)^2$</div>
-      </div><div class="sol-fig" id="fig34"></div></div>
+      </div><div data-draw="+4,+4,4,4,4,4,6,6,8,*" class="sol-fig" id="fig34"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -263,22 +289,26 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مساحة المنطقة بين $f(x)=x^3-4x$ والمحور، بين $x=-2$ و $x=2$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^3-4x$، فترة معطاة صراحة: $[-2,2]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من تقاطع داخل الفترة → تجزئة إن وُجد → تكامل → قيم مطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحدود معطاة، لكن المنحني قد يقطع المحور بينها. لذلك نبحث عن التقاطع الداخلي قبل التكامل.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex35">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الفترة الخارجية معطاة صراحة في السؤال</p>
+          <p class="calc-why"><b>لماذا؟</b> المستقيمان $x=-2$ و$x=2$ هما حدّا المنطقة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [-2,\,2] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نتحقق من تقاطع داخلي: نجعل $f(x)=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> على المحور السيني يكون $y=0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^3-4x=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نخرج العامل المشترك $x$، ثم نحلل فرق المربعين</p>
+          <p class="calc-why"><b>لماذا؟</b> $x$ موجود في الحدين، و$4=2^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x(x^2-4)=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -287,18 +317,21 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">خاصية حاصل الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العوامل صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0\,,\quad x=2\,,\quad x=-2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">$x=2,-2$ عند الحدود، لكن $x=0$ داخل الفترة — نجزّئ</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $x=0$ ينتقل المنحني من فوق المحور إلى تحته.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [-2,\,0] \quad \text{و} \quad [0,\,2] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نكامل حداً حداً لإيجاد الدالة المقابلة</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int x^3\,dx=\dfrac{x^4}{4}\,,\qquad \int(-4x)\,dx=-2x^2 \)</div>
             <div class="calc-arrow">↓</div>
@@ -307,6 +340,7 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">التكامل الأول على $[-2,0]$: نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-2)^4=16$ و$(-2)^2=4$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(0)=0 \)</div>
             <div class="calc-line">\( F(-2)=\dfrac{16}{4}-2(4)=4-8=-4 \)</div>
@@ -314,12 +348,14 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح لنحصل على $A_1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الناتج موجب، فالمنحني فوق المحور في هذه الفترة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A_1=F(0)-F(-2)=0-(-4)=4 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">التكامل الثاني على $[0,2]$ بنفس $F(x)$: نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة المقابلة نفسها تصلح للفترتين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(2)=\dfrac{16}{4}-2(4)=-4 \)</div>
             <div class="calc-line">\( F(0)=0 \)</div>
@@ -327,12 +363,14 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نطرح لنحصل على $A_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الناتج سالب، فالمنحني تحت المحور في هذه الفترة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A_2=F(2)-F(0)=-4-0=-4 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة لكل جزء ثم نجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> المساحة الكلية مجموع مساحتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A=|A_1|+|A_2|=|4|+|-4|=8\,(unit)^2 \) ∎</div>
           </div>
@@ -343,7 +381,7 @@
         <span>لا تكامل مباشرة من $-2$ إلى $2$ رغم أن الحدود معطاة — الدالة فردية فيعطي التكامل المباشر صفراً خاطئاً.</span>
       </div>
       <div class="exercise-final">✓ $A=|4|+|-4|=8\,(unit)^2$</div>
-      </div><div class="sol-fig" id="fig35"></div></div>
+      </div><div data-draw="1+2,1+2+6,1+2+6,6,6,6,6,8,8,10,*" class="sol-fig" id="fig35"></div></div>
     </div>
   </section>
 
@@ -371,16 +409,20 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مساحة المنطقة بين $f(x)=\sqrt{x}$ و $g(x)=x$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=\sqrt{x}$ (منحني جذري)، $g(x)=x$ (مستقيم)</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $f(x)=g(x)$ للتقاطع → تحديد الأعلى → تكامل الفرق</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> ارتفاع كل شريحة بين المنحنيين هو الفرق بينهما، فنكامل الأعلى ناقص الأدنى.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex36">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الدالتين لإيجاد نقاط التقاطع</p>
+          <p class="calc-why"><b>لماذا؟</b> عند التقاطع يكون للمنحنيين قيمة $y$ نفسها.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \sqrt{x}=x \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> جذور المعادلة هي حدود التكامل.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نربّع الطرفين للتخلص من الجذر (نتحقق لاحقاً من حلول زائفة)</p>
+          <p class="calc-why"><b>لماذا؟</b> تربيع الجذر يحذفه.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (\sqrt{x})^2=x^2 \)</div>
             <div class="calc-arrow">↓</div>
@@ -389,6 +431,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">ننقل الحدود ونخرج العامل المشترك $x$</p>
+          <p class="calc-why"><b>لماذا؟</b> ننقل كل الحدود إلى طرف واحد كي نستعمل خاصية حاصل الضرب الصفري.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-x=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -397,12 +440,14 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">خاصية حاصل الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العاملين صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0 \,,\qquad x-1=0 \Rightarrow x=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نتحقق من الحلين في المعادلة الأصلية (لا حلول زائفة)</p>
+          <p class="calc-why"><b>لماذا؟</b> التربيع قد يضيف حلاً غير صحيح، لذلك نجرب الحلين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( f(0)=0=g(0)\ ✓ \,,\qquad f(1)=1=g(1)\ ✓ \)</div>
             <div class="calc-arrow">↓</div>
@@ -411,6 +456,7 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نختبر نقطة داخلية $x=\tfrac14$ لتحديد المنحني الأعلى</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد تقاطع بين $0$ و$1$، فاختبار نقطة واحدة يكفي لكل الفترة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( f(\tfrac14)=\sqrt{\tfrac14}=\tfrac12\,,\qquad g(\tfrac14)=\tfrac14 \)</div>
             <div class="calc-arrow">↓</div>
@@ -419,12 +465,14 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نكوّن تكامل الفرق [الأعلى − الأدنى]، ونحوّل الجذر لأس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{x}=x^{1/2}$ لأن قاعدة التكامل مكتوبة للأسس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A=\displaystyle\int_0^1\left[x^{\frac12}-x\right]dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نكامل حداً حداً بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$، والقسمة عليه ضرب في $\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int x^{\frac12}\,dx=\dfrac{x^{3/2}}{3/2}=\dfrac23\,x^{3/2} \)</div>
             <div class="calc-line">\( \displaystyle\int x\,dx=\dfrac{x^2}{2} \)</div>
@@ -432,6 +480,7 @@
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نجمع، ونكتب صيغة التكامل المحدد</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز يعني: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A=\left[\dfrac23\,x^{3/2}-\dfrac{x^2}{2}\right]_0^1 \)</div>
           </div>
@@ -445,6 +494,7 @@
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نطرح، ونوحّد المقام (م.م.أ = 6)</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac23=\frac46$ و$\frac12=\frac36$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( A=\left(\dfrac23-\dfrac12\right)-0=\dfrac46-\dfrac36 \)</div>
             <div class="calc-arrow">↓</div>
@@ -457,7 +507,7 @@
         <span>لا تكتب الفرق بالترتيب المعكوس $g(x)-f(x)$ دون اختبار نقطة داخلية — يعطي إشارة سالبة خاطئة.</span>
       </div>
       <div class="exercise-final">✓ $A=\dfrac16\,(unit)^2$</div>
-      </div><div class="sol-fig" id="fig36"></div></div>
+      </div><div data-draw="3+4,3+4,3+4,4,4,4,4,4,4,4,*" class="sol-fig" id="fig36"></div></div>
     </div>
 
     <div class="example fade-up">
@@ -471,16 +521,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> مساحة المنطقة بين $f(x)=x^3$ و $g(x)=x$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^3$ (منحني تكعيبي)، $g(x)=x$ (مستقيم)</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تقاطع → تجزئة عند تعدد النقاط → تكامل الفرق لكل جزء</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المنحنيان يتقاطعان في ثلاث نقاط، فيتبادلان الموقع: مرة هذا أعلى ومرة ذاك. لذلك نجزّئ.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex37">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الدالتين لإيجاد نقاط التقاطع</p>
+          <p class="calc-why"><b>لماذا؟</b> عند التقاطع يكون للمنحنيين قيمة $y$ نفسها.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^3=x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ننقل الحدود ونخرج العامل المشترك $x$</p>
+          <p class="calc-why"><b>لماذا؟</b> لا نقسم على $x$ لأننا نفقد الحل $x=0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^3-x=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -489,6 +542,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحلل $x^2-1$ بفرق مربعين</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=1^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-1=(x-1)(x+1) \)</div>
             <div class="calc-arrow">↓</div>
@@ -497,18 +551,21 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">خاصية حاصل الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العوامل صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0\,,\quad x=1\,,\quad x=-1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">ثلاث نقاط تقاطع فنجزّئ الفترة عند $x=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $x=0$ قد يتبدل الترتيب بين المنحنيين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [-1,\,0] \quad \text{و} \quad [0,\,1] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نختبر $x=-\tfrac12$ على $[-1,0]$</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد تقاطع داخل الفترة، فنقطة واحدة تكفي. والعدد $-\frac18$ أقرب إلى الصفر فهو الأكبر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( f(-\tfrac12)=-\tfrac18\,,\qquad g(-\tfrac12)=-\tfrac12 \)</div>
             <div class="calc-arrow">↓</div>
@@ -517,20 +574,24 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نختبر $x=\tfrac12$ على $[0,1]$</p>
+          <p class="calc-why"><b>لماذا؟</b> نكرر الاختبار في الفترة الثانية.</p>
           <div class="calc-flow">
             <div class="calc-line">\( f(\tfrac12)=\tfrac18\,,\qquad g(\tfrac12)=\tfrac12 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( \tfrac18<\tfrac12 \;\Rightarrow\; [0,1]\ \text{على}\ g(x)\ge f(x) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الترتيب انعكس.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نختار صيغة ثابتة $g(x)-f(x)$ للفترتين (نأخذ القيمة المطلقة لاحقاً)</p>
+          <p class="calc-why"><b>لماذا؟</b> صيغة واحدة توفر علينا تكاملاً ثانياً، والقيمة المطلقة تصحح الإشارة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( g(x)-f(x)=x-x^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نوجد الدالة المقابلة حداً بحد</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int x\,dx=\dfrac{x^2}{2}\,,\qquad \int (-x^3)\,dx=-\dfrac{x^4}{4} \)</div>
             <div class="calc-arrow">↓</div>
@@ -539,6 +600,7 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نكامل على $[-1,0]$ ونعوّض $x=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز يعني: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line">\( A_1=\displaystyle\int_{-1}^{0}(x-x^3)\,dx=\left[\dfrac{x^2}{2}-\dfrac{x^4}{4}\right]_{-1}^{0} \)</div>
             <div class="calc-arrow">↓</div>
@@ -547,18 +609,21 @@
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نعوّض $x=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس الزوجي يجعل القيمتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(-1)=\dfrac12-\dfrac14=\dfrac14 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">نطرح لنحصل على $A_1$</p>
+          <p class="calc-why"><b>لماذا؟</b> ظهر سالباً لأن $f$ هو الأعلى هنا.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( A_1=F(0)-F(-1)=0-\dfrac14=-\dfrac14 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note">نكامل على $[0,1]$ ونعوّض $x=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $1$ مكان $x$ في الدالة المقابلة نفسها.</p>
           <div class="calc-flow">
             <div class="calc-line">\( A_2=\displaystyle\int_{0}^{1}(x-x^3)\,dx=\left[\dfrac{x^2}{2}-\dfrac{x^4}{4}\right]_{0}^{1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -567,6 +632,7 @@
         </div></li>
         <li class="step"><span class="step-dot">14</span><div class="step-body">
           <p class="calc-note">نعوّض $x=0$ ونطرح لنحصل على $A_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> ظهر موجباً لأن $g$ هو الأعلى هنا.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(0)=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -575,6 +641,7 @@
         </div></li>
         <li class="step"><span class="step-dot">15</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة لكل جزء ثم نجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> المساحة الكلية مجموع مساحتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( A=|A_1|+|A_2|=\left|-\dfrac14\right|+\left|\dfrac14\right| \)</div>
             <div class="calc-arrow">↓</div>
@@ -587,7 +654,7 @@
         <span>لا تجمع $A_1+A_2$ جبرياً مباشرة — خذ القيمة المطلقة لكل فترة أولاً.</span>
       </div>
       <div class="exercise-final">✓ $A=\dfrac12\,(unit)^2$</div>
-      </div><div class="sol-fig" id="fig37"></div></div>
+      </div><div data-draw="4+5,4+5,4+5,5,5,5,5,5,5,5,5,7,7,9,*" class="sol-fig" id="fig37"></div></div>
     </div>
   </section>
 

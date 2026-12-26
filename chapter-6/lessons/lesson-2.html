@@ -60,6 +60,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex3">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">في تجربة إلقاء حجر النرد مرة واحدة، $S=\{1,2,3,4,5,6\}$. صف الأحداث الآتية: (1) ظهور عدد فردي (2) ظهور عدد أولي (3) ظهور عدد يقبل القسمة على 3 (4) ظهور عدد يقبل القسمة على 5.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> وصف كل حدث على شكل مجموعة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S=\{1,2,3,4,5,6\}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة: $E\subset S$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نمر على عناصر $S$ واحداً واحداً، ونأخذ ما يحقق الشرط فقط.</p>
+      </div>
 
       <div class="diagram-card">
         <div class="container-scene">
@@ -71,19 +77,24 @@
       <ol class="steps hidden-steps" id="steps-ex3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الفردية بين 1 و6</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الفردي لا يقبل القسمة على $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_1=\{1,3,5\}\subset S \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الأعداد الأوّلية بين 1 و6 (تقبل القسمة على نفسها والواحد فقط)</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $1$ ليس أولياً لأن له قاسماً واحداً فقط. و$4=2\times2$ و$6=2\times3$ ليسا أوليين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_2=\{2,3,5\}\subset S \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الأعداد التي تقبل القسمة على 3</p>
+          <p class="calc-why"><b>لماذا؟</b> $3\div3=1$ و$6\div3=2$ بلا باقٍ.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_3=\{3,6\}\subset S \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">العدد الوحيد الذي يقبل القسمة على 5 بين 1 و6</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد التالي $10$ أكبر من $6$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_4=\{5\}\subset S \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الحدث الذي فيه عنصر واحد يسمى حادثة بسيطة.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $E_1=\{1,3,5\}$, $E_2=\{2,3,5\}$, $E_3=\{3,6\}$, $E_4=\{5\}$. ∎</div>
@@ -102,16 +113,25 @@
         <button class="neu-btn" data-reveal-steps="steps-ex4">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">عند رمي قطعة نقود وملاحظة الوجه الذي سيظهر نحو الأعلى بعد استقرار القطعة، بيّن ما الذي يُسمّى (محاولة) وما الذي يُسمّى (حادثة بسيطة).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> تحديد المحاولة والحادثة البسيطة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> قطعة نقود تُرمى ويُلاحظ وجهها الأعلى</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> المحاولة هي إجراء التجربة مرة واحدة. والحادثة البسيطة حدث فيه عنصر واحد</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المحاولة هي الفعل، والحادثة هي النتيجة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">فضاء العيّنة: صورة $H$ أو كتابة $T$</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب كل النواتج الممكنة أولاً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( S=\{H,T\}\,,\quad n(S)=2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">رمي القطعة مرة واحدة يُسمّى <b>محاولة</b>، لأنه إجراء التجربة مرة واحدة</p>
+          <p class="calc-why"><b>لماذا؟</b> المحاولة هي الفعل نفسه قبل أن نعرف النتيجة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">والنتيجة التي تظهر تُسمّى <b>حادثة بسيطة</b>، لأنها تحتوي عنصراً واحداً فقط من $S$</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يمكن أن يظهر الوجهان معاً، فالنتيجة عنصر واحد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( \{H\} \)</div><div class="calc-line calc-box">\( \{T\} \)</div></div>
         </div></li>
       </ol>
@@ -124,17 +144,26 @@
         <button class="neu-btn" data-reveal-steps="steps-ex5">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">عند فحص قطرة دم لشخص لأول مرة لغرض تحديد صنف الدم، وضّح أن النتائج الممكنة لعملية الفحص هي الأصناف $A,B,AB,O$، وعليه فإن عملية الفحص لدم هذا الشخص تُسمى (محاولة)، وأيّ نتيجة للاختبار تُسمى (حادثة بسيطة).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> بيان المحاولة والحادثة البسيطة في فحص الدم</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أصناف الدم الممكنة: $A,B,AB,O$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> المحاولة هي إجراء التجربة مرة واحدة. والحادثة البسيطة حدث فيه عنصر واحد</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الفحص يشبه رمي قطعة النقود: لا نعرف النتيجة قبله، ونعرف كل ما يمكن أن يظهر.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">فضاء العيّنة لهذه التجربة هو أصناف الدم الأربعة الممكنة</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد صنف خامس في السؤال.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( S=\{A,B,AB,O\}\,,\quad n(S)=4 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">فحص عيّنة الدم مرة واحدة هو تكرار واحد للتجربة تحت شروط ثابتة</p>
+          <p class="calc-why"><b>لماذا؟</b> المحاولة هي الفعل نفسه، وهو هنا الفحص.</p>
           <div class="calc-flow"><div class="calc-line calc-box">فحص الدم مرة واحدة = <span class="ar-safe">محاولة</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">أي نتيجة وحيدة تظهر من الفحص (مثلاً $\{A\}$) هي مجموعة جزئية من $S$ عنصرها واحد</p>
+          <p class="calc-why"><b>لماذا؟</b> للشخص صنف دم واحد فقط، فالنتيجة عنصر واحد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">أي نتيجة اختبار = <span class="ar-safe">حادثة بسيطة</span></div></div>
         </div></li>
       </ol>
@@ -172,6 +201,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex6">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">في تجربة إلقاء حجر النرد مرة واحدة: أولاً صف الأحداث الآتية: (1) ظهور عدد أوّلي (2) ظهور عدد فردي (3) ظهور عدد زوجي. ثانياً: حدد الأحداث المتنافية الواردة ذكرها في أولاً.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> وصف الأحداث الثلاثة وتحديد المتنافية منها</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S=\{1,2,3,4,5,6\}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدثان متنافيان إذا كان $E\cap F=\varnothing$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المتنافيان لا يحدثان معاً، أي لا يوجد بينهما عنصر مشترك.</p>
+      </div>
       <div class="diagram-card">
         <div class="container-scene">
           <p style="font-weight:800;margin:.2rem 0">$E_1=\{2,3,5\}$ (عدد أولي)</p>
@@ -185,14 +220,18 @@
       <ol class="steps hidden-steps" id="steps-ex6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الأحداث الثلاثة أولاً</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ من $S$ العناصر التي تحقق كل شرط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_1=\{2,3,5\}\,,\ E_2=\{1,3,5\}\,,\ E_3=\{2,4,6\} \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع الآن مقارنة المجموعات.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نفحص تقاطع كل زوج: $E_2 \cap E_3$ (فردي وزوجي لا يشتركان أبداً)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد عدد فردي وزوجي في الوقت نفسه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_2\cap E_3=\varnothing \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بينما $E_1\cap E_2$ و$E_1\cap E_3$ ليسا خاليين</p>
+          <p class="calc-why"><b>لماذا؟</b> يكفي عنصر مشترك واحد ليكون الحدثان غير متنافيين. والعدد $2$ أولي وزوجي معاً.</p>
           <div class="calc-flow"><div class="calc-line">\( E_1\cap E_2=\{3,5\}\neq\varnothing \)</div><div class="calc-line">\( E_1\cap E_3=\{2\}\neq\varnothing \)</div></div>
         </div></li>
       </ol>
@@ -205,6 +244,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex7">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">في تجربة اختيار وردتين عشوائياً من مزهرية فيها ورود حمراء وصفراء وبيضاء اللون: (1) صف فضاء العيّنة (2) صف حدث كون الوردتين المسحوبتين من لون واحد (3) صف حدث كون الوردتين مختلفتين باللون.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة، وحدثا اللون الواحد واللونين المختلفين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> ورود حمراء وصفراء وبيضاء، ونختار وردتين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نكتب كل أزواج الألوان الممكنة أولاً، ثم نفرزها.</p>
+      </div>
       <div class="diagram-card">
         <div class="diagram-wrap">
           <svg viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مزهرية فيها ورود حمراء وصفراء وبيضاء">
@@ -223,18 +268,22 @@
       <ol class="steps hidden-steps" id="steps-ex7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نسرد كل الاحتمالات الممكنة للونَي الوردتين المسحوبتين (بغض النظر عن ترتيب السحب)</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بالأزواج من لون واحد، ثم الأزواج من لونين، كي لا ننسى زوجاً. و«حمراء-صفراء» هي نفسها «صفراء-حمراء».</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء، حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">حدث كون الوردتين بنفس اللون هو المجموعة الجزئية التي يتكرر فيها اللون</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل لون زوج واحد، والألوان ثلاثة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(E_1\) = <span class="ar-safe">{ حمراء-حمراء، صفراء-صفراء، بيضاء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">حدث كون الوردتين مختلفتين اللون هو باقي عناصر $S$</p>
+          <p class="calc-why"><b>لماذا؟</b> كل زوج إما من لون واحد وإما من لونين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ حمراء-صفراء، حمراء-بيضاء، صفراء-بيضاء }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">لاحظ أن $E_1\cap E_2=\varnothing$ لأن تقاطعهما مجموعة خالية — فهما حدثان منفصلان (متنافيان)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يمكن أن تكون الوردتان من لون واحد ومختلفتين معاً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_1,E_2 \) <span class="ar-safe">متنافيان</span></div></div>
         </div></li>
       </ol>
@@ -247,6 +296,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex8">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">صف فيه طلاب من سوريا ومصر والجزائر. يراد اختيار ثلاثة منهم للمشاركة في مهرجان رياضي، صف ما يأتي: (1) الحدث (الطلاب المختارون من نفس البلد) (2) الحدث (اختيار طالب مصري واحد على الأقل) (3) الحدث (اختيار طالب سوري واحد على الأكثر) (4) الحدث (اختيار أربعة طلاب من نفس البلد).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> وصف الأحداث الأربعة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> طلاب من سوريا ومصر والجزائر، ونختار ثلاثة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «على الأقل» تعني هذا العدد أو أكثر. و«على الأكثر» تعني هذا العدد أو أقل.</p>
+      </div>
       <div class="diagram-card">
         <div class="container-scene">
           <div class="pw-row">
@@ -260,18 +315,22 @@
       <ol class="steps hidden-steps" id="steps-ex8">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الطلاب الثلاثة المختارون كلهم من بلد واحد فقط — ثلاث حالات ممكنة</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل بلد حالة واحدة، والبلدان ثلاثة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(E_1\) = <span class="ar-safe">{ ثلاثة جزائريون، ثلاثة مصريون، ثلاثة سوريون }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">«مصري واحد على الأقل» يشمل كل تركيبة فيها مصري واحد أو أكثر ضمن الثلاثة</p>
+          <p class="calc-why"><b>لماذا؟</b> الحالات المستبعدة هي التي لا يوجد فيها أي مصري.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(E_2\) = <span class="ar-safe">{ جزائري وسوري ومصري، سوريان ومصري، جزائريان ومصري، ثلاثة مصريين }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">«سوري واحد على الأكثر» يشمل صفر سوريين أو سوري واحد فقط ضمن الثلاثة</p>
+          <p class="calc-why"><b>لماذا؟</b> الحالات المستبعدة هي التي فيها سوريان أو ثلاثة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(E_3\) = <span class="ar-safe">{ جزائري وسوري ومصري، مصريان وسوري، جزائريان وسوري، ثلاثة مصريين، ثلاثة جزائريين }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">اختيار أربعة طلاب مستحيل أصلاً لأن المطلوب اختيار ثلاثة فقط — لا توجد أي مجموعة تمثّله</p>
+          <p class="calc-why"><b>لماذا؟</b> الحدث الذي لا يمكن وقوعه نمثله بالمجموعة الخالية.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E_4=\varnothing \)</div></div>
         </div></li>
       </ol>
@@ -299,15 +358,24 @@
         <button class="neu-btn" data-reveal-steps="steps-ex9">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">في تجربة إلقاء حجر نرد ثم قطعة نقود معدنية، تذكّر أن فضاء العيّنة لتجربة إلقاء حجر النرد هو $S_1=\{1,2,3,4,5,6\}$، أي أنّ $n(S_1)=6$، كما أن فضاء العيّنة لتجربة إلقاء العملة النقدية هو $S_2=\{H,T\}$، وأنّ $n(S_2)=2$. اكتب فضاء العيّنة المركّبة وعدد عناصره.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة المركّبة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $n(S_1)=6$ للنرد، و$n(S_2)=2$ للعملة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $S=S_1\times S_2$ و$n(S)=n(S_1)\times n(S_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل ناتج للنرد يمكن أن يأتي معه أي ناتج للعملة، فنكتب النواتج أزواجاً.</p>
+      </div>
       <div id="ex9Table"></div>
       <ol class="steps hidden-steps" id="steps-ex9">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نطبّق قاعدة الضرب الديكارتي: كل نتيجة من $S_1$ تقترن بكل نتيجة من $S_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نثبت $H$ ونمر على أعداد النرد الستة، ثم نثبت $T$ ونكرر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( S=\{(1,H),(2,H),(3,H),(4,H),(5,H),(6,H),(1,T),(2,T),(3,T),(4,T),(5,T),(6,T)\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب عدد عناصره من الضرب مباشرة</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل عدد من الستة احتمالان للعملة.</p>
           <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=6\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=12 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نعرف العدد دون كتابة الأزواج كلها.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $n(S)=12$، وهو فعلاً حاصل الضرب الديكارتي لفضائي العيّنة. ∎</div>
@@ -341,16 +409,25 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1a</span> إلقاء عملتين نقديتين معاً</div>
         <button class="neu-btn" data-reveal-steps="steps-q1a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> عملتان تُلقيان معاً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(S)=n(S_1)\times n(S_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل وجه للعملة الأولى يمكن أن يأتي معه أي وجه للثانية.</p>
+      </div>
       <div class="mindmap-wrap" style="padding-top:.2rem"><svg id="tcTree" role="img" aria-label="مخطط شجري لإلقاء عملتين: يتفرع كل إلقاء إلى H وT، فتنتج أربعة مسارات: HH وHT وTH وTT"></svg></div>
       <div class="pw-row" id="tcChips"></div>
       <ol class="steps hidden-steps" id="steps-q1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">كل عملة لها نتيجتان $H,T$؛ نبني شجرة القرار للعملتين معاً (انظر أعلاه) فنحصل على 4 مسارات</p>
+          <p class="calc-why"><b>لماذا؟</b> $HT$ و$TH$ ناتجان مختلفان، لأن العملتين مختلفتان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( S=\{HH,HT,TH,TT\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">أو بقاعدة الضرب الديكارتي مباشرة</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل وجه من الأولى وجهان من الثانية.</p>
           <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=2\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=4 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> العدد يوافق ما كتبناه.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $S=\{HH,HT,TH,TT\}$, $n(S)=4$. ∎</div>
@@ -359,15 +436,23 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1b</span> إلقاء حجري نرد معاً</div>
         <button class="neu-btn" data-reveal-steps="steps-q1b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجرا نرد يُلقيان معاً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(S)=n(S_1)\times n(S_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل عدد على الحجر الأول يمكن أن يأتي معه أي عدد على الثاني.</p>
+      </div>
       <p style="color:var(--text-secondary);margin:.3rem 0 .6rem">فضاء العيّنة الكامل: 36 زوجاً مرتباً $(a,b)$ حيث $a$ نتيجة الحجر الأول و$b$ نتيجة الحجر الثاني.</p>
       <div id="tdTable1"></div>
       <ol class="steps hidden-steps" id="steps-q1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">كل حجر نرد له 6 نتائج ممكنة؛ نقرن كل نتيجة من الحجر الأول بكل نتيجة من الحجر الثاني (الجدول أعلاه)</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب عدد الحجر الأول أولاً. و$(1,2)$ و$(2,1)$ زوجان مختلفان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( S=\{(1,1),(1,2),\dots,(6,5),(6,6)\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بقاعدة الضرب الديكارتي</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل عدد من الستة في الأول ستة أعداد في الثاني.</p>
           <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=6\times6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=36 \)</div></div>
         </div></li>
       </ol>
@@ -377,6 +462,12 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1c</span> عملة ثم حجر نرد ثم عملة ثانية</div>
         <button class="neu-btn" data-reveal-steps="steps-q1c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> عملة ثم حجر نرد ثم عملة ثانية</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(S)=n(S_1)\times n(S_2)\times n(S_3)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التجربة ثلاث مراحل، ونواتج كل مرحلة لا تتأثر بما قبلها.</p>
+      </div>
       <p style="color:var(--text-secondary);margin:.3rem 0 .6rem">نقسّم النتائج حسب العملة الثالثة — 12 ثلاثية تنتهي بـ $H$، و12 ثلاثية تنتهي بـ $T$:</p>
       <div style="font-weight:800;margin:.4rem 0 .2rem">الثلاثيات المنتهية بـ H:</div>
       <div id="cdcH"></div>
@@ -385,10 +476,12 @@
       <ol class="steps hidden-steps" id="steps-q1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">هذه تجربة مركّبة من 3 مراحل: $S_1=\{H,T\}$ (عملة أولى)، $S_2=\{1,\dots,6\}$ (نرد)، $S_3=\{H,T\}$ (عملة ثانية)</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب عدد نواتج كل مرحلة وحدها.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(S_1)=2\,,\ n(S_2)=6\,,\ n(S_3)=2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعمم قاعدة الضرب الديكارتي لثلاث تجارب متتالية</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل ناتج في مرحلة كل نواتج المرحلة التالية.</p>
           <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)\times n(S_3)=2\times6\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=24 \)</div></div>
         </div></li>
       </ol>
@@ -398,6 +491,12 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1d</span> اختيار قطعتين من مكتبة تحتوي صحفاً وكتباً ومجلات</div>
         <button class="neu-btn" data-reveal-steps="steps-q1d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> ثلاثة أنواع: صحف (ص) وكتب (ك) ومجلات (م)، ونختار قطعتين</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> فضاء العيّنة مجموعة كل النواتج الممكنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> يهمنا نوعا القطعتين فقط، لا أيهما اختيرت أولاً.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span class="outcome-chip pill-blue">📰 صحيفة (ص)</span><span class="outcome-chip pill-green">📕 كتاب (ك)</span><span class="outcome-chip pill-pink">📖 مجلة (م)</span></div>
         <span class="diagram-caption">نختار قطعتين (بغض النظر عن ترتيب الاختيار)؛ يمكن أن تكونا من نفس النوع أو نوعين مختلفين</span>
@@ -405,10 +504,12 @@
       <ol class="steps hidden-steps" id="steps-q1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نصف فضاء العيّنة حسب نوعَي القطعتين المختارتين (دون تكرار الترتيب)</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بالقطعتين من نوع واحد، ثم القطعتين من نوعين. و«صك» هي نفسها «كص».</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ صص، كك، مم، صك، صم، كم }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $S$</p>
+          <p class="calc-why"><b>لماذا؟</b> ثلاث حالات من نوع واحد وثلاث حالات من نوعين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(S)=6 \)</div></div>
         </div></li>
       </ol>
@@ -418,16 +519,24 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1e</span> اختيار ثلاثة أشخاص من غرفة يقطنها رجال ونساء</div>
         <button class="neu-btn" data-reveal-steps="steps-q1e">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> رجال ونساء، ونختار ثلاثة أشخاص</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> فضاء العيّنة مجموعة كل النواتج الممكنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> يهمنا عدد الرجال وعدد النساء بين الثلاثة، لا ترتيب الاختيار.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span class="outcome-chip pill-blue">👨 رجل</span><span class="outcome-chip pill-pink">👩 امرأة</span></div>
       </div></div>
       <ol class="steps hidden-steps" id="steps-q1e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">كل شخص مختار إما رجل (ر) أو امرأة (ن)؛ نصف تركيبة الثلاثة حسب عدد كل جنس فيها</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بثلاثة رجال، ثم ننقص رجلاً ونزيد امرأة في كل مرة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\(S\) = <span class="ar-safe">{ ررر، ررن، رنن، ننن }</span></div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $S$</p>
+          <p class="calc-why"><b>لماذا؟</b> عدد الرجال يمكن أن يكون $3$ أو $2$ أو $1$ أو $0$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(S)=4 \)</div></div>
         </div></li>
       </ol>
@@ -439,16 +548,25 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2a</span> فضاء العيّنة وعدد عناصره</div>
         <button class="neu-btn" data-reveal-steps="steps-q2a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> ثلاث قطع نقود تُلقى مرة واحدة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(S)=n(S_1)\times n(S_2)\times n(S_3)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل قطعة لها ناتجان، ولا تتأثر بالقطعتين الأخريين.</p>
+      </div>
       <div class="mindmap-wrap" style="padding-top:.2rem"><svg id="tcoinsTree" role="img" aria-label="مخطط شجري لإلقاء ثلاث عملات: يتفرع كل إلقاء إلى H وT، فتنتج ثمانية مسارات من HHH إلى TTT"></svg></div>
       <div class="pw-row" id="tcoinsChips"></div>
       <ol class="steps hidden-steps" id="steps-q2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">كل عملة من الثلاث لها نتيجتان؛ الشجرة أعلاه تعطي 8 مسارات كاملة</p>
+          <p class="calc-why"><b>لماذا؟</b> نتبع كل مسار في الشجرة من البداية إلى النهاية ونكتب حروفه.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( S=\{HHH,HHT,HTH,THH,HTT,THT,TTH,TTT\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بقاعدة الضرب الديكارتي لثلاث عملات</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل قطعة ناتجان.</p>
           <div class="calc-flow"><div class="calc-line">\( n(S)=2\times2\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=8 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> العدد يوافق ما كتبناه.</p>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $n(S)=8$. ∎</div>
@@ -457,13 +575,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2b</span> الحدث (وجهان كتابة ووجه واحد صورة)</div>
         <button class="neu-btn" data-reveal-steps="steps-q2b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: وجهان كتابة ووجه صورة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S$ من الفقرة (2a) وفيه $8$ عناصر</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نمر على عناصر $S$ ونأخذ ما يحقق الشرط فقط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبحث في $S$ (الفقرة 2a) عن كل ثلاثية فيها حرفا $T$ وحرف $H$ واحد بالضبط</p>
+          <p class="calc-why"><b>لماذا؟</b> الصورة يمكن أن تظهر على القطعة الأولى أو الثانية أو الثالثة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{HTT,THT,TTH\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> ثلاثة مواقع ممكنة للصورة.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div>
         </div></li>
       </ol>
@@ -473,17 +599,26 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2c</span> الحدث (وجه واحد على الأقل كتابة)</div>
         <button class="neu-btn" data-reveal-steps="steps-q2c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: وجه واحد على الأقل كتابة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S$ من الفقرة (2a) وفيه $8$ عناصر</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> «على الأقل واحد» تعني: واحد أو اثنان أو ثلاثة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> استبعاد الحالة التي لا كتابة فيها أسرع من عد الحالات الباقية.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«على الأقل واحد $T$» يعني كل النتائج ما عدا التي لا تحتوي $T$ إطلاقاً (أي $HHH$)</p>
+          <p class="calc-why"><b>لماذا؟</b> الناتج الوحيد الذي لا كتابة فيه هو ثلاث صور.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=S-\{HHH\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نسرد عناصر $E$ من $S$ (الفقرة 2a) بإزالة $HHH$ فقط</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب عناصر $S$ كلها ما عدا $HHH$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{HHT,HTH,THH,HTT,THT,TTH,TTT\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> $8-1=7$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=7 \)</div></div>
         </div></li>
       </ol>
@@ -493,13 +628,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2d</span> الحدث (وجه واحد على الأكثر كتابة)</div>
         <button class="neu-btn" data-reveal-steps="steps-q2d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: وجه واحد على الأكثر كتابة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S$ من الفقرة (2a) وفيه $8$ عناصر</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> «على الأكثر واحد» تعني: صفر أو واحد</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نجمع حالتين: لا كتابة، أو كتابة واحدة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q2d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«على الأكثر واحد $T$» يعني صفر أو حرف $T$ واحد بالضبط في الثلاثية</p>
+          <p class="calc-why"><b>لماذا؟</b> لا كتابة: $HHH$. وكتابة واحدة: لها ثلاثة مواقع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{HHH,HHT,HTH,THH\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> $1+3=4$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=4 \)</div></div>
         </div></li>
       </ol>
@@ -509,9 +652,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2e</span> الحدث (أربعة أوجه كتابة)</div>
         <button class="neu-btn" data-reveal-steps="steps-q2e">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: أربعة أوجه كتابة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> ثلاث قطع نقود فقط</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث الذي لا يمكن وقوعه هو المجموعة الخالية $\varnothing$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا يوجد في $S$ عنصر يحقق الشرط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q2e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لدينا 3 قطع نقود فقط في هذه التجربة، فلا يمكن أبداً ظهور 4 أوجه كتابة</p>
+          <p class="calc-why"><b>لماذا؟</b> كل قطعة تعطي وجهاً واحداً، فأكبر عدد من الكتابات هو $3$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\varnothing \)</div></div>
         </div></li>
       </ol>
@@ -524,10 +674,17 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3a</span> فضاء العيّنة وعدد عناصره</div>
         <button class="neu-btn" data-reveal-steps="steps-q3a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجرا نرد يُلقيان معاً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(S)=n(S_1)\times n(S_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل عدد على الحجر الأول يمكن أن يأتي معه أي عدد على الثاني.</p>
+      </div>
       <div id="tdTable3a"></div>
       <ol class="steps hidden-steps" id="steps-q3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">هذه نفس تجربة الفقرة 1b أعلاه: كل حجر له 6 نتائج، فنحصل على 36 زوجاً مرتباً (الجدول أعلاه)</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل عدد من الستة في الأول ستة أعداد في الثاني.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(S)=6\times6=36 \)</div></div>
         </div></li>
       </ol>
@@ -537,15 +694,23 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3b</span> حدث مجموع العددين = 8</div>
         <button class="neu-btn" data-reveal-steps="steps-q3b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: مجموع العددين $8$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> جدول النواتج الـ$36$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نبحث في الجدول عن الأزواج التي تحقق الشرط.</p>
+      </div>
       <div id="sum8Table"></div>
       <div class="pw-row" id="sum8Chips"></div>
       <ol class="steps hidden-steps" id="steps-q3b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبحث في الجدول عن كل زوج $(a,b)$ يحقق $a+b=8$ (الخلايا المظلّلة أعلاه)</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بالعدد الأول $2$ ونزيده واحداً، فينقص الثاني واحداً. ولا نبدأ بالعدد $1$ لأن $7$ ليس على النرد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{(2,6),(3,5),(4,4),(5,3),(6,2)\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> نعد الأزواج التي كتبناها.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=5 \)</div></div>
         </div></li>
       </ol>
@@ -555,15 +720,23 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3c</span> حدث كون أحد العددين ضعف الآخر</div>
         <button class="neu-btn" data-reveal-steps="steps-q3c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: أحد العددين ضعف الآخر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> جدول النواتج الـ$36$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الشرط يتحقق بطريقتين: الأول ضعف الثاني، أو الثاني ضعف الأول.</p>
+      </div>
       <div id="doubleTable"></div>
       <div class="pw-row" id="doubleChips"></div>
       <ol class="steps hidden-steps" id="steps-q3c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبحث عن كل زوج $(a,b)$ يحقق $a=2b$ أو $b=2a$ (الخلايا المظلّلة أعلاه)</p>
+          <p class="calc-why"><b>لماذا؟</b> ضعف $1$ هو $2$، وضعف $2$ هو $4$، وضعف $3$ هو $6$. أما ضعف $4$ فهو $8$ وليس على النرد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{(1,2),(2,1),(2,4),(4,2),(3,6),(6,3)\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> ثلاثة أزواج، ولكل زوج ترتيبان.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=6 \)</div></div>
         </div></li>
       </ol>
@@ -573,15 +746,23 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3d</span> حدث كون العددين متساويين</div>
         <button class="neu-btn" data-reveal-steps="steps-q3d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: العددان متساويان</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> جدول النواتج الـ$36$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نأخذ الأزواج التي فيها العدد الأول يساوي الثاني.</p>
+      </div>
       <div id="equalTable"></div>
       <div class="pw-row" id="equalChips"></div>
       <ol class="steps hidden-steps" id="steps-q3d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبحث عن كل زوج $(a,b)$ يحقق $a=b$ — هذا هو قطر الجدول أعلاه بالضبط</p>
+          <p class="calc-why"><b>لماذا؟</b> تتساوى رقم الصف ورقم العمود على القطر فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> زوج واحد لكل عدد من $1$ إلى $6$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=6 \)</div></div>
         </div></li>
       </ol>
@@ -593,11 +774,18 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4a</span> فضاء العيّنة وعدد عناصره</div>
         <button class="neu-btn" data-reveal-steps="steps-q4a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> فضاء العيّنة وعدد عناصره</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> قطعة نقود وحجر نرد يُلقيان معاً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(S)=n(S_1)\times n(S_2)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل وجه للعملة يمكن أن يأتي معه أي عدد على النرد.</p>
+      </div>
       <p style="color:var(--text-secondary);margin:.3rem 0 .6rem">هذه نفس تجربة المثال 9، لكن سنكتب الزوج بالصيغة (نتيجة العملة، نتيجة النرد):</p>
       <div id="cdTable"></div>
       <ol class="steps hidden-steps" id="steps-q4a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$n(S_1)=2$ (عملة)، $n(S_2)=6$ (نرد)</p>
+          <p class="calc-why"><b>لماذا؟</b> للعملة صفان في الجدول، وفي كل صف ستة أعداد.</p>
           <div class="calc-flow"><div class="calc-line">\( n(S)=n(S_1)\times n(S_2)=2\times6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( n(S)=12 \)</div></div>
         </div></li>
       </ol>
@@ -607,12 +795,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4b</span> الحدث (ظهور صورة وعدد أوّلي)</div>
         <button class="neu-btn" data-reveal-steps="steps-q4b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: صورة وعدد أولي</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S$ من الفقرة (4a) وفيه $12$ عنصراً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «و» تعني أن الشرطين يتحققان معاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q4b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الأوّلية بين 1 و6 هي $\{2,3,5\}$؛ نقرنها بـ $H$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ صف الصورة، ونختار منه الأعداد الأولية فقط. والعدد $1$ ليس أولياً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{(H,2),(H,3),(H,5)\} \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body"><p class="calc-note">نعدّ عناصر $E$</p><div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div></div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body"><p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> زوج واحد لكل عدد أولي.</p>
+<div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div></div></li>
       </ol>
       <div class="exercise-final">✓ $n(E)=3$. ∎</div>
     </div>
@@ -620,12 +817,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4c</span> الحدث (ظهور كتابة وعدد زوجي)</div>
         <button class="neu-btn" data-reveal-steps="steps-q4c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: كتابة وعدد زوجي</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S$ من الفقرة (4a) وفيه $12$ عنصراً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «و» تعني أن الشرطين يتحققان معاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q4c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الزوجية بين 1 و6 هي $\{2,4,6\}$؛ نقرنها بـ $T$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ صف الكتابة، ونختار منه الأعداد الزوجية فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{(T,2),(T,4),(T,6)\} \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body"><p class="calc-note">نعدّ عناصر $E$</p><div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div></div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body"><p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> زوج واحد لكل عدد زوجي.</p>
+<div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div></div></li>
       </ol>
       <div class="exercise-final">✓ $n(E)=3$. ∎</div>
     </div>
@@ -633,12 +839,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4d</span> الحدث (ظهور صورة وعدد فردي)</div>
         <button class="neu-btn" data-reveal-steps="steps-q4d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الحدث: صورة وعدد فردي</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $S$ من الفقرة (4a) وفيه $12$ عنصراً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الحدث مجموعة جزئية من فضاء العيّنة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «و» تعني أن الشرطين يتحققان معاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-q4d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الفردية بين 1 و6 هي $\{1,3,5\}$؛ نقرنها بـ $H$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ صف الصورة، ونختار منه الأعداد الفردية فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( E=\{(H,1),(H,3),(H,5)\} \)</div></div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body"><p class="calc-note">نعدّ عناصر $E$</p><div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div></div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body"><p class="calc-note">نعدّ عناصر $E$</p>
+          <p class="calc-why"><b>لماذا؟</b> زوج واحد لكل عدد فردي.</p>
+<div class="calc-flow"><div class="calc-line calc-box">\( n(E)=3 \)</div></div></div></li>
       </ol>
       <div class="exercise-final">✓ $n(E)=3$. ∎</div>
     </div>

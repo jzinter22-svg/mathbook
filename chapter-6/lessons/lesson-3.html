@@ -118,6 +118,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex10">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">بكم طريقة يمكن ترتيب جلوس 6 أشخاص حول مائدة مستديرة بحيث يجلس شخصان محدّدان الواحد بجوار الآخر دوماً؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق الجلوس</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $6$ أشخاص حول مائدة مستديرة، وشخصان يجلسان متجاورين دائماً</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> ترتيب $n$ من الأشخاص حول مائدة مستديرة: $(n-1)!$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الشخصان لا يفترقان، فنعدّهما شخصاً واحداً ثم نحسب ترتيبهما بينهما.</p>
+      </div>
 
       <div class="diagram-card">
         <div class="diagram-wrap">
@@ -143,14 +149,17 @@
       <ol class="steps hidden-steps" id="steps-ex10">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُعامل الشخصين المتجاورين كوحدة واحدة «ملتصقة»؛ ولهما طريقتان لترتيب أنفسهما داخل هذه الوحدة (من يجلس يمين الآخر)</p>
+          <p class="calc-why"><b>لماذا؟</b> الأول على يمين الثاني، أو الثاني على يمين الأول.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 2!=2\times1=2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الآن لدينا 5 «وحدات» حول المائدة (الوحدة الملتصقة + 4 أشخاص آخرين)؛ عدد ترتيباتهم حول مائدة مستديرة هو $4!$ (تثبيت وحدة واحدة كمرجع للدوران)</p>
+          <p class="calc-why"><b>لماذا؟</b> دوران كل الجالسين معاً لا يعطي ترتيباً جديداً، فنثبت واحداً ونرتب الأربعة الباقين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 4!=4\times3\times2\times1=24 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بمبدأ العدّ الأساسي نضرب عدد طرق ترتيب الوحدات في عدد طرق ترتيب الشخصين داخل وحدتهما</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل ترتيب حول المائدة طريقتان لجلوس الشخصين.</p>
           <div class="calc-flow"><div class="calc-line">\( 24\times2 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =48 \)</div></div>
         </div></li>
       </ol>
@@ -163,6 +172,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex11">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">في أحد الامتحانات توجب على الطالب أن يجيب على ثمانية أسئلة من أصل عشرة أسئلة: (1) بكم طريقة يمكن للطالب اختيار الأسئلة التي سيجيب عنها؟ (2) بكم طريقة إذا كانت الأسئلة الثلاثة الأولى إجبارية؟ (3) بكم طريقة إذا اشترط الإجابة عن أربعة أسئلة من الأسئلة الخمسة الأولى؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق اختيار الأسئلة في ثلاث حالات</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $10$ أسئلة، والمطلوب الإجابة عن $8$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> التوافيق $C^n_r=\frac{P(n,r)}{r!}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> تهمنا الأسئلة المختارة لا ترتيب حلها، لذلك نستعمل التوافيق لا التباديل.</p>
+      </div>
 
       <div class="diagram-card">
         <div class="container-scene">
@@ -176,6 +191,7 @@
       <ol class="steps hidden-steps" id="steps-ex11">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لا يهم ترتيب حل الأسئلة (لم يُشترط ذلك)؛ فاختيار 8 من 10 هو توافيق $C^{10}_8$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعداد من $8$ إلى $3$ مشتركة بين البسط والمقام فتختصر، ويبقى $\frac{10\times9}{2\times1}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( C^{10}_8=\dfrac{P(10,8)}{8!}=\dfrac{10\times9\times8\times7\times6\times5\times4\times3}{8\times7\times6\times5\times4\times3\times2\times1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -186,6 +202,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إذا كانت الأسئلة الثلاثة الأولى إجبارية، يبقى للطالب اختيار 5 أسئلة فقط من السبعة المتبقية</p>
+          <p class="calc-why"><b>لماذا؟</b> ثلاثة أسئلة محسومة، فيبقى $8-3=5$ أسئلة من $10-3=7$. والأعداد من $5$ إلى $3$ تختصر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( C^{7}_5=\dfrac{P(7,5)}{5!}=\dfrac{7\times6\times5\times4\times3}{5\times4\times3\times2\times1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -196,6 +213,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الشرط الآن يقسّم الورقة لمجموعتين: 4 من الأسئلة الخمسة الأولى تُختار بـ$C^5_4$، والأربعة الباقية من الإجابة (8-4=4) تُختار من الأسئلة الخمسة الأخيرة بـ$C^5_4$ أيضاً</p>
+          <p class="calc-why"><b>لماذا؟</b> «و» بين المجموعتين تعني الضرب: لكل اختيار من الأولى كل اختيارات الثانية. و$C^5_4=5$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( C^5_4\times C^5_4 = 5\times5 \)</div>
             <div class="calc-arrow">↓</div>

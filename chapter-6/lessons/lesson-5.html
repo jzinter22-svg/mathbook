@@ -54,6 +54,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex19">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">جد نسبة احتمال ظهور عدد زوجي أوّلي في تجربة رمي حجر النرد.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال ظهور عدد زوجي أولي</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجر نرد يُرمى مرة واحدة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$: عدد نواتج الحدث على عدد كل النواتج</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> النواتج الستة لها الفرصة نفسها في الظهور، فيكفي العد.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row" id="ex19Dice"></div>
         <span class="diagram-caption">من بين الأعداد 1 إلى 6، العدد الوحيد الزوجي والأوّلي معاً هو 2</span>
@@ -61,14 +67,17 @@
       <ol class="steps hidden-steps" id="steps-ex19">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">عدد عناصر فضاء العيّنة لهذه التجربة هو 6</p>
+          <p class="calc-why"><b>لماذا؟</b> على النرد ستة أعداد، ولكل منها الفرصة نفسها.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n=6 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">العدد 2 هو العدد الوحيد الذي له صفتا (زوجي وأوّلي) معاً</p>
+          <p class="calc-why"><b>لماذا؟</b> كل عدد زوجي أكبر من $2$ يقبل القسمة على $2$ فليس أولياً.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( r=1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض في القانون</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم عدد النواتج المطلوبة على عدد كل النواتج.</p>
           <div class="calc-flow"><div class="calc-line">\( P(E)=\dfrac{r}{n}=\dfrac{1}{6} \)</div></div>
         </div></li>
       </ol>
@@ -141,20 +150,29 @@
         <button class="neu-btn" data-reveal-steps="steps-ex20">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">إذا كانت نسبة احتمال نجاح تجربة اطلاق قمر صناعي إلى الفضاء هي 90%، فما نسبة احتمال فشل التجربة؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال فشل التجربة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> احتمال النجاح $90\%$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(A)+P(A^c)=1$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التجربة إما تنجح وإما تفشل، ولا توجد نتيجة ثالثة.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span style="font-size:2.4rem">🛰️</span></div>
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex20">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">فضاء العيّنة لهذه التجربة هو {الفشل، النجاح}، وحيث أن الحدثين {الفشل} و{النجاح} متتامان</p>
+          <p class="calc-why"><b>لماذا؟</b> مجموع احتمالات كل النواتج يساوي $1$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P(A)+P(A^c)=1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض $P(A)=0.90$ (النجاح)</p>
+          <p class="calc-why"><b>لماذا؟</b> $90\%=\frac{90}{100}=0.90$.</p>
           <div class="calc-flow"><div class="calc-line">\( 0.90+P(A^c)=1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">ننقل 0.90 (تتغيّر الإشارة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $0.90$ من الطرفين. و$0.10=10\%$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P(A^c)=1-0.90=0.10 \)</div></div>
         </div></li>
       </ol>
@@ -167,21 +185,37 @@
         <button class="neu-btn" data-reveal-steps="steps-ex21">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">ثلاث سيارات $A,B,C$ مشتركة في سباق سيارات قاذا كان احتمال فوز السيارة $A$ هو ضعف احتمال فوز السيارة $B$، وكان احتمال فوز السيارة $B$ هو ضعف احتمال فوز السيارة $C$، فما احتمال فوز كل من السيارات الثلاث؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال فوز كل سيارة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $P(A)=2P(B)$ و$P(B)=2P(C)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(S)=1$: مجموع احتمالات كل النواتج يساوي $1$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نعبّر عن الاحتمالات الثلاثة بمجهول واحد، ثم نستعمل أن مجموعها $1$.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span style="font-size:2rem">🏎️A</span><span style="font-size:2rem">🚗B</span><span style="font-size:2rem">🚙C</span></div>
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex21">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض نسبة احتمال فوز $C$ هي $x$، فتكون نسبة $B$ هي $2x$ (ضعف $C$)، ونسبة $A$ هي $4x$ (ضعف $B$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بأصغر احتمال كي نتجنب الكسور. وضعف $2x$ هو $4x$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P(C)=x\,,\ P(B)=2x\,,\ P(A)=4x \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">بما أن $P(S)=1$ ومجموع احتمالات كل السيارات يساوي 1</p>
+          <p class="calc-why"><b>لماذا؟</b> ستفوز سيارة واحدة من الثلاث حتماً.</p>
           <div class="calc-flow"><div class="calc-line">\( x+2x+4x=1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( 7x=1 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة فيها مجهول واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحل لإيجاد $x$ ثم نعوّض</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم الطرفين على $7$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( x=\dfrac17\,,\ 2x=\dfrac27\,,\ 4x=\dfrac47 \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> مجموع الاحتمالات</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac17+\frac27+\frac47=\frac77=1 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $P(C)=\dfrac17,\; P(B)=\dfrac27,\; P(A)=\dfrac47$. ∎</div>
@@ -193,6 +227,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex22">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">صُنع حجر نرد ليكون احتمال ظهور عدد على الرمية الواحدة متناسباً مع العدد نفسه (أي أن احتمال ظهور العدد 6 مثلاً ضعف احتمال ظهور العدد 3). (a) صف فضاء العيّنة وجد احتمال حدوث كل عنصر فيه. (b) إذا كان $A$ حدث ظهور عدد زوجي، و$B$ حدث ظهور عدد فردي، و$C$ حدث ظهور عدد أوّلي، جد $P(A),P(B),P(C)$. (c) جد $P(C\cup A)$ و$P(C\cap B)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال كل عدد، واحتمالات الأحداث $A,B,C$ والاتحاد والتقاطع</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> احتمال كل عدد يتناسب مع العدد نفسه</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(S)=1$، و$P(C\cup A)=P(C)+P(A)-P(C\cap A)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> النواتج هنا ليست متساوية الفرصة، فلا يصح أن نقسم على $6$. نجد احتمال كل عدد أولاً.</p>
+      </div>
       <div class="diagram-card"><div class="diagram-wrap">
         <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مخطط أعمدة يوضح احتمال كل رقم من 1 إلى 6 متناسباً مع قيمته">
           <line x1="40" y1="170" x2="360" y2="170" stroke="var(--text-faint)" stroke-width="1.5"/>
@@ -203,14 +243,17 @@
       <ol class="steps hidden-steps" id="steps-ex22">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">$S=\{1,2,3,4,5,6\}$؛ نفرض $P(1)=x$ فتكون $P(2)=2x,\dots,P(6)=6x$</p>
+          <p class="calc-why"><b>لماذا؟</b> «يتناسب مع العدد» تعني: احتمال العدد $k$ هو $k$ من المرات $x$. و$1+2+3+4+5+6=21$.</p>
           <div class="calc-flow"><div class="calc-line">\( x+2x+3x+4x+5x+6x=1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( 21x=1 \;\Rightarrow\; x=\dfrac{1}{21} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إذن: $P(1)=\frac1{21},P(2)=\frac2{21},P(3)=\frac3{21}=\frac17,P(4)=\frac4{21},P(5)=\frac5{21},P(6)=\frac6{21}=\frac27$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $\frac{1}{21}$ مكان $x$. ثم نكتب عناصر كل حدث.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( A=\{2,4,6\}\,,\ B=\{1,3,5\}\,,\ C=\{2,3,5\} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجمع احتمالات عناصر كل حدث</p>
+          <p class="calc-why"><b>لماذا؟</b> احتمال الحدث مجموع احتمالات عناصره. ونختصر على $3$ حيث يمكن.</p>
           <div class="calc-flow">
             <div class="calc-line">\( P(A)=\tfrac2{21}+\tfrac4{21}+\tfrac6{21}=\tfrac{12}{21}=\tfrac47 \)</div>
             <div class="calc-line">\( P(B)=\tfrac1{21}+\tfrac3{21}+\tfrac5{21}=\tfrac9{21}=\tfrac37 \)</div>
@@ -219,6 +262,7 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">$C\cap A=\{2,3,5\}\cap\{2,4,6\}=\{2\}$ (ليست متنافية)، فنستخدم القانون 3</p>
+          <p class="calc-why"><b>لماذا؟</b> العنصر $2$ موجود في الحدثين، فحُسب احتماله مرتين. لذلك نطرحه مرة واحدة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( P(C\cap A)=P(\{2\})=\tfrac2{21} \)</div>
             <div class="calc-line">\( P(C\cup A)=P(C)+P(A)-P(C\cap A)=\tfrac{10}{21}+\tfrac{12}{21}-\tfrac2{21} \)</div>
@@ -228,7 +272,14 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">$C\cap B=\{2,3,5\}\cap\{1,3,5\}=\{3,5\}$</p>
+          <p class="calc-why"><b>لماذا؟</b> التقاطع هو العناصر المشتركة بين الحدثين.</p>
           <div class="calc-flow"><div class="calc-line">\( P(C\cap B)=P(3)+P(5)=\tfrac3{21}+\tfrac5{21} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\tfrac8{21} \)</div></div>
+        </div></li>
+        <li class="step check"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> $A$ و$B$ متتامان</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac47+\frac37=1 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $P(A)=\frac47,P(B)=\frac37,P(C)=\frac{10}{21}$؛ $P(C\cup A)=\frac{20}{21}$، $P(C\cap B)=\frac8{21}$. ∎</div>
@@ -240,22 +291,32 @@
         <button class="neu-btn" data-reveal-steps="steps-ex23">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">صف دراسي فيه 10 طلاب و20 طالبة. كان نصف الطلاب ونصف الطالبات يستخدمون اليد اليسرى للكتابة. اختير شخص واحد عشوائياً، جد نسبة احتمال ان يكون هذا الشخص (طالباً ذكراً) أو (شخصاً يستخدم اليد اليسرى للكتابة بغض النظر عن الجنس).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون الشخص ذكراً أو يكتب باليد اليسرى</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $10$ طلاب و$20$ طالبة، ونصف كل مجموعة يستخدم اليسرى</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(A\cup B)=P(A)+P(B)-P(A\cap B)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> يوجد طلاب ذكور يكتبون باليسرى، فالحدثان يشتركان ولا يصح الجمع وحده.</p>
+      </div>
       <div class="diagram-card"><div id="ex23Table"></div></div>
       <ol class="steps hidden-steps" id="steps-ex23">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">ليكن $A$ حدث كون الطالب المختار طالباً ذكراً؛ عدد الطلاب الذكور 10 من أصل 30</p>
+          <p class="calc-why"><b>لماذا؟</b> $10+20=30$ شخصاً. و$C^n_1=n$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A)=\dfrac{r}{n}=\dfrac{C^{10}_1}{C^{30}_1}=\dfrac{10}{30} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac13 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ليكن $B$ حدث كون الشخص يستخدم اليسرى بغض النظر عن الجنس؛ يوجد 5 طلاب+10 طالبات = 15 شخصاً</p>
+          <p class="calc-why"><b>لماذا؟</b> نصف $10$ هو $5$، ونصف $20$ هو $10$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(B)=\dfrac{C^{15}_1}{C^{30}_1}=\dfrac{15}{30} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac12 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">حيث أن $A,B$ أحداث ليست متنافية، لا بد من إيجاد $P(A\cap B)$ وهي احتمالية كون المختار ذكراً يستخدم اليسرى</p>
+          <p class="calc-why"><b>لماذا؟</b> الذكور الذين يكتبون باليسرى عددهم $5$، وهم محسوبون في الحدثين.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A\cap B)=\dfrac{C^5_1}{C^{30}_1}=\dfrac{5}{30} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac16 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">المطلوب «أو» يعني الاتحاد؛ نطبّق القانون 3</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح التقاطع لأنه حُسب مرتين. والمقام المشترك $6$: $\frac26+\frac36-\frac16$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A\cup B)=P(A)+P(B)-P(A\cap B)=\dfrac13+\dfrac12-\dfrac16 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac46=\dfrac23 \)</div></div>
         </div></li>
       </ol>
@@ -268,18 +329,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex24">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">أجريت إحصائية في أحد المطارات على 50 شخصاً تم اختيارهم عشوائياً فظهر أن 20 منهم ذكور و30 إناث، وكان 5 من الذكور و12 من الإناث لهم عيون زرقاء اللون. تم اختيار شخصين عشوائياً، جد نسبة احتمال أن يكون الشخصان المختاران من ذوي العيون الزرقاء اللون (بغض النظر عن الجنس) أو (ذكر بعيون زرقاء وأنثى بعيون ليست زرقاء اللون).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون الشخصان بعيون زرقاء، أو ذكراً بعيون زرقاء وأنثى بعيون ليست زرقاء</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $20$ ذكراً منهم $5$ بعيون زرقاء، و$30$ أنثى منهن $12$ بعيون زرقاء</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$، وللمتنافيين $P(A\cup B)=P(A)+P(B)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نختار شخصين دون ترتيب، فنعدّ الطرق بالتوافيق.</p>
+      </div>
       <div class="diagram-card"><div id="ex24Table"></div></div>
       <ol class="steps hidden-steps" id="steps-ex24">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">ليكن $A$ حدث كون الشخصين المختارين من ذوي العيون الزرقاء (بغض النظر عن الجنس)؛ عدد ذوي العيون الزرقاء = $5+12=17$ شخصاً</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^{17}_2=\frac{17\times16}{2}$ و$C^{50}_2=\frac{50\times49}{2}$. والعدد $2$ في المقامين يختصر، فيبقى $\frac{17\times16}{50\times49}$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A)=\dfrac{r}{n}=\dfrac{C^{17}_2}{C^{50}_2}=\dfrac{272}{2450} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{136}{1225} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ليكن $B$ حدث كون أحدهما ذكراً بعيون زرقاء (1 من 5) والآخر أنثى بعيون ليست زرقاء (1 من 18)</p>
+          <p class="calc-why"><b>لماذا؟</b> الإناث بعيون ليست زرقاء: $30-12=18$. ونضرب لأننا نختار الشخصين معاً. و$C^{50}_2=1225$ فالكسر $\frac{90}{1225}$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(B)=\dfrac{C^5_1\times C^{18}_1}{C^{50}_2}=\dfrac{5\times18}{\dfrac{50\times49}{2\times1}}=\dfrac{180}{2450} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{18}{245} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">حيث أن $A,B$ أحداث متنافية (لا يمكن تحقّق الحالتين معاً)، نستخدم القانون 4</p>
+          <p class="calc-why"><b>لماذا؟</b> في $B$ شخص بعيون ليست زرقاء، وهذا لا يحدث في $A$. ونوحّد المقام: $\frac{18}{245}=\frac{90}{1225}$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A\cup B)=P(A)+P(B)=\dfrac{136}{1225}+\dfrac{18}{245} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{226}{1225} \)</div></div>
         </div></li>
       </ol>
@@ -292,18 +362,27 @@
         <button class="neu-btn" data-reveal-steps="steps-ex25">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">صندوق يحتوي 17 بالوناً مرقّمة من 1 إلى 17. سحبنا أول بالون ثم سحبنا بالوناً ثانياً دون إعادة البالون الأول. جد نسبة احتمال أن يكون البالونين المسحوبين يحملان أرقاماً فردية إذا علمت أن الحدثين مستقلان.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون البالونان فرديين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $17$ بالوناً مرقمة، والسحب دون إعادة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(A\cap B)=P(A)\cdot P(B)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «الأول فردي والثاني فردي» يعني حدثين متتابعين، فنضرب الاحتمالين.</p>
+      </div>
       <div class="mindmap-wrap"><svg id="ex25Tree" role="img" aria-label="مخطط شجري لسحب بالونين دون إرجاع: احتمال الأول فردي 9/17، ثم احتمال الثاني فردي 8/16"></svg></div>
       <ol class="steps hidden-steps" id="steps-ex25">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">يوجد في الصندوق 9 بالونات فردية و8 زوجية. ليكن $A$ حدث كون أول بالون فردياً</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعداد الفردية من $1$ إلى $17$ تسعة، والزوجية ثمانية.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A)=\dfrac{C^9_1}{C^{17}_1}=\dfrac{9}{17} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ليكن $B$ حدث كون البالون الثاني فردياً أيضاً؛ ونظراً لكون السحب دون إرجاع، تناقص عدد البالونات الفردية والعدد الكلي كلٌّ بمقدار واحد</p>
+          <p class="calc-why"><b>لماذا؟</b> خرج بالون فردي، فبقي $9-1=8$ فردية من $17-1=16$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(B)=\dfrac{C^8_1}{C^{16}_1}=\dfrac{8}{16} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac12 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">وحيث أن الحدثين مستقلان (معطى)</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{9\times1}{17\times2}=\frac{9}{34}$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A\cap B)=P(A)\cdot P(B)=\left(\dfrac9{17}\right)\left(\dfrac12\right) \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{9}{34} \)</div></div>
         </div></li>
       </ol>
@@ -316,6 +395,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex26">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">صحن فاكهة فيه 7 تفاحات و3 رمانات و5 برتقالات. أكلت 3 قطع منها عشوائياً الواحدة تلو الأخرى. جد نسبة احتمال كونك تناولت فاكهة من كل نوع، إذا علمت أن هذه الأحداث مستقلة.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن تتناول قطعة من كل نوع</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $7$ تفاحات و$3$ رمانات و$5$ برتقالات، وتُؤكل $3$ قطع واحدة بعد أخرى</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(A\cap B\cap C)=P(A)\cdot P(B)\cdot P(C)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الكتاب يحسب الترتيب: تفاحة ثم رمانة ثم برتقالة. وهي أحداث متتابعة فنضرب احتمالاتها.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span style="font-size:1.8rem">🍎×7</span><span style="font-size:1.8rem">🔴×3</span><span style="font-size:1.8rem">🍊×5</span></div>
       </div></div>
@@ -323,18 +408,22 @@
       <ol class="steps hidden-steps" id="steps-ex26">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">ليكن $A$ حدث كون أول فاكهة تناولتها تفاحة؛ المجموع 15 قطعة</p>
+          <p class="calc-why"><b>لماذا؟</b> $7+3+5=15$ قطعة.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A)=\dfrac{C^7_1}{C^{15}_1}=\dfrac{7}{15} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ليكن $B$ حدث كون ثاني فاكهة رمانة (لاحظ أن السحب دون إرجاع، فتبقى 14 قطعة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نقصت قطعة واحدة من المجموع، والرمانات لم تنقص.</p>
           <div class="calc-flow"><div class="calc-line">\( P(B)=\dfrac{C^3_1}{C^{14}_1}=\dfrac{3}{14} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">ليكن $C$ حدث كون ثالث فاكهة برتقالة (تبقى 13 قطعة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نقصت قطعتان من المجموع، والبرتقالات لم تنقص.</p>
           <div class="calc-flow"><div class="calc-line">\( P(C)=\dfrac{C^5_1}{C^{13}_1}=\dfrac{5}{13} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">وحيث أن الأحداث الثلاثة مستقلة (معطى)</p>
+          <p class="calc-why"><b>لماذا؟</b> $7\times3\times5=105$ و$15\times14\times13=2730$، ثم نقسم البسط والمقام على $105$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(A\cap B\cap C)=P(A)\cdot P(B)\cdot P(C)=\left(\dfrac7{15}\right)\left(\dfrac3{14}\right)\left(\dfrac5{13}\right) \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{1}{26} \)</div></div>
         </div></li>
       </ol>

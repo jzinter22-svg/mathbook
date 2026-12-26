@@ -125,28 +125,34 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> ثلاث دوال مقابلة مختلفة</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=3x^2+5$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القاعدتان 1، 2 + خاصية الجمع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الدالة المقابلة نجدها بالتكامل. والثابت $c$ يأخذ أي قيمة، فكل قيمة تعطي دالة مقابلة جديدة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفصل التكامل بخاصية الجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المجموع يساوي مجموع التكاملات.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int(3x^2+5)\,dx = \int 3x^2\,dx + \int 5\,dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نكامل كل حد وحده.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نخرج الثابت 3 (خاصية الضرب بثابت)</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت المضروب لا يؤثر في التكامل فيخرج أمامه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int 3x^2\,dx = 3\int x^2\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">قاعدة رفع القوة على $x^2$: $n+1=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> التكامل عكس الاشتقاق: نزيد الأس واحداً ثم نقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^2\,dx = \frac{x^{3}}{3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نضرب في 3 ونختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $3$ في البسط و$3$ في المقام يختصران.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle 3\cdot \frac{x^{3}}{3} = \frac{3x^{3}}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -155,33 +161,40 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">تكامل الحد الثابت 5 (القاعدة 1)</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة التي مشتقتها $5$ هي $5x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int 5\,dx = 5x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نجمع الحدين ونضيف $c$ مرة واحدة</p>
+          <p class="calc-why"><b>لماذا؟</b> مجموع ثوابت التكامل ثابت واحد، فيكفي أن نكتب $c$ مرة واحدة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int(3x^2+5)\,dx = x^3+5x+c \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذه هي كل الدوال المقابلة.</p>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نختار $c=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> السؤال يطلب ثلاث دوال فقط، فنختار أي ثلاثة أعداد مختلفة بدل $c$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F_1(x)=x^3+5x+1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نختار $c=-\tfrac12$</p>
+          <p class="calc-why"><b>لماذا؟</b> أي عدد حقيقي مسموح، حتى الكسر السالب.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F_2(x)=x^3+5x-\tfrac12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نختار $c=\sqrt5$</p>
+          <p class="calc-why"><b>لماذا؟</b> والجذر أيضاً عدد حقيقي.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F_3(x)=x^3+5x+\sqrt5 \) ∎</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الدوال الثلاث مشتقتها واحدة: $3x^2+5$.</p>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -201,28 +214,33 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الدالة المقابلة المحددة (شرط ابتدائي)</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=3x^2-5,\; F(1)=2$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> القاعدتان 1، 2 ثم تعويض الشرط الابتدائي</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التكامل يعطي كل الدوال المقابلة، والشرط $F(1)=2$ يختار واحدة منها.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفصل التكامل بخاصية الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل الفرق يساوي فرق التكاملين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int(3x^2-5)\,dx = \int 3x^2\,dx - \int 5\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نخرج الثابت 3</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت المضروب يخرج أمام التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int 3x^2\,dx = 3\int x^2\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">قاعدة رفع القوة: $n+1=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^2\,dx=\frac{x^3}{3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نضرب في 3 ونختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $3$ في البسط و$3$ في المقام يختصران.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3\cdot\dfrac{x^3}{3}=\dfrac{3x^3}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -231,6 +249,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">تكامل الحد الثابت $-5$ (القاعدة 1)</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة التي مشتقتها $-5$ هي $-5x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int(-5)\,dx=-5x \)</div>
           </div>
@@ -240,9 +259,11 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(x)=x^3-5x+c \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد هو $c$.</p>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوّض $x=1$ (الشرط $F(1)=2$)</p>
+          <p class="calc-why"><b>لماذا؟</b> $F(1)=2$ تعني: عندما $x=1$ تكون قيمة الدالة $2$. فنضع $1$ مكان كل $x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(1)=(1)^3-5(1)+c \)</div>
           </div>
@@ -254,15 +275,19 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( F(1)=-4+c \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عبّرنا عن $F(1)$ بدلالة $c$.</p>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نساوي بالشرط المعطى $F(1)=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> المقدار الذي حسبناه وقيمة الشرط كلاهما يساوي $F(1)$، فهما متساويان.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -4+c=2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة بسيطة في $c$.</p>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">ننقل $-4$ للطرف الآخر (تتغيّر الإشارة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع $4$ إلى الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( c=2+4 \)</div>
             <div class="calc-arrow">↓</div>
@@ -273,6 +298,13 @@
           <p class="calc-note">نعوّض $c=6$ في الصيغة العامة</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(x)=x^3-5x+6 \) ∎</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذه هي الدالة المقابلة الوحيدة التي تحقق الشرط.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض $x=1$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( F(1)=1-5+6=2 \)</div>
           </div>
         </div></li>
       </ol>
@@ -293,16 +325,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حساب $\int \sqrt[3]{x^5}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt[3]{x^5}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt[n]{x^m}=x^{m/n}$ ثم القاعدة 2</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة التكامل مكتوبة للأسس، فنحوّل الجذر إلى أس أولاً.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex7a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحوّل الجذر إلى أس كسري: $\sqrt[n]{x^m}=x^{m/n}$</p>
+          <p class="calc-why"><b>لماذا؟</b> دليل الجذر $3$ يصبح مقاماً، والأس $5$ يصبح بسطاً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt[3]{x^5}=x^{5/3} \;\Rightarrow\; \displaystyle\int x^{5/3}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نزيد الأس بمقدار 1: نوحّد المقام $1=\tfrac33$</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تطلب الأس الجديد $n+1$، ولا نجمع كسرين إلا بمقام واحد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 1=\dfrac{3}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -311,12 +346,14 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة بالأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على الأس الجديد $\frac83$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^{5/3}\,dx=\dfrac{x^{8/3}}{8/3}+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحوّل القسمة إلى ضرب بالمقلوب $\tfrac38$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على كسر تساوي الضرب في مقلوبه.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{x^{8/3}}{8/3}=x^{8/3}\times\dfrac38 \)</div>
             <div class="calc-arrow">↓</div>
@@ -325,6 +362,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعيد الأس الكسري إلى صيغة جذر</p>
+          <p class="calc-why"><b>لماذا؟</b> السؤال مكتوب بالجذور فنكتب الجواب بالجذور. البسط $8$ أس، والمقام $3$ دليل الجذر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac38 x^{8/3}+c=\dfrac{3}{8}\sqrt[3]{x^8}+c \) ∎</div>
           </div>
@@ -347,22 +385,26 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حساب $\int x^2\sqrt[5]{x^3}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $x^2\sqrt[5]{x^3}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحويل الجذر لأس، $x^a\cdot x^b=x^{a+b}$، ثم القاعدة 2</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة التكامل تعمل على أس واحد لـ $x$، فنجمع العاملين في أس واحد أولاً.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex7b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحوّل الجذر: $\sqrt[5]{x^3}=x^{3/5}$</p>
+          <p class="calc-why"><b>لماذا؟</b> دليل الجذر $5$ يصبح مقاماً، والأس $3$ يصبح بسطاً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^2\cdot x^{3/5}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ندمج الأسس المتماثلة الأساس: $x^a\cdot x^b=x^{a+b}$</p>
+          <p class="calc-why"><b>لماذا؟</b> عند ضرب قوتين لهما الأساس نفسه نجمع الأسين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2\cdot x^{3/5}=x^{2+3/5} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نوحّد المقام: $2=\tfrac{10}{5}$</p>
+          <p class="calc-why"><b>لماذا؟</b> لا نجمع عدداً وكسراً إلا بمقام واحد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2=\dfrac{10}{5} \)</div>
           </div>
@@ -374,27 +416,32 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( \displaystyle\int x^2\sqrt[5]{x^3}\,dx=\int x^{13/5}\,dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار التكامل لقوة واحدة، فالقاعدة تنطبق.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نزيد الأس بمقدار 1: $\tfrac{13}{5}+\tfrac55$</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تطلب الأس الجديد $n+1$، و$1=\frac55$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{13}{5}+\dfrac55=\dfrac{18}{5} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^{13/5}\,dx=\dfrac{x^{18/5}}{18/5}+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نحوّل القسمة إلى ضرب بالمقلوب $\tfrac{5}{18}$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على كسر تساوي الضرب في مقلوبه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^{18/5}}{18/5}=\dfrac{5}{18}x^{18/5} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نعيد الأس الكسري إلى جذر</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط $18$ أس، والمقام $5$ دليل الجذر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{5}{18}x^{18/5}+c=\dfrac{5}{18}\sqrt[5]{x^{18}}+c \) ∎</div>
           </div>
@@ -417,34 +464,40 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حساب $\int \sqrt{x}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt{x}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\sqrt{x}=x^{1/2}$ ثم القاعدة 2</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة التكامل مكتوبة للأسس، فنحوّل الجذر إلى أس أولاً.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex7c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحوّل: $\sqrt{x}=x^{1/2}$ (جذر بلا رقم = جذر تربيعي)</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي دليله $2$ وإن لم يُكتب، و$x$ أسها $1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int \sqrt{x}\,dx = \int x^{1/2}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نزيد الأس بمقدار 1: $\tfrac12+\tfrac22$</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تطلب الأس الجديد $n+1$، و$1=\frac22$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac12+\dfrac22=\dfrac32 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^{1/2}\,dx=\dfrac{x^{3/2}}{3/2}+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحوّل القسمة إلى ضرب بالمقلوب $\tfrac23$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على كسر تساوي الضرب في مقلوبه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^{3/2}}{3/2}=\dfrac23 x^{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعيد الصيغة إلى جذر</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط $3$ أس، والمقام $2$ يعني جذراً تربيعياً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac23 x^{3/2}+c=\dfrac{2}{3}\sqrt{x^3}+c \) ∎</div>
           </div>
@@ -467,34 +520,41 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حساب $\int \sqrt[5]{x^{-3}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt[5]{x^{-3}}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحويل الجذر لأس سالب ثم القاعدة 2</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة التكامل مكتوبة للأسس، وهي تصح للأس السالب أيضاً ما عدا $-1$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex7d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحوّل: $\sqrt[5]{x^{-3}}=x^{-3/5}$</p>
+          <p class="calc-why"><b>لماذا؟</b> دليل الجذر $5$ يصبح مقاماً، والأس $-3$ يصبح بسطاً مع إشارته.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int \sqrt[5]{x^{-3}}\,dx = \int x^{-3/5}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نزيد الأس بمقدار 1 (نجمع دوماً حتى مع أس سالب): $-\tfrac35+\tfrac55$</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تطلب الأس الجديد $n+1$، و$1=\frac55$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -\dfrac35+\dfrac55=\dfrac25 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار الأس موجباً.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^{-3/5}\,dx=\dfrac{x^{2/5}}{2/5}+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحوّل القسمة إلى ضرب بالمقلوب $\tfrac52$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على كسر تساوي الضرب في مقلوبه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^{2/5}}{2/5}=\dfrac52 x^{2/5} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعيد الصيغة إلى جذر</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط $2$ أس، والمقام $5$ دليل الجذر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac52 x^{2/5}+c=\dfrac{5}{2}\sqrt[5]{x^2}+c \) ∎</div>
           </div>
@@ -517,34 +577,40 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> حساب $\int \sqrt{x^{-7}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt{x^{-7}}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحويل الجذر لأس سالب، القاعدة 2، ثم نقل الأس السالب للمقام</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة التكامل مكتوبة للأسس، وهي تصح للأس السالب أيضاً ما عدا $-1$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex7e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحوّل: $\sqrt{x^{-7}}=x^{-7/2}$</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي دليله $2$، والأس $-7$ يصبح بسطاً مع إشارته.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int \sqrt{x^{-7}}\,dx = \int x^{-7/2}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نزيد الأس بمقدار 1: $-\tfrac72+\tfrac22$</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تطلب الأس الجديد $n+1$، و$1=\frac22$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -\dfrac72+\dfrac22=-\dfrac52 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة (الأس الناتج لا يزال سالباً)</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم على الأس الجديد مع إشارته السالبة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int x^{-7/2}\,dx=\dfrac{x^{-5/2}}{-5/2}+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحوّل القسمة إلى ضرب بمقلوب $-\tfrac52$ (الإشارة تبقى سالبة)</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على كسر تساوي الضرب في مقلوبه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^{-5/2}}{-5/2}=-\dfrac25 x^{-5/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">الأس سالب: ننقله للمقام $x^{-n}=\tfrac{1}{x^n}$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب يعني مقلوب القوة نفسها بأس موجب.</p>
           <div class="calc-flow">
             <div class="calc-line">\( -\dfrac25 x^{-5/2}=-\dfrac25\cdot\dfrac{1}{x^{5/2}} \)</div>
             <div class="calc-arrow">↓</div>
@@ -553,8 +619,11 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نحوّل $x^{5/2}$ في المقام إلى جذر</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط $5$ أس والمقام $2$ يعني جذراً تربيعياً. ولا ننسى ثابت التكامل $c$.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( \dfrac{-2}{5x^{5/2}}=\dfrac{-2}{5\sqrt{x^5}} \) ∎</div>
+            <div class="calc-line">\( \frac{-2}{5x^{5/2}}=\frac{-2}{5\sqrt{x^5}} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \int \sqrt{x^{-7}}\,dx=\frac{-2}{5\sqrt{x^5}}+c \)</div>
           </div>
         </div></li>
       </ol>

@@ -81,10 +81,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة الكلية على $[1,5]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=4t-12$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجزّئ عند $v=0$ ونجمع القيم المطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المسافة هي طول الطريق كله. إذا رجع الجسم إلى الخلف تصبح السرعة سالبة، فنحسب كل اتجاه وحده.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex38a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي السرعة بالصفر لإيجاد لحظة الانعكاس</p>
+          <p class="calc-why"><b>لماذا؟</b> الجسم يتوقف لحظة قبل أن يعكس اتجاهه، فتكون سرعته صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 4t-12=0 \)</div>
           </div>
@@ -96,15 +98,18 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( t=\dfrac{12}{4}=3 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا لحظة تغيّر الاتجاه.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نتحقق: $t=3$ نقطة داخلية في $[1,5]$</p>
+          <p class="calc-why"><b>لماذا؟</b> التجزئة لا تلزم إلا إذا وقعت اللحظة داخل الفترة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 1<3<5 \;\Rightarrow\; t=3 \text{ نجزّئ عند} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكامل السرعة بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل السرعة يعطي الإزاحة: $4\div2=2$. ولا نحتاج إلى $c$ لأنه يختفي بالطرح.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int(4t-12)\,dt \)</div>
             <div class="calc-arrow">↓</div>
@@ -113,6 +118,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الأولى $[1,3]$</p>
+          <p class="calc-why"><b>لماذا؟</b> قيمة الأعلى ناقص قيمة الأدنى: $2(9)=18$ و$12(3)=36$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \big[2t^2-12t\big]_1^3=(18-36)-(2-12) \)</div>
             <div class="calc-arrow">↓</div>
@@ -121,12 +127,14 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة (مسافة موجبة دائماً)</p>
+          <p class="calc-why"><b>لماذا؟</b> الإشارة السالبة تعني أن الجسم تحرك إلى الخلف. والمسافة طول فلا تكون سالبة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( |-8|=8\,m \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الثانية $[3,5]$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2(25)=50$ و$12(5)=60$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \big[2t^2-12t\big]_3^5=(50-60)-(18-36) \)</div>
             <div class="calc-arrow">↓</div>
@@ -135,12 +143,14 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">القيمة المطلقة موجبة أصلاً</p>
+          <p class="calc-why"><b>لماذا؟</b> الإشارة الموجبة تعني أن الجسم تحرك إلى الأمام.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( |8|=8\,m \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نجمع المسافتين الجزئيتين (لا نجمع قبل القيمة المطلقة)</p>
+          <p class="calc-why"><b>لماذا؟</b> طول الطريق كله هو مجموع الجزأين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=8+8=16\,m \)</div>
           </div>
@@ -163,46 +173,54 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الإزاحة على نفس الفترة $[1,5]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=4t-12$ (نفس مثال 38-1)</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل واحد مباشر، بلا تجزئة وبلا قيمة مطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الإزاحة هي البعد بين نقطة البداية ونقطة النهاية، فنترك الإشارات كما هي.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex38b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الإزاحة = صافي التغيّر — تكامل واحد بلا قيمة مطلقة</p>
+          <p class="calc-why"><b>لماذا؟</b> الحركة إلى الخلف تُطرح من الحركة إلى الأمام، وإشارة التكامل تفعل ذلك وحدها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int_{t_1}^{t_2}v(t)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكتب التكامل على $[1,5]$ كاملة (بلا تجزئة)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا نجزّئ لأننا نريد الفرق بين الموقعين فقط.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int_1^5(4t-12)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نفس الدالة الأصلية من 38-1</p>
+          <p class="calc-why"><b>لماذا؟</b> السرعة نفسها فتكاملها نفسه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\big[2t^2-12t\big]_1^5 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأعلى $t=5$</p>
+          <p class="calc-why"><b>لماذا؟</b> $5^2=25$ ثم $2\times25=50$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2(5)^2-12(5)=50-60=-10 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأدنى $t=1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $1^2=1$ ثم $2\times1=2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2(1)^2-12(1)=2-12=-10 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نطرح: أعلى ناقص أدنى</p>
+          <p class="calc-why"><b>لماذا؟</b> طرح السالب جمع: $-10+10=0$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=(-10)-(-10)=0\,m \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">التفسير: الجسم عاد لنقطة الانطلاق رغم قطعه $16\,m$</p>
+          <p class="calc-why"><b>لماذا؟</b> قطع $8\,m$ إلى الخلف ثم $8\,m$ إلى الأمام.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=0 \;\ne\; d=16\,m \)</div>
           </div>
@@ -225,28 +243,35 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة خلال «الثانية الرابعة»</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=4t-12$، لحظة الانعكاس $t=3$ (من 38-1)</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> «الثانية الرابعة» = الفترة $[3,4]$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحدد الفترة الزمنية أولاً، ثم نحسب المسافة فيها كالمعتاد.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex38c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«الثانية الرابعة» تعني الفترة من نهاية الثالثة لنهاية الرابعة</p>
+          <p class="calc-why"><b>لماذا؟</b> الثانية الأولى هي $[0,1]$ والثانية $[1,2]$ والثالثة $[2,3]$، فالرابعة $[3,4]$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [t_1,t_2]=[3,4] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$t=3$ طرف الفترة لا نقطة داخلية — لا تجزئة</p>
+          <p class="calc-why"><b>لماذا؟</b> الجسم لا يعكس اتجاهه داخل هذه الثانية.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( \text{حد أدنى فقط } t=3 \Rightarrow (3,4) \text{ إشارة واحدة على} \)</div>
+            <div class="calc-line">\( 3\notin(3,4) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \text{إشارة السرعة واحدة، فتكامل واحد يكفي} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">صيغة المسافة: تكامل واحد بقيمة مطلقة</p>
+          <p class="calc-why"><b>لماذا؟</b> القيمة المطلقة تضمن أن تكون المسافة موجبة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=\left|\displaystyle\int_3^4(4t-12)\,dt\right| \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوض بطرفي الفترة في الدالة الأصلية $2t^2-12t$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4^2=16$ ثم $2\times16=32$. والقيمة عند $3$ حسبناها في الفقرة 1.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2(4)^2-12(4)=32-48 \,,\quad 2(3)^2-12(3)=18-36 \)</div>
             <div class="calc-arrow">↓</div>
@@ -255,6 +280,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">طرح سالب من سالب</p>
+          <p class="calc-why"><b>لماذا؟</b> طرح السالب جمع.</p>
           <div class="calc-flow">
             <div class="calc-line">\( -16-(-18)=-16+18=2 \)</div>
             <div class="calc-arrow">↓</div>
@@ -279,40 +305,47 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> بُعد الجسم بعد $10\,sec$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=4t-12$، من $t=0$ إلى $t=10$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> البُعد = الإزاحة من $t=0$، تكامل مباشر بلا قيمة مطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> البُعد عن نقطة البدء هو الإزاحة، وتبدأ من اللحظة $t=0$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex38d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«بُعد الجسم» = إزاحته من لحظة الانطلاق $t=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقيس من نقطة البدء، والحركة بدأت عند $t=0$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int_0^{10}v(t)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكتب التكامل من $t=0$ إلى $t=10$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع دالة السرعة المعطاة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int_0^{10}(4t-12)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نفس الدالة الأصلية من 38-1</p>
+          <p class="calc-why"><b>لماذا؟</b> السرعة نفسها فتكاملها نفسه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\big[2t^2-12t\big]_0^{10} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأعلى $t=10$</p>
+          <p class="calc-why"><b>لماذا؟</b> $10^2=100$ ثم $2\times100=200$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2(10)^2-12(10)=200-120=80 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">عند $t=0$ كل حد يتلاشى</p>
+          <p class="calc-why"><b>لماذا؟</b> كل حد فيه $t$ يصبح صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2(0)^2-12(0)=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نطرح — بلا قيمة مطلقة (إزاحة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نريد الموقع النهائي لا طول الطريق، فنترك الإشارة كما هي.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=80-0=80\,m \)</div>
           </div>
@@ -335,10 +368,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة على $[1,3]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=2t+12$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق أولاً من $v=0$ داخل الفترة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قبل حساب المسافة نتأكد هل عكس الجسم اتجاهه داخل الفترة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex39a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي السرعة بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> الجسم يتوقف لحظة قبل أن يعكس اتجاهه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2t+12=0 \)</div>
           </div>
@@ -353,18 +388,23 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$t=-6$ زمن سالب — غير مقبول فيزيائياً</p>
+          <p class="calc-why"><b>لماذا؟</b> الزمن يُقاس من بدء الحركة، فلا يكون سالباً.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( t=-6<0 \Rightarrow t\ge0 \text{ لا انعكاس عند} \)</div>
+            <div class="calc-line">\( t=-6&lt;0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \text{مرفوض، فلا يوجد انعكاس} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">لا انعكاس ⇐ تكامل واحد بقيمة مطلقة</p>
+          <p class="calc-why"><b>لماذا؟</b> السرعة موجبة في كل الفترة، فلا نجزّئ.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=\left|\displaystyle\int_1^3(2t+12)\,dt\right| \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $2\div2=1$، وتكامل $12$ هو $12t$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int(2t+12)\,dt=t^2+12t \)</div>
             <div class="calc-arrow">↓</div>
@@ -385,6 +425,7 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح ونأخذ القيمة المطلقة</p>
+          <p class="calc-why"><b>لماذا؟</b> القيمة المطلقة لعدد موجب هي العدد نفسه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=|45-13|=|32|=32\,m \)</div>
           </div>
@@ -407,10 +448,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الإزاحة على $[1,3]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=2t+12$، لا انعكاس اتجاه (من 39-1)</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل مباشر بلا قيمة مطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الإزاحة تكامل السرعة مباشرة، ونترك الإشارة كما هي.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex39b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لا انعكاس اتجاه (أثبتنا $t=-6$ غير مقبول)</p>
+          <p class="calc-why"><b>لماذا؟</b> الإزاحة هي الفرق بين الموقعين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int_{t_1}^{t_2}v(t)\,dt \)</div>
           </div>
@@ -423,6 +466,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نفس الدالة الأصلية من 39-1: $t^2+12t$</p>
+          <p class="calc-why"><b>لماذا؟</b> السرعة نفسها فتكاملها نفسه. ثم قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\big[t^2+12t\big]_1^3=(9+36)-(1+12) \)</div>
           </div>
@@ -435,6 +479,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">بلا قيمة مطلقة — الإزاحة تقبل أي إشارة</p>
+          <p class="calc-why"><b>لماذا؟</b> الجسم تحرك باتجاه واحد، لذلك تساوت الإزاحة والمسافة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=32\,m = d_{39\text{-}1} \)</div>
           </div>
@@ -462,10 +507,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $y=x^4-6x^2+5$ والمحور على $[2,3]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y=x^4-6x^2+5$، الفترة $[2,3]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من تغيّر الإشارة، نجزّئ عند التقاطع، ونجمع القيم المطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا غيّرت الدالة إشارتها داخل الفترة فجزء من المنطقة فوق المحور وجزء تحته، فنحسب كل جزء وحده.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحسب $f(2)$ للتحقق من الإشارة</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض طرفي الفترة لنعرف هل تتغير الإشارة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( f(2)=2^4-6(2)^2+5=16-24+5 \)</div>
             <div class="calc-arrow">↓</div>
@@ -482,12 +529,16 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الإشارة تغيّرت (سالب ← موجب) ⇐ يوجد تقاطع</p>
+          <p class="calc-why"><b>لماذا؟</b> المنحني متصل، ولا ينتقل من السالب إلى الموجب إلا إذا مرّ بالصفر.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( f(2)=-3<0,\ f(3)=32>0 \Rightarrow \exists\,x_0\in(2,3):f(x_0)=0 \)</div>
+            <div class="calc-line">\( f(2)=-3&lt;0\,,\qquad f(3)=32>0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \text{يوجد تقاطع بين } 2 \text{ و } 3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نساوي الدالة بالصفر ونعوّض $u=x^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $x^4=(x^2)^2$، فتصبح معادلة تربيعية. وعددان ضربهما $5$ ومجموعهما $-6$: هما $-1$ و$-5$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^4-6x^2+5=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -498,6 +549,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوض $x^2=u$ لإيجاد جذور $x$</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل عدد موجب جذران.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2=1 \Rightarrow x=\pm1 \)</div>
             <div class="calc-line">\( x^2=5 \Rightarrow x=\pm\sqrt5 \)</div>
@@ -507,34 +559,45 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">الجذر الوحيد داخل $[2,3]$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ الجذور الواقعة داخل الفترة فقط.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt5\approx2.236\in[2,3] \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نجزّئ عند $\sqrt5$.</p>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد: $-6\div3=-2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(x^4-6x^2+5)\,dx=\frac{x^5}{5}-2x^3+5x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الأولى $[2,\sqrt5]$</p>
+          <p class="calc-why"><b>لماذا؟</b> $(\sqrt5)^5=25\sqrt5$ و$(\sqrt5)^3=5\sqrt5$. ثم $5\sqrt5-10\sqrt5+5\sqrt5=0$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\frac{x^5}{5}-2x^3+5x\right]_2^{\sqrt5} \)</div>
+            <div class="calc-line">\( F(\sqrt5)=\frac{25\sqrt5}{5}-2(5\sqrt5)+5\sqrt5=0 \)</div>
+            <div class="calc-line">\( F(2)=\frac{32}{5}-16+10=\frac25 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac{-2}{5} \)</div>
+            <div class="calc-line">\( F(\sqrt5)-F(2)=0-\frac25 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -\frac25 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الثانية $[\sqrt5,3]$</p>
+          <p class="calc-why"><b>لماذا؟</b> $3^5=243$ و$2\times27=54$. و$54-15=39=\frac{195}{5}$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\frac{x^5}{5}-2x^3+5x\right]_{\sqrt5}^{3} \)</div>
+            <div class="calc-line">\( F(3)=\frac{243}{5}-54+15=\frac{243-195}{5}=\frac{48}{5} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac{48}{5} \)</div>
+            <div class="calc-line">\( F(3)-F(\sqrt5)=\frac{48}{5}-0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{48}{5} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة لكل جزء ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> المساحة الكلية مجموع مساحتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left|\dfrac{-2}{5}\right|+\left|\dfrac{48}{5}\right| \)</div>
             <div class="calc-arrow">↓</div>
@@ -559,10 +622,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $y=x^4-x^2$ والمحور على $[-1,1]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y=x^4-x^2$، الفترة $[-1,1]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد نقاط التقاطع، نجزّئ عندها، ونجمع القيم المطلقة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نقاط التقاطع تقسم الفترة، وفي كل جزء تبقى إشارة الدالة واحدة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الدالة بالصفر ونستخرج العامل المشترك</p>
+          <p class="calc-why"><b>لماذا؟</b> على المحور السيني يكون $y=0$. و$x^2$ موجود في الحدين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^4-x^2=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -571,46 +636,58 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحل بقاعدة الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العاملين صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^2=0\Rightarrow x=0\,,\quad x^2-1=0\Rightarrow x=\pm1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الجذور داخل $[-1,1]$: نجزّئ عند $x=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-1$ و$1$ طرفا الفترة، أما $0$ فداخلها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=-1,0,1 \Rightarrow [-1,0]\cup[0,1] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(x^4-x^2)\,dx=\dfrac{x^5}{5}-\dfrac{x^3}{3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الأولى $[-1,0]$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس الفردي يحافظ على الإشارة السالبة. وطرح السالب جمع.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\dfrac{x^5}{5}-\dfrac{x^3}{3}\right]_{-1}^{0}=0-\left(\dfrac{-1}{5}+\dfrac13\right) \)</div>
+            <div class="calc-line">\( F(0)=0 \)</div>
+            <div class="calc-line">\( F(-1)=\frac{-1}{5}-\frac{-1}{3}=\frac{-3+5}{15}=\frac{2}{15} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac{-2}{15} \)</div>
+            <div class="calc-line">\( F(0)-F(-1) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -\frac{2}{15} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الثانية $[0,1]$</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام المشترك للعددين $5$ و$3$ هو $15$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\dfrac{x^5}{5}-\dfrac{x^3}{3}\right]_{0}^{1}=\dfrac15-\dfrac13 \)</div>
+            <div class="calc-line">\( F(1)=\frac15-\frac13=\frac{3-5}{15}=-\frac{2}{15} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac{-2}{15} \)</div>
+            <div class="calc-line">\( F(1)-F(0) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -\frac{2}{15} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">المنحني بأكمله تحت المحور (كلا التكاملين سالب)</p>
+          <p class="calc-why"><b>لماذا؟</b> التكامل السالب يعني أن المنطقة تحت المحور.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( f(0.5)=-0.1875<0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة لكل جزء ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> المساحة الكلية مجموع مساحتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left|\dfrac{-2}{15}\right|+\left|\dfrac{-2}{15}\right| \)</div>
             <div class="calc-arrow">↓</div>
@@ -635,28 +712,34 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $y=x\sqrt{x^2+9}$ والمحور على $[0,4]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y=x\sqrt{x^2+9}$، الفترة $[0,4]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من الإشارة، ثم نطبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $x$ نصف مشتقة ما داخل الجذر، فتنطبق قاعدة القوس.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نتحقق أن $y\ge0$ طوال $[0,4]$ (لا حاجة للتجزئة)</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل ضرب عددين غير سالبين لا يكون سالباً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x\ge0,\ \sqrt{x^2+9}>0 \Rightarrow y=x\sqrt{x^2+9}\ge0 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المنطقة كلها فوق المحور.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكتب الجذر بصيغة الأس الكسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي هو الأس $\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( y=x(x^2+9)^{1/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب ونقسم على 2 لمطابقة مشتقة الداخل $2x$</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $2$ ثم في $\frac12$ لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x(x^2+9)^{1/2}dx=\frac12\int(2x)(x^2+9)^{1/2}dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نطبق قاعدة الأس على القوس ككتلة واحدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$، و$\frac12\times\frac23=\frac13$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \frac12\cdot\dfrac{(x^2+9)^{3/2}}{3/2} \)</div>
             <div class="calc-arrow">↓</div>
@@ -665,12 +748,14 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكتب التكامل المحدد</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز يعني: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int_0^4 x\sqrt{x^2+9}\,dx=\left[\frac13(x^2+9)^{3/2}\right]_0^4 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأعلى $x=4$</p>
+          <p class="calc-why"><b>لماذا؟</b> $25^{3/2}=(\sqrt{25})^3=5^3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2+9=25 \)</div>
             <div class="calc-arrow">↓</div>
@@ -679,6 +764,7 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأدنى $x=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> $9^{3/2}=(\sqrt9)^3=3^3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2+9=9 \)</div>
             <div class="calc-arrow">↓</div>
@@ -687,6 +773,7 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح (لا حاجة لقيمة مطلقة لأن $y\ge0$)</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام واحد فنطرح البسطين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{125}{3}-\dfrac{27}{3}=\dfrac{98}{3} \)</div>
           </div>
@@ -709,10 +796,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $y=x^3+4x^2+3x$ والمحور (فترة ضمنية)</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y=x^3+4x^2+3x$، بلا فترة معطاة</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الفترة الضمنية بين أول وآخر تقاطع مع المحور</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا توجد فترة في السؤال، فالمنطقة هي ما يحصره المنحني مع المحور بين أول تقاطع وآخر تقاطع.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الدالة بالصفر ونستخرج $x$ عاملاً مشتركاً</p>
+          <p class="calc-why"><b>لماذا؟</b> على المحور السيني يكون $y=0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^3+4x^2+3x=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -721,46 +810,56 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحلل الحد التربيعي المتبقي</p>
+          <p class="calc-why"><b>لماذا؟</b> عددان ضربهما $3$ ومجموعهما $4$: هما $1$ و$3$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^2+4x+3=(x+1)(x+3)\Rightarrow x(x+1)(x+3)=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحل كل عامل بقاعدة الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العوامل صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0,\ x=-1,\ x=-3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نرتّب الجذور: الفترة الضمنية $[-3,0]$، نجزّئ عند $x=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الترتيب من الأصغر إلى الأكبر يعطي حدود كل تكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -3<-1<0 \Rightarrow [-3,-1]\cup[-1,0] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(x^3+4x^2+3x)\,dx=\dfrac{x^4}{4}+\dfrac{4x^3}{3}+\dfrac{3x^2}{2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الأولى $[-3,-1]$</p>
+          <p class="calc-why"><b>لماذا؟</b> مكعب العدد السالب سالب، ومربعه وقوته الرابعة موجبان. و$\frac94=\frac{27}{12}$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\dfrac{x^4}{4}+\dfrac{4x^3}{3}+\dfrac{3x^2}{2}\right]_{-3}^{-1}=\dfrac{5}{12}-\left(\dfrac{-9}{4}\right) \)</div>
+            <div class="calc-line">\( F(-1)=\frac14-\frac43+\frac32=\frac{3-16+18}{12}=\frac{5}{12} \)</div>
+            <div class="calc-line">\( F(-3)=\frac{81}{4}-36+\frac{27}{2}=\frac{81-144+54}{4}=\frac{-9}{4} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac83 \)</div>
+            <div class="calc-line">\( \frac{5}{12}-\left(\frac{-27}{12}\right)=\frac{32}{12} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac83 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الثانية $[-1,0]$</p>
+          <p class="calc-why"><b>لماذا؟</b> القيمة عند $-1$ حسبناها في الخطوة السابقة.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\dfrac{x^4}{4}+\dfrac{4x^3}{3}+\dfrac{3x^2}{2}\right]_{-1}^{0}=0-\dfrac{5}{12} \)</div>
+            <div class="calc-line">\( F(0)-F(-1)=0-\frac{5}{12} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =\dfrac{-5}{12} \)</div>
+            <div class="calc-line calc-box">\( \frac{-5}{12} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نأخذ القيمة المطلقة لكل جزء ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac83=\frac{32}{12}$. والمساحة الكلية مجموع مساحتين موجبتين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left|\dfrac83\right|+\left|\dfrac{-5}{12}\right|=\dfrac{32}{12}+\dfrac{5}{12} \)</div>
             <div class="calc-arrow">↓</div>
@@ -785,10 +884,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $f(x)=x^2$ و $g(x)=-x$ على $[1,3]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2$، $g(x)=-x$، الفترة $[1,3]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int_a^b|f(x)-g(x)|dx$؛ نتحقق من التقاطع أولاً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> المساحة بين منحنيين هي تكامل الأعلى ناقص الأدنى، بشرط ألا يتبدل ترتيبهما داخل الفترة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي $f(x)=g(x)$ لإيجاد نقاط التقاطع المحتملة</p>
+          <p class="calc-why"><b>لماذا؟</b> عند التقاطع يكون للمنحنيين قيمة $y$ نفسها.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2=-x \)</div>
             <div class="calc-arrow">↓</div>
@@ -800,17 +901,20 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 0,-1\notin[1,3] \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الترتيب لا يتغير داخل الفترة، فتكامل واحد يكفي.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نختبر نقطة $x=1$ لتحديد الأعلى</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد تقاطع داخل الفترة، فنقطة واحدة تكفي.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( f(1)=1,\quad g(1)=-1 \)</div>
+            <div class="calc-line">\( f(1)=1\,,\quad g(1)=-1 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( [1,3] \text{ طوال } f(x)>g(x) \)</div>
+            <div class="calc-line calc-box">\( f(x)>g(x)\;\text{ على كل الفترة}\;[1,3] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكتب المساحة بلا قيمة مطلقة</p>
+          <p class="calc-why"><b>لماذا؟</b> طرح السالب جمع: $-(-x)=+x$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \text{المساحة}=\int_1^3[x^2-(-x)]\,dx \)</div>
             <div class="calc-arrow">↓</div>
@@ -819,6 +923,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(x^2+x)dx=\dfrac{x^3}{3}+\dfrac{x^2}{2} \)</div>
           </div>
@@ -837,6 +942,7 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح ونوحّد المقامات (المقام المشترك 6)</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام المشترك للعددين $2$ و$3$ هو $6$. و$54+27-2-3=76$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left(9+\dfrac92\right)-\left(\dfrac13+\dfrac12\right)=\dfrac{54}{6}+\dfrac{27}{6}-\dfrac{2}{6}-\dfrac{3}{6} \)</div>
             <div class="calc-arrow">↓</div>
@@ -861,10 +967,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $f(x)=x^4$ و $g(x)=x$ (فترة ضمنية)</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^4$، $g(x)=x$، بلا فترة معطاة</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد نقاط التقاطع أولاً (حدود التكامل)، ثم نكامل الفرق</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نقطتا التقاطع هما حدّا المنطقة، والمساحة تكامل الأعلى ناقص الأدنى.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الدالتين لإيجاد نقاط التقاطع</p>
+          <p class="calc-why"><b>لماذا؟</b> عند التقاطع يكون للمنحنيين قيمة $y$ نفسها. ولا نقسم على $x$ لأننا نفقد الحل $0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^4=x \)</div>
             <div class="calc-arrow">↓</div>
@@ -873,32 +981,37 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحل كل عامل ($x^3=1$ له جذر حقيقي واحد فقط)</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الحقيقي الوحيد الذي مكعبه $1$ هو $1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0 \text{ أو } x=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">الفترة الضمنية بين الجذرين</p>
+          <p class="calc-why"><b>لماذا؟</b> المنطقة محصورة بين نقطتي التقاطع.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [0,1] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نختبر $x=0.5$ لتحديد الأعلى</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد تقاطع بين $0$ و$1$، فنقطة واحدة تكفي.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( g(0.5)=0.5,\quad f(0.5)=0.0625 \)</div>
+            <div class="calc-line">\( g(0.5)=0.5\,,\quad f(0.5)=0.0625 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( (0,1) \text{ طوال } g(x)>f(x) \)</div>
+            <div class="calc-line calc-box">\( g(x)>f(x)\;\text{ بين }\;0\;\text{ و }\;1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكتب صيغة المساحة</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح الأدنى من الأعلى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \text{المساحة}=\int_0^1(x-x^4)\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية ونعوض بالطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> التعويض بالصفر يعطي صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \int(x-x^4)dx=\dfrac{x^2}{2}-\dfrac{x^5}{5} \)</div>
             <div class="calc-arrow">↓</div>
@@ -907,6 +1020,7 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نوحّد المقامات ونطرح (المقام المشترك 10)</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام المشترك للعددين $2$ و$5$ هو $10$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac12-\dfrac15=\dfrac{5}{10}-\dfrac{2}{10}=\dfrac{3}{10} \)</div>
           </div>
@@ -929,10 +1043,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المساحة بين $f(x)=x^2$ و $g(x)=\sqrt x$ على $[0,2]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2$، $g(x)=\sqrt x$، الفترة $[0,2]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نجد التقاطع الداخلي، نجزّئ، ونحدد الأعلى في كل جزء</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا تقاطع المنحنيان داخل الفترة تبدّل ترتيبهما، فنحسب كل جزء وحده.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نساوي الدالتين ونربّع الطرفين للتخلص من الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> عند التقاطع يكون للمنحنيين قيمة $y$ نفسها. والتربيع يحذف الجذر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2=\sqrt x \)</div>
             <div class="calc-arrow">↓</div>
@@ -941,6 +1057,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخرج العامل المشترك ونحل</p>
+          <p class="calc-why"><b>لماذا؟</b> ننقل $x$ ثم نُخرجه عاملاً مشتركاً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^4-x=0 \Rightarrow x(x^3-1)=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -952,17 +1069,20 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [0,1]\cup[1,2] \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عند $x=1$ قد يتبدل الترتيب.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نختبر $x=0.25$ في الفترة الأولى</p>
+          <p class="calc-why"><b>لماذا؟</b> لا يوجد تقاطع بين $0$ و$1$، فنقطة واحدة تكفي.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( g(0.25)=0.5,\quad f(0.25)=0.0625 \)</div>
+            <div class="calc-line">\( g(0.25)=0.5\,,\quad f(0.25)=0.0625 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( [0,1] \text{ على } \sqrt x\ge x^2 \)</div>
+            <div class="calc-line calc-box">\( \sqrt x\geq x^2\;\text{ على }\;[0,1] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الأولى</p>
+          <p class="calc-why"><b>لماذا؟</b> نكامل الأعلى ناقص الأدنى: $\sqrt{x}-x^2$. والتعويض بالصفر يعطي صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left[\frac23x^{3/2}-\frac{x^3}{3}\right]_0^1=\frac23-\frac13 \)</div>
             <div class="calc-arrow">↓</div>
@@ -971,22 +1091,29 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نختبر $x=2$ في الفترة الثانية — الترتيب ينعكس</p>
+          <p class="calc-why"><b>لماذا؟</b> نختبر من جديد لأن المنحنيين تقاطعا عند $1$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( f(2)=4,\quad g(2)=\sqrt2\approx1.41 \)</div>
+            <div class="calc-line">\( f(2)=4\,,\quad g(2)=\sqrt2\approx1.41 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( [1,2] \text{ على } x^2\ge\sqrt x \)</div>
+            <div class="calc-line calc-box">\( x^2\geq\sqrt x\;\text{ على }\;[1,2] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">تكامل الفترة الثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> نكامل $x^2-\sqrt{x}$ لأن الترتيب انعكس. و$2^{3/2}=2\sqrt2$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \left[\frac{x^3}{3}-\frac23x^{3/2}\right]_1^2=\left(\frac83-\frac{4\sqrt2}{3}\right)-\left(\frac13-\frac23\right) \)</div>
+            <div class="calc-line">\( \left[\frac{x^3}{3}-\frac23x^{3/2}\right]_1^2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( =3-\dfrac{4\sqrt2}{3} \)</div>
+            <div class="calc-line">\( \left(\frac83-\frac{4\sqrt2}{3}\right)-\left(\frac13-\frac23\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac83-\frac{4\sqrt2}{3}+\frac13 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 3-\frac{4\sqrt2}{3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نجمع (كل جزء موجب أصلاً بترتيبه الصحيح)</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac13+3=\frac{10}{3}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac13+3-\dfrac{4\sqrt2}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -1011,16 +1138,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة المقطوعة في $[1,3]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $a=12\,cm/sec^2$، $v(3)=24\,cm/sec$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نكامل التعجيل لإيجاد $v(t)$، ثم نطبّق طريقة المسافة المعتادة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعجيل مشتقة السرعة. نجد السرعة بالتكامل أولاً، ثم نحسب المسافة منها.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq8a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">التعجيل مشتقة السرعة: $a(t)=v'(t)$ ⇐ نكامل $a$ لإيجاد $v$</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل العدد هو العدد مضروباً في $t$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(t)=\int 12\,dt=12t+c_1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخدم الشرط $v(3)=24$</p>
+          <p class="calc-why"><b>لماذا؟</b> الشرط المعطى: السرعة $24$ عندما $t=3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 12(3)+c_1=24 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1029,18 +1159,21 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحل من أجل $c_1$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $36$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( c_1=24-36=-12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">دالة السرعة الكاملة</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع قيمة الثابت.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(t)=12t-12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نساوي السرعة بالصفر لإيجاد لحظة الانعكاس</p>
+          <p class="calc-why"><b>لماذا؟</b> نبحث عن لحظة انعكاس الاتجاه قبل حساب المسافة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 12t-12=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1049,12 +1182,16 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">$t=1$ طرف الفترة $[1,3]$ فقط ⇐ لا تجزئة</p>
+          <p class="calc-why"><b>لماذا؟</b> السرعة موجبة بعد $t=1$، فالاتجاه واحد في كل الفترة.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( t=1 \in \partial[1,3] \Rightarrow \text{تكامل واحد} \)</div>
+            <div class="calc-line">\( t=1\;\text{ طرف الفترة لا داخلها} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \text{تكامل واحد يكفي} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية ونكتب صيغة المسافة</p>
+          <p class="calc-why"><b>لماذا؟</b> $12\div2=6$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \int(12t-12)dt=6t^2-12t \)</div>
             <div class="calc-arrow">↓</div>
@@ -1063,6 +1200,7 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نعوض بالطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> $6\times9=54$ و$54-36=18$. وطرح السالب جمع.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (6(9)-36)-(6(1)-12)=18-(-6) \)</div>
             <div class="calc-arrow">↓</div>
@@ -1093,22 +1231,26 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> زمن عودة الجسم لموضعه الأول</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=12t-12$ (من (a))، $s(0)=0$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> العودة تعني $s(t)=0$؛ نكامل $v(t)$ ونحل مستبعدين $t=0$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> العودة إلى الموضع الأول تعني أن الإزاحة صارت صفراً مرة ثانية.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq8b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نستدعي دالة السرعة من الفقرة (a)</p>
+          <p class="calc-why"><b>لماذا؟</b> السؤال عن الحركة نفسها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(t)=12t-12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكامل السرعة لإيجاد دالة الموضع</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل السرعة يعطي الموضع.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s(t)=\int(12t-12)\,dt=6t^2-12t+c_2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نستخدم الشرط $s(0)=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقيس من نقطة البدء، فالموضع عند $t=0$ صفر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( s(0)=6(0)^2-12(0)+c_2=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1123,12 +1265,15 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نستخرج العامل المشترك $6t$</p>
+          <p class="calc-why"><b>لماذا؟</b> $6t$ موجود في الحدين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s(t)=6t(t-2) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع إيجاد الجذور.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نساوي $s(t)=0$ ونحل</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العاملين صفر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 6t(t-2)=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1137,6 +1282,7 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نستبعد $t=0$ (لحظة الانطلاق) ونقبل الحل الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $t=0$ لم يتحرك الجسم بعد، فهذه ليست عودة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( t=2\,sec \)</div>
           </div>
@@ -1159,16 +1305,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> دالة السرعة $v(t)$ عند أية لحظة</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $a(t)=4t+2$، $v(4)=50\,cm/sec$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نكامل التعجيل، ثم نستخدم الشرط المعطى لإيجاد الثابت</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعجيل مشتقة السرعة، والتكامل يعيدنا إلى السرعة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq9a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكامل دالة التعجيل حداً حداً</p>
+          <p class="calc-why"><b>لماذا؟</b> $4\div2=2$، وتكامل $2$ هو $2t$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(t)=\int(4t+2)\,dt=2t^2+2t+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخدم الشرط $v(4)=50$</p>
+          <p class="calc-why"><b>لماذا؟</b> الشرط المعطى: السرعة $50$ عندما $t=4$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(4)=2(4)^2+2(4)+c=50 \)</div>
           </div>
@@ -1184,6 +1333,7 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نبسّط ونعزل $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $40$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 40+c=50 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1195,6 +1345,7 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(t)=2t^2+2t+10 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذه هي السرعة عند أية لحظة.</p>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -1214,10 +1365,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة في الفترة $[3,7]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=2t^2+2t+10$ (من (a))</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من $v(t)=0$ بالمميز؛ إن لم توجد جذور فالمسافة = تكامل واحد</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قبل حساب المسافة نتأكد هل تصبح السرعة صفراً في أية لحظة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq9b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نتحقق من انعدام السرعة عبر المميز</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ المعاملات الثلاثة لأن المقدار لا يتحلل بأعداد بسيطة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2t^2+2t+10=0 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1226,6 +1379,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب المميز $\Delta=b^2-4ac$</p>
+          <p class="calc-why"><b>لماذا؟</b> المميز يخبرنا بعدد الجذور قبل أن نحسبها.</p>
           <div class="calc-flow">
             <div class="calc-line">\( b^2=4,\quad 4ac=80 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1234,36 +1388,42 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">$\Delta<0$ ⇐ لا جذور حقيقية ⇐ $v(t)>0$ دائماً</p>
+          <p class="calc-why"><b>لماذا؟</b> المميز سالب فلا توجد جذور، ومعامل $t^2$ موجب فالمقدار موجب دائماً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \text{لا انعكاس اتجاه} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">المسافة = تكامل واحد مباشر</p>
+          <p class="calc-why"><b>لماذا؟</b> الاتجاه واحد، فالمسافة تساوي التكامل مباشرة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=\int_3^7(2t^2+2t+10)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=\left[\dfrac{2t^3}{3}+t^2+10t\right]_3^7 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأعلى $t=7$</p>
+          <p class="calc-why"><b>لماذا؟</b> $7^3=343$ و$7^2=49$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{2(343)}{3}+49+70=\dfrac{686}{3}+119 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأدنى $t=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> $3^3=27$، و$2\times27\div3=18$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 18+9+30=57 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح ونوحّد المقامات</p>
+          <p class="calc-why"><b>لماذا؟</b> $119=\frac{357}{3}$ و$57=\frac{171}{3}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \left(\dfrac{686}{3}+119\right)-57=\dfrac{1043}{3}-\dfrac{171}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -1288,22 +1448,26 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة خلال «الثانية الرابعة» أي $[3,4]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $s(t)=\dfrac{2t^3}{3}+t^2+10t$، حركة أحادية الاتجاه (من (b))</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بلا انعكاس اتجاه، $d=s(t_2)-s(t_1)$ مباشرة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> وجدنا أن الاتجاه لا يتغير، فالمسافة هي الفرق بين الموضعين.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq9c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«الثانية الرابعة» تعني الفترة $[3,4]$</p>
+          <p class="calc-why"><b>لماذا؟</b> الثانية الأولى هي $[0,1]$، فالرابعة تبدأ عند $3$ وتنتهي عند $4$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( [t_1,t_2]=[3,4] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نستخدم دالة الموضع الجاهزة (بلا انعكاس اتجاه)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا حاجة إلى تكامل جديد لأن دالة الموضع معلومة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=s(4)-s(3) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نحسب $s(4)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4^3=64$ و$4^2=16$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{2(64)}{3}+16+40 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1312,6 +1476,7 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحسب $s(3)$</p>
+          <p class="calc-why"><b>لماذا؟</b> حسبناها في الفقرة (b).</p>
           <div class="calc-flow">
             <div class="calc-line">\( 18+9+30 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1320,6 +1485,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نطرح ونوحّد المقامات</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\frac33$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{128}{3}+(56-57)=\dfrac{128}{3}-1 \)</div>
             <div class="calc-arrow">↓</div>
@@ -1344,10 +1510,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> بُعد الجسم بعد $10\,sec$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $s(t)=\dfrac{2t^3}{3}+t^2+10t$، $s(0)=0$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> البُعد = $s(t)-s(0)=s(t)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> البُعد يُقاس من نقطة البدء، أي من اللحظة $t=0$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq9d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">البُعد = $s(10)-s(0)=s(10)$ (لأن $s(0)=0$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $10$ مكان $t$ في دالة الموضع.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s(10)=\dfrac{2(10)^3}{3}+(10)^2+10(10) \)</div>
           </div>
@@ -1362,6 +1530,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">ندمج مع الكسر (المقام المشترك 3)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا نجمع عدداً وكسراً إلا بمقام واحد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 200=\dfrac{600}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -1386,52 +1555,66 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> المسافة في $[2,4]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v=3t^2+6t+3$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نتحقق من صيغة مربع كامل لكشف الإشارة مباشرة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قبل حساب المسافة نتأكد هل يعكس الجسم اتجاهه داخل الفترة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq10a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نستخرج العامل المشترك 3</p>
+          <p class="calc-why"><b>لماذا؟</b> $3$ موجود في الحدود الثلاثة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v=3(t^2+2t+1) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نتعرف على صيغة المربع الكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> $t^2+2t+1=(t+1)^2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v=3(t+1)^2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الإشارة واضحة دون حل معادلة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">المربع دائماً $\ge0$ ⇐ ينعدم عند $t=-1$ فقط</p>
+          <p class="calc-why"><b>لماذا؟</b> مربع أي عدد لا يكون سالباً.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( v(t)=0 \Leftrightarrow t=-1 \)</div>
+            <div class="calc-line">\( (t+1)^2\geq0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( v(t)=0\;\text{ فقط عند }\;t=-1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">$t=-1$ زمن سالب، خارج $[2,4]$ ⇐ لا انعكاس</p>
+          <p class="calc-why"><b>لماذا؟</b> الزمن لا يكون سالباً، فالاتجاه واحد.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( t=-1\notin[2,4] \Rightarrow \text{تكامل واحد} \)</div>
+            <div class="calc-line">\( t=-1\;\text{ خارج }\;[2,4] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \text{تكامل واحد يكفي} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نوجد الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(3t^2+6t+3)\,dt=t^3+3t^2+3t \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأعلى $t=4$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4^3=64$ و$3\times16=48$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 64+48+12=124 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوض بالطرف الأدنى $t=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^3=8$ و$3\times4=12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 8+12+6=26 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح</p>
+          <p class="calc-why"><b>لماذا؟</b> قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( d=124-26=98 \)</div>
           </div>
@@ -1454,22 +1637,26 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> تعجيل الجسم عند $t=3\,sec$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v=3t^2+6t+3$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $a(t)=v'(t)$ — نشتق لا نكامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعجيل يقيس تغير السرعة مع الزمن، وهذا هو معنى المشتقة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-cq10b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">التعجيل مشتقة السرعة (عكس الأسئلة السابقة)</p>
+          <p class="calc-why"><b>لماذا؟</b> الأسئلة السابقة أعطت التعجيل وطلبت السرعة فكاملنا. وهنا العكس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a(t)=v'(t) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق $v(t)$ حداً حداً</p>
+          <p class="calc-why"><b>لماذا؟</b> $3\times2=6$، ومشتقة $6t$ هي $6$، ومشتقة الثابت صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a(t)=6t+6 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوض $t=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $3$ مكان $t$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( a(3)=6(3)+6 \)</div>
             <div class="calc-arrow">↓</div>

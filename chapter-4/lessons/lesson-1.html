@@ -103,16 +103,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات $F'(x)=f(x)$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=5x^4,\; F(x)=x^5+c$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف 4-1 · قاعدة الأس $\dfrac{d}{dx}x^n=nx^{n-1}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كلمة «الدالة المقابلة» تعني أن مشتقتها تعيد الدالة الأصلية. فالإثبات كله اشتقاق ثم مقارنة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نشتق $F(x)$ حداً حداً</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة المجموع تساوي مجموع المشتقات، فنأخذ كل حد وحده.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F'(x)=\dfrac{d}{dx}(x^5)+\dfrac{d}{dx}(c) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">قاعدة الأس على $x^5$ ($n=5$)</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $5$ أمام $x$ وننقص من الأس واحداً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(x^5)=5x^{5-1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -121,6 +124,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">مشتقة أي ثابت = صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة تقيس التغير، والثابت لا يتغير.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(c)=0 \)</div>
           </div>
@@ -132,12 +136,15 @@
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( F'(x)=5x^4 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> حصلنا على مشتقة $F$ كاملة.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نقارن بالمعطى $f(x)=5x^4$</p>
+          <p class="calc-why"><b>لماذا؟</b> التعريف يطلب أن يتساوى الطرفان لكل قيم $x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=5x^4=f(x)\quad ✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تحقق شرط الدالة المقابلة، وهذا يصح لأي ثابت $c$.</p>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -157,10 +164,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات $F'(x)=f(x)$ على $[1,2]$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=3x^2,\; F(x)=x^3+c$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف 4-1</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> يكفي أن نشتق $F$ ونقارن الناتج بـ $f$ على الفترة المعطاة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نشتق الحد $x^3$ ($n=3$)</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $3$ أمام $x$ وننقص منه واحداً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(x^3)=3x^{3-1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -169,6 +178,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الثابت $c$ ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت لا يتغير فمشتقته صفر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F'(x)=3x^2+\underbrace{0}_{\frac{d}{dx}(c)} \)</div>
             <div class="calc-arrow">↓</div>
@@ -177,6 +187,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نقارن — العلاقة جبرية عامة فتصح لكل $x\in[1,2]$</p>
+          <p class="calc-why"><b>لماذا؟</b> الناتج صحيح لكل عدد حقيقي، والفترة $[1,2]$ جزء من الأعداد الحقيقية.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=3x^2=f(x)\quad ✓ \)</div>
           </div>
@@ -195,16 +206,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات $F'(x)=f(x)$، ثم صيغة $\int$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $F(x)=\sqrt{1-x^2},\; f(x)=\dfrac{-x}{\sqrt{1-x^2}}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف 4-1 + قاعدة السلسلة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجذر دالة داخل دالة، لذلك نشتقه بقاعدة السلسلة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الجذر كأس كسري: $u=1-x^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> قاعدة اشتقاق الأس تحتاج إلى أس، والجذر التربيعي هو الأس $\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(x)=(1-x^2)^{\frac12} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">قاعدة السلسلة: $(u^n)'=n\,u^{n-1}\cdot u'$</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $\frac12$ وننقص منه واحداً: $\frac12-1=-\frac12$. ثم نضرب في مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line">\( u'=\dfrac{d}{dx}(1-x^2)=0-2x=-2x \)</div>
             <div class="calc-arrow">↓</div>
@@ -213,20 +227,24 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب المعاملات: $\tfrac12\times(-2x)=-x$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل القوس إلى المقام، والأس $\frac12$ يعود جذراً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F'(x)=-x\,(1-x^2)^{-\frac12} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( F'(x)=\dfrac{-x}{\sqrt{1-x^2}} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار الشكل مثل $f(x)$.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نقارن بالمعطى</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=\dfrac{-x}{\sqrt{1-x^2}}=f(x)\quad ✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تحقق شرط الدالة المقابلة.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكتب العلاقة برمز التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> التكامل هو العملية العكسية للاشتقاق، ونضيف $c$ لأن مشتقة أي ثابت صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\[ \int \frac{-x}{\sqrt{1-x^2}}\,dx = \sqrt{1-x^2}+c \]</div>
           </div>
@@ -249,38 +267,46 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إيجاد $a,b$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=ax+b,\; F'(2)=7,\; F''(2)=5$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $F'(x)=f(x)$ ثم اشتقاق ثانٍ</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الدالة المقابلة تعني $F'=f$، فكل معلومة عن $F'$ و$F''$ تعطي معادلة في $a$ و$b$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">حسب تعريف 4-1</p>
+          <p class="calc-why"><b>لماذا؟</b> هذا هو تعريف الدالة المقابلة نفسه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=f(x)=ax+b \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق مرة ثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> نشتق لأن السؤال يعطي قيمة $F''$. ومشتقة $ax$ هي $a$ ومشتقة الثابت $b$ صفر.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F''(x)=\underbrace{a}_{(ax)'}+\underbrace{0}_{(b)'} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( F''(x)=a \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة فيها مجهول واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوض بالشرط $F''(2)=5$ ($F''$ ثابتة، لا تعتمد على $x$)</p>
+          <p class="calc-why"><b>لماذا؟</b> $F''(x)=a$ عند كل $x$، فقيمتها عند $2$ هي $a$ نفسها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a=5 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوض $a=5$ في $F'(x)=ax+b$ ثم $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نستعمل الشرط الثاني الآن لأن $a$ صار معلوماً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F'(2)=5(2)+b=7 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( 10+b=7 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد هو $b$.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">ننقل $10$ (تتغيّر الإشارة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $10$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( b=7-10 \)</div>
             <div class="calc-arrow">↓</div>
@@ -289,6 +315,7 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">تحقّق: $f(x)=5x-3 \Rightarrow F'(2)=10-3=7$ ✓، $F''(2)=5$ ✓</p>
+          <p class="calc-why"><b>لماذا؟</b> نعوّض القيمتين في الشرطين الأصليين لنتأكد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a=5\, ,\; b=-3 \)</div>
           </div>

@@ -109,6 +109,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex12">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">وعاء يحتوي 7 كرات مرقّمة من 1 إلى 7. أحسب عدد طرق سحب كرتين ثم 3 كرات ثم كرتين (دون إرجاع ودون ترتيب).</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق سحب كرتين ثم $3$ ثم كرتين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $7$ كرات، دون إرجاع ودون ترتيب</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> دون إرجاع ودون ترتيب: $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الكرات المسحوبة لا تعود، فينقص $n$ بعد كل سحبة.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row" id="ex12Balls"></div>
         <span class="diagram-caption">وعاء فيه 7 كرات مرقّمة؛ نسحب 2 ثم 3 ثم 2 دون إرجاعها بينهما</span>
@@ -116,18 +122,22 @@
       <ol class="steps hidden-steps" id="steps-ex12">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">السحب دون إرجاع، لذا عدد عناصر المجتمع يتناقص بعد كل سحبة؛ عند أول سحبة كان 7، وبعد سحب 2 كرة تبقى 5</p>
+          <p class="calc-why"><b>لماذا؟</b> نسحب $2$ من $7$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^7_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">عند السحبة الثانية يراد سحب 3 كرات من الكرات الخمس المتبقية</p>
+          <p class="calc-why"><b>لماذا؟</b> بقي $7-2=5$ كرات.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^5_3 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بعد السحبتين تبقى كرتان فقط، فلا يتبقى سوى طريقة واحدة لسحبهما معاً</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ كل ما بقي، فلا يوجد اختيار آخر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^2_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">بمبدأ العدّ الأساسي نضرب عدد طرق كل سحبة</p>
+          <p class="calc-why"><b>لماذا؟</b> السحبات متتابعة، ولكل نتيجة سحبة كل نتائج السحبة التالية. و$C^7_2=\frac{7\times6}{2}=21$ و$C^5_3=\frac{5\times4\times3}{3\times2\times1}=10$.</p>
           <div class="calc-flow"><div class="calc-line">\( C^7_2\times C^5_3\times C^2_2 = 21\times10\times1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =210 \)</div></div>
         </div></li>
       </ol>
@@ -140,6 +150,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex13">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">بكم طريقة يمكن توزيع 3 جوائز مختلفة بين 10 طلاب إذا كان بالإمكان أن يفوز بها جميعاً طالب واحد (السحب مع الترتيب والإرجاع)؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق توزيع الجوائز</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $3$ جوائز مختلفة، $10$ طلاب، ويمكن أن يفوز طالب بأكثر من جائزة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مع الترتيب ومع الإرجاع: $n^r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجوائز مختلفة فالترتيب مهم. والطالب الفائز يبقى في السحب فيوجد إرجاع.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span style="font-size:1.8rem">🏆</span><span style="font-size:1.8rem">🥈</span><span style="font-size:1.8rem">🥉</span><span style="margin:0 .5rem">→</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span><span style="font-size:1.8rem">🧑</span></div>
         <span class="diagram-caption">3 جوائز مختلفة تُوزَّع بين 10 طلاب، ويمكن لطالب واحد الفوز بأكثر من جائزة</span>
@@ -147,10 +163,12 @@
       <ol class="steps hidden-steps" id="steps-ex13">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الجوائز مختلفة (الترتيب مهم: من يفوز بالأولى يختلف عمّن يفوز بالثانية)، ويمكن لنفس الطالب الفوز بأكثر من جائزة (إرجاع)، فهذا سحب مع الترتيب ومع الإرجاع</p>
+          <p class="calc-why"><b>لماذا؟</b> $n=10$ لأننا نختار من الطلاب، و$r=3$ لأن الجوائز ثلاث.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n^r=10^3 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب الناتج</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل جائزة $10$ اختيارات: $10\times10\times10$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 10^3=1000 \)</div></div>
         </div></li>
       </ol>
@@ -163,13 +181,21 @@
         <button class="neu-btn" data-reveal-steps="steps-ex14">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">بكم طريقة يمكن توزيع 3 جوائز مختلفة بين 10 طلاب إذا لم يكن ممكناً أن يفوز بها جميعاً طالب واحد (السحب مع الترتيب وبدون إرجاع)؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق توزيع الجوائز</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $3$ جوائز مختلفة، $10$ طلاب، ولا يفوز طالب بأكثر من جائزة</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مع الترتيب ودون إرجاع: $P^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجوائز مختلفة فالترتيب مهم. والطالب الفائز يخرج من السحب فلا يوجد إرجاع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-ex14">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الآن لا يمكن لنفس الطالب الفوز بأكثر من جائزة (بدون إرجاع)، لكن الجوائز ما زالت مختلفة (مع الترتيب)</p>
+          <p class="calc-why"><b>لماذا؟</b> $n=10$ و$r=3$ كما في المثال السابق، والذي تغير هو الإرجاع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P^{n}_r=P^{10}_3 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب $P(10,3)$</p>
+          <p class="calc-why"><b>لماذا؟</b> للجائزة الأولى $10$ اختيارات، وللثانية $9$، وللثالثة $8$.</p>
           <div class="calc-flow"><div class="calc-line">\( P^{10}_3=10\times9\times8 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =720 \)</div></div>
         </div></li>
       </ol>
@@ -182,6 +208,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex15">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">بكم طريقة يمكن تكوين شفرة رمزية ذات 4 حروف من حروف اللغة العربية إن كان التكرار مسموحاً به (السحب مع الترتيب ومع الإرجاع)؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد الشفرات الممكنة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $28$ حرفاً، والشفرة من $4$ حروف، والتكرار مسموح</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> مع الترتيب ومع الإرجاع: $n^r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> تبديل حرفين يعطي شفرة جديدة فالترتيب مهم. والتكرار المسموح يعني الإرجاع.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span class="outcome-chip">؟</span><span class="outcome-chip">؟</span><span class="outcome-chip">؟</span><span class="outcome-chip">؟</span></div>
         <span class="diagram-caption">4 خانات، وفي كل خانة يمكن اختيار أي حرف من 28 حرفاً عربياً — حتى لو تكرر</span>
@@ -189,10 +221,12 @@
       <ol class="steps hidden-steps" id="steps-ex15">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">التكرار مسموح (إرجاع) والترتيب مهم (شفرة)، وعدد حروف اللغة العربية 28 حرفاً</p>
+          <p class="calc-why"><b>لماذا؟</b> $n=28$ لأننا نختار من الحروف، و$r=4$ لأن الشفرة أربعة حروف.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n^r=28^4 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب الناتج</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل موقع $28$ اختياراً: $28^2=784$ و$784^2=614656$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 28^4=614656 \)</div></div>
         </div></li>
       </ol>
@@ -205,16 +239,24 @@
         <button class="neu-btn" data-reveal-steps="steps-ex16">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">بكم طريقة يمكن اختيار رواية واحدة ومجلة واحدة وجريدة واحدة من مكتبة تحتوي 12 رواية و5 مجلات و8 جرائد؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق اختيار رواية ومجلة وجريدة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $12$ رواية و$5$ مجلات و$8$ جرائد</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> دون إرجاع ودون ترتيب: $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نختار من كل صنف وحده، ثم نضرب لأن الاختيارات تتم معاً.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span class="outcome-chip pill-purple">📕 رواية ×12</span><span class="outcome-chip pill-blue">📖 مجلة ×5</span><span class="outcome-chip pill-green">📰 جريدة ×8</span></div>
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex16">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لم تُذكر طريقة السحب، فيُعتبر السحب دون إرجاع ودون ترتيب؛ نختار قطعة واحدة (r=1) من كل صنف</p>
+          <p class="calc-why"><b>لماذا؟</b> «واحدة» تعني $r=1$ في كل صنف.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^{12}_1\times C^5_1\times C^8_1 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">$C(n,1)=n$ دائماً (اختيار عنصر واحد من $n$ له $n$ طريقة)</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل رواية $5$ مجلات، ولكل منها $8$ جرائد.</p>
           <div class="calc-flow"><div class="calc-line">\( 12\times5\times8 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =480 \)</div></div>
         </div></li>
       </ol>
@@ -227,20 +269,29 @@
         <button class="neu-btn" data-reveal-steps="steps-ex17">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">بكم طريقة يمكن توزيع 9 ألعاب على 4 أطفال بحيث يتلقى الطفل الأصغر 3 ألعاب ولكل طفل آخر لعبتان فقط؟</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق توزيع الألعاب</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $9$ ألعاب على $4$ أطفال: $3$ للأصغر و$2$ لكل طفل آخر</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> دون إرجاع ودون ترتيب: $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> اللعبة التي تُعطى لا تعود، فينقص العدد بعد كل طفل.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span style="font-size:1.8rem">🧸×9</span><span style="margin:0 .6rem">→</span><span style="font-size:1.8rem">👶(3)</span><span style="font-size:1.8rem">🧒(2)</span><span style="font-size:1.8rem">🧒(2)</span><span style="font-size:1.8rem">🧒(2)</span></div>
       </div></div>
       <ol class="steps hidden-steps" id="steps-ex17">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لم تُذكر طريقة السحب (دون إرجاع ودون ترتيب)؛ نوزّع الألعاب على مراحل: 3 للطفل الأصغر من أصل 9</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بالطفل الأصغر، وأمامنا كل الألعاب.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^9_3 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">يتبقى 6 ألعاب؛ نختار 2 للطفل الثاني، ثم 2 للثالث من الأربع المتبقية، ثم 2 للرابع من الاثنتين الأخيرتين</p>
+          <p class="calc-why"><b>لماذا؟</b> $9-3=6$ ثم $6-2=4$ ثم $4-2=2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^6_2\times C^4_2\times C^2_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب الجميع</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل اختيار لطفل كل اختيارات الطفل التالي. و$C^9_3=\frac{9\times8\times7}{3\times2\times1}=84$.</p>
           <div class="calc-flow"><div class="calc-line">\( C^9_3\times C^6_2\times C^4_2\times C^2_2=84\times15\times6\times1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =7560 \)</div></div>
         </div></li>
       </ol>
@@ -253,6 +304,12 @@
         <button class="neu-btn" data-reveal-steps="steps-ex18">إظهار خطوات الحل</button>
       </div>
       <div class="example-problem">سُحبت ورقتان بصورة عشوائية من بين 10 ورقات مرقّمة من 1 إلى 10. جد عدد طرق ظهور مجموع فردي في الحالتين الآتيتين: (a) السحب مع الترتيب والإرجاع (b) السحب بدون ترتيب لكن مع الإرجاع.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق ظهور مجموع فردي في الحالتين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> ورقتان من $10$ ورقات مرقمة من $1$ إلى $10$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> (a) $n^r$، (b) $C^{n+r-1}_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مجموع عددين يكون فردياً عندما يكون أحدهما فردياً والآخر زوجياً. فنختار واحداً من كل نوع.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row" id="ex18Cards"></div>
         <span class="diagram-caption">مجموع فردي يعني رقماً فردياً + رقماً زوجياً (5 أرقام فردية و5 أرقام زوجية بين 1 و10)</span>
@@ -260,10 +317,12 @@
       <ol class="steps hidden-steps" id="steps-ex18">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">(a) المجموع فردي فقط عندما يكون أحد الرقمين فردياً والآخر زوجياً؛ يوجد 5 أرقام فردية و5 أرقام زوجية بين 1 و10</p>
+          <p class="calc-why"><b>لماذا؟</b> الفردية: $1,3,5,7,9$. والزوجية: $2,4,6,8,10$. لكل عدد فردي $5$ أعداد زوجية.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 5^2 = 25 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">(b) يمكن حساب عدد طرق الوقوع باستخدام القانون $C^{n+r-1}_r$ لكون السحب بدون ترتيب لكن مع الإرجاع</p>
+          <p class="calc-why"><b>لماذا؟</b> $n=5$ و$r=1$ في كل نوع: $5+1-1=5$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^{5+1-1}_1\times C^{5+1-1}_1=C^5_1\times C^5_1=5\times5=25 \)</div></div>
         </div></li>
       </ol>
@@ -298,9 +357,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1a</span> عدد الطرق الكلية لتأليف اللجنة</div>
         <button class="neu-btn" data-reveal-steps="steps-p1a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد اللجان الممكنة</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $8$ رجال و$6$ سيدات، واللجنة من $5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> دون إرجاع ودون ترتيب: $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا توجد مناصب في اللجنة، فالترتيب غير مهم.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">مجموع الأشخاص 14، نختار 5 منهم دون ترتيب (اللجنة لا تفرّق بين المناصب)</p>
+          <p class="calc-why"><b>لماذا؟</b> $8+6=14$ و$5!=120$.</p>
           <div class="calc-flow"><div class="calc-line">\( C^{14}_5=\dfrac{14\times13\times12\times11\times10}{5!} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =2002 \)</div></div>
         </div></li>
       </ol>
@@ -310,9 +376,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1b</span> اللجنة تحتوي 3 رجال فقط (و2 سيدات)</div>
         <button class="neu-btn" data-reveal-steps="steps-p1b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد اللجان التي فيها $3$ رجال فقط</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $8$ رجال و$6$ سيدات، واللجنة من $5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل نوع ثم الضرب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «فقط» تعني أن الباقي من السيدات: $5-3=2$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار 3 من الرجال الثمانية و2 من السيدات الست، ثم نضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^8_3=\frac{8\times7\times6}{3\times2\times1}=56$ و$C^6_2=\frac{6\times5}{2}=15$. ونضرب لأننا نختار الرجال والسيدات معاً.</p>
           <div class="calc-flow"><div class="calc-line">\( C^8_3\times C^6_2=56\times15 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =840 \)</div></div>
         </div></li>
       </ol>
@@ -322,9 +395,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1c</span> أعضاء اللجنة من جنس واحد</div>
         <button class="neu-btn" data-reveal-steps="steps-p1c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد اللجان من جنس واحد</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $8$ رجال و$6$ سيدات، واللجنة من $5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل حالة ثم الجمع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «أو» بين حالتين لا تجتمعان تعني الجمع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">إما 5 رجال فقط، أو 5 سيدات فقط — حدثان متنافيان فنجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^8_5=C^8_3=56$ و$C^6_5=C^6_1=6$.</p>
           <div class="calc-flow"><div class="calc-line">\( C^8_5+C^6_5=56+6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =62 \)</div></div>
         </div></li>
       </ol>
@@ -334,13 +414,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1d</span> اللجنة فيها 3 رجال على الأقل</div>
         <button class="neu-btn" data-reveal-steps="steps-p1d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد اللجان التي فيها $3$ رجال على الأقل</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $8$ رجال و$6$ سيدات، واللجنة من $5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل حالة ثم الجمع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «على الأقل» تعني هذا العدد أو أكثر، فنحسب كل حالة ثم نجمع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«3 على الأقل» تشمل 3 أو 4 أو 5 رجال ضمن الخمسة</p>
+          <p class="calc-why"><b>لماذا؟</b> في كل حالة نكمل العدد إلى $5$ من السيدات: $2$ ثم $1$ ثم $0$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^8_3 C^6_2 + C^8_4 C^6_1 + C^8_5 C^6_0 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب كل حد ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $56\times15=840$ و$70\times6=420$ و$56\times1=56$.</p>
           <div class="calc-flow"><div class="calc-line">\( 840+420+56 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =1316 \)</div></div>
         </div></li>
       </ol>
@@ -350,13 +438,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1e</span> اللجنة فيها 3 رجال على الأكثر</div>
         <button class="neu-btn" data-reveal-steps="steps-p1e">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد اللجان التي فيها $3$ رجال على الأكثر</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $8$ رجال و$6$ سيدات، واللجنة من $5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل حالة ثم الجمع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «على الأكثر» تعني هذا العدد أو أقل، فنبدأ من الصفر.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p1e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">«3 على الأكثر» تشمل 0 أو 1 أو 2 أو 3 رجال ضمن الخمسة</p>
+          <p class="calc-why"><b>لماذا؟</b> في كل حالة نكمل العدد إلى $5$ من السيدات: $5$ ثم $4$ ثم $3$ ثم $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^8_0C^6_5+C^8_1C^6_4+C^8_2C^6_3+C^8_3C^6_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب كل حد ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $1\times6=6$ و$8\times15=120$ و$28\times20=560$ و$56\times15=840$.</p>
           <div class="calc-flow"><div class="calc-line">\( 6+120+560+840 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =1526 \)</div></div>
         </div></li>
       </ol>
@@ -366,13 +462,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1f</span> على الأقل 2 رجال وعلى الأقل 2 نساء</div>
         <button class="neu-btn" data-reveal-steps="steps-p1f">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد اللجان التي فيها رجلان على الأقل وامرأتان على الأقل</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $8$ رجال و$6$ سيدات، واللجنة من $5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل حالة ثم الجمع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نكتب التوزيعات التي مجموعها $5$ وتحقق الشرطين معاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p1f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">مع 5 أعضاء فقط، «2 رجال على الأقل و2 نساء على الأقل» لا يحققها إلا توزيعان: (2 رجال، 3 نساء) أو (3 رجال، 2 نساء)</p>
+          <p class="calc-why"><b>لماذا؟</b> أربعة رجال تترك سيدة واحدة فقط، وهذا يخالف الشرط الثاني.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^8_2C^6_3+C^8_3C^6_2 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحسب ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $28\times20=560$ و$56\times15=840$.</p>
           <div class="calc-flow"><div class="calc-line">\( 560+840 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =1400 \)</div></div>
         </div></li>
       </ol>
@@ -384,9 +488,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2a</span> البذرتان تعطيان زهوراً بيضاء</div>
         <button class="neu-btn" data-reveal-steps="steps-p2a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق اختيار بذرتين بيضاوين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $10$ بذور حمراء و$5$ بيضاء، ونختار $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> دون إرجاع ودون ترتيب: $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا فرق بين البذرة الأولى والثانية، فالترتيب غير مهم.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار بذرتين بيضاويتين من أصل 5 (دون ترتيب، دون إرجاع)</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{5\times4}{2\times1}=10$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^5_2=10 \)</div></div>
         </div></li>
       </ol>
@@ -396,9 +507,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2b</span> إحداهما حمراء والأخرى بيضاء</div>
         <button class="neu-btn" data-reveal-steps="steps-p2b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق اختيار حمراء وبيضاء</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $10$ بذور حمراء و$5$ بيضاء، ونختار $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل لون ثم الضرب</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نختار من كل لون واحدة، ولكل حمراء كل البيضاء.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار واحدة من العشر الحمراء وواحدة من الخمس البيضاء</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^n_1=n$ دائماً.</p>
           <div class="calc-flow"><div class="calc-line">\( C^{10}_1\times C^5_1=10\times5 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =50 \)</div></div>
         </div></li>
       </ol>
@@ -408,9 +526,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2c</span> البذرتان من لون واحد</div>
         <button class="neu-btn" data-reveal-steps="steps-p2c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق اختيار بذرتين من لون واحد</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $10$ بذور حمراء و$5$ بيضاء، ونختار $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $C^n_r$ لكل حالة ثم الجمع</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «أو» بين حالتين لا تجتمعان تعني الجمع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">إما حمراوان أو بيضاوان — حدثان متنافيان فنجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{10\times9}{2}=45$ و$\frac{5\times4}{2}=10$.</p>
           <div class="calc-flow"><div class="calc-line">\( C^{10}_2+C^5_2=45+10 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =55 \)</div></div>
         </div></li>
       </ol>
@@ -422,9 +547,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3a</span> ظهور عدد يقبل القسمة على 5</div>
         <button class="neu-btn" data-reveal-steps="steps-p3a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد الأوراق التي تقبل القسمة على $5$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أوراق مرقمة من $1$ إلى $50$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(E)$ هو عدد النواتج التي تحقق الشرط</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مضاعفات $5$ تتكرر كل خمسة أعداد.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">مضاعفات 5 من 1 إلى 50: $5,10,15,\dots,50$</p>
+          <p class="calc-why"><b>لماذا؟</b> في كل خمسة أعداد متتالية مضاعف واحد للعدد $5$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=50\div5=10 \)</div></div>
         </div></li>
       </ol>
@@ -434,9 +566,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3b</span> ظهور عدد يقبل القسمة على 7</div>
         <button class="neu-btn" data-reveal-steps="steps-p3b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد الأوراق التي تقبل القسمة على $7$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أوراق مرقمة من $1$ إلى $50$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(E)$ هو عدد النواتج التي تحقق الشرط</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نكتب المضاعفات حتى نتجاوز $50$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p3b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">مضاعفات 7 من 1 إلى 50: $7,14,21,28,35,42,49$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد التالي $56$ أكبر من $50$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=7 \)</div></div>
         </div></li>
       </ol>
@@ -446,9 +585,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3c</span> ظهور عدد يقبل القسمة على 5 و7 معاً</div>
         <button class="neu-btn" data-reveal-steps="steps-p3c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد الأوراق التي تقبل القسمة على $5$ و$7$ معاً</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أوراق مرقمة من $1$ إلى $50$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> العدد الذي يقبل القسمة على عددين أوليين يقبل القسمة على حاصل ضربهما</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «و» تعني أن الشرطين يتحققان في العدد نفسه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p3c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">القسمة على 5 و7 معاً تعني القسمة على $5\times7=35$؛ مضاعفات 35 حتى 50: فقط $35$ (لأن $70>50$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نبحث عن العدد المشترك بين قائمتي الفقرتين (a) و(b).</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=1 \)</div></div>
         </div></li>
       </ol>
@@ -458,9 +604,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3d</span> ظهور عدد آحاده الرقم 2</div>
         <button class="neu-btn" data-reveal-steps="steps-p3d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد الأوراق التي آحادها $2$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أوراق مرقمة من $1$ إلى $50$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $n(E)$ هو عدد النواتج التي تحقق الشرط</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> رقم الآحاد يتكرر كل عشرة أعداد.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p3d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد المنتهية بالرقم 2 من 1 إلى 50: $2,12,22,32,42$</p>
+          <p class="calc-why"><b>لماذا؟</b> في كل عشرة أعداد متتالية عدد واحد آحاده $2$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=5 \)</div></div>
         </div></li>
       </ol>
@@ -470,9 +623,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3e</span> ظهور عدد أوّلي</div>
         <button class="neu-btn" data-reveal-steps="steps-p3e">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد الأوراق التي تحمل عدداً أولياً</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> أوراق مرقمة من $1$ إلى $50$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> العدد الأولي أكبر من $1$ ولا يقبل القسمة إلا على نفسه وعلى $1$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نستبعد مضاعفات $2$ و$3$ و$5$ و$7$، ونُبقي هذه الأعداد الأربعة نفسها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p3e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الأوّلية من 1 إلى 50: $2,3,5,7,11,13,17,19,23,29,31,37,41,43,47$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $1$ ليس أولياً، والعدد $2$ هو الزوجي الوحيد الأولي.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n(E)=15 \)</div></div>
         </div></li>
       </ol>
@@ -484,13 +644,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4a</span> الصف فيه 4 طلاب و3 طالبات</div>
         <button class="neu-btn" data-reveal-steps="steps-p4a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق دخول $4$ طلاب و$3$ طالبات بالتعاقب</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> لا يدخل طالبان متتاليان ولا طالبتان متتاليتان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> ترتيب $n$ من الأشخاص في صف: $n!$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نحدد مواقع الذكور والإناث أولاً، ثم نرتب كل مجموعة في مواقعها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p4a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بما أن عدد الطلاب (4) أكبر من الطالبات (3)، فالنمط المتعاقب الوحيد الممكن يبدأ وينتهي بطالب: ط ط ط ط ط ط ط (ذكر، أنثى، ذكر، أنثى، ذكر، أنثى، ذكر)</p>
+          <p class="calc-note">عدد الطلاب أكبر بواحد، فيجب أن يبدأ الدخول بطالب وينتهي بطالب: ذكر، أنثى، ذكر، أنثى، ذكر، أنثى، ذكر</p>
+          <p class="calc-why"><b>لماذا؟</b> لو بدأنا بطالبة لاحتجنا إلى أربع طالبات، وعندنا ثلاث فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">نمط واحد فقط ممكن</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نرتّب الطلاب الأربعة في مواضعهم الأربعة، والطالبات الثلاث في مواضعهن الثلاثة</p>
+          <p class="calc-why"><b>لماذا؟</b> لكل ترتيب للطلاب كل ترتيبات الطالبات. و$4!=24$ و$3!=6$.</p>
           <div class="calc-flow"><div class="calc-line">\( 4!\times3!=24\times6 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =144 \)</div></div>
         </div></li>
       </ol>
@@ -500,13 +668,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4b</span> الصف فيه 3 طلاب و3 طالبات</div>
         <button class="neu-btn" data-reveal-steps="steps-p4b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> عدد طرق دخول $3$ طلاب و$3$ طالبات بالتعاقب</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> لا يدخل طالبان متتاليان ولا طالبتان متتاليتان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> ترتيب $n$ من الأشخاص في صف: $n!$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> العددان متساويان، فيمكن أن يبدأ أي جنس.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-p4b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد متساوية الآن، فيوجد نمطان ممكنان للتعاقب: يبدأ بطالب أو يبدأ بطالبة</p>
+          <p class="calc-why"><b>لماذا؟</b> في كل نمط ثلاثة مواقع للطلاب وثلاثة للطالبات.</p>
           <div class="calc-flow"><div class="calc-line calc-box">نمطان: (ذكر أولاً) أو (أنثى أولاً)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">لكل نمط: نرتّب 3 طلاب في مواضعهم و3 طالبات في مواضعهن، ثم نضرب في عدد الأنماط</p>
+          <p class="calc-why"><b>لماذا؟</b> $3!=6$ و$6\times6=36$. ونضرب في $2$ لأن النمطين لهما العدد نفسه من الطرق.</p>
           <div class="calc-flow"><div class="calc-line">\( 2\times(3!\times3!)=2\times36 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =72 \)</div></div>
         </div></li>
       </ol>

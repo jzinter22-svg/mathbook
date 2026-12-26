@@ -66,13 +66,22 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1a</span> ظهور عدد زوجي</div>
         <button class="neu-btn" data-reveal-steps="steps-c1a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $P(\text{زوجي})$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> احتمال كل عدد زوجي ضعف احتمال كل عدد فردي</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(S)=1$، واحتمال الحدث مجموع احتمالات عناصره</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> النواتج ليست متساوية الفرصة، فلا يصح أن نكتب $\frac36$. نجد احتمال كل عدد أولاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفرض <span class="ar-safe">P(فردي) = y</span> فيكون <span class="ar-safe">P(زوجي) = 2y</span> لكل عدد؛ 3 أعداد فردية و3 زوجية</p>
+          <p class="calc-why"><b>لماذا؟</b> مجموع احتمالات الأعداد الستة $1$، و$3y+6y=9y$.</p>
           <div class="calc-flow"><div class="calc-line">\( 3y+3(2y)=1 \Rightarrow 9y=1 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( y=\dfrac19 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا احتمال كل عدد.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note"><span class="ar-safe">P(عدد زوجي)</span> \(=P(2)+P(4)+P(6)=3\times2y=6y\)</p>
+          <p class="calc-why"><b>لماذا؟</b> في الحدث ثلاثة أعداد، ولكل منها $2y$.</p>
           <div class="calc-flow"><div class="calc-line">\( 6\times\dfrac19 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac23 \)</div></div>
         </div></li>
       </ol>
@@ -82,9 +91,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1b</span> ظهور عدد فردي</div>
         <button class="neu-btn" data-reveal-steps="steps-c1b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $P(\text{فردي})$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y=\frac19$ لكل عدد فردي، من الفقرة (1a)</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> احتمال الحدث مجموع احتمالات عناصره</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> في الحدث ثلاثة أعداد لها الاحتمال نفسه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note"><span class="ar-safe">P(عدد فردي)</span> \(=P(1)+P(3)+P(5)=3y\)</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعداد الفردية: $1,3,5$، ولكل منها $\frac19$.</p>
           <div class="calc-flow"><div class="calc-line">\( 3\times\dfrac19 \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac13 \)</div></div>
         </div></li>
       </ol>
@@ -94,9 +110,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1c</span> ظهور عدد أوّلي</div>
         <button class="neu-btn" data-reveal-steps="steps-c1c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $P(\text{أولي})$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\frac19$ لكل عدد فردي و$\frac29$ لكل عدد زوجي</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> احتمال الحدث مجموع احتمالات عناصره</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> في الحدث عدد زوجي وعددان فرديان، فلا نضرب بل نجمع كل عنصر باحتماله.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الأوّلية: $\{2,3,5\}$؛ منها 2 زوجي ($P=2y$) و3،5 فرديان ($P=y$ لكل)</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $2$ زوجي فاحتماله مضاعف. و$4y=4\times\frac19$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(2)+P(3)+P(5)=2y+y+y=4y \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac49 \)</div></div>
         </div></li>
       </ol>
@@ -106,9 +129,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">1d</span> ظهور عدد فردي أوّلي</div>
         <button class="neu-btn" data-reveal-steps="steps-c1d">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $P(\text{فردي وأولي})$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\frac19$ لكل عدد فردي</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> احتمال الحدث مجموع احتمالات عناصره</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «و» تعني أن يتحقق الشرطان معاً، فنأخذ العناصر المشتركة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأعداد الفردية والأوّلية معاً: $\{3,5\}$</p>
+          <p class="calc-why"><b>لماذا؟</b> من الأولية $\{2,3,5\}$ نستبعد $2$ لأنه زوجي. و$2y=2\times\frac19$.</p>
           <div class="calc-flow"><div class="calc-line">\( P(3)+P(5)=y+y=2y \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac29 \)</div></div>
         </div></li>
       </ol>
@@ -123,9 +153,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2a</span> كلا المصباحين عاطل</div>
         <button class="neu-btn" data-reveal-steps="steps-c2a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون المصباحان عاطلين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $12$ مصباحاً، منها $4$ عاطلة و$8$ صالحة، ونسحب $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا يهم أي المصباحين سُحب أولاً، فنستعمل التوافيق.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار 2 من الأربعة العاطلة، من أصل $C^{12}_2$ طريقة كلية</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^4_2=\frac{4\times3}{2}=6$ و$C^{12}_2=\frac{12\times11}{2}=66$. ثم نقسم البسط والمقام على $6$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{C^4_2}{C^{12}_2}=\dfrac{6}{66} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{1}{11} \)</div></div>
         </div></li>
       </ol>
@@ -135,9 +172,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2b</span> كلا المصباحين صالح</div>
         <button class="neu-btn" data-reveal-steps="steps-c2b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون المصباحان صالحين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $12$ مصباحاً، منها $4$ عاطلة و$8$ صالحة، ونسحب $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا يهم أي المصباحين سُحب أولاً، فنستعمل التوافيق.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار 2 من الثمانية الصالحة</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^8_2=\frac{8\times7}{2}=28$. ثم نقسم البسط والمقام على $2$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{C^8_2}{C^{12}_2}=\dfrac{28}{66} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{14}{33} \)</div></div>
         </div></li>
       </ol>
@@ -147,9 +191,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">2c</span> أحدهما عاطل والآخر صالح</div>
         <button class="neu-btn" data-reveal-steps="steps-c2c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون أحدهما عاطلاً والآخر صالحاً</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $12$ مصباحاً، منها $4$ عاطلة و$8$ صالحة، ونسحب $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نختار من كل نوع مصباحاً، ولكل عاطل كل المصابيح الصالحة، فنضرب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار 1 من الأربعة العاطلة و1 من الثمانية الصالحة</p>
+          <p class="calc-why"><b>لماذا؟</b> $4\times8=32$. ثم نقسم البسط والمقام على $2$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{C^4_1\times C^8_1}{C^{12}_2}=\dfrac{32}{66} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{16}{33} \)</div></div>
         </div></li>
       </ol>
@@ -163,9 +214,16 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3a</span> اختيار 2 عشوائياً: نسبة كونهما (رجل وزوجته)</div>
         <button class="neu-btn" data-reveal-steps="steps-c3a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكونا رجلاً وزوجته</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $6$ رجال وزوجاتهم، أي $12$ شخصاً، ونختار $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> اختيار رجل وزوجته يعني اختيار زوجين واحدين من ستة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">يوجد 6 أزواج متطابقين ممكنين (كل رجل مع زوجته)، من أصل $C^{12}_2$ طريقة لاختيار أي شخصين</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^6_1=6$ و$C^{12}_2=66$. ثم نقسم البسط والمقام على $6$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{C^6_1}{C^{12}_2}=\dfrac{6}{66} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{1}{11} \)</div></div>
         </div></li>
       </ol>
@@ -175,13 +233,22 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">3b</span> اختيار 4 عشوائياً: نسبة كونهم (رجلين وزوجتيهما)</div>
         <button class="neu-btn" data-reveal-steps="steps-c3b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكونوا رجلين وزوجتيهما</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $6$ رجال وزوجاتهم، أي $12$ شخصاً، ونختار $4$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> متى اخترنا الزوجين تحدد الأشخاص الأربعة كلهم.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c3b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نختار زوجين متطابقين (كوبلين) من أصل 6 أزواج ممكنة، ثم نأخذ كل أفرادهما الأربعة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{6\times5}{2}=15$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^6_2=15 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو البسط $r$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">مقابل عدد الطرق الكلية لاختيار أي 4 أشخاص من أصل 12</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^{12}_4=\frac{12\times11\times10\times9}{4\times3\times2\times1}=495$. ثم نقسم البسط والمقام على $15$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{C^6_2}{C^{12}_4}=\dfrac{15}{495} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{1}{33} \)</div></div>
         </div></li>
       </ol>
@@ -196,13 +263,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4a</span> الطالبان من بلد واحد</div>
         <button class="neu-btn" data-reveal-steps="steps-c4a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون الطالبان من بلد واحد</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $4$ أردنيين و$8$ عراقيين و$5$ ليبيين و$3$ خليجيين، ونختار $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الحالات الأربع لا تجتمع، فنجمع عدد طرقها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c4a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجمع طرق اختيار طالبين من نفس كل جنسية على حدة</p>
+          <p class="calc-why"><b>لماذا؟</b> الطالبان من الأردن أو العراق أو ليبيا أو الخليج. و«أو» تعني الجمع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^4_2+C^8_2+C^5_2+C^3_2=6+28+10+3=47 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">المجموع الكلي 20 طالباً</p>
+          <p class="calc-why"><b>لماذا؟</b> $4+8+5+3=20$ و$C^{20}_2=\frac{20\times19}{2}=190$. ولا يوجد قاسم مشترك فلا نختصر.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{47}{C^{20}_2}=\dfrac{47}{190} \)</div></div>
         </div></li>
       </ol>
@@ -212,13 +287,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">4b</span> (عراقي وأردني) أو (ليبي وأردني)</div>
         <button class="neu-btn" data-reveal-steps="steps-c4b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال (عراقي وأردني) أو (ليبي وأردني)</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $4$ أردنيين و$8$ عراقيين و$5$ ليبيين و$3$ خليجيين، ونختار $2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ والعد بالتوافيق $C^n_r$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> داخل كل حالة «و» تعني الضرب، وبين الحالتين «أو» تعني الجمع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c4b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">حدثان متنافيان (الثنائي إما عراقي+أردني أو ليبي+أردني، لا يمكن الاثنان معاً)، فنجمع عدد طرق كل منهما</p>
+          <p class="calc-why"><b>لماذا؟</b> $8\times4=32$ و$5\times4=20$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( C^8_1C^4_1+C^5_1C^4_1=32+20=52 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نقسّم على العدد الكلي</p>
+          <p class="calc-why"><b>لماذا؟</b> $C^{20}_2=190$. ثم نقسم البسط والمقام على $2$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{52}{190} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{26}{95} \)</div></div>
         </div></li>
       </ol>
@@ -230,13 +313,22 @@
       <div class="example-head"><div class="example-title"><span class="qpart-badge">5</span> إيجاد $P(B)$ من حدثين منفصلين</div>
         <button class="neu-btn" data-reveal-steps="steps-c5">إظهار الحل</button></div>
       <div class="example-problem">$A,B$ حدثان منفصلان، $P(A)=0.3$، ونسبة احتمال وقوع أحدهما على الأقل $P(A\cup B)=0.7$. جد $P(B)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $P(B)$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $A$ و$B$ منفصلان، $P(A)=0.3$، $P(A\cup B)=0.7$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> للمنفصلين $P(A\cup B)=P(A)+P(B)$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> «وقوع أحدهما على الأقل» يعني الاتحاد. والحدثان منفصلان فلا تقاطع نطرحه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">لأن $A,B$ منفصلان (متنافيان)، نطبّق القانون 4: $P(A\cup B)=P(A)+P(B)$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع القيمتين المعلومتين في القانون.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( 0.7=0.3+P(B) \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">ننقل 0.3 (تتغيّر الإشارة)</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $0.3$ من الطرفين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P(B)=0.7-0.3=0.4 \)</div></div>
         </div></li>
       </ol>
@@ -247,6 +339,12 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">6</span> إذا كان المجموع زوجياً، ما نسبة احتمال كون كلا الرقمين فردياً؟</div>
         <button class="neu-btn" data-reveal-steps="steps-c6">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون الرقمان فرديين إذا كان مجموعهما زوجياً</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> رقمان من $1$ إلى $9$، ومجموعهما زوجي</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ بعد حصر النواتج بالشرط المعطى</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الشرط معلوم التحقق، فنستبعد كل النواتج التي تخالفه قبل الحساب.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row"><span class="outcome-chip pill-blue">فردي: 1,3,5,7,9 (×5)</span><span class="outcome-chip pill-green">زوجي: 2,4,6,8 (×4)</span></div>
         <span class="diagram-caption">المجموع يكون زوجياً فقط عندما يكون الرقمان من نفس النوع (فرديان معاً أو زوجيان معاً)</span>
@@ -254,14 +352,17 @@
       <ol class="steps hidden-steps" id="steps-c6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">المجموع يكون زوجياً فقط إذا كان الرقمان من نفس النوع (فردي+فردي أو زوجي+زوجي)؛ هذا هو فضاء العيّنة الجديد (المُقيَّد بالشرط المعطى)</p>
+          <p class="calc-why"><b>لماذا؟</b> فردي مع زوجي يعطي مجموعاً فردياً فنستبعده. و$C^5_2=10$ و$C^4_2=6$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n=C^5_2+C^4_2=10+6=16 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">من بين هذه الحالات الـ16، عدد الحالات التي يكون فيها الرقمان فرديين معاً</p>
+          <p class="calc-why"><b>لماذا؟</b> الأعداد الفردية خمسة ونختار منها اثنين.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( r=C^5_2=10 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض في $P(E)=r/n$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم البسط والمقام على $2$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{10}{16} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{5}{8} \)</div></div>
         </div></li>
       </ol>
@@ -272,24 +373,34 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">7</span> نسبة كون الأولى والثانية حمراوين والثالثة بيضاء</div>
         <button class="neu-btn" data-reveal-steps="steps-c7">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن تكون الأولى والثانية حمراوين والثالثة بيضاء</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $7$ كرات حمراء و$3$ بيضاء، والسحب واحدة بعد أخرى دون إرجاع</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> احتمال أحداث متتابعة: نضرب احتمالاتها</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الترتيب محدد في السؤال، فنحسب احتمال كل سحبة بحسب ما بقي في الوعاء.</p>
+      </div>
       <div class="diagram-card"><div class="container-scene">
         <div class="pw-row" id="q7Balls"></div>
       </div></div>
       <ol class="steps hidden-steps" id="steps-c7">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">احتمال الكرة الأولى حمراء من أصل 10</p>
+          <p class="calc-why"><b>لماذا؟</b> $7+3=10$ كرات.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_1=\dfrac{7}{10} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">دون إرجاع، تبقى 6 حمراء من أصل 9 كرات</p>
+          <p class="calc-why"><b>لماذا؟</b> $7-1=6$ و$10-1=9$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_2=\dfrac{6}{9} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">بعد سحب كرتين حمراوين، تبقى 8 كرات (منها 3 بيضاء كما هي)</p>
+          <p class="calc-why"><b>لماذا؟</b> $9-1=8$، والبيضاء لم تنقص.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( P_3=\dfrac{3}{8} \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نضرب احتمالات المراحل الثلاث المتتابعة</p>
+          <p class="calc-why"><b>لماذا؟</b> $7\times6\times3=126$ و$10\times9\times8=720$، ثم نقسم البسط والمقام على $18$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{7}{10}\times\dfrac{6}{9}\times\dfrac{3}{8} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{7}{40} \)</div></div>
         </div></li>
       </ol>
@@ -305,17 +416,26 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">8a</span> المجموع 6</div>
         <button class="neu-btn" data-reveal-steps="steps-c8a">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون المجموع $6$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجرا نرد ظهر عليهما عددان مختلفان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ بعد حصر النواتج بالشرط المعطى</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الشرط معلوم التحقق، فنستبعد الأزواج المتساوية قبل الحساب.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c8a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بما أن العددين مختلفان، فضاء العيّنة المُقيَّد يحوي $36-6=30$ زوجاً (نستبعد الأزواج المتساوية الستة)</p>
+          <p class="calc-why"><b>لماذا؟</b> الأزواج المتساوية ستة: من $(1,1)$ إلى $(6,6)$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( n=30 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">الأزواج المختلفة التي مجموعها 6: $(1,5),(5,1),(2,4),(4,2)$ — نستبعد $(3,3)$ لأنه متساوٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> نعد الأزواج التي مجموعها $6$ من الأزواج المختلفة فقط.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( r=4 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم البسط والمقام على $2$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{4}{30} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{2}{15} \)</div></div>
         </div></li>
       </ol>
@@ -325,13 +445,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">8b</span> أحد الوجهين يحمل العدد 1</div>
         <button class="neu-btn" data-reveal-steps="steps-c8b">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يظهر العدد $1$ على أحد الوجهين</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجرا نرد ظهر عليهما عددان مختلفان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ بعد حصر النواتج بالشرط المعطى</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> فضاء العيّنة هو نفسه في الفقرة (8a): $30$ زوجاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c8b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأزواج المختلفة التي تحوي 1: $(1,2),(2,1),(1,3),(3,1),(1,4),(4,1),(1,5),(5,1),(1,6),(6,1)$ — نستبعد $(1,1)$ لأنه متساوٍ</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $1$ على الأول مع خمسة أعداد، وعلى الثاني مع خمسة أعداد.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( r=10 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض من أصل 30</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم البسط والمقام على $10$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{10}{30} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{1}{3} \)</div></div>
         </div></li>
       </ol>
@@ -341,13 +469,21 @@
     <div class="qpart-card fade-up">
       <div class="example-head"><div class="example-title"><span class="qpart-badge">8c</span> المجموع 4 أو أقل</div>
         <button class="neu-btn" data-reveal-steps="steps-c8c">إظهار الحل</button></div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> احتمال أن يكون المجموع $4$ أو أقل</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> حجرا نرد ظهر عليهما عددان مختلفان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $P(E)=\frac{r}{n}$ بعد حصر النواتج بالشرط المعطى</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> فضاء العيّنة هو نفسه في الفقرة (8a): $30$ زوجاً.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-c8c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الأزواج المختلفة التي مجموعها 4 أو أقل: $(1,2)=3,(2,1)=3,(1,3)=4,(3,1)=4$ — نستبعد $(1,1)=2$ و$(2,2)=4$ لتساوي عدديهما</p>
+          <p class="calc-why"><b>لماذا؟</b> أصغر مجموع لعددين مختلفين هو $3$، فنبحث عن المجموعين $3$ و$4$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( r=4 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم البسط والمقام على $2$.</p>
           <div class="calc-flow"><div class="calc-line">\( P=\dfrac{4}{30} \)</div><div class="calc-arrow">↓</div><div class="calc-line calc-box">\( =\dfrac{2}{15} \)</div></div>
         </div></li>
       </ol>

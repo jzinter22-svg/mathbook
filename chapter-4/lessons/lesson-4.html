@@ -68,28 +68,34 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني $y=f(x)$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\dfrac{dy}{dx}=3x^2-10x$، يمر بـ $(1,3)$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نكامل الميل، ثم نعوض بالنقطة لإيجاد $c$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> ميل المماس هو المشتقة. والتكامل يعيدنا من المشتقة إلى الدالة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex20">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الميل = المشتقة الأولى</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة عند نقطة تساوي ميل المماس عندها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{dy}{dx}=3x^2-10x \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نعرف $y'$ ونريد $y$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكامل الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب في $dx$ ثم نضع رمز التكامل على الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int dy=\int(3x^2-10x)\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">تكامل الطرف الأيسر</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة التي مشتقتها $1$ بالنسبة إلى $y$ هي $y$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int dy = y \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكامل $3x^2$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $3$، فيختصر $3$ مع $3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 3x^2\,dx = 3\cdot\dfrac{x^{2+1}}{2+1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -98,6 +104,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل $-10x$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $2$: $-10\div2=-5$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int -10x\,dx = -10\cdot\dfrac{x^{1+1}}{1+1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -109,27 +116,32 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( y=x^3-5x^2+c \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذه عائلة منحنيات لها الميل نفسه، وواحد منها فقط يمر بالنقطة.</p>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نعوض بالنقطة $(1,3)$</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على المنحني فإحداثياها يحققان المعادلة: $x=1$ و$y=3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3=(1)^3-5(1)^2+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نحسب القوى: $(1)^3=1,\; 5(1)^2=5$</p>
+          <p class="calc-why"><b>لماذا؟</b> نحسب القوى قبل الضرب والطرح.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3=1-5+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نبسّط $1-5=-4$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع العددين المعلومين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3=-4+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">ننقل $-4$ ونحسب $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع $4$ إلى الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( c=3+4 \)</div>
             <div class="calc-arrow">↓</div>
@@ -140,6 +152,14 @@
           <p class="calc-note">نعوض $c=7$ في معادلة المنحني</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\[ y=x^3-5x^2+7 \]</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> هذا هو المنحني الوحيد المطلوب.</p>
+        </div></li>
+        <li class="step check"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> النقطة والميل</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=1:\; y=1-5+7=3 \)</div>
+            <div class="calc-line">\( y'=3x^2-10x \)</div>
           </div>
         </div></li>
       </ol>
@@ -160,16 +180,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني $y=f(x)$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f'(x)=6x^2-12x$، نهاية صغرى محلية قيمتها $6$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نكامل الميل، ثم $f'(x)=0$ عند النهايات، نفحص الإشارة، ثم نوجد $c$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الميل يعطي الدالة بالتكامل، والنهاية الصغرى تعطي نقطة معلومة نجد منها $c$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex21">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الميل، ونكامل الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> التكامل يعيدنا من المشتقة إلى الدالة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{dy}{dx}=6x^2-12x \;\Longrightarrow\; y=\displaystyle\int(6x^2-12x)\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكامل $6x^2$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $6\div3=2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 6x^2\,dx = 6\cdot\dfrac{x^{2+1}}{2+1}=6\cdot\dfrac{x^3}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -178,6 +201,7 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكامل $-12x$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $-12\div2=-6$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int -12x\,dx = -12\cdot\dfrac{x^{1+1}}{1+1}=-12\cdot\dfrac{x^2}{2} \)</div>
             <div class="calc-arrow">↓</div>
@@ -189,45 +213,54 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( y=2x^3-6x^2+c \quad\dots(1) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد هو $c$، ونحتاج إلى نقطة على المنحني.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">عند أي نهاية محلية $f'(x)=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> المماس عند النهاية أفقي فميله صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 6x^2-12x=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نخرج العامل المشترك $6x$</p>
+          <p class="calc-why"><b>لماذا؟</b> $6x$ موجود في الحدين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 6x(x-2)=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">خاصية حاصل الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العاملين صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 6x=0 \;\Longrightarrow\; x=0 \qquad\text{أو}\qquad x-2=0 \;\Longrightarrow\; x=2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نقطتان مرشحتان، ونريد الصغرى منهما.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نختبر عند $x=-1$ (قبل $0$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نختار عدداً سهلاً قبل $0$. وإشارة المشتقة تدل على الصعود أو النزول.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( f'(-1)=6(-1)(-1-2)=6(-1)(-3)=18>0 \;\text{(تتزايد)} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نختبر عند $x=1$ (بين $0$ و $2$)</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $1$ يقع بين النقطتين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( f'(1)=6(1)(1-2)=6(1)(-1)=-6<0 \;\text{(تتناقص)} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نختبر عند $x=3$ (بعد $2$)</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $3$ يقع بعد $2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( f'(3)=6(3)(3-2)=6(3)(1)=18>0 \;\text{(تتزايد)} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">تزايد→تناقص عند $0$ (عظمى)، تناقص→تزايد عند $2$ (صغرى)</p>
+          <p class="calc-why"><b>لماذا؟</b> النزول ثم الصعود يعني قاعاً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=0 \;\text{نهاية عظمى}\,,\quad x=2 \;\text{نهاية صغرى} \)</div>
           </div>
@@ -248,33 +281,39 @@
               <text x="240" y="156" direction="ltr" text-anchor="middle" font-size="12" font-family="Cairo,sans-serif" font-weight="700" fill="var(--text-primary)">صغرى</text>
             </svg>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> النهاية الصغرى عند $x=2$.</p>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">النقطة المطابقة للمعطى (النهاية الصغرى)</p>
+          <p class="calc-why"><b>لماذا؟</b> «قيمة النهاية» هي قيمة $y$، فيكون $y=6$ عند $x=2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (2,6) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note">نعوض في المعادلة (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على المنحني فإحداثياها يحققان المعادلة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 6=2(2)^3-6(2)^2+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">14</span><div class="step-body">
           <p class="calc-note">نحسب القوى: $2(2)^3=16,\; 6(2)^2=24$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2\times8=16$ و$6\times4=24$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 6=16-24+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">15</span><div class="step-body">
           <p class="calc-note">نبسّط $16-24=-8$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع العددين المعلومين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 6=-8+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">16</span><div class="step-body">
           <p class="calc-note">ننقل $-8$ ونحسب $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع $8$ إلى الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( c=6+8 \)</div>
             <div class="calc-arrow">↓</div>
@@ -283,6 +322,7 @@
         </div></li>
         <li class="step"><span class="step-dot">17</span><div class="step-body">
           <p class="calc-note">نعوض $c=14$ في المعادلة (1)</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع قيمة $c$ مكانها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\[ y=2x^3-6x^2+14 \]</div>
           </div>
@@ -305,16 +345,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني $y=f(x)$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f''(x)=6x$، يمر بـ $(-1,4)$ و $(1,8)$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل مزدوج يولّد $c_1,c_2$ — نحلهما كنظام معادلتين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> من المشتقة الثانية إلى الدالة نحتاج إلى تكاملين، وكل تكامل يضيف ثابتاً. والنقطتان تكفيان لإيجاد الثابتين.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex22">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكامل المشتقة الثانية مرة أولى</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المشتقة الثانية يعطي المشتقة الأولى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{dy}{dx}=\displaystyle\int 6x\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">قاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $6\div2=3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 6x\,dx = 6\cdot\dfrac{x^{1+1}}{1+1}=6\cdot\dfrac{x^2}{2} \)</div>
             <div class="calc-arrow">↓</div>
@@ -323,24 +366,28 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضيف $c_1$ (ثابت التكامل الأول)</p>
+          <p class="calc-why"><b>لماذا؟</b> لا نعرف قيمته الآن، ونسميه $c_1$ لأن ثابتاً آخر سيأتي بعده.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{dy}{dx}=3x^2+c_1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكامل مرة ثانية للوصول إلى $y$</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المشتقة الأولى يعطي الدالة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( y=\displaystyle\int(3x^2+c_1)\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل $3x^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $3\div3=1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int 3x^2\,dx=3\cdot\dfrac{x^3}{3}=x^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">تكامل الثابت $c_1$: يساوي $c_1x$</p>
+          <p class="calc-why"><b>لماذا؟</b> $c_1$ عدد ثابت، وتكامل العدد هو العدد مضروباً في $x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int c_1\,dx = c_1x \)</div>
           </div>
@@ -350,51 +397,61 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( y=x^3+c_1x+c_2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> مجهولان، ونحتاج إلى معادلتين.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نعوض بالنقطة $(-1,4)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $x=-1$ و$y=4$ يحققان المعادلة لأن النقطة على المنحني.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 4=(-1)^3+c_1(-1)+c_2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نحسب: $(-1)^3=-1,\; c_1(-1)=-c_1$</p>
+          <p class="calc-why"><b>لماذا؟</b> مكعب $-1$ هو $-1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 4=-1-c_1+c_2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نرتب المعادلة الأولى</p>
+          <p class="calc-why"><b>لماذا؟</b> ننقل الحدود: $4+1=5$، ثم نغيّر إشارات الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( c_1-c_2=-5 \quad\dots(1) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نعوض بالنقطة $(1,8)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $x=1$ و$y=8$ يحققان المعادلة أيضاً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 8=(1)^3+c_1(1)+c_2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">نحسب: $(1)^3=1,\; c_1(1)=c_1$</p>
+          <p class="calc-why"><b>لماذا؟</b> مكعب $1$ هو $1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 8=1+c_1+c_2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note">نرتب المعادلة الثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $1$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( c_1+c_2=7 \quad\dots(2) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">14</span><div class="step-body">
           <p class="calc-note">نجمع (1) و(2) لحذف $c_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-c_2$ و$+c_2$ يختصران.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (c_1-c_2)+(c_1+c_2)=-5+7 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">15</span><div class="step-body">
           <p class="calc-note">نبسّط الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> $c_1+c_1=2c_1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2c_1=2 \)</div>
           </div>
@@ -407,12 +464,14 @@
         </div></li>
         <li class="step"><span class="step-dot">17</span><div class="step-body">
           <p class="calc-note">نعوض $c_1=1$ في المعادلة (2)</p>
+          <p class="calc-why"><b>لماذا؟</b> نستعمل المعادلة الأبسط.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 1+c_2=7 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">18</span><div class="step-body">
           <p class="calc-note">نحل من أجل $c_2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $1$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( c_2=7-1=6 \)</div>
           </div>
@@ -421,6 +480,13 @@
           <p class="calc-note">نعوض $c_1=1,\,c_2=6$</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\[ y=x^3+x+6 \]</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">20</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض النقطتين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=-1:\; -1-1+6=4 \)</div>
+            <div class="calc-line">\( x=1:\; 1+1+6=8 \)</div>
           </div>
         </div></li>
       </ol>
@@ -458,6 +524,7 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الإزاحة $s$ عند $t=36$ ثانية</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $v(t)=\tfrac32\sqrt{t}+\tfrac{3}{\sqrt{t}}$، وعند $t=4$: $s=20\,m$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $s=\int v\,dt$، ثم نستخدم الشرط الابتدائي لإيجاد $c$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> السرعة مشتقة الإزاحة، والتكامل يعيدنا من السرعة إلى الإزاحة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex23">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
@@ -465,15 +532,18 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int\left(\tfrac{3}{2}\sqrt{t}+\tfrac{3}{\sqrt{t}}\right)dt \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نعرف $v$ ونريد $s$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحوّل الجذور إلى أسس كسرية</p>
+          <p class="calc-why"><b>لماذا؟</b> قاعدة التكامل مكتوبة للأسس. و$\frac{1}{\sqrt t}=t^{-1/2}$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int\!\left(\tfrac{3}{2}t^{\frac12}+3t^{-\frac12}\right)dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكامل الحد الأول بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$، ثم يختصر $\frac32$ مع $\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int \tfrac{3}{2}t^{\frac12}\,dt=\tfrac{3}{2}\cdot\dfrac{t^{\frac32}}{\frac32} \)</div>
             <div class="calc-arrow">↓</div>
@@ -482,6 +552,7 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكامل الحد الثاني</p>
+          <p class="calc-why"><b>لماذا؟</b> $-\frac12+1=\frac12$، والقسمة على $\frac12$ تساوي الضرب في $2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 3t^{-\frac12}\,dt=3\cdot\dfrac{t^{\frac12}}{\frac12}=3\times2\times t^{\frac12} \)</div>
             <div class="calc-arrow">↓</div>
@@ -493,27 +564,32 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=t^{\frac32}+6t^{\frac12}+c=\sqrt{t^3}+6\sqrt{t}+c \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد هو $c$.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوض بالشرط الابتدائي $t=4,\,s=20$</p>
+          <p class="calc-why"><b>لماذا؟</b> «بُعده بعد أربع ثوانٍ $20\,m$» تعني $s=20$ عندما $t=4$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 20=\sqrt{4^3}+6\sqrt{4}+c \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نبسّط $\sqrt{4^3}=\sqrt{64}$</p>
+          <p class="calc-why"><b>لماذا؟</b> $4^3=64$ وجذرها $8$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt{4^3}=\sqrt{64}=8 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نبسّط $6\sqrt{4}=6(2)$</p>
+          <p class="calc-why"><b>لماذا؟</b> جذر $4$ هو $2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 6\sqrt{4}=6(2)=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نعوض ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع الأعداد المعلومة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 20=8+12+c \)</div>
             <div class="calc-arrow">↓</div>
@@ -522,6 +598,7 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نحل من أجل $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $20$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( c=20-20=0 \)</div>
           </div>
@@ -531,15 +608,18 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\sqrt{t^3}+6\sqrt{t} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة تعطي الإزاحة في أي زمن.</p>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">نعوض $t=36$ (وليس $t=4$)</p>
+          <p class="calc-why"><b>لماذا؟</b> السؤال يطلب الإزاحة بعد $36$ ثانية.</p>
           <div class="calc-flow">
             <div class="calc-line">\( s=\sqrt{36^3}+6\sqrt{36} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note">نبسّط $\sqrt{36^3}=(\sqrt{36})^3=6^3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نحسب الجذر أولاً لأن الأعداد تبقى صغيرة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \sqrt{36^3}=(\sqrt{36})^3=6^3 \)</div>
             <div class="calc-arrow">↓</div>
@@ -578,16 +658,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الإزاحة الكلية $s$ حتى التوقف التام</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $a=-2\,km/min^2$، $v(0)=5\,km/min$، $s(0)=0$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $v=\int a\,dt$ ثم $s=\int v\,dt$؛ التوقف يعني $v=0$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعجيل مشتقة السرعة، والسرعة مشتقة الإزاحة. لذلك نكامل مرتين.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex24">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">التعجيل تباطؤي: $a=-2$، نكتب معادلة السرعة كتكامل له</p>
+          <p class="calc-why"><b>لماذا؟</b> التكامل يعيدنا من التعجيل إلى السرعة. والإشارة سالبة لأن السرعة تتناقص.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v=\displaystyle\int (-2)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">تكامل الثابت $-2$</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل العدد هو العدد مضروباً في $t$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int(-2)\,dt=-2t \)</div>
           </div>
@@ -597,21 +680,25 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v=-2t+c_1 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد نجده من السرعة الابتدائية.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">الشرط الابتدائي: السرعة عند $t=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> «الابتدائية» تعني عند $t=0$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v(0)=5 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض $t=0,\,v=5$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع القيمتين مكان $t$ و$v$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 5=-2(0)+c_1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نبسّط: $-2(0)=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> أي عدد مضروب في صفر يساوي صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 5=0+c_1 \)</div>
             <div class="calc-arrow">↓</div>
@@ -623,15 +710,18 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v=-2t+5 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة السرعة في أي لحظة.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نكتب معادلة الإزاحة كتكامل للسرعة</p>
+          <p class="calc-why"><b>لماذا؟</b> التكامل يعيدنا من السرعة إلى الإزاحة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=\displaystyle\int(-2t+5)\,dt \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نكامل $-2t$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $-2\div2=-1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int -2t\,dt=-2\cdot\dfrac{t^2}{2} \)</div>
             <div class="calc-arrow">↓</div>
@@ -640,18 +730,21 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نكامل الثابت $5$</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل العدد هو العدد مضروباً في $t$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int 5\,dt=5t \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نجمع الحدين ونضيف $c_2$ (ثابت ثانٍ مستقل)</p>
+          <p class="calc-why"><b>لماذا؟</b> هذا ثابت جديد لا علاقة له بـ $c_1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=-t^2+5t+c_2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">نعوّض $t=0,\,s=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقيس الإزاحة من لحظة لمس المدرج، فتكون صفراً عند $t=0$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 0=-(0)^2+5(0)+c_2 \)</div>
           </div>
@@ -669,9 +762,11 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( s=-t^2+5t \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة الإزاحة، وينقصنا زمن التوقف.</p>
         </div></li>
         <li class="step"><span class="step-dot">15</span><div class="step-body">
           <p class="calc-note">التوقف التام يعني $v=0$ (وليس $s=0$)</p>
+          <p class="calc-why"><b>لماذا؟</b> الطائرة تقف عندما تصبح سرعتها صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( v=0 \)</div>
           </div>
@@ -681,9 +776,11 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -2t+5=0 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة نجد منها زمن التوقف.</p>
         </div></li>
         <li class="step"><span class="step-dot">17</span><div class="step-body">
           <p class="calc-note">ننقل $5$ للطرف الآخر</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $5$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -2t=-5 \)</div>
           </div>
@@ -696,24 +793,28 @@
         </div></li>
         <li class="step"><span class="step-dot">19</span><div class="step-body">
           <p class="calc-note">نعوّض $t=\tfrac52$ في معادلة $s$ (الخطوة 14)</p>
+          <p class="calc-why"><b>لماذا؟</b> زمن التوقف نضعه في معادلة الإزاحة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( s=-\left(\tfrac52\right)^2+5\left(\tfrac52\right) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">20</span><div class="step-body">
           <p class="calc-note">نحسب $\left(\tfrac52\right)^2=\tfrac{25}{4}$</p>
+          <p class="calc-why"><b>لماذا؟</b> نربّع البسط والمقام.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -\left(\tfrac52\right)^2=\dfrac{-25}{4} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">21</span><div class="step-body">
           <p class="calc-note">نحسب $5\left(\tfrac52\right)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $5\times5=25$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 5\left(\tfrac52\right)=\dfrac{25}{2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">22</span><div class="step-body">
           <p class="calc-note">نوحّد المقامين ($4$ مضاعف $2$) ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{25}{2}=\frac{50}{4}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( s=\dfrac{-25}{4}+\dfrac{50}{4} \)</div>
             <div class="calc-arrow">↓</div>
@@ -722,6 +823,7 @@
         </div></li>
         <li class="step"><span class="step-dot">23</span><div class="step-body">
           <p class="calc-note">نحوّل للصيغة العشرية بوحدة $km$</p>
+          <p class="calc-why"><b>لماذا؟</b> $25\div4=6.25$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\[ s=\dfrac{25}{4}=6.25\,km \]</div>
           </div>
@@ -745,22 +847,58 @@
         <button class="neu-btn" data-reveal-steps="steps-t24-1">إظهار الحل</button>
       </div>
       <div class="example-problem">منحنٍ ميله عند أية نقطة من نقاطه يساوي $3x^2-6x-9$، وله نهاية عظمى محلية قيمتها $15$. جد معادلته.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني $y=f(x)$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الميل $3x^2-6x-9$، ونهاية عظمى محلية قيمتها $15$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> عند النهاية $y'=0$، ثم نكامل الميل ونعوّض النقطة لإيجاد $c$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> النهاية العظمى تعطي نقطة على المنحني، وهذه النقطة نجد منها ثابت التكامل.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t24-1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نوجد النقاط الحرجة بمساواة الميل بصفر</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 3x^2-6x-9=0 \Rightarrow x^2-2x-3=0 \Rightarrow (x-3)(x+1)=0 \Rightarrow x=3,\,x=-1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> المماس عند النهاية أفقي. ونقسم على $3$، ثم عددان ضربهما $-3$ ومجموعهما $-2$: هما $-3$ و$1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3x^2-6x-9=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( x^2-2x-3=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (x-3)(x+1)=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=3\;\text{ أو }\;x=-1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحدد أي نقطة تمثل نهاية عظمى عبر إشارة المشتقة الثانية</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y''=6x-6 \Rightarrow y''(-1)=-12<0\ (\text{عظمى})\,,\ y''(3)=12>0\ (\text{صغرى}) \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة الثانية السالبة تعني قمة، والموجبة تعني قاعاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y''=6x-6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y''(-1)=-12&lt;0\;\text{ عظمى} \)</div>
+            <div class="calc-line calc-box">\( y''(3)=12>0\;\text{ صغرى} \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة $15$ تخص $x=-1$، فالنقطة هي $(-1,15)$.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكامل الميل لإيجاد معادلة المنحني بدلالة $c$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=\int(3x^2-6x-9)\,dx=x^3-3x^2-9x+c \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> التكامل يعيدنا من الميل إلى الدالة: $3\div3=1$ و$-6\div2=-3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\int(3x^2-6x-9)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=x^3-3x^2-9x+c \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض $x=-1,\,y=15$ (النهاية العظمى) لإيجاد $c$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 15=(-1)^3-3(-1)^2-9(-1)+c=-1-3+9+c=5+c \Rightarrow c=10 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على المنحني فإحداثياها يحققان المعادلة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 15=(-1)^3-3(-1)^2-9(-1)+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 15=-1-3+9+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 15=5+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c=10 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ معادلة المنحني: $y=x^3-3x^2-9x+10$. ∎</div>
@@ -772,22 +910,51 @@
         <button class="neu-btn" data-reveal-steps="steps-t24-2">إظهار الحل</button>
       </div>
       <div class="example-problem">منحنٍ ميله عند أية نقطة من نقاطه يساوي $ax^2-6x+9$ حيث $a\in\mathbb{R}$، وله نقطة انقلاب هي $(-1,6)$. جد معادلته.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> الميل $ax^2-6x+9$، ونقطة انقلاب $(-1,6)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> عند الانقلاب $y''=0$، ثم نكامل الميل ونعوّض النقطة لإيجاد $c$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نقطة الانقلاب تعطي شرطين: $y''=0$ عندها نجد منه $a$، وإحداثياها نجد منهما $c$.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t24-2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نقطة الانقلاب تحقق $y''=0$؛ نشتق الميل $y'=ax^2-6x+9$ مرة أخرى</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $ax^2$ هي $2ax$ لأن $a$ ثابت.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( y''=2ax-6 \)</div></div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستعملها لأن الانقلاب يخص المشتقة الثانية.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض $x=-1$ (إحداثي $x$ لنقطة الانقلاب) ونساوي بصفر لإيجاد $a$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2a(-1)-6=0 \Rightarrow -2a=6 \Rightarrow a=-3 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نضع إحداثي $x$ لنقطة الانقلاب. ثم نجمع $6$ ونقسم على $-2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2a(-1)-6=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -2a=6 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=-3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكامل الميل (بعد تعويض $a=-3$) لإيجاد معادلة المنحني بدلالة $c$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=\int(-3x^2-6x+9)\,dx=-x^3-3x^2+9x+c \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> التكامل يعيدنا من الميل إلى الدالة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\int(-3x^2-6x+9)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=-x^3-3x^2+9x+c \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض نقطة الانقلاب $(-1,6)$ لإيجاد $c$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 6=-(-1)^3-3(-1)^2+9(-1)+c=1-3-9+c=-11+c \Rightarrow c=17 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $-(-1)^3=+1$. ثم نجمع $11$ إلى الطرفين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 6=-(-1)^3-3(-1)^2+9(-1)+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 6=1-3-9+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 6=-11+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c=17 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ معادلة المنحني: $y=-x^3-3x^2+9x+17$ (مع $a=-3$). ∎</div>
@@ -799,22 +966,59 @@
         <button class="neu-btn" data-reveal-steps="steps-t24-3">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة المنحني الذي المشتقة الثانية لمعادلته تساوي $12x-4$، والمستقيم $2x-y=6$ يمسه عند النقطة التي احداثيها $x$ تساوي $2$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y''=12x-4$، والمستقيم $2x-y=6$ مماس عند $x=2$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نكامل مرتين. والمماس والمنحني لهما عند نقطة التماس الميل نفسه والإحداثيات نفسها</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التكاملان يضيفان ثابتين. ونقطة التماس تعطي شرطين: الميل والموقع.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t24-3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكامل المشتقة الثانية لإيجاد الميل $y'$ بدلالة $c_1$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y'=\int(12x-4)\,dx=6x^2-4x+c_1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المشتقة الثانية يعطي الميل. و$12\div2=6$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\int(12x-4)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y'=6x^2-4x+c_1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">المستقيم $y=2x-6$ ميله $2$، وهو مماس عند $x=2$؛ إذن $y'(2)=2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 6(4)-4(2)+c_1=2 \Rightarrow 16+c_1=2 \Rightarrow c_1=-14 \)</div></div>
+          <p class="calc-note">ميل المستقيم المماس يساوي ميل المنحني عند $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> معامل $x$ في الصورة $y=mx+b$ هو الميل.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2x-y=6 \Rightarrow y=2x-6 \Rightarrow \text{الميل}=2 \)</div>
+            <div class="calc-line">\( y'(2)=2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 6(4)-4(2)+c_1=2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 16+c_1=2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c_1=-14 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكامل الميل $y'=6x^2-4x-14$ لإيجاد معادلة المنحني بدلالة $c_2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=\int(6x^2-4x-14)\,dx=2x^3-2x^2-14x+c_2 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> تكامل الميل يعطي الدالة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\int(6x^2-4x-14)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=2x^3-2x^2-14x+c_2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نقطة التماس تنتمي أيضاً للمستقيم: عند $x=2$، $y=2(2)-6=-2$؛ نعوّض لإيجاد $c_2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( -2=2(8)-2(4)-14(2)+c_2=16-8-28+c_2=-20+c_2 \Rightarrow c_2=18 \)</div></div>
+          <p class="calc-note">نجد نقطة التماس من المستقيم ونعوّضها في معادلة المنحني</p>
+          <p class="calc-why"><b>لماذا؟</b> نقطة التماس مشتركة بين المستقيم والمنحني.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=2(2)-6=-2 \Rightarrow (2,-2) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -2=2(8)-2(4)-14(2)+c_2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -2=16-8-28+c_2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -2=-20+c_2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c_2=18 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ معادلة المنحني: $y=2x^3-2x^2-14x+18$. ∎</div>
@@ -826,14 +1030,36 @@
         <button class="neu-btn" data-reveal-steps="steps-t24-4">إظهار الحل</button>
       </div>
       <div class="example-problem">جد معادلة المنحني الذي المشتقة الأولى لمعادلته تساوي $\dfrac{-2}{x^2}$، ويمر بالنقطة $(1,3)$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> معادلة المنحني</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $y'=\frac{-2}{x^2}$، ويمر بالنقطة $(1,3)$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int x^n\,dx=\frac{x^{n+1}}{n+1}+c$، ثم نعوّض النقطة لإيجاد $c$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التكامل يعيدنا من المشتقة إلى الدالة، والنقطة تحدد الثابت.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t24-4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب المشتقة بصيغة أس سالب ونكاملها</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( y=\int(-2x^{-2})\,dx=-2\cdot\dfrac{x^{-1}}{-1}+c=\dfrac{2}{x}+c \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{1}{x^2}=x^{-2}$، و$-2+1=-1$. والسالب على السالب موجب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\int -2x^{-2}\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( y=-2\cdot\frac{x^{-1}}{-1}+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( y=2x^{-1}+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=\frac{2}{x}+c \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض النقطة $(1,3)$ لإيجاد $c$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 3=\dfrac{2}{1}+c=2+c \Rightarrow c=1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على المنحني فإحداثياها يحققان المعادلة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3=\frac{2}{1}+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3=2+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( c=1 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ معادلة المنحني: $y=\dfrac{2}{x}+1$. ∎</div>
@@ -845,18 +1071,43 @@
         <button class="neu-btn" data-reveal-steps="steps-t24-5">إظهار الحل</button>
       </div>
       <div class="example-problem">تحرك جسم بسرعة منتظمة قدرها $(12t^2+2t-1)\,m/sec$. احسب إزاحته بعد مرور $5\,sec$ من بدء الحركة.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> الإزاحة بعد $5\,sec$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> السرعة $v=12t^2+2t-1$، والحركة تبدأ من $s=0$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $s=\int v\,dt$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> السرعة مشتقة الإزاحة، والتكامل يعيدنا إلى الإزاحة.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t24-5">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">الإزاحة = تكامل السرعة؛ نفرض $s=0$ عند بدء الحركة ($t=0$)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( s(t)=\int(12t^2+2t-1)\,dt=4t^3+t^2-t+c \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $12\div3=4$ و$2\div2=1$، وتكامل $-1$ هو $-t$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( s=\int(12t^2+2t-1)\,dt \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( s=4t^3+t^2-t+c \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض $t=0,\,s=0$ فنجد $c=0$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( s(t)=4t^3+t^2-t \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الإزاحة تُقاس من نقطة البدء، فتكون صفراً عند $t=0$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 0=0+0-0+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( c=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( s=4t^3+t^2-t \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض $t=5$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( s(5)=4(125)+25-5=500+25-5=520 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $5^3=125$ و$5^2=25$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( s(5)=4(125)+25-5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( s(5)=500+25-5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( s(5)=520\,m \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ الإزاحة بعد $5\,sec$: $s=520\,m$. ∎</div>
@@ -868,30 +1119,65 @@
         <button class="neu-btn" data-reveal-steps="steps-t24-6">إظهار الحل</button>
       </div>
       <div class="example-problem">جسم يتحرك على خط مستقيم بتعجيل ثابت قدره $16\,m/sec^2$، وكان بعده عن نقطة بدء الحركة يساوي $180\,m$ بعد مرور $6\,sec$، والسرعة عندها كانت تساوي $96\,m/sec$. أحسب: (1) السرعة عندما $t=3\,sec$. (2) الإزاحة عندما $t=10\,sec$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> السرعة عند $t=3$، والإزاحة عند $t=10$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> التعجيل $a=16$، وعند $t=6$: $s=180$ و$v=96$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $v=\int a\,dt$ ثم $s=\int v\,dt$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التعجيل مشتقة السرعة والسرعة مشتقة الإزاحة، فنكامل مرتين ونجد الثابتين من الشرطين المعطيين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t24-6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكامل التعجيل الثابت لإيجاد معادلة السرعة بدلالة $v_0$</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل العدد هو العدد مضروباً في $t$. وثابت التكامل هنا هو السرعة الابتدائية $v_0$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( v(t)=\int 16\,dt=16t+v_0 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض $v(6)=96$ لإيجاد $v_0$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 16(6)+v_0=96 \Rightarrow 96+v_0=96 \Rightarrow v_0=0 \Rightarrow v(t)=16t \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الشرط المعطى: السرعة $96$ عندما $t=6$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 16(6)+v_0=96 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 96+v_0=96 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( v_0=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( v(t)=16t \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معادلة السرعة في أي لحظة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">(1) نعوّض $t=3$ لإيجاد السرعة</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $3$ مكان $t$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( v(3)=16(3)=48\,m/sec \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكامل السرعة لإيجاد معادلة الإزاحة بدلالة $s_0$</p>
+          <p class="calc-why"><b>لماذا؟</b> $16\div2=8$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">\( s(t)=\int 16t\,dt=8t^2+s_0 \)</div></div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض $s(6)=180$ لإيجاد $s_0$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 8(36)+s_0=180 \Rightarrow 288+s_0=180 \Rightarrow s_0=-108 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الشرط المعطى: الإزاحة $180$ عندما $t=6$، و$6^2=36$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 8(36)+s_0=180 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 288+s_0=180 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( s_0=-108 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( s(t)=8t^2-108 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">(2) نعوّض $t=10$ لإيجاد الإزاحة</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( s(10)=8(100)-108=800-108=692\,m \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نضع $10$ مكان $t$، و$10^2=100$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( s(10)=8(100)-108 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( s(10)=800-108 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( s(10)=692\,m \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ (1) السرعة عند $t=3\,sec$: $v=48\,m/sec$. (2) الإزاحة عند $t=10\,sec$: $s=692\,m$. ∎</div>

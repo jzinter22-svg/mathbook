@@ -64,16 +64,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{1}^{2}2x\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=2x,\; [1,2]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف 4-3 · قاعدة الأس</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التكامل المحدد هو الفرق بين قيمتي الدالة المقابلة عند الحدين. لذلك نجد $F$ أولاً ثم نعوّض ونطرح.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex25">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج المعامل الثابت خارج التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت المضروب لا يؤثر في التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int 2x\,dx = 2\int x\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">قاعدة الأس على $x$ ($n=1$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int x\,dx = \dfrac{x^{1+1}}{1+1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -82,20 +85,24 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب في المعامل 2 (يُلغي المقام)</p>
+          <p class="calc-why"><b>لماذا؟</b> $2$ في البسط و$2$ في المقام يختصران.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2\times\dfrac{x^2}{2} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( F(x)=x^2 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا الدالة المقابلة.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكتب صيغة القوس المربع بالحدّين</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز $[\;]_1^2$ يعني: قيمة الدالة عند $2$ ناقص قيمتها عند $1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{1}^{2}2x\,dx=\Big[x^2\Big]_1^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض الحدّ الأعلى $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نبدأ بالحد الأعلى لأنه المطروح منه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(2)=2^2=4 \)</div>
           </div>
@@ -108,6 +115,7 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نطرح: $F(2)-F(1)$</p>
+          <p class="calc-why"><b>لماذا؟</b> التعريف: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(2)-F(1)=4-1 \)</div>
             <div class="calc-arrow">↓</div>
@@ -116,9 +124,11 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">تحقّق: $c$ يُلغى دائماً بالطرح</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت يظهر مرتين بإشارتين مختلفتين فيختفي.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \Big[x^2+c\Big]_1^2=(4+c)-(1+c)=3 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> لذلك لا نكتب $c$ في التكامل المحدد.</p>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -138,10 +148,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{0}^{3}(3x^2+2x)\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=3x^2+2x,\; [0,3]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف 4-3 · قاعدة الأس حداً حداً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> التكامل المحدد هو الفرق بين قيمتي الدالة المقابلة عند الحدين.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex26">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكامل الحدّ الأول $3x^2$ ($n=2$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $3$، فيختصر مع المعامل.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 3x^2\,dx = 3\times\dfrac{x^{2+1}}{2+1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -150,6 +162,7 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكامل الحدّ الثاني $2x$ ($n=1$)</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $2$، فيختصر مع المعامل.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int 2x\,dx = 2\times\dfrac{x^{1+1}}{1+1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -158,18 +171,21 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نجمع تكاملي الحدّين</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المجموع يساوي مجموع التكاملين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(x)=x^3+x^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">صيغة القوس المربع بالحدّين $0,3$</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز يعني: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{0}^{3}(3x^2+2x)\,dx=\Big[x^3+x^2\Big]_0^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض الحدّ الأعلى $x=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> $3^3=27$ و$3^2=9$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(3)=3^3+3^2 \)</div>
             <div class="calc-arrow">↓</div>
@@ -178,12 +194,14 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض الحدّ الأدنى $x=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> نكتب هذه الخطوة حتى لو كان الناتج صفراً، ففي أسئلة أخرى لا يكون صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(0)=0^3+0^2=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نطرح: $F(3)-F(0)$</p>
+          <p class="calc-why"><b>لماذا؟</b> التعريف: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(3)-F(0)=36-0=36 \)</div>
           </div>
@@ -206,16 +224,20 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{1}^{3}(2x-3)(x^2-3x-6)^2\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $(2x-3)(x^2-3x-6)^2,\; [1,3]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> قاعدة القوس ومشتقته ثم تعريف 4-3</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $(2x-3)$ هي مشتقة ما داخل القوس، فنعامل القوس كأنه متغير واحد.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex27">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نشتق داخل القوس $x^2-3x-6$</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة لا تصح إلا إذا وُجدت مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(x^2-3x-6)=2x-3 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الشرط متحقق.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">مشتقة القوس تطابق العامل الخارجي: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $2+1=3$. والمشتقة جزء من القاعدة فلا تظهر في الناتج.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{(x^2-3x-6)^{2+1}}{2+1} \)</div>
             <div class="calc-arrow">↓</div>
@@ -224,18 +246,21 @@
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">صيغة القوس المربع بالحدّين $1,3$</p>
+          <p class="calc-why"><b>لماذا؟</b> الرمز يعني: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \left[\dfrac{(x^2-3x-6)^3}{3}\right]_1^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض $x=3$ داخل القوس أولاً</p>
+          <p class="calc-why"><b>لماذا؟</b> حساب ما داخل القوس أولاً يجعل الأعداد صغيرة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3^2-3(3)-6=9-9-6=-6 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نرفع للأس 3 ونقسم على 3</p>
+          <p class="calc-why"><b>لماذا؟</b> مكعب العدد السالب سالب: $6\times6\times6=216$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (-6)^3=-216 \)</div>
             <div class="calc-arrow">↓</div>
@@ -244,12 +269,14 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض $x=1$ داخل القوس</p>
+          <p class="calc-why"><b>لماذا؟</b> نكرر العمل نفسه مع الحد الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 1^2-3(1)-6=1-3-6=-8 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نرفع للأس 3 ونقسم على 3</p>
+          <p class="calc-why"><b>لماذا؟</b> $8\times8\times8=512$، والإشارة سالبة.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (-8)^3=-512 \)</div>
             <div class="calc-arrow">↓</div>
@@ -258,6 +285,7 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطرح: طرح السالب = جمع</p>
+          <p class="calc-why"><b>لماذا؟</b> المقام واحد فنطرح البسطين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{-216}{3}-\dfrac{-512}{3}=\dfrac{-216}{3}+\dfrac{512}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -282,10 +310,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{2}^{3}\dfrac{x^3-1}{x-1}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\dfrac{x^3-1}{x-1},\; [2,3]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> فرق مكعبين $a^3-b^3=(a-b)(a^2+ab+b^2)$ ثم تعريف 4-3</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نكامل القسمة مباشرة. فرق المكعبين يُظهر المقام في البسط فيختصر.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex28">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحلّل البسط بفرق مكعبين ($a=x,b=1$)</p>
+          <p class="calc-why"><b>لماذا؟</b> القانون $a^3-b^3=(a-b)(a^2+ab+b^2)$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^3-1=(x-1)(x^2+x+1) \)</div>
           </div>
@@ -295,27 +325,33 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^3-1}{x-1}=\dfrac{(x-1)(x^2+x+1)}{x-1} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام ظهر عاملاً في البسط.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نختصر $(x-1)$ (آمن: $x=1\notin[2,3]$)</p>
+          <p class="calc-why"><b>لماذا؟</b> الاختصار مسموح إذا كان المقام لا يساوي صفراً، وهذا صحيح في الفترة $[2,3]$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(x-1)(x^2+x+1)}{x-1}=x^2+x+1 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقيت كثيرة حدود.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نستبدل الدالة داخل التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالتان متساويتان على الفترة، فتكاملهما واحد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{2}^{3}\frac{x^3-1}{x-1}\,dx=\int_{2}^{3}(x^2+x+1)\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل حداً حداً بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{2}^{3}(x^2+x+1)\,dx=\left[\dfrac{x^3}{3}+\dfrac{x^2}{2}+x\right]_2^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض الحدّ الأعلى $x=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> $27\div3=9$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(3)=\dfrac{3^3}{3}+\dfrac{3^2}{2}+3 \)</div>
             <div class="calc-arrow">↓</div>
@@ -324,6 +360,7 @@
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نوحّد المقامات (مقام 2) ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $9=\frac{18}{2}$ و$3=\frac62$. ثم $18+9+6=33$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(3)=\dfrac{18}{2}+\dfrac92+\dfrac62 \)</div>
             <div class="calc-arrow">↓</div>
@@ -332,6 +369,7 @@
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نعوّض الحدّ الأدنى $x=2$</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^3=8$ و$4\div2=2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(2)=\dfrac{2^3}{3}+\dfrac{2^2}{2}+2 \)</div>
             <div class="calc-arrow">↓</div>
@@ -340,6 +378,7 @@
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نوحّد المقامات (مقام 3) ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> $2+2=4=\frac{12}{3}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F(2)=\dfrac83+\dfrac{12}{3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -348,12 +387,14 @@
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نطرح: $F(3)-F(2)$</p>
+          <p class="calc-why"><b>لماذا؟</b> التعريف: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(3)-F(2)=\dfrac{33}{2}-\dfrac{20}{3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نوحّد المقامات (م.م.أ$=6$) ونطرح</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب الكسر الأول في $\frac33$ والثاني في $\frac22$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{33}{2}-\dfrac{20}{3}=\dfrac{99}{6}-\dfrac{40}{6} \)</div>
             <div class="calc-arrow">↓</div>
@@ -378,16 +419,19 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $a$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x+4,\; [2,a],\;$ والتكامل$=14$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تعريف 4-3 ثم حل معادلة تربيعية بالتحليل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> نكامل كالمعتاد مع بقاء $a$ مجهولاً، فنحصل على معادلة نحلها.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex29">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكامل $f(x)=x+4$ ونساوي التكامل بـ14</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل $x$ هو $\frac{x^2}{2}$، وتكامل $4$ هو $4x$. والسؤال يعطي قيمة التكامل $14$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \left[\dfrac{x^2}{2}+4x\right]_2^a=14 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض الحدّ الأعلى $x=a$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $a$ مكان $x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F(a)=\dfrac{a^2}{2}+4a \)</div>
           </div>
@@ -400,12 +444,15 @@
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نطرح ونساوي بـ14: $F(a)-F(2)=14$</p>
+          <p class="calc-why"><b>لماذا؟</b> التعريف: قيمة الأعلى ناقص قيمة الأدنى.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \left(\dfrac{a^2}{2}+4a\right)-10=14 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت معادلة في $a$ وحده.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">ننقل $-10$ ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع $10$ إلى الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{a^2}{2}+4a=14+10 \)</div>
             <div class="calc-arrow">↓</div>
@@ -414,32 +461,44 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نضرب الطرفين في 2 (لإزالة المقام)</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في المقام يحذفه: $\frac{a^2}{2}\times2=a^2$ و$4a\times2=8a$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a^2+8a=48 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">ننقل 48 ونرتب المعادلة $=0$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $48$ من الطرفين، لأن التحليل يحتاج إلى صفر في أحد الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a^2+8a-48=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نحلل: ضرب$=-48$، جمع$=8$ ⇒ $12,-4$</p>
+          <p class="calc-why"><b>لماذا؟</b> العددان $12$ و$-4$: ضربهما $-48$ ومجموعهما $8$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (a+12)(a-4)=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">خاصية الضرب الصفري</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر فأحد العاملين صفر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a+12=0 \quad\text{أو}\quad a-4=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نحل كل معادلة</p>
+          <p class="calc-why"><b>لماذا؟</b> $a$ حد للتكامل فيمكن أن يكون سالباً، فنقبل القيمتين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a=-12 \quad\text{أو}\quad a=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض القيمتين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a=4:\; \left(\tfrac{16}{2}+16\right)-10=14 \)</div>
+            <div class="calc-line">\( a=-12:\; \left(\tfrac{144}{2}-48\right)-10=14 \)</div>
           </div>
         </div></li>
       </ol>
@@ -523,28 +582,34 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن المجموع $=0$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f$ مستمرة على $[2,6]$؛ فترات $[2,3],[3,6],[6,2]$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الخاصية ④ (تجزئة) + الخاصية ③ (عكس الحدّين)</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نعرف الدالة نفسها، لذلك نستعمل خواص التكامل المحدد فقط.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex30">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نجمع أول تكاملين بخاصية ④</p>
+          <p class="calc-why"><b>لماذا؟</b> الفترة الأولى تنتهي عند $3$ والثانية تبدأ عند $3$، فنجمعهما في فترة واحدة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{2}^{3}f(x)\,dx+\int_{3}^{6}f(x)\,dx=\int_{2}^{6}f(x)\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نطبّق خاصية ③ على التكامل الثالث</p>
+          <p class="calc-why"><b>لماذا؟</b> تبديل الحدين يغيّر إشارة التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{6}^{2}f(x)\,dx=-\int_{2}^{6}f(x)\,dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار الحدان $2$ و$6$ كما في الخطوة 1.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نستبدل في المجموع الأصلي</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع نتيجتي الخطوتين في المجموع.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{2}^{3}f+\int_{3}^{6}f+\int_{6}^{2}f=\int_{2}^{6}f+\left[-\int_{2}^{6}f\right] \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">مقدار مطروح من نفسه = صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> المقدار ناقص نفسه يساوي صفراً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{2}^{6}f-\int_{2}^{6}f=0 \)</div>
           </div>
@@ -567,10 +632,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{-1}^{7}[4+3f(x)]\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\displaystyle\int_{-1}^{7}f(x)\,dx=8$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الخاصية ⑦ (مجموع) + الخاصية ① (ثابت خارج التكامل)</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نعرف الدالة، لكننا نعرف قيمة تكاملها. الخواص تفصل هذه القيمة وحدها.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex31">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفصل التكامل بالخاصية ⑦</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المجموع يساوي مجموع التكاملين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int_{-1}^{7}[4+3f(x)]\,dx \)</div>
             <div class="calc-arrow">↓</div>
@@ -579,18 +646,22 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نُخرج المعامل الثابت 3 (الخاصية ①)</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت المضروب يخرج أمام التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{-1}^{7}3f(x)\,dx=3\int_{-1}^{7}f(x)\,dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ظهر التكامل الذي نعرف قيمته.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكتب صيغة القوس المربع للتكامل الأول</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل العدد $4$ هو $4x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{-1}^{7}4\,dx=\Big[4x\Big]_{-1}^{7} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض بالحدّين $x=7$ ثم $x=-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> قيمة الأعلى ناقص قيمة الأدنى، والحد الأدنى سالب.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 4(7)-4(-1) \)</div>
             <div class="calc-arrow">↓</div>
@@ -607,6 +678,7 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض بالقيمة المعطاة $\int_{-1}^{7}f(x)\,dx=8$</p>
+          <p class="calc-why"><b>لماذا؟</b> القيمة معطاة في السؤال فنضعها مكان التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3\displaystyle\int_{-1}^{7}f(x)\,dx=3\times8=24 \)</div>
           </div>
@@ -635,10 +707,12 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\displaystyle\int_{1}^{5}g(x)\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\displaystyle\int_{1}^{5}f(x)\,dx=-4$، $\int_{1}^{5}[3f(x)+2g(x)]\,dx=6$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> الخاصيتان ⑦ و① ثم حل معادلة خطية</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الخواص تحوّل المعطيات إلى معادلة فيها مجهول واحد هو تكامل $g$.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex32">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نفصل التكامل بالخاصيتين ⑦ و①</p>
+          <p class="calc-why"><b>لماذا؟</b> تكامل المجموع يساوي مجموع التكاملين، والثابت يخرج أمام التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \displaystyle\int_{1}^{5}[3f(x)+2g(x)]\,dx \)</div>
             <div class="calc-arrow">↓</div>
@@ -647,15 +721,18 @@
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نساوي بالقيمة المعطاة $6$</p>
+          <p class="calc-why"><b>لماذا؟</b> المقداران يساويان التكامل نفسه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3\displaystyle\int_{1}^{5}f(x)\,dx+2\int_{1}^{5}g(x)\,dx=6 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض بالقيمة المعلومة $\int_{1}^{5}f(x)\,dx=-4$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع القيمة المعطاة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3(-4)+2\displaystyle\int_{1}^{5}g(x)\,dx=6 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحسب $3\times(-4)$</p>
@@ -667,6 +744,7 @@
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">ننقل $-12$ ونجمع</p>
+          <p class="calc-why"><b>لماذا؟</b> نجمع $12$ إلى الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2\displaystyle\int_{1}^{5}g(x)\,dx=6+12 \)</div>
             <div class="calc-arrow">↓</div>
@@ -675,6 +753,7 @@
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نقسم الطرفين على 2</p>
+          <p class="calc-why"><b>لماذا؟</b> معامل المجهول $2$ فنقسم عليه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int_{1}^{5}g(x)\,dx=\dfrac{18}{2}=9 \)</div>
           </div>
@@ -700,14 +779,43 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-1a">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_0^4 x\sqrt{x^2+9}\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_0^4 x\sqrt{x^2+9}\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر $x^2+9$ مضروب في $x$، والحدان $0$ و$4$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$ ثم التعويض بالحدين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $x$ نصف مشتقة ما داخل الجذر، فينقصه العدد $2$ فقط.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-1a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مشتقة الداخل $x^2+9$ هي $2x$؛ الموجود $x$، فنضرب داخلاً بـ$2$ ونقسم خارجاً على $2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int x(x^2+9)^{1/2}dx=\dfrac12\int 2x(x^2+9)^{1/2}dx=\dfrac12\cdot\dfrac{(x^2+9)^{3/2}}{3/2}=\dfrac13(x^2+9)^{3/2} \)</div></div>
+          <p class="calc-note">نكتب الجذر أساً ونكمل المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $x^2+9$ هي $2x$. نضرب في $2$ داخل التكامل وفي $\frac12$ خارجه فلا تتغير القيمة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_0^4 x(x^2+9)^{1/2}\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac12\int_0^4 2x(x^2+9)^{1/2}\,dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين $0,4$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac13\left[(16+9)^{3/2}-9^{3/2}\right]=\dfrac13[25^{3/2}-9^{3/2}]=\dfrac13[125-27]=\dfrac{98}{3} \)</div></div>
+          <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$، و$\frac12\times\frac23=\frac13$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac12\left[\frac{(x^2+9)^{3/2}}{3/2}\right]_0^4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac13\left[(x^2+9)^{3/2}\right]_0^4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $4^2+9=25$ و$0+9=9$. والأس $\frac32$ يعني: الجذر ثم التكعيب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac13\left[25^{3/2}-9^{3/2}\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac13\left[5^3-3^3\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac13\left[125-27\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{98}{3} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\displaystyle\int_0^4 x\sqrt{x^2+9}\,dx=\dfrac{98}{3}$. ∎</div>
@@ -719,14 +827,41 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-1b">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_0^1 \dfrac{3x^2+4}{(x^3+4x+1)^2}\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_0^1 \frac{3x^2+4}{(x^3+4x+1)^2}\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> قوس مربع في المقام، والحدان $0$ و$1$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$ ثم التعويض بالحدين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> البسط هو مشتقة القوس الذي في المقام.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-1b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مشتقة $x^3+4x+1$ هي $3x^2+4$ — تطابق تام مع البسط</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int (3x^2+4)(x^3+4x+1)^{-2}dx=\dfrac{(x^3+4x+1)^{-1}}{-1}=\dfrac{-1}{x^3+4x+1} \)</div></div>
+          <p class="calc-note">ننقل القوس إلى البسط ونتحقق من المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> نقل القوة من المقام يغيّر إشارة الأس.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac{d}{dx}(x^3+4x+1)=3x^2+4 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \int_0^1 (3x^2+4)(x^3+4x+1)^{-2}\,dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين $0,1$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac{-1}{1+4+1}-\left(\dfrac{-1}{0+0+1}\right)=-\dfrac16+1=\dfrac56 \)</div></div>
+          <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $-2+1=-1$. والأس السالب يعيد القوس إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \left[\frac{(x^3+4x+1)^{-1}}{-1}\right]_0^1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \left[\frac{-1}{x^3+4x+1}\right]_0^1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $1$: $1+4+1=6$. وعند $0$: القوس يساوي $1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac{-1}{6}-\left(\frac{-1}{1}\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -\frac16+1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac56 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\displaystyle\int_0^1 \dfrac{3x^2+4}{(x^3+4x+1)^2}\,dx=\dfrac56$. ∎</div>
@@ -738,14 +873,50 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-1c">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_8^{125} \dfrac{\sqrt{\sqrt[3]{x}-1}}{\sqrt[3]{x^2}}\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة التكامل من $8$ إلى $125$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذور تربيعية وتكعيبية، والحدان $8$ و$125$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$ ثم التعويض بالحدين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مشتقة $\sqrt[3]{x}-1$ تحتوي على $x^{-2/3}$، وهذا هو المقام نفسه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-1c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب الجذور بصيغة أسس: $\sqrt[3]{x^2}=x^{2/3}$، ومشتقة $x^{1/3}-1$ هي $\tfrac13x^{-2/3}$؛ الموجود $x^{-2/3}$، فنضرب داخلاً بـ$3$ ونقسم خارجاً على $3$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int (x^{1/3}-1)^{1/2}x^{-2/3}dx=3\int(x^{1/3}-1)^{1/2}\left(\tfrac13x^{-2/3}\right)dx=3\cdot\dfrac{(x^{1/3}-1)^{3/2}}{3/2}=2(x^{1/3}-1)^{3/2} \)</div></div>
+          <p class="calc-note">نحوّل الجذور إلى أسس</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التكعيبي هو الأس $\frac13$. ونقل $x^{2/3}$ إلى البسط يغيّر إشارة أسه.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \int_8^{125}(x^{1/3}-1)^{1/2}\,x^{-2/3}\,dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين: عند $x=125$، $\sqrt[3]{125}=5$؛ وعند $x=8$، $\sqrt[3]{8}=2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2\left[(5-1)^{3/2}-(2-1)^{3/2}\right]=2[4^{3/2}-1^{3/2}]=2[8-1]=14 \)</div></div>
+          <p class="calc-note">نكمل المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة $\frac13x^{-2/3}$، فنضرب في $\frac13$ داخل التكامل وفي $3$ خارجه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac{d}{dx}(x^{1/3}-1)=\frac13x^{-2/3} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 3\int_8^{125}(x^{1/3}-1)^{1/2}\left(\tfrac13x^{-2/3}\right)dx \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$، و$3\times\frac23=2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3\left[\frac{(x^{1/3}-1)^{3/2}}{3/2}\right]_8^{125} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 2\left[(\sqrt[3]{x}-1)^{3/2}\right]_8^{125} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt[3]{125}=5$ و$\sqrt[3]{8}=2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2\left[(5-1)^{3/2}-(2-1)^{3/2}\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2\left[4^{3/2}-1\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2\left[8-1\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 14 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\displaystyle\int_8^{125} \dfrac{\sqrt{\sqrt[3]{x}-1}}{\sqrt[3]{x^2}}\,dx=14$. ∎</div>
@@ -757,18 +928,50 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-1d">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_1^{\sqrt{57}} \sqrt[3]{x^5+7x^3}\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_1^{\sqrt{57}}\sqrt[3]{x^5+7x^3}\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر تكعيبي لحدين، والحدان $1$ و$\sqrt{57}$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> نُخرج عاملاً من تحت الجذر، ثم $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إخراج $x$ من تحت الجذر يعطينا جزءاً من مشتقة ما بقي داخله.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-1d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نُخرج $x^3$ عاملاً مشتركاً تحت الجذر التكعيبي</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \sqrt[3]{x^5+7x^3}=\sqrt[3]{x^3(x^2+7)}=x\sqrt[3]{x^2+7}=x(x^2+7)^{1/3} \)</div></div>
+          <p class="calc-note">نُخرج $x^3$ من تحت الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $x^5=x^3\cdot x^2$، و$\sqrt[3]{x^3}=x$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[3]{x^5+7x^3}=\sqrt[3]{x^3(x^2+7)} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x(x^2+7)^{1/3} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">مشتقة $x^2+7$ هي $2x$؛ الموجود $x$، فنضرب داخلاً بـ$2$ ونقسم خارجاً على $2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac12\int 2x(x^2+7)^{1/3}dx=\dfrac12\cdot\dfrac{(x^2+7)^{4/3}}{4/3}=\dfrac38(x^2+7)^{4/3} \)</div></div>
+          <p class="calc-note">نكمل المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $x^2+7$ هي $2x$، فنضرب في $2$ داخل التكامل وفي $\frac12$ خارجه.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \frac12\int_1^{\sqrt{57}}2x(x^2+7)^{1/3}\,dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين: عند $x=\sqrt{57}$، $x^2+7=64$؛ وعند $x=1$، $x^2+7=8$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac38\left[64^{4/3}-8^{4/3}\right]=\dfrac38[256-16]=\dfrac38(240)=90 \)</div></div>
+          <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac13+1=\frac43$، و$\frac12\times\frac34=\frac38$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac12\left[\frac{(x^2+7)^{4/3}}{4/3}\right]_1^{\sqrt{57}} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac38\left[(x^2+7)^{4/3}\right]_1^{\sqrt{57}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $57+7=64$ و$1+7=8$. والأس $\frac43$ يعني: الجذر التكعيبي ثم القوة الرابعة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac38\left[64^{4/3}-8^{4/3}\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac38\left[4^4-2^4\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac38\left[256-16\right]=\frac38(240) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 90 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\displaystyle\int_1^{\sqrt{57}} \sqrt[3]{x^5+7x^3}\,dx=90$. ∎</div>
@@ -782,14 +985,39 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-2a">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن: $\displaystyle\int_1^4 \left(\sqrt{x}+\dfrac{1}{\sqrt{x}}\right)dx = \dfrac{20}{3}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن قيمة التكامل $\frac{20}{3}$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt{x}+\frac{1}{\sqrt{x}}$ على الفترة $[1,4]$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int x^n\,dx=\frac{x^{n+1}}{n+1}$ ثم التعويض بالحدين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الإثبات هنا يعني حساب الطرف الأيسر والوصول إلى الطرف الأيمن.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-2a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكامل كل حد بقاعدة الأس</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int(x^{1/2}+x^{-1/2})dx=\dfrac23x^{3/2}+2x^{1/2} \)</div></div>
+          <p class="calc-note">نحوّل الجذور إلى أسس</p>
+          <p class="calc-why"><b>لماذا؟</b> قاعدة التكامل مكتوبة للأسس.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \int_1^4\left(x^{1/2}+x^{-1/2}\right)dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين $1,4$ ونطرح</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \left[\dfrac23(8)+2(2)\right]-\left[\dfrac23(1)+2(1)\right]=\dfrac{28}3-\dfrac83=\dfrac{20}{3}\ ✓ \)</div></div>
+          <p class="calc-note">نكامل كل حد</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$ و$-\frac12+1=\frac12$. والقسمة على كسر ضرب في مقلوبه.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \left[\frac23x^{3/2}+2x^{1/2}\right]_1^4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $4^{3/2}=8$ و$4^{1/2}=2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \left[\frac23(8)+2(2)\right]-\left[\frac23(1)+2(1)\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \left(\frac{16}{3}+4\right)-\left(\frac23+2\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac{28}{3}-\frac83 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{20}{3} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تحقّقت المتطابقة. ∎</div>
@@ -801,14 +1029,43 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-2b">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن: $\displaystyle\int_0^3 \sqrt[3]{(3x-1)^2}\,dx = \dfrac{33}{5}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن قيمة التكامل $\frac{33}{5}$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt[3]{(3x-1)^2}$ على الفترة $[0,3]$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$ ثم التعويض بالحدين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مشتقة ما داخل القوس عدد هو $3$، والعدد يمكن إضافته ثم تعويضه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-2b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مشتقة $3x-1$ هي $3$؛ نضرب داخلاً بـ$3$ ونقسم خارجاً على $3$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int(3x-1)^{2/3}dx=\dfrac13\int 3(3x-1)^{2/3}dx=\dfrac13\cdot\dfrac{(3x-1)^{5/3}}{5/3}=\dfrac15(3x-1)^{5/3} \)</div></div>
+          <p class="calc-note">نحوّل الجذر إلى أس ونكمل المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب في $3$ داخل التكامل وفي $\frac13$ خارجه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_0^3(3x-1)^{2/3}\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac13\int_0^3 3(3x-1)^{2/3}\,dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين $0,3$: عند $x=3$، $(8)^{5/3}=32$؛ وعند $x=0$، $(-1)^{5/3}=-1$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac15[32-(-1)]=\dfrac{33}{5}\ ✓ \)</div></div>
+          <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac23+1=\frac53$، و$\frac13\times\frac35=\frac15$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac13\left[\frac{(3x-1)^{5/3}}{5/3}\right]_0^3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac15\left[(3x-1)^{5/3}\right]_0^3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $9-1=8$ و$0-1=-1$. والأس $\frac53$ يعني: الجذر التكعيبي ثم القوة الخامسة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac15\left[8^{5/3}-(-1)^{5/3}\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac15\left[2^5-(-1)\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac15\left[32+1\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{33}{5} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تحقّقت المتطابقة. ∎</div>
@@ -820,14 +1077,41 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-2c">إظهار الحل</button>
       </div>
       <div class="example-problem">أثبت أن: $\displaystyle\int_0^2 \sqrt{4x+1}\,dx = \dfrac{13}{3}$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن قيمة التكامل $\frac{13}{3}$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\sqrt{4x+1}$ على الفترة $[0,2]$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$ ثم التعويض بالحدين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مشتقة ما داخل القوس عدد هو $4$، والعدد يمكن إضافته ثم تعويضه.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-2c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">مشتقة $4x+1$ هي $4$؛ نضرب داخلاً بـ$4$ ونقسم خارجاً على $4$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int(4x+1)^{1/2}dx=\dfrac14\int 4(4x+1)^{1/2}dx=\dfrac14\cdot\dfrac{(4x+1)^{3/2}}{3/2}=\dfrac16(4x+1)^{3/2} \)</div></div>
+          <p class="calc-note">نحوّل الجذر إلى أس ونكمل المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب في $4$ داخل التكامل وفي $\frac14$ خارجه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_0^2(4x+1)^{1/2}\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac14\int_0^2 4(4x+1)^{1/2}\,dx \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعوّض الحدين $0,2$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \dfrac16\left[9^{3/2}-1^{3/2}\right]=\dfrac16[27-1]=\dfrac{13}{3}\ ✓ \)</div></div>
+          <p class="calc-note">نطبّق القاعدة</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$، و$\frac14\times\frac23=\frac16$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac14\left[\frac{(4x+1)^{3/2}}{3/2}\right]_0^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac16\left[(4x+1)^{3/2}\right]_0^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نعوّض الحدين</p>
+          <p class="calc-why"><b>لماذا؟</b> $8+1=9$ و$0+1=1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac16\left[9^{3/2}-1^{3/2}\right] \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac16\left[27-1\right]=\frac{26}{6} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{13}{3} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ تحقّقت المتطابقة. ∎</div>
@@ -839,18 +1123,48 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-3">إظهار الحل</button>
       </div>
       <div class="example-problem">جد قيمة $a\in\mathbb{R}$ اذا علمت ان: $\displaystyle\int_0^a (2x-4)\,dx = -\int_{-1}^2 (x-1)^2\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $a$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> تكامل بحد مجهول يساوي سالب تكامل حدّاه معلومان</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> التكامل المحدد: قيمة الأعلى ناقص قيمة الأدنى، ثم حل معادلة تربيعية</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الطرف الأيمن كله معلوم فنحسبه أولاً، ثم نحصل على معادلة في $a$ وحده.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-3">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحسب الطرف الأيمن أولاً</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int_{-1}^2(x-1)^2dx=\left[\dfrac{(x-1)^3}{3}\right]_{-1}^2=\dfrac{1}{3}-\dfrac{-8}{3}=\dfrac93=3 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة ما داخل القوس $1$ فننزل القاعدة مباشرة. و$(-2)^3=-8$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_{-1}^2(x-1)^2\,dx=\left[\frac{(x-1)^3}{3}\right]_{-1}^2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac{(1)^3}{3}-\frac{(-2)^3}{3} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac13+\frac83=\frac93 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 3 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">إذن الطرف الأيمن يساوي $-3$؛ نحسب الطرف الأيسر بدلالة $a$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int_0^a(2x-4)dx=\left[x^2-4x\right]_0^a=a^2-4a \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> التعويض بالصفر يعطي صفراً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_0^a(2x-4)\,dx=\left[x^2-4x\right]_0^a \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a^2-4a \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا الطرفين.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نساوي الطرفين ونحل معادلة الدرجة الثانية</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a^2-4a=-3 \Rightarrow a^2-4a+3=0 \Rightarrow (a-1)(a-3)=0 \Rightarrow a=1 \text{ أو } a=3 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> الإشارة السالبة أمام التكامل الأيمن تجعله $-3$. ثم عددان ضربهما $3$ ومجموعهما $-4$: هما $-1$ و$-3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2-4a=-3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2-4a+3=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (a-1)(a-3)=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=1\;\text{ أو }\;a=3 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $a=1$ أو $a=3$. ∎</div>
@@ -862,18 +1176,52 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-4">إظهار الحل</button>
       </div>
       <div class="example-problem">اذا علمت ان للدالة $f(x)=x^2+2x+a$ حيث $a\in\mathbb{R}$ نهاية صغرى محلية قيمتها $(-5)$، جد قيمة التكامل الآتي: $\displaystyle\int_1^3 f(x)\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_1^3 f(x)\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $f(x)=x^2+2x+a$، وقيمة النهاية الصغرى $-5$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> عند النهاية $f'(x)=0$، ثم التكامل المحدد</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نستطيع التكامل قبل معرفة $a$، والنهاية الصغرى تعطينا قيمته.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-4">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نوجد موقع النهاية الصغرى بمساواة المشتقة بصفر (القطع المكافئ $f$ يفتح للأعلى فالنقطة الحرجة الوحيدة نهاية صغرى)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( f'(x)=2x+2=0 \Rightarrow x=-1 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> المماس عند النهاية أفقي فميله صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=2x+2=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2x=-2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( x=-1 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض $x=-1$ ونساوي القيمة بـ$-5$ لإيجاد $a$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( f(-1)=1-2+a=-1+a=-5 \Rightarrow a=-4 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> قيمة النهاية هي قيمة الدالة عند $x=-1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(-1)=(-1)^2+2(-1)+a \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 1-2+a=-5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( -1+a=-5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=-4 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا الدالة كاملة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">إذن $f(x)=x^2+2x-4$؛ نكامل ونعوّض الحدين $1,3$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int_1^3(x^2+2x-4)dx=\left[\dfrac{x^3}3+x^2-4x\right]_1^3=\left(9+9-12\right)-\left(\dfrac13+1-4\right)=6-\left(-\dfrac83\right)=\dfrac{26}{3} \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $\frac13+1-4=\frac13-3=-\frac83$. وطرح السالب جمع.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_1^3(x^2+2x-4)\,dx=\left[\frac{x^3}{3}+x^2-4x\right]_1^3 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (9+9-12)-\left(\frac13+1-4\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 6-\left(-\frac83\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac{18}{3}+\frac83 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{26}{3} \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $\displaystyle\int_1^3 f(x)\,dx=\dfrac{26}{3}$. ∎</div>
@@ -887,10 +1235,23 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-5a">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_3^6 [f(x)+g(x)]\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_3^6[f(x)+g(x)]\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\int_3^6 f(x)\,dx=2$ و$\int_3^6 g(x)\,dx=7$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل المجموع يساوي مجموع التكاملين</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نعرف الدالتين، لكننا نعرف تكامل كل منهما على الفترة نفسها.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-5a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بخاصية جمع التكاملات</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int_3^6[f(x)+g(x)]dx=\int_3^6f(x)dx+\int_3^6g(x)dx=2+7=9 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نفصل التكاملين ثم نضع القيمتين المعطاتين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \int_3^6 f(x)\,dx+\int_3^6 g(x)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2+7 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 9 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $9$. ∎</div>
@@ -902,10 +1263,25 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-5b">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_3^6 [2f(x)-4g(x)]\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_3^6[2f(x)-4g(x)]\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\int_3^6 f(x)\,dx=2$ و$\int_3^6 g(x)\,dx=7$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل الفرق يساوي فرق التكاملين، والثابت يخرج أمام التكامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الخاصيتان تُظهران التكاملين المعلومين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-5b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بخاصية الضرب بثابت وجمع التكاملات</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 2\int_3^6f(x)dx-4\int_3^6g(x)dx=2(2)-4(7)=4-28=-24 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نفصل التكاملين ونُخرج الثابتين، ثم نضع القيمتين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2\int_3^6 f(x)\,dx-4\int_3^6 g(x)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 2(2)-4(7) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 4-28 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( -24 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $-24$. ∎</div>
@@ -917,10 +1293,25 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-5c">إظهار الحل</button>
       </div>
       <div class="example-problem">$\displaystyle\int_3^6 [3f(x)+2g(x)]\,dx$</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $\int_3^6[3f(x)+2g(x)]\,dx$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> $\int_3^6 f(x)\,dx=2$ و$\int_3^6 g(x)\,dx=7$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تكامل المجموع يساوي مجموع التكاملين، والثابت يخرج أمام التكامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الخاصيتان تُظهران التكاملين المعلومين.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-5c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">بخاصية الضرب بثابت وجمع التكاملات</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( 3\int_3^6f(x)dx+2\int_3^6g(x)dx=3(2)+2(7)=6+14=20 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نفصل التكاملين ونُخرج الثابتين، ثم نضع القيمتين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 3\int_3^6 f(x)\,dx+2\int_3^6 g(x)\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3(2)+2(7) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 6+14 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( 20 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $20$. ∎</div>
@@ -932,18 +1323,47 @@
         <button class="neu-btn" data-reveal-steps="steps-t34-6">إظهار الحل</button>
       </div>
       <div class="example-problem">اذا علمت ان: $\displaystyle\int_0^a 3x\sqrt{x^2+16}\,dx=61$، جد قيمة $a\in\mathbb{R}$.</div>
+      <div class="neu-inset" style="padding:1rem 1.2rem;margin-bottom:1rem">
+        <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> قيمة $a$</p>
+        <p style="margin:.2rem 0"><b>📋 المعطى:</b> قيمة التكامل $61$ والحد الأدنى $0$</p>
+        <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int [f(x)]^n f'(x)\,dx=\frac{[f(x)]^{n+1}}{n+1}$ ثم حل المعادلة</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $3x$ يساوي مشتقة ما داخل الجذر مضروبة في عدد.</p>
+      </div>
       <ol class="steps hidden-steps" id="steps-t34-6">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">مشتقة $x^2+16$ هي $2x$؛ نكتب $3x=\tfrac32(2x)$ فيتطابق المعامل تماماً</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( \int 3x(x^2+16)^{1/2}dx=\dfrac32\int 2x(x^2+16)^{1/2}dx=\dfrac32\cdot\dfrac{(x^2+16)^{3/2}}{3/2}=(x^2+16)^{3/2} \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $\frac32\times2x=3x$ فلم تتغير القيمة. ثم $\frac32\times\frac23=1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \frac32\int_0^a 2x(x^2+16)^{1/2}\,dx \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \frac32\left[\frac{(x^2+16)^{3/2}}{3/2}\right]_0^a \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \left[(x^2+16)^{3/2}\right]_0^a \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض الحدين $0,a$ ونساوي بـ$61$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( (a^2+16)^{3/2}-16^{3/2}=61 \Rightarrow (a^2+16)^{3/2}-64=61 \Rightarrow (a^2+16)^{3/2}=125 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> $16^{3/2}=4^3=64$. ثم نجمع $64$ إلى الطرفين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (a^2+16)^{3/2}-16^{3/2}=61 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( (a^2+16)^{3/2}-64=61 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( (a^2+16)^{3/2}=125 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نرفع الطرفين للأس $\tfrac23$ (بما أن $125=5^3$)</p>
-          <div class="calc-flow"><div class="calc-line calc-box">\( a^2+16=125^{2/3}=(5^3)^{2/3}=5^2=25 \Rightarrow a^2=9 \Rightarrow a=\pm3 \)</div></div>
+          <p class="calc-why"><b>لماذا؟</b> نرفع إلى مقلوب الأس لنتخلص منه: $\frac32\times\frac23=1$. والجذر التكعيبي للعدد $125$ هو $5$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( a^2+16=125^{2/3} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2+16=5^2=25 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( a^2=9 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( a=\pm3 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ $a=3$ أو $a=-3$. ∎</div>

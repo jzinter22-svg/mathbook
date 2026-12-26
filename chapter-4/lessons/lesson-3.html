@@ -53,38 +53,44 @@
           <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int(x-2)(2x+3)\,dx$</p>
           <p style="margin:.2rem 0"><b>📋 المعطى:</b> حاصل ضرب قوسين خطيين</p>
           <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> وزّع أولاً، ثم قاعدة الأس $\int x^n dx=\dfrac{x^{n+1}}{n+1}+c$</p>
-        </div>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا توجد قاعدة لتكامل حاصل الضرب مباشرة. بعد التوزيع نحصل على حدود منفصلة نعرف تكاملها.</p>
+      </div>
         <ol class="steps hidden-steps" id="steps-ex8a">
           <li class="step"><span class="step-dot">1</span><div class="step-body">
             <p class="calc-note">نوزّع القوسين حداً حداً</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب كل حد في القوس الأول بكل القوس الثاني، ونحافظ على إشارة $-2$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( x\cdot(2x+3)=2x^2+3x \)</div>
               <div class="calc-line">\( -2\cdot(2x+3)=-4x-6 \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
             <p class="calc-note">نجمع النواتج ونختصر الحدود المتشابهة ($3x-4x$)</p>
+          <p class="calc-why"><b>لماذا؟</b> الحدان $3x$ و$-4x$ فيهما الأس نفسه فنجمعهما.</p>
             <div class="calc-flow">
               <div class="calc-line">\( (x-2)(2x+3)=2x^2+3x-4x-6 \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( =2x^2-x-6 \)</div>
             </div>
-          </div></li>
-          <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار المقدار كثيرة حدود.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
             <p class="calc-note">نكامل كل حد بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد. وتكامل الثابت $-6$ هو $-6x$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( \int 2x^2\,dx=\dfrac{2x^3}{3} \)</div>
               <div class="calc-line">\( \int(-x)\,dx=\dfrac{-x^2}{2} \)</div>
               <div class="calc-line">\( \int(-6)\,dx=-6x \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
             <p class="calc-note">نجمع النواتج ونضيف ثابت التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> ثابت واحد يكفي لكل الحدود.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \int(2x^2-x-6)dx=\dfrac{2x^3}{3}-\dfrac{x^2}{2}-6x+c \)</div>
             </div>
           </div></li>
-        </ol>
+      </ol>
         <div class="callout warn" style="margin-top:.8rem">
           <span class="icon">⚠️</span>
           <span>التكامل لا يتوزع على الضرب — لا تكامل كل قوس على حدة ثم تضرب الناتجين.</span>
@@ -102,31 +108,37 @@
           <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int(x-1)(x+1)(2x-5)\,dx$</p>
           <p style="margin:.2rem 0"><b>📋 المعطى:</b> حاصل ضرب ثلاثة أقواس خطية</p>
           <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> فرق مربعين لأسهل زوج، ثم توزيع، ثم قاعدة الأس</p>
-        </div>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> القوسان الأولان يعطيان فرق مربعين، وهذا أسرع من التوزيع الكامل.</p>
+      </div>
         <ol class="steps hidden-steps" id="steps-ex8b">
           <li class="step"><span class="step-dot">1</span><div class="step-body">
             <p class="calc-note">نطبّق فرق المربعين على $(x-1)(x+1)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $(a-b)(a+b)=a^2-b^2$، فالحدان الأوسطان يختصران.</p>
             <div class="calc-flow">
               <div class="calc-line">\( (x-1)(x+1)=x^2-1^2 \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( =x^2-1 \)</div>
             </div>
-          </div></li>
-          <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي قوسان بدل ثلاثة.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
             <p class="calc-note">نوزّع $(x^2-1)$ على القوس الثالث</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب $x^2$ ثم $-1$ في كل حد من القوس. و$-1\times-5=+5$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( x^2\cdot(2x-5)=2x^3-5x^2 \)</div>
               <div class="calc-line">\( -1\cdot(2x-5)=-2x+5 \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
             <p class="calc-note">نجمع النواتج (لا حدود متشابهة)</p>
+          <p class="calc-why"><b>لماذا؟</b> كل حد له أس مختلف، فلا يوجد ما نجمعه.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( (x^2-1)(2x-5)=2x^3-5x^2-2x+5 \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
             <p class="calc-note">نكامل كل حد بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد كل أس واحداً ونقسم على الأس الجديد.</p>
             <div class="calc-flow">
               <div class="calc-line">\( \int 2x^3\,dx=\dfrac{2x^4}{4}=\dfrac{x^4}{2} \)</div>
               <div class="calc-line">\( \int(-5x^2)\,dx=\dfrac{-5x^3}{3} \)</div>
@@ -134,13 +146,14 @@
               <div class="calc-line">\( \int 5\,dx=5x \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
             <p class="calc-note">نجمع النواتج ونضيف ثابت التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> ثابت واحد يكفي لكل الحدود.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \int(2x^3-5x^2-2x+5)dx = \dfrac{x^4}{2}-\dfrac{5x^3}{3}-x^2+5x+c \)</div>
             </div>
           </div></li>
-        </ol>
+      </ol>
         <div class="callout warn" style="margin-top:.8rem">
           <span class="icon">⚠️</span>
           <span>افحص كل زوج من الأقواس بحثاً عن نمط جاهز (فرق مربعين) قبل التوزيع العشوائي.</span>
@@ -164,38 +177,43 @@
           <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{x^2-9}{x-3}\,dx$</p>
           <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط $x^2-9$ فرق مربعين، المقام $x-3$</p>
           <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل واختصر أولاً، ثم قاعدة الأس</p>
-        </div>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا توجد قاعدة لتكامل القسمة مباشرة. بعد الاختصار يختفي المقام.</p>
+      </div>
         <ol class="steps hidden-steps" id="steps-ex9a">
           <li class="step"><span class="step-dot">1</span><div class="step-body">
             <p class="calc-note">نحلل البسط بقاعدة فرق المربعين</p>
+          <p class="calc-why"><b>لماذا؟</b> $9=3^2$، والفرق بين مربعين يتحلل إلى قوسين.</p>
             <div class="calc-flow">
               <div class="calc-line">\( x^2-9=x^2-3^2 \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( =(x-3)(x+3) \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
             <p class="calc-note">نختصر العامل المشترك $(x-3)$</p>
+          <p class="calc-why"><b>لماذا؟</b> القوس $(x-3)$ مضروب في البسط وموجود في المقام، فقسمته على نفسه تساوي $1$ (عندما $x\ne3$).</p>
             <div class="calc-flow">
               <div class="calc-line">\( \dfrac{x^2-9}{x-3}=\dfrac{(x-3)(x+3)}{x-3} \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( =x+3 \)</div>
             </div>
-          </div></li>
-          <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقيت كثيرة حدود بسيطة.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
             <p class="calc-note">نكامل حداً حداً بقاعدة الأس وقاعدة الثابت</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد أس $x$ واحداً ونقسم على $2$. وتكامل الثابت $3$ هو $3x$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( \int x\,dx=\dfrac{x^2}{2} \)</div>
               <div class="calc-line">\( \int 3\,dx=3x \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
             <p class="calc-note">نجمع النتيجتين ونضيف ثابت التكامل</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \int(x+3)\,dx=\dfrac{x^2}{2}+3x+c \)</div>
             </div>
           </div></li>
-        </ol>
+      </ol>
         <div class="callout warn" style="margin-top:.8rem">
           <span class="icon">⚠️</span>
           <span>التكامل لا يتوزع على القسمة — بسّط الكسر جبرياً أولاً، لا تكامل البسط والمقام منفصلين.</span>
@@ -213,36 +231,41 @@
           <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{x^2+5x+6}{x+2}\,dx$</p>
           <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط $x^2+5x+6$، المقام $x+2$</p>
           <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل بإيجاد عددين ضربهما $6$ ومجموعهما $5$، اختصر، ثم كامل</p>
-        </div>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا ظهر المقام عاملاً في البسط اختصرناه وأصبح التكامل سهلاً.</p>
+      </div>
         <ol class="steps hidden-steps" id="steps-ex9b">
           <li class="step"><span class="step-dot">1</span><div class="step-body">
             <p class="calc-note">نبحث عن عددين ضربهما $6$ ومجموعهما $5$</p>
+          <p class="calc-why"><b>لماذا؟</b> عند ضرب $(x+m)(x+n)$ يظهر مجموع العددين مع $x$ وحاصل ضربهما ثابتاً.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( 3\times2=6\, ,\; 3+2=5 \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
             <p class="calc-note">نحلل البسط ونختصر مع المقام $(x+2)$</p>
+          <p class="calc-why"><b>لماذا؟</b> القوس $(x+2)$ مشترك بين البسط والمقام (عندما $x\ne-2$).</p>
             <div class="calc-flow">
               <div class="calc-line">\( \dfrac{x^2+5x+6}{x+2}=\dfrac{(x+3)(x+2)}{x+2} \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( =x+3 \)</div>
             </div>
-          </div></li>
-          <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> اختفى المقام.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
             <p class="calc-note">نكامل حداً حداً</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد أس $x$ واحداً ونقسم على $2$. وتكامل الثابت $3$ هو $3x$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( \int x\,dx=\dfrac{x^2}{2} \)</div>
               <div class="calc-line">\( \int 3\,dx=3x \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
             <p class="calc-note">نجمع النتيجتين ونضيف ثابت التكامل</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \int(x+3)\,dx=\dfrac{x^2}{2}+3x+c \)</div>
             </div>
           </div></li>
-        </ol>
+      </ol>
         <div class="callout warn" style="margin-top:.8rem">
           <span class="icon">⚠️</span>
           <span>تحقّق من شرطي الضرب والمجموع معاً — لا يكفي تحقق أحدهما فقط.</span>
@@ -260,41 +283,47 @@
           <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{3}{x^4}\,dx$</p>
           <p style="margin:.2rem 0"><b>📋 المعطى:</b> $x^4$ في المقام</p>
           <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> ارفع المقام بأس سالب، ثم قاعدة الأس $\int x^n dx=\dfrac{x^{n+1}}{n+1}+c$</p>
-        </div>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة الأس تحتاج إلى $x$ في البسط، والأس السالب ينقلها إلى هناك.</p>
+      </div>
         <ol class="steps hidden-steps" id="steps-ex9c">
           <li class="step"><span class="step-dot">1</span><div class="step-body">
             <p class="calc-note">نرفع المقام إلى البسط بأس سالب</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{1}{x^n}=x^{-n}$.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \dfrac{1}{x^4}=x^{-4} \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
             <p class="calc-note">نخرج الثابت $3$ خارج التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت المضروب يخرج أمام التكامل.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \int\frac{3}{x^4}dx = 3\int x^{-4}\,dx \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
             <p class="calc-note">قاعدة الأس: $-4+1=-3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ثم نقسم على الأس الجديد $-3$.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \int x^{-4}\,dx=\dfrac{x^{-3}}{-3} \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
             <p class="calc-note">نضرب في الثابت $3$ ونختصر</p>
+          <p class="calc-why"><b>لماذا؟</b> $3\div(-3)=-1$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( 3\cdot\dfrac{x^{-3}}{-3}=-x^{-3} \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
             <p class="calc-note">نعيد كتابة الأس السالب بصيغة كسر ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب يعود إلى المقام بأس موجب.</p>
             <div class="calc-flow">
               <div class="calc-line">\( -x^{-3}=\dfrac{-1}{x^3} \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( \dfrac{-1}{x^3}+c \)</div>
             </div>
           </div></li>
-        </ol>
+      </ol>
         <div class="callout warn" style="margin-top:.8rem">
           <span class="icon">⚠️</span>
           <span>احذر جمع الأس السالب: $-4+1=-3$ (اقتراب من الصفر)، وليس $-5$.</span>
@@ -312,43 +341,49 @@
           <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{-2}{\sqrt[5]{x^2}}\,dx$</p>
           <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر خماسي في المقام</p>
           <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> جذر ← أس كسري ← أس سالب في البسط ← قاعدة الأس</p>
-        </div>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> قاعدة الأس تحتاج إلى أس واحد لـ $x$ في البسط.</p>
+      </div>
         <ol class="steps hidden-steps" id="steps-ex9d">
           <li class="step"><span class="step-dot">1</span><div class="step-body">
             <p class="calc-note">نكتب الجذر الخماسي كأس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> دليل الجذر $5$ يصبح مقاماً، والأس $2$ يصبح بسطاً.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( \sqrt[5]{x^2}=x^{2/5} \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
             <p class="calc-note">نرفع البسط بتغيير إشارة الأس، ونخرج الثابت $-2$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقل القوة من المقام إلى البسط يغيّر إشارة الأس فقط.</p>
             <div class="calc-flow">
               <div class="calc-line">\( \dfrac{1}{x^{2/5}}=x^{-2/5} \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( \int\frac{-2}{\sqrt[5]{x^2}}dx = -2\int x^{-2/5}\,dx \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
             <p class="calc-note">قاعدة الأس: $-\tfrac25+1=\tfrac35$</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\frac55$. والقسمة على $\frac35$ تساوي الضرب في $\frac53$.</p>
             <div class="calc-flow">
               <div class="calc-line">\( \int x^{-2/5}\,dx=\dfrac{x^{3/5}}{3/5} \)</div>
               <div class="calc-arrow">↓</div>
               <div class="calc-line calc-box">\( =\dfrac{5}{3}x^{3/5} \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
             <p class="calc-note">نضرب في الثابت $-2$ الذي أخرجناه</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت الذي أخرجناه لا يزال مضروباً في كل الناتج.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( -2\cdot\dfrac{5}{3}x^{3/5}=-\dfrac{10}{3}x^{3/5} \)</div>
             </div>
           </div></li>
-          <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
             <p class="calc-note">نعيد صيغة الجذر ونضيف ثابت التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> البسط $3$ أس، والمقام $5$ دليل الجذر.</p>
             <div class="calc-flow">
               <div class="calc-line calc-box">\( -\dfrac{10}{3}\sqrt[5]{x^3}+c \)</div>
             </div>
           </div></li>
-        </ol>
+      </ol>
         <div class="callout warn" style="margin-top:.8rem">
           <span class="icon">⚠️</span>
           <span>لا تنسَ ضرب الثابت $-2$ الذي أخرجته في بداية الحل بالناتج النهائي.</span>
@@ -382,25 +417,29 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int (3x^2+5x-3)^3(6x+5)\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> قوس للأس $3$ مضروب في $(6x+5)$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $\int[f(x)]^n f'(x)\,dx=\dfrac{[f(x)]^{n+1}}{n+1}+c$ — تحقّق من التطابق أولاً</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> عندما يكون خارج القوس مشتقةُ ما داخله، نعامل القوس كأنه متغير واحد.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex10">
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نشتق داخل القوس للتحقق من التطابق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة لا تصح إلا إذا وُجدت مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(3x^2+5x-3)=6x+5 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( 6x+5=6x+5\quad ✓\text{ تطابق تام} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الشرط متحقق، فلا نحتاج إلى أي ضرب إضافي.</p>
         </div></li>
-        <li class="step"><span class="step-dot">1</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة $(6x+5)$ جزء من القاعدة، فلا تظهر في الناتج.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3+1=4 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( \dfrac{(3x^2+5x-3)^4}{4} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضيف ثابت التكامل</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(3x^2+5x-3)^4}{4}+c \)</div>
@@ -422,32 +461,38 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int \sqrt[3]{2x^2-5}\cdot(4x)\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر تكعيبي لـ$2x^2-5$ مضروب في $4x$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> جذر ← أس كسري، ثم تحقّق من التطابق</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> الجذر أس كسري، و$4x$ مشتقة ما داخل الجذر.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex11">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الجذر التكعيبي بصيغة أس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التكعيبي هو الأس $\frac13$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt[3]{2x^2-5}=(2x^2-5)^{1/3} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الداخل للتحقق من التطابق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة لا تصح إلا إذا وُجدت مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(2x^2-5)=4x \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( 4x=4x\quad ✓\text{ تطابق تام} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الشرط متحقق.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس بمقدار 1 ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\frac33$. والمشتقة $4x$ جزء من القاعدة فلا تظهر في الناتج.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac13+1=\dfrac43 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( \dfrac{(2x^2-5)^{4/3}}{4/3} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نبسّط القسمة على الكسر ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac43$ تساوي الضرب في $\frac34$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(2x^2-5)^{4/3}}{4/3}=\dfrac34(2x^2-5)^{4/3} \)</div>
           </div>
@@ -464,38 +509,45 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int x^2\sqrt{x^3+8}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر $x^3+8$ مضروب في $x^2$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> جذر ← أس كسري، ثم اضبط المعامل الناقص</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $x^2$ جزء من مشتقة ما داخل الجذر، وينقصه عدد فقط. والعدد يمكن إضافته ثم تعويضه.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex12">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الجذر بصيغة أس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي هو الأس $\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt{x^3+8}=(x^3+8)^{1/2} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الداخل ونقارن بالعامل الموجود</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى المشتقة كاملة: $3x^2$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(x^3+8)=3x^2 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">الموجود \(x^2\)، المطلوب \(3x^2\) — ناقصون \(3\)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب داخلاً بـ$3$ ونقسم التكامل على $3$ خارجاً</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $3$ ثم في $\frac13$ يساوي الضرب في $1$، فلا تتغير قيمة التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x^2(x^3+8)^{1/2}dx=\dfrac13\int (3x^2)(x^3+8)^{1/2}dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المشتقة كاملة.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: $\tfrac12+1=\tfrac32$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac32$ تساوي الضرب في $\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{(x^3+8)^{3/2}}{3/2} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =\dfrac23(x^3+8)^{3/2} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نضرب في $\tfrac13$، نعيد صيغة الجذر، ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب البسطين معاً والمقامين معاً: $\frac{1\times2}{3\times3}$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac13\cdot\dfrac23(x^3+8)^{3/2}=\dfrac29(x^3+8)^{3/2} \)</div>
             <div class="calc-arrow">↓</div>
@@ -518,36 +570,43 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int (3x-3)\sqrt{x^2-2x}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $(3x-3)$ مضروب في جذر $x^2-2x$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> أخرج العامل المشترك، ثم اضبط المعامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $(3x-3)$ يشبه مشتقة ما داخل الجذر ويختلف عنها بعدد فقط.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex13">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $3$ من $(3x-3)$، ونكتب الجذر بصيغة أس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> $3x-3=3(x-1)$، والثابت يخرج أمام التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(3x-3)\sqrt{x^2-2x}\,dx=3\int(x-1)(x^2-2x)^{1/2}dx \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الداخل للتحقق من التطابق</p>
+          <p class="calc-why"><b>لماذا؟</b> نُخرج $2$ من المشتقة لنقارنها مع $(x-1)$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(x^2-2x)=2x-2=2(x-1) \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">الموجود \((x-1)\)، المطلوب \(2(x-1)\) — ناقصون \(2\)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب داخلاً بـ$2$ ونقسم على $2$ خارجاً (مع الثابت $3$ الموجود أصلاً)</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $2$ ثم القسمة عليه لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3\int(x-1)(x^2-2x)^{1/2}dx=\dfrac32\int[2(x-1)](x^2-2x)^{1/2}dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المشتقة كاملة.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$. والمشتقة جزء من القاعدة فلا تظهر في الناتج.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac32\cdot\dfrac{(x^2-2x)^{3/2}}{3/2}+c \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">يتبسّط الثابتان ($\tfrac32$ مع $\tfrac{1}{3/2}$) إلى $1$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac32\times\frac23=1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (x^2-2x)^{3/2}+c \)</div>
           </div>
@@ -564,38 +623,47 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int (3x-1)\sqrt{3x^2-2x+3}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $(3x-1)$ مضروب في جذر $3x^2-2x+3$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> جذر ← أس كسري، ثم اضبط المعامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $(3x-1)$ نصف مشتقة ما داخل الجذر، فينقصه العدد $2$ فقط.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex14">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الجذر بصيغة أس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي هو الأس $\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(3x-1)\sqrt{3x^2-2x+3}\,dx=\int(3x-1)(3x^2-2x+3)^{1/2}dx \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الداخل للتحقق من التطابق</p>
+          <p class="calc-why"><b>لماذا؟</b> نُخرج $2$ من المشتقة لنقارنها مع $(3x-1)$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(3x^2-2x+3)=6x-2=2(3x-1) \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">الموجود \((3x-1)\)، المطلوب \(2(3x-1)\) — ناقصون \(2\)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب داخلاً بـ$2$ ونقسم خارجاً على $2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $2$ ثم في $\frac12$ لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac12\int[2(3x-1)](3x^2-2x+3)^{1/2}dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المشتقة كاملة.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac12\cdot\dfrac{(3x^2-2x+3)^{3/2}}{3/2}+c \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نبسّط ضرب الثوابت</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac32$ تساوي الضرب في $\frac23$، ثم نختصر $2$ مع $2$.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( \dfrac12\cdot\dfrac23=\dfrac13 \)</div>
+            <div class="calc-line">\( \frac12\cdot\frac23=\frac13 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac13(3x^2-2x+3)^{3/2}+c \)</div>
           </div>
         </div></li>
       </ol>
@@ -610,56 +678,66 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int (2x^6-3x)^4\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> قوس للأس $4$ بلا عامل ثانٍ ظاهر خارجه</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل داخل القوس لكشف العامل الثاني، ثم طبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا توجد مشتقة خارج القوس، فنستخرجها من داخله بإخراج عامل مشترك.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex15">
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نحلل داخل القوس بحثاً عن عامل مشترك</p>
+          <p class="calc-why"><b>لماذا؟</b> $x$ موجود في الحدين: $2x^6=x\cdot2x^5$ و$3x=x\cdot3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2x^6-3x \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =x(2x^5-3) \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">1</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نرفع كل عامل للأس 4 بتوزيع الأس $(ab)^n=a^nb^n$</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس على حاصل ضرب يوزَّع على كل عامل.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (2x^6-3x)^4=[x(2x^5-3)]^4 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =x^4(2x^5-3)^4 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> ظهر $x^4$ خارج القوس.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي الجديد $2x^5-3$</p>
+          <p class="calc-why"><b>لماذا؟</b> نشتق لنعرف ما الذي تحتاجه القاعدة. ومشتقة $2x^5$ هي $10x^4$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(2x^5-3)=10x^4 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نقارن الموجود بمشتقة الداخل</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق عدد فقط، والعدد يمكن إضافته ثم تعويضه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">الموجود \(x^4\)، المطلوب \(10x^4\) — ناقصون \(10\)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نضرب داخل التكامل بالثابت $10$</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 10x^4(2x^5-3)^4 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المشتقة كاملة داخل التكامل.</p>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نقسم التكامل كله على $10$ من الخارج</p>
+          <p class="calc-why"><b>لماذا؟</b> ضربنا في $10$، فنقسم على $10$ كي لا تتغير القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x^4(2x^5-3)^4dx=\dfrac{1}{10}\int (10x^4)(2x^5-3)^4dx \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $4+1=5$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(2x^5-3)^5}{5} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">7</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نضرب في $\tfrac{1}{10}$ ونبسّط، ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $10\times5=50$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{1}{10}\cdot\dfrac{(2x^5-3)^5}{5} \)</div>
             <div class="calc-arrow">↓</div>
@@ -682,44 +760,52 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int \dfrac{(x^2-x)^{10}}{x^{10}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> قوس للأس $10$ في البسط، و $x^{10}$ في المقام</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل البسط ليختصر المقام بالكامل، ثم قاعدة الأس</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> تحليل البسط يُظهر $x^{10}$ عاملاً فيختصر مع المقام.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex16">
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $x$ من داخل القوس</p>
+          <p class="calc-why"><b>لماذا؟</b> $x$ موجود في الحدين.</p>
           <div class="calc-flow">
             <div class="calc-line">\( x^2-x \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =x(x-1) \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">1</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نرفع طرفي حاصل الضرب للأس 10 بتوزيع الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس على حاصل ضرب يوزَّع على كل عامل.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (x^2-x)^{10}=[x(x-1)]^{10} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =x^{10}(x-1)^{10} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكتب الكسر الأصلي بعد هذا التحليل</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(x^2-x)^{10}}{x^{10}}=\dfrac{x^{10}(x-1)^{10}}{x^{10}} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $x^{10}$ عامل في البسط والمقام.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نختصر $x^{10}$ من البسط والمقام</p>
+          <p class="calc-why"><b>لماذا؟</b> قسمة المقدار على نفسه تساوي $1$ (عندما $x\ne0$).</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^{10}(x-1)^{10}}{x^{10}}=(x-1)^{10} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي قوس واحد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> نتأكد أن المشتقة المطلوبة موجودة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(x-1)=1 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">التطابق تام ($1=1$)، نطبّق القاعدة مباشرة ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $10+1=11$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int (x-1)^{10}\,dx=\dfrac{(x-1)^{11}}{11}+c \)</div>
           </div>
@@ -740,38 +826,46 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int \dfrac{(3-x)^5}{(3-x)^{10}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> بسط ومقام من نفس القوس $(3-x)$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بسّط بطرح الأسين، ثم اضبط المعامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> القوس نفسه في البسط والمقام، فنجمعهما في قوة واحدة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex17">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نبسّط الكسر بطرح الأسين</p>
+          <p class="calc-why"><b>لماذا؟</b> عند قسمة قوتين لهما الأساس نفسه نطرح الأسين: $5-10=-5$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(3-x)^5}{(3-x)^{10}}=(3-x)^{-5} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق الداخل للتحقق من التطابق</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $-x$ هي $-1$. والقاعدة تحتاج إلى هذا العدد داخل التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(3-x)=-1 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">لا يوجد معامل ظاهر — نضرب بـ\((-1)\) داخلاً وخارجاً</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نضرب داخلاً بـ$(-1)$ ونقسم خارجاً على $(-1)$</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-1)\times(-1)=1$، فلا تتغير القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(3-x)^{-5}dx=-\int(-1)(3-x)^{-5}dx \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $-5+1=-4$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -\dfrac{(3-x)^{-4}}{-4}+c \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نبسّط الإشارات ونعيد كتابة الأس السالب ككسر</p>
+          <p class="calc-why"><b>لماذا؟</b> السالب على السالب موجب. والأس السالب ينقل القوس إلى المقام.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( \dfrac{(3-x)^{-4}}{4}=\dfrac{1}{4(3-x)^4} \)</div>
+            <div class="calc-line">\( \frac{(3-x)^{-4}}{4}+c \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac{1}{4(3-x)^4}+c \)</div>
           </div>
         </div></li>
       </ol>
@@ -786,68 +880,80 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int \dfrac{dx}{\sqrt[3]{9-12x+4x^2}}$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذر تكعيبي لثلاثية حدود في المقام</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحقّق من مربّع كامل ← أس كسري ← أس سالب في البسط ← قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا كان ما تحت الجذر مربعاً كاملاً أمكن كتابته قوساً واحداً، ثم تنطبق قاعدة القوس.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex18">
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نتحقق هل $9-12x+4x^2$ مربّع كامل</p>
+          <p class="calc-why"><b>لماذا؟</b> $9=3^2$ و$4x^2=(2x)^2$، والحد الأوسط $-2\times3\times2x=-12x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (3-2x)^2=9-12x+4x^2 \;✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الشروط الثلاثة متحققة.</p>
         </div></li>
-        <li class="step"><span class="step-dot">1</span><div class="step-body">
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض هذا التحليل ونحوّل الجذر التكعيبي لأس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التكعيبي لمربع القوس هو الأس $\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \sqrt[3]{9-12x+4x^2}=\sqrt[3]{(3-2x)^2} \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( =(3-2x)^{2/3} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نرفع المقام إلى البسط بتغيير إشارة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نقل القوة من المقام إلى البسط يغيّر إشارة الأس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{1}{(3-2x)^{2/3}}=(3-2x)^{-2/3} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(3-2x)=-2 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نقارن: لا معامل ظاهر ($1$)، والمطلوب $-2$</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة عدد، والعدد يمكن إضافته ثم تعويضه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">الموجود \(1\)، المطلوب \(-2\) — ناقصون \(-2\)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نضرب داخل التكامل بالثابت $-2$ (بإشارته)</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (-2)(3-2x)^{-2/3} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المشتقة كاملة داخل التكامل.</p>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نقسم التكامل كله على $-2$ من الخارج</p>
+          <p class="calc-why"><b>لماذا؟</b> ضربنا في $-2$، فنقسم على $-2$ كي لا تتغير القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int (3-2x)^{-2/3}dx=-\dfrac12\int(-2)(3-2x)^{-2/3}dx \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">7</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس بمقدار واحد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\frac33$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( -\tfrac23+1=\dfrac13 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( (3-2x)^{1/3} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">8</span><div class="step-body">
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نقسم على الأس الجديد $\tfrac13$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac13$ تساوي الضرب في $3$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(3-2x)^{1/3}}{1/3}=3(3-2x)^{1/3} \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">9</span><div class="step-body">
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نضرب في $-\tfrac12$، نعيد صيغة الجذر، ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-\frac12\times3=-\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( -\dfrac12\cdot3(3-2x)^{1/3} \)</div>
             <div class="calc-arrow">↓</div>
@@ -870,44 +976,54 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\int \dfrac{2x-6}{\sqrt{3-x}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> بسط خطي مضروب في مقلوب جذر $3-x$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> أخرج عاملاً مشتركاً حتى يطابق الداخل، ثم اضبط المعامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> البسط يساوي ما تحت الجذر مضروباً بعدد، فنجمع القوسين في قوة واحدة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-ex19">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $2$ من البسط</p>
+          <p class="calc-why"><b>لماذا؟</b> $2x-6=2(x-3)$، والثابت يخرج أمام التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int\dfrac{2x-6}{\sqrt{3-x}}\,dx=2\int\dfrac{x-3}{(3-x)^{1/2}}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكتب $x-3=-(3-x)$ ليطابق الداخل</p>
+          <p class="calc-why"><b>لماذا؟</b> قلب ترتيب الطرح يغيّر الإشارة. ثم نطرح الأسين: $1-\frac12=\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2\int\dfrac{x-3}{(3-x)^{1/2}}\,dx=-2\int(3-x)^{1/2}\,dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي قوس واحد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">🔑</span><div class="step-body">
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نشتق الداخل للتحقق من التطابق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى مشتقة ما داخل القوس وهي $-1$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \dfrac{d}{dx}(3-x)=-1 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">الموجود \(1\)، المطلوب \(-1\) — نضرب بـ\((-1)\)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نضرب داخلاً بـ$(-1)$ ونقسم خارجاً على $(-1)$ (فيتحول $-2$ إلى $2$)</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-1)\times(-1)=1$، فلا تتغير القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -2\int(3-x)^{1/2}\,dx=2\int(-1)(3-x)^{1/2}\,dx \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة: نزيد الأس ونقسم عليه</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 2\cdot\dfrac{(3-x)^{3/2}}{3/2}+c \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نبسّط ضرب الثوابت</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac32$ تساوي الضرب في $\frac23$.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">\( 2\cdot\dfrac23=\dfrac43 \)</div>
+            <div class="calc-line">\( 2\cdot\frac23=\frac43 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \frac43(3-x)^{3/2}+c \)</div>
           </div>
         </div></li>
       </ol>
@@ -929,28 +1045,33 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إثبات أن $F'(x)=f(x)$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $F(x)=\left(\dfrac{x}{x-1}\right)^2$، $f(x)=\dfrac{-2x}{(x-1)^3}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> قاعدة السلسلة (للأس $2$) مع قاعدة خارج القسمة (للكسر الداخلي)</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> $F$ مربع لكسر: دالة داخل دالة، والداخل قسمة. لذلك نحتاج إلى القاعدتين معاً.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq1">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نطبّق قاعدة السلسلة على القوس المرفوع للأس 2</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $2$ ثم نضرب في مشتقة الكسر الداخلي.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=2\left(\dfrac{x}{x-1}\right)\cdot\dfrac{d}{dx}\left(\dfrac{x}{x-1}\right) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق البسط والمقام كلاً على حدة</p>
+          <p class="calc-why"><b>لماذا؟</b> نجهّزهما لأن قاعدة القسمة تحتاج إلى مشتقة البسط ومشتقة المقام.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (x)'=1\, ,\quad (x-1)'=1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نطبّق قاعدة خارج القسمة</p>
+          <p class="calc-why"><b>لماذا؟</b> (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ مربع المقام.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}\left(\dfrac{x}{x-1}\right)=\dfrac{(x-1)(1)-x(1)}{(x-1)^2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نبسّط البسط</p>
+          <p class="calc-why"><b>لماذا؟</b> $x$ و$-x$ يختصران.</p>
           <div class="calc-flow">
             <div class="calc-line">\( (x-1)(1)-x(1)=x-1-x \)</div>
             <div class="calc-arrow">↓</div>
@@ -962,15 +1083,18 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}\left(\dfrac{x}{x-1}\right)=\dfrac{-1}{(x-1)^2} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا مشتقة الداخل.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض هذه المشتقة في تعبير $F'(x)$</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع الناتج في مكانه من الخطوة 1.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=2\cdot\dfrac{x}{x-1}\cdot\dfrac{-1}{(x-1)^2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نضرب الكسور ببعضها</p>
+          <p class="calc-why"><b>لماذا؟</b> نضرب البسط في البسط والمقام في المقام، ونجمع أسس القوس: $1+2=3$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( F'(x)=\dfrac{2x\cdot(-1)}{(x-1)\cdot(x-1)^2} \)</div>
             <div class="calc-arrow">↓</div>
@@ -982,6 +1106,7 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=\dfrac{-2x}{(x-1)^3}=f(x)\quad ✓ \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> تحقق تعريف الدالة المقابلة.</p>
         </div></li>
       </ol>
       <div class="callout warn" style="margin-top:.8rem">
@@ -1001,78 +1126,100 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> إيجاد $a,b$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $F$ الدالة المقابلة لـ $f(x)=ax^3+bx$، مع $F'(-2)=12$ و $F''(2)=12$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> $F'(x)=f(x)$، اشتقاق إضافي لـ $F''(x)$، ثم حل نظام معادلتين بالحذف</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كل شرط يعطي معادلة، ومعادلتان تكفيان لإيجاد مجهولين.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq2">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نستخدم تعريف الدالة المقابلة</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة المقابلة تعني $F'=f$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=f(x)=ax^3+bx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نشتق $F'(x)$ مرة أخرى للحصول على $F''(x)$</p>
+          <p class="calc-why"><b>لماذا؟</b> نحتاج إلى $F''$ لأن الشرط الثاني معطى عليها.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( F''(x)=3ax^2+b \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض $x=-2$ في $F'(x)$ ونساويه بـ $12$</p>
+          <p class="calc-why"><b>لماذا؟</b> $F'(-2)=12$ تعني: عندما $x=-2$ تكون القيمة $12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a(-2)^3+b(-2)=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نحسب $(-2)^3=-8$</p>
+          <p class="calc-why"><b>لماذا؟</b> مكعب العدد السالب سالب.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -8a-2b=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نقسم طرفي المعادلة على $2$ (المعادلة 1)</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $2$ تجعل معامل $b$ يساوي $-1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -4a-b=6 \quad\dots(1) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> يسهل حذف $b$ بعد قليل.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نعوّض $x=2$ في $F''(x)$ ونساويه بـ $12$</p>
+          <p class="calc-why"><b>لماذا؟</b> $F''(2)=12$ تعني: عندما $x=2$ تكون القيمة $12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3a(2)^2+b=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نحسب $3a(2)^2=12a$ (المعادلة 2)</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^2=4$ و$3\times4=12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 12a+b=12 \quad\dots(2) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نجمع المعادلتين (1) و(2) لحذف $b$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-b$ و$+b$ يختصران عند الجمع.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (-4a-b)+(12a+b)=6+12 \Rightarrow 8a=18 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد هو $a$.</p>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نحل من أجل $a$</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم الطرفين على $8$ ثم نختصر الكسر على $2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( a=\dfrac{18}{8}=\dfrac{9}{4} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نعوّض قيمة $a$ في المعادلة (2)</p>
+          <p class="calc-why"><b>لماذا؟</b> نستعمل المعادلة الأبسط لإيجاد $b$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 12\left(\dfrac94\right)+b=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نحسب $12\times\dfrac94=27$</p>
+          <p class="calc-why"><b>لماذا؟</b> $12\div4=3$ ثم $3\times9=27$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 27+b=12 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">نحل من أجل $b$</p>
+          <p class="calc-why"><b>لماذا؟</b> نطرح $27$ من الطرفين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( b=12-27=-15 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note"><b>نتحقق:</b> نعوّض في الشرطين</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( F'(-2)=-8\left(\tfrac94\right)-2(-15)=-18+30=12 \)</div>
+            <div class="calc-line">\( F''(2)=12\left(\tfrac94\right)-15=27-15=12 \)</div>
           </div>
         </div></li>
       </ol>
@@ -1093,22 +1240,27 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{x^5-x^2}{x^2+x+1}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط $x^5-x^2$، المقام $x^2+x+1$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> أخرج عاملاً مشتركاً، حلّل بفرق المكعبين، اختصر، ثم كامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نكامل القسمة مباشرة. التحليل يُظهر المقام كاملاً في البسط فيختصر.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3a">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $x^2$ من البسط</p>
+          <p class="calc-why"><b>لماذا؟</b> أصغر أس لـ $x$ في البسط هو $2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^5-x^2=x^2(x^3-1) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحلل $x^3-1$ بقاعدة فرق المكعبين</p>
+          <p class="calc-why"><b>لماذا؟</b> $a^3-b^3=(a-b)(a^2+ab+b^2)$ مع $a=x$ و$b=1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^3-1=(x-1)(x^2+x+1) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القوس الثاني هو المقام نفسه.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض هذا التحليل في البسط الكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع التحليل في مكان $x^3-1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^5-x^2=x^2(x-1)(x^2+x+1) \)</div>
           </div>
@@ -1118,27 +1270,33 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^2(x-1)(x^2+x+1)}{x^2+x+1} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام ظهر عاملاً في البسط.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نختصر العامل المشترك $(x^2+x+1)$</p>
+          <p class="calc-why"><b>لماذا؟</b> قسمة القوس على نفسه تساوي $1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{x^2(x-1)(x^2+x+1)}{x^2+x+1}=x^2(x-1) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> اختفى المقام.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نوزّع $x^2$ على القوس</p>
+          <p class="calc-why"><b>لماذا؟</b> عند الضرب نجمع الأسس: $x^2\cdot x=x^3$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^2(x-1)=x^3-x^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نكامل الحد الأول بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $4$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x^3\,dx=\dfrac{x^4}{4} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نكامل الحد الثاني</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $3$ ونحافظ على الإشارة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(-x^2)\,dx=\dfrac{-x^3}{3} \)</div>
           </div>
@@ -1167,64 +1325,75 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \sqrt{3x^4-10x^2}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> $3x^4-10x^2$ تحت الجذر</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> أخرج $x^2$ من تحت الجذر، ثم طبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إخراج $x$ من تحت الجذر يعطينا جزءاً من مشتقة ما بقي داخله.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3b">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $x^2$ من داخل الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $x^2$ موجود في الحدين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 3x^4-10x^2=x^2(3x^2-10) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نفكك جذر حاصل الضرب إلى جذرين</p>
+          <p class="calc-why"><b>لماذا؟</b> جذر حاصل الضرب يساوي حاصل ضرب الجذرين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt{x^2(3x^2-10)}=\sqrt{x^2}\cdot\sqrt{3x^2-10} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نبسّط $\sqrt{x^2}=x$</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ $x\ge0$ كما في الكتاب، فالجذر التربيعي لا يكون سالباً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt{3x^4-10x^2}=x\sqrt{3x^2-10} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكتب الجذر المتبقي بصيغة أس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي هو الأس $\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x(3x^2-10)^{1/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(3x^2-10)=6x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نقارن: الموجود $x$، والمطلوب $6x$</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق عدد فقط، والعدد يمكن إضافته ثم تعويضه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">الموجود \(x\)، المطلوب \(6x\) — ناقصون \(6\)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نضرب بـ$6$ داخلاً ونقسم على $6$ خارجاً</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $6$ ثم في $\frac16$ لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x(3x^2-10)^{1/2}dx=\dfrac16\int (6x)(3x^2-10)^{1/2}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة ونزيد الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(3x^2-10)^{3/2}}{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نبسّط القسمة على الكسر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac32$ تساوي الضرب في $\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(3x^2-10)^{3/2}}{3/2}=\dfrac23(3x^2-10)^{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نضرب بالثابت الخارجي ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{2}{18}=\frac19$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac16\cdot\dfrac23(3x^2-10)^{3/2}+c=\dfrac19(3x^2-10)^{3/2}+c \)</div>
           </div>
@@ -1247,70 +1416,84 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{\sqrt{10-\sqrt[3]{x}}}{\sqrt[3]{2x^2}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> جذور متداخلة في البسط والمقام</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حوّل الجذور لأسس، اشتق الداخل $10-\sqrt[3]{x}$ للمقارنة، ثم اضبط المعامل وطبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> مشتقة $10-\sqrt[3]{x}$ تحتوي على $x^{-2/3}$، وهذا موجود في المقام. لذلك تنطبق قاعدة القوس.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3c">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الجذر التكعيبي في المقام كأس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التكعيبي هو الأس $\frac13$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt[3]{2x^2}=(2x^2)^{1/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نفكك الأس على حاصل ضرب الثابت والمتغير</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس يوزَّع على كل عامل: $(x^2)^{1/3}=x^{2/3}$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (2x^2)^{1/3}=2^{1/3}\cdot x^{2/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نُخرج الثابت $2^{1/3}$ خارج التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> $2^{1/3}=\sqrt[3]2$ عدد ثابت في المقام فيخرج أمام التكامل.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int\dfrac{\sqrt{10-\sqrt[3]{x}}}{2^{1/3}x^{2/3}}dx=\dfrac{1}{\sqrt[3]2}\int \dfrac{\left(10-x^{1/3}\right)^{1/2}}{x^{2/3}}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نرفع $x^{2/3}$ من المقام إلى البسط</p>
+          <p class="calc-why"><b>لماذا؟</b> نقل القوة من المقام إلى البسط يغيّر إشارة الأس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{1}{\sqrt[3]2}\int \left(10-x^{1/3}\right)^{1/2}x^{-2/3}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نشتق الداخل $10-x^{1/3}$ للمقارنة</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة $10$ صفر، ومشتقة $x^{1/3}$ هي $\frac13x^{-2/3}$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}\left(10-x^{1/3}\right)=-\dfrac13 x^{-2/3} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المتغير نفسه موجود عندنا.</p>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نقارن: الموجود $x^{-2/3}$، والمطلوب $-\dfrac13x^{-2/3}$</p>
+          <p class="calc-why"><b>لماذا؟</b> $-\frac13\times(-3)=1$، فالعدد الناقص هو $-3$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">الموجود \(x^{-2/3}\)، والمطلوب \(-\tfrac13x^{-2/3}\) — نضرب بـ\((-3)\)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نضرب داخل التكامل بـ$-3$ ونقسم خارجاً على $-3$</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-3)\times\left(-\frac13\right)=1$، فلا تتغير القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{1}{\sqrt[3]2}\int \left(10-x^{1/3}\right)^{1/2}x^{-2/3}dx=\dfrac{-3}{\sqrt[3]2}\int \left(10-x^{1/3}\right)^{1/2}\left(-\dfrac13x^{-2/3}\right)dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المشتقة كاملة.</p>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نطبّق قاعدة القوس ومشتقته ونزيد الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{\left(10-x^{1/3}\right)^{3/2}}{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نبسّط القسمة على الكسر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac32$ تساوي الضرب في $\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{\left(10-x^{1/3}\right)^{3/2}}{3/2}=\dfrac23\left(10-x^{1/3}\right)^{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نضرب بالثابت الخارجي</p>
+          <p class="calc-why"><b>لماذا؟</b> $-3\times\frac23=-2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{-3}{\sqrt[3]2}\cdot\dfrac23\left(10-x^{1/3}\right)^{3/2}=\dfrac{-2}{\sqrt[3]2}\left(10-x^{1/3}\right)^{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نبسّط الثابت العددي بجمع الأسس، ونضيف ثابت التكامل</p>
+          <p class="calc-why"><b>لماذا؟</b> عند ضرب قوتين لهما الأساس نفسه نجمع الأسين: $1-\frac13=\frac23$. و$2^{2/3}=\sqrt[3]{4}$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{-2}{\sqrt[3]2}=-2\cdot 2^{-1/3}=-2^{2/3}=-\sqrt[3]4 \)</div>
           </div>
@@ -1339,58 +1522,69 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int (4x^2-4x+1)^{1/3}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> ثلاثية حدود مرفوعة لأس كسري</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> تحقّق من مربّع كامل، بسّط الأس المزدوج، ثم طبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> كتابة ثلاثية الحدود قوساً مربعاً تجعل قاعدة القوس ممكنة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3d">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نتحقق هل $4x^2-4x+1$ مربّع كامل</p>
+          <p class="calc-why"><b>لماذا؟</b> $4x^2=(2x)^2$ و$1=1^2$، والحد الأوسط $-2\times2x\times1=-4x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (2x-1)^2=(2x)^2-2(2x)(1)+1^2=4x^2-4x+1 \;✓ \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نعوّض هذا التحليل داخل القوس المرفوع للأس الكسري</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع القوس المربع مكان ثلاثية الحدود.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( (4x^2-4x+1)^{1/3}=\left[(2x-1)^2\right]^{1/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نبسّط الأس المزدوج بضرب الأسين $(a^m)^n=a^{mn}$</p>
+          <p class="calc-why"><b>لماذا؟</b> أس فوق أس يعني ضرب الأسين: $2\times\frac13$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \left[(2x-1)^2\right]^{1/3}=(2x-1)^{2/3} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي قوس واحد بأس واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(2x-1)=2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نقارن: المعامل الضمني $1$، والمطلوب $2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق عدد فقط، والعدد يمكن إضافته ثم تعويضه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">الموجود \(1\)، المطلوب \(2\) — ناقصون \(2\)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نضرب داخل التكامل بـ$2$، ونقسم خارجاً على $2$</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $2$ ثم في $\frac12$ لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\frac12\int (2)(2x-1)^{2/3}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة ونزيد الأس، ونقسم على الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac23+\frac33=\frac53$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(2x-1)^{5/3}}{5/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نبسّط القسمة على الكسر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac53$ تساوي الضرب في $\frac35$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(2x-1)^{5/3}}{5/3}=\dfrac35(2x-1)^{5/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نضرب بالثابت الخارجي ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{1\times3}{2\times5}=\frac{3}{10}$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac12\cdot\dfrac35(2x-1)^{5/3}+c=\dfrac{3}{10}(2x-1)^{5/3}+c \)</div>
           </div>
@@ -1413,34 +1607,41 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{5x-10}{\sqrt[3]{2-x}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط $5x-10$، والمقام $\sqrt[3]{2-x}$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> وحّد إشارة القوسين، بسّط الكسر بطرح الأسين، ثم طبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> البسط يساوي ما تحت الجذر مضروباً بعدد، فنجمعهما في قوة واحدة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3e">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $5$ من البسط</p>
+          <p class="calc-why"><b>لماذا؟</b> $5$ موجود في الحدين: $10=5\times2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 5x-10=5(x-2) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نكتب $(x-2)$ بدلالة $(2-x)$</p>
+          <p class="calc-why"><b>لماذا؟</b> قلب ترتيب الطرح يغيّر الإشارة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x-2=-(2-x) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نعوّض في البسط</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع $-(2-x)$ مكان $(x-2)$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 5(x-2)=5\cdot\big(-(2-x)\big)=-5(2-x) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صار القوس نفسه في البسط والمقام.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعيد كتابة التكامل بالبسط الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> الثابت $-5$ يخرج أمام التكامل، والجذر التكعيبي هو الأس $\frac13$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\int\dfrac{5x-10}{\sqrt[3]{2-x}}dx=-5\int \dfrac{2-x}{(2-x)^{1/3}}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نبسّط الكسر الداخلي بطرح الأسين</p>
+          <p class="calc-why"><b>لماذا؟</b> عند القسمة نطرح الأسين: $1-\frac13=\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{2-x}{(2-x)^{1/3}}=(2-x)^{2/3} \)</div>
           </div>
@@ -1450,45 +1651,53 @@
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -5\int (2-x)^{2/3}\,dx \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي قوس واحد بأس واحد.</p>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(2-x)=-1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نقارن: المعامل الحالي $-5$، والمطلوب $-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> نترك $-5$ خارج التكامل، وننظر إلى ما في الداخل فقط.</p>
           <div class="calc-flow">
-            <div class="calc-line calc-box">الموجود \(-5\)، المطلوب \(-1\)</div>
+            <div class="calc-line">نحتاج إلى العدد $-1$ داخل التكامل، والموجود $1$</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نضرب داخل التكامل بـ$-1$، ونقسم خارجاً على $-1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $-1$ ثم القسمة على $-1$ لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( -5\int (2-x)^{2/3}\,dx=\dfrac{-5}{-1}\int (-1)(2-x)^{2/3}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نبسّط الثابت الخارجي</p>
+          <p class="calc-why"><b>لماذا؟</b> السالب على السالب موجب.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{-5}{-1}=5 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة ونزيد الأس، ونقسم على الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac23+\frac33=\frac53$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 5\displaystyle\int (-1)(2-x)^{2/3}\,dx=5\cdot\dfrac{(2-x)^{5/3}}{5/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">نبسّط القسمة على الكسر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac53$ تساوي الضرب في $\frac35$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(2-x)^{5/3}}{5/3}=\dfrac35(2-x)^{5/3} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note">نضرب بالثابت الخارجي ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $5\times\frac35=3$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 5\cdot\dfrac35(2-x)^{5/3}+c=3(2-x)^{5/3}+c \)</div>
           </div>
@@ -1511,40 +1720,50 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{x^3+1}{x^2-x+1}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط $x^3+1$، والمقام $x^2-x+1$</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> حلّل البسط بمجموع المكعبين $a^3+b^3=(a+b)(a^2-ab+b^2)$، اختصر، ثم كامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> لا نكامل القسمة مباشرة. مجموع المكعبين يُظهر المقام كاملاً في البسط.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3f">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نتعرف على البسط كمجموع مكعبين</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=1^3$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^3+1=x^3+1^3 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الشكل هو $a^3+b^3$ مع $a=x$ و$b=1$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحلل البسط بقاعدة مجموع المكعبين</p>
+          <p class="calc-why"><b>لماذا؟</b> القوس الثاني $a^2-ab+b^2=x^2-x+1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x^3+1=(x+1)(x^2-x+1) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> وهو المقام نفسه.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نكتب الكسر كاملاً بعد التحليل</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(x+1)(x^2-x+1)}{x^2-x+1} \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> المقام ظهر عاملاً في البسط.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نختصر العامل المشترك $(x^2-x+1)$</p>
+          <p class="calc-why"><b>لماذا؟</b> قسمة القوس على نفسه تساوي $1$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(x+1)(x^2-x+1)}{x^2-x+1}=x+1 \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> اختفى المقام.</p>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نكامل الحد الأول $x$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> نزيد الأس واحداً ونقسم على $2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int x\,dx=\dfrac{x^2}{2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نكامل الحد الثابت $1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة التي مشتقتها $1$ هي $x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int 1\,dx=x \)</div>
           </div>
@@ -1573,52 +1792,61 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{5x+2}{\sqrt{5x+2}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط والمقام من نفس القوس $5x+2$ بأسين مختلفين</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بسّط بطرح الأسين، ثم طبّق قاعدة القوس ومشتقته</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> القوس نفسه في البسط والمقام، فنجمعهما في قوة واحدة.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3g">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب الجذر في المقام كأس كسري</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي هو الأس $\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \sqrt{5x+2}=(5x+2)^{1/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نبسّط الكسر بطرح الأسين</p>
+          <p class="calc-why"><b>لماذا؟</b> عند القسمة نطرح الأسين: $1-\frac12=\frac12$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{5x+2}{(5x+2)^{1/2}}=(5x+2)^{1/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نشتق القوس الداخلي للتحقق</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة تحتاج إلى مشتقة ما داخل القوس.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{d}{dx}(5x+2)=5 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نقارن: المعامل الضمني $1$، والمطلوب $5$</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق عدد فقط، والعدد يمكن إضافته ثم تعويضه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">الموجود \(1\)، المطلوب \(5\) — ناقصون \(5\)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نضرب داخل التكامل بـ$5$، ونقسم خارجاً على $5$</p>
+          <p class="calc-why"><b>لماذا؟</b> الضرب في $5$ ثم في $\frac15$ لا يغيّر القيمة.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \displaystyle\frac15\int (5)(5x+2)^{1/2}\,dx \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نطبّق القاعدة ونزيد الأس، ونقسم على الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac12+1=\frac32$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(5x+2)^{3/2}}{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نبسّط القسمة على الكسر</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $\frac32$ تساوي الضرب في $\frac23$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{(5x+2)^{3/2}}{3/2}=\dfrac23(5x+2)^{3/2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نضرب بالثابت الخارجي ونضيف $c$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\frac{1\times2}{5\times3}=\frac{2}{15}$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac15\cdot\dfrac23(5x+2)^{3/2}+c=\dfrac{2}{15}(5x+2)^{3/2}+c \)</div>
           </div>
@@ -1641,58 +1869,69 @@
         <p style="margin:.2rem 0"><b>🎯 المطلوب:</b> $\displaystyle\int \frac{x-5\sqrt{x}+6}{x-3\sqrt{x}}\,dx$</p>
         <p style="margin:.2rem 0"><b>📋 المعطى:</b> البسط والمقام يحتويان $x$ و $\sqrt{x}$ معاً</p>
         <p style="margin:.2rem 0"><b>🔧 القاعدة:</b> بما أن $x=(\sqrt{x})^2$، حلّل البسط والمقام بدلالة $\sqrt{x}$ واختصر العامل المشترك، ثم كامل</p>
+        <p style="margin:.2rem 0"><b>💡 لماذا هذه القاعدة؟</b> إذا اعتبرنا $\sqrt{x}$ متغيراً واحداً صار البسط ثلاثية حدود يمكن تحليلها.</p>
       </div>
       <ol class="steps hidden-steps" id="steps-tq3h">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
           <p class="calc-note">نكتب $x$ بدلالة $\sqrt{x}$ تمهيداً للتحليل</p>
+          <p class="calc-why"><b>لماذا؟</b> تربيع الجذر يعيد العدد نفسه.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x=\left(\sqrt{x}\right)^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
           <p class="calc-note">نحلل البسط بإيجاد عددين ضربهما $6$ ومجموعهما $-5$</p>
+          <p class="calc-why"><b>لماذا؟</b> العددان هما $-2$ و$-3$: ضربهما $6$ ومجموعهما $-5$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x-5\sqrt{x}+6=\left(\sqrt{x}\right)^2-5\sqrt{x}+6=\left(\sqrt{x}-2\right)\left(\sqrt{x}-3\right) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
           <p class="calc-note">نُخرج العامل المشترك $\sqrt{x}$ من المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{x}$ موجود في الحدين.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( x-3\sqrt{x}=\left(\sqrt{x}\right)^2-3\sqrt{x}=\sqrt{x}\left(\sqrt{x}-3\right) \)</div>
           </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القوس $(\sqrt{x}-3)$ مشترك.</p>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نكتب الكسر كاملاً بعد التحليل</p>
+          <p class="calc-why"><b>لماذا؟</b> نضع التحليلين في الكسر.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{\left(\sqrt{x}-2\right)\left(\sqrt{x}-3\right)}{\sqrt{x}\left(\sqrt{x}-3\right)} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نختصر العامل المشترك $\left(\sqrt{x}-3\right)$</p>
+          <p class="calc-why"><b>لماذا؟</b> قسمة القوس على نفسه تساوي $1$ (عندما $x\ne9$).</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{\left(\sqrt{x}-2\right)\left(\sqrt{x}-3\right)}{\sqrt{x}\left(\sqrt{x}-3\right)}=\dfrac{\sqrt{x}-2}{\sqrt{x}} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">نفصل الكسر إلى حدين</p>
+          <p class="calc-why"><b>لماذا؟</b> نقسم كل حد في البسط على المقام.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \dfrac{\sqrt{x}-2}{\sqrt{x}}=\dfrac{\sqrt{x}}{\sqrt{x}}-\dfrac{2}{\sqrt{x}}=1-\dfrac{2}{\sqrt{x}} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">نكتب $\dfrac{1}{\sqrt{x}}$ بصيغة الأس السالب</p>
+          <p class="calc-why"><b>لماذا؟</b> الجذر التربيعي هو الأس $\frac12$، ونقله إلى البسط يجعله سالباً.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( 1-\dfrac{2}{\sqrt{x}}=1-2x^{-\frac12} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نكامل الحد الثابت $1$</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة التي مشتقتها $1$ هي $x$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int 1\,dx=x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نكامل الحد $-2x^{-1/2}$ بقاعدة الأس</p>
+          <p class="calc-why"><b>لماذا؟</b> $-\frac12+1=\frac12$، والقسمة على $\frac12$ تساوي الضرب في $2$.</p>
           <div class="calc-flow">
             <div class="calc-line calc-box">\( \int(-2x^{-\frac12})dx=-2\cdot\dfrac{x^{\frac12}}{\frac12}=-4\sqrt{x} \)</div>
           </div>
