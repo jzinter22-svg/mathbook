@@ -45,8 +45,8 @@ def main():
     for file in sorted(ROOT.glob("chapter-1/lessons/*.html")):
         html = file.read_text(encoding="utf-8")
         assert PALETTES in html and html.count("</main>") == 1, file
-        html = html.replace(PALETTES, '<link rel="stylesheet" href="../../pilot/lesson.css">\n' + PALETTES)
-        html = html.replace("</main>", '</main>\n<script src="../../pilot/lesson.js"></script>')
+        html = html.replace(PALETTES, '<link rel="stylesheet" href="../../pilot/colours.css">\n<link rel="stylesheet" href="../../pilot/lesson.css">\n' + PALETTES)
+        html = html.replace("</main>", '</main>\n<script src="../../pilot/topics.js"></script>\n<script src="../../pilot/lesson.js"></script>')
         pages[file.relative_to(ROOT).as_posix()] = html
     tablet.build(pages, ROOT / "pilot/mathbook-pilot.html")
 

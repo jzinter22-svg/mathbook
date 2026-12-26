@@ -6,135 +6,108 @@
 <title>الرياضيات | الصف الثالث المهني</title>
 <link rel="stylesheet" href="@@UP@@assets/css/theme.css">
 <link rel="stylesheet" href="@@UP@@assets/css/blueprint.css">
+<link rel="stylesheet" href="@@UP@@pilot/colours.css">
 <script src="@@UP@@assets/js/palettes.js"></script>
 <script src="@@UP@@assets/js/scene3d.js"></script>
 <style>
-/* PILOT: the front of the book. Pages turn from left to right around the spine on the right. */
+/* PILOT: the front of the book. Only the cover turns like a page, around the spine on its right;
+   every page after it is a set of cards with a bar of buttons. */
 :root,:root[data-colour]{
-  --gold:#dcb363;--cream:#f7efdd;
-  --c1:#34648e;--b1:#dce7f0;--c2:#2b7065;--b2:#d9ebe5;--c3:#825d1a;--b3:#f3e9d2;
-  --c4:#66508c;--b4:#e8e2f0;--c5:#935035;--b5:#f4e4da;--c6:#854663;--b6:#f2e2e9}
+  --c1:#2f5a80;--b1:#e3e8e4;--c2:#286458;--b2:#dfe9d8;--c3:#80581a;--b3:#f4e4bd;
+  --c4:#644a85;--b4:#ebe1e6;--c5:#8f4a2d;--b5:#f5ddc8;--c6:#82405e;--b6:#f2dcdc}
 :root[data-colour="night"]{
-  --gold:#c79f56;--cream:#e9e1cf;
-  --c1:#9cc3e3;--b1:#26364a;--c2:#8fcfc0;--b2:#213b38;--c3:#ddbd83;--b3:#3b3527;
-  --c4:#c3b0e2;--b4:#322f44;--c5:#e3ab90;--b5:#40302a;--c6:#dfa6bf;--b6:#3d2d37}
+  --c1:#a3c9e2;--b1:#26323a;--c2:#98d0bd;--b2:#25372f;--c3:#e6c274;--b3:#3c301b;
+  --c4:#ccb6e6;--b4:#352c3c;--c5:#ebb094;--b5:#43291d;--c6:#e6abc2;--b6:#41272f}
 html,body{height:100%;margin:0;overflow:hidden}
-body{background:linear-gradient(160deg,var(--bg),var(--bg2));font-family:Cairo,sans-serif;color:var(--text-primary)}
+body{background:radial-gradient(90% 90% at 50% 40%,#2a231b,var(--desk));font-family:Cairo,sans-serif;color:var(--text-primary)}
 button{font:inherit;cursor:pointer}
-#book{position:fixed;inset:14px 26px 14px 26px;perspective:3200px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-/* the edges of the pages, seen on the open side */
-#book::before{content:"";position:absolute;inset:5px 4px 5px -8px;border-radius:5px;background:repeating-linear-gradient(90deg,var(--surface) 0 2px,var(--shadow-dark) 2px 3px)}
-.leaf{position:absolute;inset:0;transform-origin:100% 50%;backface-visibility:hidden;border-radius:6px 3px 3px 6px;background:var(--surface);border:1px solid var(--shadow-dark);box-sizing:border-box;overflow:hidden;visibility:hidden}
-.leaf.see{visibility:visible}
-.leaf::before{content:"";position:absolute;inset:0 0 0 auto;width:34px;background:linear-gradient(270deg,rgba(0,0,0,.16),transparent);pointer-events:none;z-index:2}
-.leaf>.shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:4}
-/* a scrolling page would otherwise take the sideways swipe for itself */
-.in,.in *{touch-action:pan-y}#figOpen canvas{touch-action:none}
-.in{box-sizing:border-box;height:100%;padding:18px 44px 66px 28px;overflow:auto;overscroll-behavior:contain}
-/* cover: black cloth, gold print and brown leather, after the picture the owner chose */
-#cover{background:radial-gradient(120% 90% at 45% 30%,#24211c,#13110e 70%);border-color:#0b0a08;color:var(--cream)}
-#cover::before{width:46px;background:linear-gradient(270deg,#1d110a,#4a2e1d 30%,#2a1910 62%,#5a3a25 78%,#170d07 92%,transparent);z-index:3}
-#cover .land{position:absolute;inset:auto 0 0;width:100%;height:23.5%}
-#cover .frame{position:absolute;inset:14px 62px 14px 14px;border:1.5px solid var(--gold);border-radius:2px;pointer-events:none}
-#cover .frame::after{content:"";position:absolute;inset:5px;border:1px solid var(--gold);opacity:.5}
-.orn{position:absolute;top:16px;width:clamp(58px,9vmin,96px);aspect-ratio:1;background:#1c1a16;border-radius:2px}
-.orn.tl{left:16px}.orn.tr{right:64px;transform:scaleX(-1)}
-.shape{position:absolute;padding:0;border:0;background:none;color:var(--gold);border-radius:8px;-webkit-tap-highlight-color:transparent}
+#book{position:fixed;inset:0;margin:auto;width:min(100vw,760px);perspective:3200px}
+.leaf{position:absolute;inset:0;visibility:hidden;box-sizing:border-box;overflow:hidden;background:var(--bg);border-inline:1.5px solid var(--gold)}
+.leaf.see{visibility:visible}.leaf.enter .in{animation:enter .35s ease-out}
+@keyframes enter{from{opacity:0;transform:translateX(-26px)}}
+.in{box-sizing:border-box;height:calc(100% - 62px);padding:14px 16px 18px;overflow:auto;overscroll-behavior:contain}
+.leaf .book-bar{position:absolute}
+.shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:4}
+
+/* cover: black cloth, gold print and brown leather, after the picture the owner chose.
+   It is always upright; --u is one unit of it, so that it looks the same at every size. */
+#cover{container-type:size;inset:0;margin:auto;width:min(100%,72vh);max-height:calc(min(100vw,760px)*2);border:0;border-radius:6px 3px 3px 6px;transform-origin:100% 50%;backface-visibility:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:radial-gradient(120% 90% at 45% 30%,#24211c,#13110e 70%);color:var(--cream)}
+#cover *{--u:min(1cqw,.575cqh)}
+.spine{position:absolute;inset:0 0 0 auto;width:calc(8*var(--u));background:linear-gradient(270deg,#1d110a,#4a2e1d 30%,#2a1910 62%,#5a3a25 78%,#170d07 92%,transparent);z-index:3}
+#cover .land{position:absolute;inset:auto 0 0;width:100%;height:calc(20.5*var(--u))}
+#cover .frame{position:absolute;inset:calc(2.4*var(--u)) calc(10*var(--u)) calc(2.4*var(--u)) calc(2.4*var(--u));border:1.5px solid var(--gold);border-radius:2px;pointer-events:none}
+#cover .frame::after{content:"";position:absolute;inset:calc(.9*var(--u));border:1px solid var(--gold);opacity:.5}
+.orn{position:absolute;top:calc(2.7*var(--u));width:calc(14*var(--u));height:calc(14*var(--u));background:#1c1a16}
+.orn.tl{left:calc(2.7*var(--u))}.orn.tr{right:calc(10.3*var(--u));transform:scaleX(-1)}
+#cover .words{position:absolute;inset:calc(5.5*var(--u)) calc(12.5*var(--u)) calc(5*var(--u)) calc(5*var(--u));display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;line-height:1.4}
+#cover p{margin:0}
+#cover .ministry{font-size:max(10.5px,calc(2.75*var(--u)));line-height:1.5;padding-inline:calc(12*var(--u))}
+#cover .row{display:flex;align-items:center;justify-content:space-between;width:100%;direction:ltr}
+.shape{flex:none;padding:0;border:0;background:none;color:var(--gold);border-radius:8px;-webkit-tap-highlight-color:transparent}
+#cover .shape{width:calc(23*var(--u))}#cover .s5{width:calc(40*var(--u))}
 .shape svg{display:block;width:100%;height:auto;overflow:visible}
 .shape text{font:italic 13px "Times New Roman","Noto Serif",serif;fill:currentColor;direction:ltr}
-.s1,.s2,.s3,.s4{width:min(17.5%,27vh)}
-.s1{left:8.5%;top:13%}.s2{right:12.5%;top:13%}.s3{left:9%;top:44%}.s4{right:12.5%;top:44%}
-#cover .words{position:absolute;inset:24px 74px 24px 26px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;line-height:1.45;pointer-events:none}
-#cover .words .shape{position:static;pointer-events:auto;width:min(25%,38vh)}
-#cover p{margin:0}
-#cover .ministry{font-size:clamp(.9rem,2.5vmin,1.2rem);opacity:.92;padding-inline:70px}
-.crown{height:clamp(36px,8vh,84px)}
-#cover h1{margin:0;padding:0 .1em 0;font-weight:900;font-size:clamp(3.6rem,min(19vh,15vw),10rem);line-height:1.18;padding-bottom:.14em;margin-bottom:-.14em;color:var(--gold);background:linear-gradient(180deg,#f6dfa2,#d4a24c 55%,#b98435);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-#cover .grade{font-weight:700;font-size:clamp(1.25rem,min(5.4vh,5.2vw),2.5rem);line-height:1.35}
-#cover .branch{font-size:clamp(.9rem,min(3.1vh,3.2vw),1.3rem)}
-/* the two names: roles in one column, names in the other, between two gold rules */
-#cover .who{position:relative;display:grid;grid-template-columns:auto auto;gap:.1rem 1.3rem;align-items:baseline;padding:.45rem 2rem;text-align:start;font-size:clamp(1rem,min(3.7vh,3.5vw),1.5rem);background:linear-gradient(90deg,transparent,var(--gold) 25% 75%,transparent) top/100% 1.5px no-repeat,linear-gradient(90deg,transparent,var(--gold) 25% 75%,transparent) bottom/100% 1.5px no-repeat}
+.crown{height:calc(15*var(--u));width:calc(34*var(--u))}
+#cover h1{margin:0;font-weight:900;font-size:calc(17*var(--u));line-height:1.2;padding:0 .06em .12em;margin-bottom:-.12em;color:var(--gold);background:linear-gradient(180deg,#f6dfa2,#d4a24c 55%,#b98435);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#cover .grade{font-weight:800;font-size:calc(6.3*var(--u));line-height:1.35}
+#cover .branch{font-size:max(11px,calc(3*var(--u)))}
+.class{display:flex;align-items:center;gap:calc(2*var(--u))}.class>svg{flex:none;width:calc(7.5*var(--u));height:calc(13*var(--u))}.class>svg:first-child{transform:scaleX(-1)}
+/* the two names between two gold rules */
+#cover .who{position:relative;padding:calc(1.4*var(--u)) calc(6*var(--u));background:linear-gradient(90deg,transparent,var(--gold) 25% 75%,transparent) top/100% 1.5px no-repeat,linear-gradient(90deg,transparent,var(--gold) 25% 75%,transparent) bottom/100% 1.5px no-repeat}
 #cover .who::before,#cover .who::after{content:"";position:absolute;left:50%;width:8px;height:8px;margin:-4px;background:var(--gold);transform:rotate(45deg)}
 #cover .who::before{top:0}#cover .who::after{bottom:0}
-#cover .who p{display:contents}
-#cover .who span{color:var(--gold);font-size:.84em}
-.class{display:flex;align-items:center;gap:14px}.class>svg{flex:none;height:clamp(52px,12vh,84px)}.class>svg:first-child{transform:scaleX(-1)}
-.pi{display:none;height:20vh}
-@media (orientation:portrait){
-  .pi{display:block;height:16vh}
-  .s1,.s2,.s3,.s4{width:25%}.s1,.s2{top:8.5%}.s3,.s4{top:58.5%}#cover .who{grid-template-columns:auto;gap:0;padding:.35rem 1.5rem;text-align:center}.s1,.s3{left:6%}.s2,.s4{right:calc(5% + 50px)}
-  #cover .words .shape{width:44%;margin-bottom:16.5vh}
-  #cover .crown{margin-top:10vh}.finger{display:none}
-  #cover .land{height:18%}
-}
-/* buttons that turn the page */
-.turn{position:absolute;bottom:0;left:0;z-index:5;display:flex;align-items:flex-end;gap:.7rem;height:64px;padding:0;border:0;background:none;color:inherit;font-weight:700;direction:ltr}
-.turn i{width:62px;height:62px;background:linear-gradient(45deg,var(--bg2) 0 46%,var(--shadow-dark) 50%,var(--gold) 54%,var(--mark-soft) 72%);border-radius:0 16px 0 0;box-shadow:3px -3px 8px rgba(0,0,0,.28);transform-origin:0 100%;animation:peel 2.6s ease-in-out infinite}
-.turn span{margin-bottom:12px;direction:rtl}
-#cover .turn{left:20px;bottom:20px}#cover .turn span{color:var(--cream);font-size:1rem;text-align:start;line-height:1.5;margin-bottom:4px}#cover .turn small{display:block;font-weight:400;font-size:.85rem}
-@keyframes peel{0%,60%,100%{transform:scale(1)}80%{transform:scale(1.28)}}
-.finger{position:absolute;left:110px;bottom:78px;z-index:5;width:44px;height:44px;color:var(--gold);animation:drag 3.4s ease-in-out infinite;pointer-events:none}
-@keyframes drag{0%,15%{transform:none;opacity:0}30%{opacity:1}75%{transform:translateX(150px);opacity:1}90%,100%{transform:translateX(150px);opacity:0}}
-.foot{position:absolute;inset:auto 44px 8px auto;z-index:5;display:flex;gap:.6rem;align-items:center}
-.pill{min-height:46px;min-width:46px;padding:0 1rem;border:1.5px solid var(--ink);border-radius:24px;background:var(--surface);color:var(--text-primary);font-weight:700}
-.foot b{color:var(--text-secondary);font-size:.95rem}
-#night{position:absolute;top:12px;left:14px;z-index:20}
-#night{transition:opacity .15s}.turning #night{opacity:0;pointer-events:none}
-#night.on-cover{top:auto;left:auto;bottom:30px;right:80px;background:#2a1a10;border-color:var(--gold);color:var(--cream)}
+#cover .who span{display:block;color:var(--gold);font-size:max(11px,calc(3*var(--u)));line-height:1.45}
+#cover .who b{display:block;font-size:calc(4.1*var(--u));line-height:1.45}
+.pi{width:calc(25*var(--u));height:calc(25*var(--u))}
+#cover .end{direction:rtl;align-items:flex-end;min-height:calc(13*var(--u))}
+/* the corner that opens the book */
+.turn{display:flex;align-items:flex-end;gap:calc(2*var(--u));padding:0;border:0;background:none;color:var(--cream);direction:ltr;text-align:right}
+.turn i{flex:none;width:calc(13*var(--u));height:calc(13*var(--u));background:linear-gradient(45deg,var(--desk) 0 46%,#8a6230 50%,var(--gold) 54%,#f4e3bd 74%);border-radius:0 16px 0 0;box-shadow:3px -3px 8px rgba(0,0,0,.4);transform-origin:0 100%;animation:peel 2.6s ease-in-out infinite}
+.turn span{direction:rtl;font-weight:700;font-size:max(12px,calc(3.1*var(--u)));line-height:1.45}.turn small{display:block;font-weight:400;font-size:max(11px,.84em)}
+@keyframes peel{0%,60%,100%{transform:scale(1)}80%{transform:scale(1.22)}}
 :is(button,a):focus-visible{outline:3px solid var(--mark);outline-offset:2px}
-h2{margin:0 0 .5rem;font-size:clamp(1.7rem,4.6vmin,2.4rem);font-weight:900;line-height:1.4}
-/* welcome */
-#welcome .in{display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;text-align:center;padding-bottom:70px}
-#welcome h2{font-size:clamp(1.9rem,7vmin,3.2rem);margin:0}#welcome p{margin:0;font-size:1.25rem;line-height:1.9;max-width:44ch}
-#wave{width:min(100%,900px);height:auto;max-height:46vh;direction:ltr}
+
+/* cards */
+h2{margin:0 0 .5rem;font-size:1.75rem;font-weight:900;line-height:1.4;text-align:center}
+h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,transparent,var(--gold) 30% 70%,transparent)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.5rem}.head h2{flex:1;margin:0}
+.box{box-sizing:border-box;margin:0 0 14px;padding:.6rem 1rem .8rem;border:1.5px solid var(--c,var(--gold));border-top-width:6px;border-radius:10px;background:var(--b,var(--surface));font-size:1.1rem;line-height:1.85}
+.box p{margin:0 0 .4rem}.box h3{margin:0 0 .2rem;color:var(--c);font-size:1.3rem;font-weight:900}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#welcome .in{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+#welcome p{margin:0;text-align:center;font-size:1.15rem;line-height:1.8}
+#wave{display:block;width:100%;height:auto;direction:ltr}#welcome .box{margin:0;padding:.5rem}
+.two .shape{box-sizing:border-box;width:100%;padding:.4rem .3rem;border:1.5px solid var(--c);border-top-width:6px;border-radius:10px;background:var(--b);color:var(--c)}
+.two .shape svg{max-height:27vh}
+.shape .hi{color:var(--text-primary)}
 /* index */
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;height:calc(100% - 3.6rem);min-height:0}
-.chap{display:flex;flex-direction:column;min-height:0;padding:.5rem 1rem .8rem;border:1.5px solid var(--c);border-top-width:7px;border-radius:8px;background:var(--b);color:var(--text-primary);text-align:start;cursor:pointer;font:inherit}
-.chap .no{color:var(--c);font-weight:700}
-.chap h3{margin:0;color:var(--c);font-size:clamp(1.35rem,2.2vw,1.8rem);font-weight:900;line-height:1.35}
-.chap ol{margin:.2rem 0 0;padding:0;list-style:none;font-size:.9rem;line-height:1.5}
-.chap li{padding-inline-start:1em;text-indent:-1em}
-.chap li::before{content:"•";color:var(--c);font-weight:900;display:inline-block;width:1em;text-indent:0}
-.fig{flex:1 1 0;min-height:90px;position:relative;overflow:hidden}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:12px;min-height:calc(100% - 3.6rem)}
+.chap{display:flex;flex-direction:column;min-width:0;padding:.4rem .8rem .6rem;border:1.5px solid var(--c);border-top-width:6px;border-radius:10px;background:var(--b);color:var(--text-primary);text-align:start;font:inherit}
+.chap .no{color:var(--c);font-weight:700;font-size:.95rem}
+.chap h3{margin:0;color:var(--c);font-size:1.35rem;font-weight:900;line-height:1.35}
+.chap p{margin:.15rem 0 0;font-size:.86rem;line-height:1.55}.chap p i{font-style:normal;color:var(--c);font-weight:900;padding-inline:.35em}
+.fig{flex:1 1 0;min-height:104px;position:relative;overflow:hidden}
 .fig .fig3d-box,.fig canvas{position:absolute!important;inset:0;width:100%!important;height:100%!important}
-.fig .fig3d-bar{display:none!important}
-.chap .fig canvas{pointer-events:none}
+.fig .fig3d-bar{display:none!important}.chap .fig canvas{pointer-events:none}
 /* chapter opening */
-.open-card{box-sizing:border-box;min-height:calc(100% - 3.6rem);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;padding:1rem 1.3rem;border:1.5px solid var(--c1);border-top-width:7px;border-radius:8px;background:var(--b1);font-size:1.15rem;line-height:1.95}
-.open-card p{margin:0 0 .5rem}.open-card h3{margin:.2rem 0;color:var(--c1);font-size:1.35rem;font-weight:900}
-.open-card .fig{min-height:260px;border-radius:6px;background:var(--surface)}
-.law{display:block;width:fit-content;margin:.4rem auto .7rem;padding:.2rem 1.5rem;border:2.5px solid var(--c4);border-radius:6px;background:var(--surface);font:700 1.6rem/1.7 Cairo,serif;direction:ltr}
+.what{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px}
+#figOpen{min-height:290px;border-radius:6px;background:var(--surface)}
+.law{display:block;width:fit-content;margin:.2rem auto .5rem;padding:.1rem 1.3rem;border:2.5px solid var(--law);border-radius:6px;background:var(--surface);font:700 1.45rem/1.7 Cairo,serif;direction:ltr}
 .m{direction:ltr;unicode-bidi:isolate;font-weight:700;white-space:nowrap}
-.eyebrow{color:var(--c1);font-weight:700}
-.rows{display:grid;gap:10px}.rows>div{display:grid;grid-template-columns:8.5rem 9.5rem minmax(0,1fr);gap:12px;align-items:center;padding:.3rem 1rem;border-radius:6px;background:var(--surface)}
-.rows .m{font-size:1.3rem;color:var(--c1)}
-.life{display:grid;grid-template-columns:1fr 1fr;gap:14px}.life>div{padding:.6rem 1.1rem;border-radius:6px;background:var(--surface)}
-.one{grid-template-columns:minmax(0,1fr);align-content:center}
-.less{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.less a{display:flex;align-items:center;gap:1rem;min-height:62px;padding:.3rem 1rem;border:1.5px solid var(--c1);border-radius:8px;background:var(--b1);color:var(--text-primary);text-decoration:none;font-weight:700;font-size:1.1rem;line-height:1.5}
-.less b{flex:none;width:40px;height:40px;border-radius:50%;background:var(--c1);color:var(--surface);text-align:center;line-height:40px}
-#say{position:fixed;inset:auto 0 90px;margin:auto;width:fit-content;max-width:86vw;z-index:20;padding:.7rem 1.4rem;border-radius:8px;background:var(--ink);color:var(--on-ink);font-weight:700;opacity:0;transition:opacity .3s;pointer-events:none}
+.rows{display:grid;gap:7px}.rows>div{display:grid;grid-template-columns:6.6rem 6.2rem minmax(0,1fr);gap:10px;align-items:center;padding:.15rem .8rem;border-radius:6px;background:var(--surface)}
+.rows .m{font-size:1.15rem;color:var(--c1)}
+.two .box{margin:0;font-size:1.02rem;line-height:1.75}.less{margin-top:12px}
+.less a{display:flex;align-items:center;gap:.8rem;min-height:66px;padding:.3rem .8rem;border:1.5px solid var(--gold);border-radius:10px;background:var(--surface);color:var(--text-primary);text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.5}
+.less a:last-child:nth-child(odd){grid-column:1/-1}
+.less b{flex:none;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--on-ink);text-align:center;line-height:38px}
+#say{position:fixed;inset:auto 0 90px;margin:auto;width:fit-content;max-width:86vw;z-index:50;padding:.7rem 1.4rem;border-radius:8px;background:var(--ink);color:var(--on-ink);font-weight:700;opacity:0;transition:opacity .3s;pointer-events:none}
 #say.on{opacity:1}
-@media (orientation:portrait){
-  .cards{grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(0,1fr)}
-  .chap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px}
-  .chap .fig{grid-column:2;grid-row:1/4}
-  .open-card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(260px,1fr)}.open-card.one{grid-template-rows:auto}
-  .chap{grid-template-columns:minmax(0,1.9fr) minmax(0,1fr)}.chap ol{font-size:.95rem;line-height:1.5}.less{grid-template-columns:minmax(0,1fr)}
+@media (max-width:480px){
+  .chap h3{font-size:1.1rem}.chap{padding:.3rem .55rem .5rem}.chap p{font-size:.78rem}
+  .what,.life{grid-template-columns:minmax(0,1fr)}.rows>div{grid-template-columns:1fr 1fr}.rows>div>:last-child{grid-column:1/-1}
+  .less{grid-template-columns:minmax(0,1fr)}.two .shape{padding:.4rem}
 }
-@media (max-width:700px){
-  .rows>div{grid-template-columns:1fr 1fr}.rows>div>:last-child{grid-column:1/-1}
-}
-@media (max-width:520px){
-  #book{inset:8px 8px 8px 18px}.in{padding:12px 24px 66px 14px}
-  .chap{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);padding:.3rem .7rem}.chap ol{font-size:.8rem;line-height:1.5}.chap h3{font-size:1.15rem}
-  .cards{height:auto;grid-auto-rows:auto}.chap .fig{min-height:150px}h2{font-size:1.35rem;padding-inline-end:60px}#welcome h2{padding:0}
-  #night{padding:0}#night span{display:none}
-  .life,.less{grid-template-columns:minmax(0,1fr)}.open-card{padding:.7rem .8rem;font-size:1.05rem}
-  .shape text{font-size:15px}
-  .foot{right:26px}.turn span{font-size:.85rem}#cover .frame{right:52px}.orn.tr{right:54px}#cover .words{right:58px;left:18px}.finger{display:none}#cover .ministry{padding-inline:46px;font-size:.85rem}#cover .crown{margin-top:12vh}.class{gap:4px}.class>svg{height:44px}#cover .who{grid-template-columns:auto;gap:0;padding:.35rem 1rem;text-align:center}.pi{height:13vh}.s3,.s4{top:62%}
-}
-@media (prefers-reduced-motion:reduce){.turn i,.finger{animation:none}}
+@media (prefers-reduced-motion:reduce){.turn i,.leaf.enter .in{animation:none}}
 </style>
 </head>
 <body>
@@ -142,51 +115,46 @@ h2{margin:0 0 .5rem;font-size:clamp(1.7rem,4.6vmin,2.4rem);font-weight:900;line-
 <main id="book" aria-label="كتاب الرياضيات">
   <section class="leaf" id="cover" aria-label="الغلاف">
     <svg class="land" viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C190 30 300 6 560 6S880 40 1000 0V260H0Z" fill="#3b2517"/><path d="M0 30C190 30 300 6 560 6S880 40 1000 0" fill="none" stroke="url(#gold)" stroke-width="6" vector-effect="non-scaling-stroke"/><path d="M0 48C190 48 300 24 560 24S880 58 1000 18" fill="none" stroke="#8a6230" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
-    <div class="frame"></div>
+    <div class="spine"></div><div class="frame"></div>
     <svg class="orn tl" aria-hidden="true"><use href="#o-corner"/></svg><svg class="orn tr" aria-hidden="true"><use href="#o-corner"/></svg>
-    <button type="button" class="shape s1" data-shape="parabola" aria-label="منحنى تربيعي: المسه ليتحرك"></button>
-    <button type="button" class="shape s2" data-shape="triangle" aria-label="مبرهنة فيثاغورس: المسها لتتحرك"></button>
-    <button type="button" class="shape s3" data-shape="cube" aria-label="مكعب: المسه ليدور"></button>
-    <button type="button" class="shape s4" data-shape="circle" aria-label="دائرة: المسها لتتحرك"></button>
     <div class="words">
-      <p class="ministry">جمهورية العراق · وزارة التربية · المديرية العامة للتعليم المهني</p>
-      <svg class="crown" viewBox="0 0 190 84" aria-hidden="true"><use href="#o-crown"/></svg>
+      <p class="ministry">جمهورية العراق · وزارة التربية<br>المديرية العامة للتعليم المهني</p>
+      <div class="row"><button type="button" class="shape s1" data-shape="parabola" aria-label="منحنى تربيعي: المسه ليتحرك"></button><svg class="crown" viewBox="0 0 190 84" aria-hidden="true"><use href="#o-crown"/></svg><button type="button" class="shape s2" data-shape="triangle" aria-label="مبرهنة فيثاغورس: المسها لتتحرك"></button></div>
       <h1>الرياضيات</h1>
-      <div class="class"><svg viewBox="0 0 65 116" aria-hidden="true"><use href="#o-laurel"/></svg><div><p class="grade">الصف الثالث المهني</p><p class="branch">الفرع الصناعي - فرع الحاسوب وتقنية المعلومات</p></div><svg class="flip" viewBox="0 0 65 116" aria-hidden="true"><use href="#o-laurel"/></svg></div>
-      <div class="who">
-        <p><span>المادة العلمية والتنفيذ</span><b>الأستاذ علي حسين</b></p>
-        <p><span>الإشراف التقني</span><b>الأستاذ المهندس محمد يحيى كريم</b></p>
-      </div>
-      <svg class="pi" viewBox="-70 -70 140 140" aria-hidden="true"></svg>
+      <div class="class"><svg viewBox="0 0 65 116" aria-hidden="true"><use href="#o-laurel"/></svg><div><p class="grade">الصف الثالث المهني</p><p class="branch">الفرع الصناعي<br>فرع الحاسوب وتقنية المعلومات</p></div><svg viewBox="0 0 65 116" aria-hidden="true"><use href="#o-laurel"/></svg></div>
+      <div class="who"><span>المادة العلمية والتنفيذ</span><b>الأستاذ علي حسين</b><span>الإشراف التقني</span><b>الأستاذ المهندس محمد يحيى كريم</b></div>
+      <div class="row"><button type="button" class="shape s3" data-shape="cube" aria-label="مكعب: المسه ليدور"></button><svg class="pi" viewBox="-70 -70 140 140" aria-hidden="true"></svg><button type="button" class="shape s4" data-shape="circle" aria-label="دائرة: المسها لتتحرك"></button></div>
       <button type="button" class="shape s5" data-shape="waves" aria-label="منحنيا الجيب وجيب التمام: المسهما ليتحركا"></button>
+      <div class="row end"><button type="button" class="night-btn"></button><button type="button" class="turn" aria-label="افتح الكتاب"><i></i><span>اسحب لفتح الكتاب<small>والمس الأشكال لتتحرك</small></span></button></div>
     </div>
-    <svg class="finger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10m0-1a1.5 1.5 0 0 1 3 0v1.5m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.6-2.2L4.200 15.500a1.500 1.500 0 0 1 2.300-1.900L9 15.500"/></svg>
   </section>
 
   <section class="leaf" id="welcome" aria-label="الترحيب"><div class="in">
-    <h2>أهلاً بك في كتابك</h2>
-    <svg id="wave" viewBox="0 0 900 260" role="img" aria-label="نقطة تدور على دائرة فترسم موجة الجيب" fill="none" stroke-linecap="round"></svg>
+    <div class="head"><h2>أهلاً بك في كتابك</h2><button type="button" class="night-btn"></button></div>
+    <div class="box"><svg id="wave" viewBox="0 0 600 260" role="img" aria-label="نقطة تدور على دائرة فترسم موجة الجيب" fill="none" stroke-linecap="round"></svg></div>
+    <div class="two">
+      <button type="button" class="shape" style="--c:var(--c4);--b:var(--b4)" data-shape="integral" aria-label="التكامل: مساحة تحت المنحني تملؤها مستطيلات"></button>
+      <button type="button" class="shape" style="--c:var(--c3);--b:var(--b3)" data-shape="tangent" aria-label="الدالة والمماس: ميل المماس يتغير"></button>
+      <button type="button" class="shape" style="--c:var(--c2);--b:var(--b2)" data-shape="ellipse" aria-label="القطع الناقص: مجموع البعدين عن البؤرتين ثابت"></button>
+      <button type="button" class="shape" style="--c:var(--c5);--b:var(--b5)" data-shape="pyramid" aria-label="هرم يدور"></button>
+    </div>
     <p>نبدأ من البداية، ونمشي خطوة واحدة في كل مرة.<br>حاول أولاً في دفترك، ثم افتح الحل.</p>
   </div></section>
 
-  <section class="leaf" data-toc="0" aria-label="الفهرس، الصفحة الأولى"><div class="in"><h2>الفهرس</h2><div class="cards"></div></div></section>
-  <section class="leaf" data-toc="3" aria-label="الفهرس، الصفحة الثانية"><div class="in"><h2>الفهرس</h2><div class="cards"></div></div></section>
+  <section class="leaf" id="index" aria-label="الفهرس"><div class="in"><div class="head"><h2>الفهرس</h2><button type="button" class="night-btn"></button></div><div class="cards"></div></div></section>
 
-  <section class="leaf" id="chapter" aria-label="الفصل الأول: ما هو؟"><div class="in">
-    <h2><span class="eyebrow">الفصل الأول</span> الأعداد المركبة</h2>
-    <div class="open-card"><div>
+  <section class="leaf" id="chapter" style="--c:var(--c1);--b:var(--b1)" aria-label="الفصل الأول: ما هو ولماذا ندرسه؟"><div class="in">
+    <h2>الفصل الأول: الأعداد المركبة</h2>
+    <div class="box what"><div>
       <h3>ما هو العدد المركب؟</h3>
       <p>عدد له جزءان: جزء حقيقي <span class="m">a</span>، وجزء تخيلي <span class="m">b</span>.</p>
       <span class="law">z = a + bi</span>
       <p>والرمز <span class="m">i</span> هو العدد الذي مربعه سالب واحد:</p>
       <span class="law">i² = −1</span>
-      <p>نرسم كل عدد مركب نقطة في المستوي: نمشي أفقياً بقدر <span class="m">a</span>، ثم عمودياً بقدر <span class="m">b</span>.</p>
+      <p>نرسمه نقطة: نمشي أفقياً بقدر <span class="m">a</span>، ثم عمودياً بقدر <span class="m">b</span>.</p>
     </div><div class="fig" id="figOpen"></div></div>
-  </div></section>
-
-  <section class="leaf" aria-label="الفصل الأول: لماذا ندرسه؟"><div class="in">
-    <h2>لماذا ندرس هذا الفصل؟</h2>
-    <div class="open-card one"><div>
+    <div class="box">
+      <h3>لماذا ندرس هذا الفصل؟</h3>
       <p>كلما ظهرت معادلة لا حل لها، وسّعنا الأعداد:</p>
       <div class="rows">
         <div><span class="m">x + 5 = 3</span><span class="m">x = −2</span><span>احتجنا إلى الأعداد السالبة</span></div>
@@ -194,21 +162,21 @@ h2{margin:0 0 .5rem;font-size:clamp(1.7rem,4.6vmin,2.4rem);font-weight:900;line-
         <div><span class="m">x² = 2</span><span class="m">x = ±√2</span><span>احتجنا إلى الجذور</span></div>
         <div style="outline:2.5px solid var(--c1)"><span class="m">x² = −1</span><span class="m">x = ±i</span><span><b>نحتاج إلى الأعداد المركبة</b></span></div>
       </div>
-      <p style="margin-top:.8rem">مربع أي عدد حقيقي ليس سالباً، لذلك لا نجد للمعادلة الأخيرة حلاً بين الأعداد الحقيقية.</p>
-    </div></div>
+      <p style="margin:.5rem 0 0">مربع أي عدد حقيقي ليس سالباً، لذلك لا نجد للمعادلة الأخيرة حلاً بين الأعداد الحقيقية.</p>
+    </div>
   </div></section>
 
-  <section class="leaf" aria-label="الفصل الأول: أين نجده في حياتنا؟"><div class="in">
+  <section class="leaf" id="lessons" aria-label="الفصل الأول: حياتنا اليومية والدروس"><div class="in">
     <h2>أين نجده في حياتنا اليومية؟</h2>
-    <div class="open-card one"><div class="life">
-      <div><h3>الكهرباء</h3><p>في دوائر التيار المتناوب، يجمع المهندس المقاومة وأثر الملف والمتسعة في عدد مركب واحد.</p></div>
-      <div><h3>الاتصالات</h3><p>في الواي فاي وشبكات الهاتف، تُرسل البيانات رموزاً، وكل رمز نقطة في المستوي المركب.</p></div>
-      <div><h3>الرسم بالحاسوب</h3><p>الضرب في <span class="m">i</span> يدوّر النقطة ربع دورة: <span class="m">i(3 + 2i) = −2 + 3i</span></p></div>
-      <div><h3>الصوت</h3><p>تُحلَّل الأصوات إلى نغماتها بمعادلات فيها أعداد مركبة، ومنها ما يزيل الضوضاء من التسجيل.</p></div>
-    </div></div>
+    <div class="two life">
+      <div class="box" style="--c:var(--c3);--b:var(--b3)"><h3>الكهرباء</h3><p>في دوائر التيار المتناوب، يجمع المهندس المقاومة وأثر الملف والمتسعة في عدد مركب واحد.</p></div>
+      <div class="box" style="--c:var(--c1);--b:var(--b1)"><h3>الاتصالات</h3><p>في الواي فاي وشبكات الهاتف، تُرسل البيانات رموزاً، وكل رمز نقطة في المستوي المركب.</p></div>
+      <div class="box" style="--c:var(--c5);--b:var(--b5)"><h3>الرسم بالحاسوب</h3><p>الضرب في <span class="m">i</span> يدوّر النقطة ربع دورة: <span class="m">i(3 + 2i) = −2 + 3i</span></p></div>
+      <div class="box" style="--c:var(--c2);--b:var(--b2)"><h3>الصوت</h3><p>تُحلَّل الأصوات إلى نغماتها بمعادلات فيها أعداد مركبة، ومنها ما يزيل الضوضاء من التسجيل.</p></div>
+    </div>
+    <h2 style="margin-top:.9rem">دروس الفصل الأول</h2>
+    <div class="two less"></div>
   </div></section>
-
-  <section class="leaf" id="lessons" aria-label="دروس الفصل الأول"><div class="in"><h2>دروس الفصل الأول</h2><div class="less"></div></div></section>
 </main>
 <div id="say" role="status"></div>
 <script id="toc" type="application/json">@@TOC@@</script>
@@ -224,14 +192,12 @@ function put(k,v){try{localStorage.setItem(k,v);}catch(e){}}
 
 /* ---------- content ---------- */
 var ORD=["الأول","الثاني","الثالث","الرابع","الخامس","السادس"];
-document.querySelectorAll("[data-toc]").forEach(function(leaf){
-  for(var i=+leaf.dataset.toc,e=i+3;i<e;i++)(function(i){
-    var b=make("button","chap","",$(".cards",leaf));b.type="button";b.style.cssText="--c:var(--c"+(i+1)+");--b:var(--b"+(i+1)+")";
-    make("span","no","الفصل "+ORD[i],b);make("h3","",TOC[i].name.replace(/^[^:]*:\s*/,"").replace(/\s*[A-Za-z].*$/,""),b);
-    var ol=make("ol","","",b);TOC[i].lessons.forEach(function(t){make("li","",t,ol);});
-    make("div","fig","",b).id="figC"+(i+1);
-    b.addEventListener("click",function(){if(i)say("هذا نموذج: الفصل الأول وحده جاهز للتجربة.");else goTo($("#chapter"));});
-  })(i);
+TOC.forEach(function(c,i){
+  var b=make("button","chap","",$(".cards"));b.type="button";b.style.cssText="--c:var(--c"+(i+1)+");--b:var(--b"+(i+1)+")";
+  make("span","no","الفصل "+ORD[i],b);make("h3","",c.name.replace(/^[^:]*:\s*/,"").replace(/\s*[A-Za-z].*$/,""),b);
+  var l=make("p","","",b);c.lessons.forEach(function(t,k){if(k)make("i","","•",l);l.appendChild(document.createTextNode(t));});
+  make("div","fig","",b).id="figC"+(i+1);
+  b.addEventListener("click",function(){if(i)say("هذا نموذج: الفصل الأول وحده جاهز للتجربة.");else turn(1);});
 });
 TOC[0].lessons.forEach(function(t,i){
   var a=make("a","","",$(".less"));a.href=UP+"chapter-1/lessons/lesson-"+(i+1)+".html";
@@ -274,68 +240,94 @@ var SHAPE={
   for(i=0;i<=80;i++){var b=2*Math.PI*i/80,x=(24+W*i/80).toFixed(1);s+=(i?"L":"M")+x+" "+(50-34*Math.sin(b)).toFixed(1);c+=(i?"L":"M")+x+" "+(50-34*Math.cos(b)).toFixed(1);}
   function n(v){return (v/100).toFixed(2);}
   return axes(8,254,4,92,24,50).replace(">x<",">θ<")+L(s,2.2)+L(c,1.6,'stroke-dasharray="5 4" style="color:#f4e6c4"')+Tx(96,14,"sin θ")+Tx(222,14,"cos θ")+
-   (k?L("M"+X+" 14V86",1,'stroke-dasharray="3 4"')+dot(X,50-34*S)+dot(X,50-34*K):"")+Tx(132,112,k?n(u)+" + "+n(100-u)+" = 1":"sin²θ + cos²θ = 1");}}
+   (k?L("M"+X+" 14V86",1,'stroke-dasharray="3 4"')+dot(X,50-34*S)+dot(X,50-34*K):"")+Tx(132,112,k?n(u)+" + "+n(100-u)+" = 1":"sin²θ + cos²θ = 1");}},
+ integral:{box:"0 0 170 140",ms:7000,draw:function(k){ /* more and more rectangles, until they fill the area */
+  function h(x){return 38+24*Math.sin((x-30)/22)+.15*(x-30);}
+  var n=[4,8,16,32,64][Math.min(4,Math.floor(k*5))],w=96/n,o="",i,c="";for(i=0;i<=60;i++){var x=30+122*i/60;c+=(i?"L":"M")+x.toFixed(1)+" "+(112-h(x)).toFixed(1);}
+  if(k)for(i=0;i<n;i++){var y=h(44+w*(i+.5));o+='<rect x="'+(44+w*i).toFixed(2)+'" y="'+(112-y).toFixed(2)+'" width="'+w.toFixed(2)+'" height="'+y.toFixed(2)+'" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="'+(n>20?.3:.9)+'"/>';}
+  else{o='<path fill="currentColor" fill-opacity=".3" d="M44 112';for(i=0;i<=40;i++){var z=44+96*i/40;o+="L"+z.toFixed(1)+" "+(112-h(z)).toFixed(1);}o+='L140 112Z"/>';}
+  return o+axes(8,164,8,122,22,112)+L(c,2.4)+Tx(44,125,"a")+Tx(140,125,"b")+Tx(92,138,k?"n = "+n:"∫ f(x) dx");}},
+ tangent:{box:"0 0 170 140",ms:8000,draw:function(k){ /* y = 4 − x²: the slope is −2x, and zero at the top */
+  var x=-1.6*Math.sin(2*Math.PI*k),m=-2*x,d="",i,q=function(a,b){return (92+30*a).toFixed(1)+" "+(108-20*b).toFixed(1);},e=1/Math.sqrt(1+sq(m)*4/9);
+  for(i=-20;i<=20;i++)d+=(i>-20?"L":"M")+q(i/10,4-sq(i/10));
+  return axes(8,164,6,120,92,108)+L(d,2.4)+'<g class="hi">'+L("M"+q(x-e*1.1,4-x*x-m*e*1.1)+"L"+q(x+e*1.1,4-x*x+m*e*1.1),2.2)+'</g><circle class="hi" cx="'+(92+30*x)+'" cy="'+(108-20*(4-x*x))+'" r="3.8" fill="currentColor"/>'+
+   Tx(140,40,"y = 4 − x²")+Tx(92,136,k?"m = "+(Math.abs(m)<.05?"0":m.toFixed(1).replace("-","−")):"f ′(x) = 0");}},
+ ellipse:{box:"0 0 170 140",ms:8000,draw:function(k){ /* the two distances always add up to 2a */
+  var a=2*Math.PI*k+1.1,x=85+62*Math.cos(a),y=60-38*Math.sin(a);
+  return '<ellipse cx="85" cy="60" rx="62" ry="38" '+G+'stroke-width="2.4"/>'+L("M14 60H156",.8,'stroke-dasharray="3 4"')+'<g class="hi">'+L("M36 60L"+x+" "+y+"L134 60",1.8)+'</g><circle cx="36" cy="60" r="3" fill="currentColor"/><circle cx="134" cy="60" r="3" fill="currentColor"/><circle class="hi" cx="'+x+'" cy="'+y+'" r="4" fill="currentColor"/>'+
+   Tx(36,75,"F₁")+Tx(134,75,"F₂")+Tx(x+13*Math.cos(a),y-10*Math.sin(a)+4,"P")+Tx(85,136,"PF₁ + PF₂ = 2a");}},
+ pyramid:{box:"0 0 170 140",ms:8000,draw:function(k){ /* square pyramid: hidden edges stay dashed */
+  var e=k*k*(3-2*k),w=.5+e*2*Math.PI,cy=Math.cos(w),sy=Math.sin(w),cp=Math.cos(.38),sp=Math.sin(.38),o="",B=[[-1,-1],[1,-1],[1,1],[-1,1]],i;
+  function P(q){var x=q[0]*cy+q[2]*sy,d=-q[0]*sy+q[2]*cy;return [85+38*x,72-38*(q[1]*cp-d*sp),q[1]*sp+d*cp];}
+  function edge(a,b,see){a=P(a);b=P(b);o+=L("M"+a[0].toFixed(1)+" "+a[1].toFixed(1)+"L"+b[0].toFixed(1)+" "+b[1].toFixed(1),see?2.2:1.1,see?"":'stroke-dasharray="4 4" opacity=".7"');}
+  /* side i holds the base edge i, i+1; its normal leans up by base/height = 1/2 */
+  function side(i){return P([[0,.5,-1],[1,.5,0],[0,.5,1],[-1,.5,0]][i])[2]>0;}
+  for(i=0;i<4;i++){var j=(i+1)%4,a=[B[i][0],-.8,B[i][1]],b=[B[j][0],-.8,B[j][1]];edge(a,b,side(i));edge(a,[0,1.2,0],side(i)||side((i+3)%4));}
+  edge([0,-.8,0],[0,1.2,0],false);var t=P([0,.1,0]);
+  return o+Tx(t[0]+8,t[1],"h")+Tx(85,136,"V = ⅓ a² h");}}
 };
+var play={};
 document.querySelectorAll("[data-shape]").forEach(function(b){
   var q=SHAPE[b.dataset.shape],s=document.createElementNS(NS,"svg"),busy=false;s.setAttribute("viewBox",q.box);s.setAttribute("aria-hidden","true");b.appendChild(s);s.innerHTML=q.draw(0);
-  b.addEventListener("click",function(){if(busy)return;busy=true;var t0=performance.now();
-    (function f(t){var k=Math.min(1,Math.max(0,(t-t0)/q.ms));s.innerHTML=q.draw(k<1?Math.max(k,1e-4):0);if(k<1)requestAnimationFrame(f);else busy=false;})(t0);});
+  play[b.dataset.shape]=function(){if(busy)return;busy=true;var t0=performance.now();
+    (function f(t){var k=Math.min(1,Math.max(0,(t-t0)/q.ms));s.innerHTML=q.draw(k<1?Math.max(k,1e-4):0);if(k<1)requestAnimationFrame(f);else busy=false;})(t0);};
+  b.addEventListener("click",play[b.dataset.shape]);
 });
 (function(){var o='<circle r="66" '+G+'stroke-width="3"/><circle r="60" '+G+'stroke-width=".8"/><circle r="40" '+G+'stroke-width=".8"/>',i,j,p=[];
   for(i=0;i<8;i++)p.push([(54*Math.cos(i*Math.PI/4)).toFixed(1),(54*Math.sin(i*Math.PI/4)).toFixed(1)]);
   for(i=0;i<8;i++){[2,3].forEach(function(d){j=(i+d)%8;o+=L("M"+p[i]+"L"+p[j],.7);});o+='<circle cx="'+p[i][0]+'" cy="'+p[i][1]+'" r="2.4" fill="currentColor"/>';}
   var m=$("#cover .pi");m.style.color="var(--gold)";m.innerHTML=o+'<circle r="26" fill="#1a1713"/><text text-anchor="middle" y="17" style="font:700 58px \'Times New Roman\',\'Noto Serif\',serif;fill:url(#gold)">π</text>';})();
 
-/* ---------- turning ---------- */
-var book=$("#book"),leaves=[].slice.call(document.querySelectorAll(".leaf")),n=leaves.length,at=0,moving=false;
+/* ---------- the cover turns; the other pages change with the buttons ---------- */
+var leaves=[].slice.call(document.querySelectorAll(".leaf")),n=leaves.length,at=0,moving=false,cover=leaves[0];
 leaves.forEach(function(l,i){
-  l.style.zIndex=n-i;make("div","shade","",l);
-  if(i<n-1){var t=make("button","turn","",l);t.type="button";make("i","","",t);make("span","",i?"":"اسحب لفتح الكتاب",t);if(!i)make("small","","والمس الأشكال لتتحرك",t.lastChild);t.setAttribute("aria-label",i?"الصفحة التالية":"افتح الكتاب");t.addEventListener("click",function(){turn(1);});}
-  if(i){var f=make("div","foot","",l),p=make("button","pill","السابقة",f);p.addEventListener("click",function(){turn(-1);});
-    if(i!==2){var x=make("button","pill","الفهرس",f);x.addEventListener("click",function(){goTo(leaves[2]);});}
-    make("b","",(i+1)+" / "+n,f);}
+  l.style.zIndex=n-i;if(!i)return;
+  if(i===1)make("div","shade","",l);
+  var f=make("nav","book-bar","",l),a=make("button","","السابق",f),x,c,z;f.setAttribute("aria-label","التنقل");
+  a.addEventListener("click",function(){turn(-1);});
+  if(l.id!=="index"){x=make("button","","الفهرس",f);x.addEventListener("click",function(){go(2);});}
+  c=make("b","",i+" / "+(n-1),f);
+  z=make("button","go",i===n-1?"الدرس الأول":"التالي",f);
+  z.addEventListener("click",function(){if(i===n-1)$(".less a").click();else turn(1);});
+  f.querySelectorAll("button").forEach(function(b){b.type="button";});
 });
-var nb=make("button","pill");nb.id="night";nb.type="button";
-function paint(){var d=root.getAttribute("data-colour")==="night";nb.innerHTML=d?"☀️<span> نهاري</span>":"🌙<span> ليلي</span>";nb.setAttribute("aria-label",d?"الوضع النهاري":"الوضع الليلي");}
-nb.addEventListener("click",function(){
-  var c=root.getAttribute("data-colour"),to=c==="night"?get("pilot_day")||"sage":"night";if(c!=="night")put("pilot_day",c);
-  root.setAttribute("data-colour",to);root.setAttribute("data-theme",to==="night"?"dark":"light");put("book_colour",to);paint();});
-paint();$("#book").appendChild(nb);
-function set(l,a){l.style.transform=a?"rotateY("+a+"deg)":"";var u=leaves[leaves.indexOf(l)+1];if(u)$(".shade",u).style.opacity=a?.28*(1-a/100):0;}
-function place(){book.classList.remove("turning");leaves.forEach(function(l,i){l.classList.toggle("see",i===at);l.inert=i!==at;set(l,0);});nb.classList.toggle("on-cover",!at);wake(leaves[at]);}
-function run(l,a,b,done){
-  if(calm){set(l,b);return done();}
-  var t0=performance.now(),T=Math.max(160,650*Math.abs(b-a)/100);moving=true;
-  (function f(t){var k=Math.min(1,Math.max(0,(t-t0)/T));k=1-Math.pow(1-k,2.2);set(l,a+(b-a)*k);if(k<1)requestAnimationFrame(f);else{moving=false;done();}})(t0);
+function paint(){var d=root.getAttribute("data-colour")==="night";document.querySelectorAll(".night-btn").forEach(function(b){b.textContent=d?"☀️ نهاري":"🌙 ليلي";});}
+document.querySelectorAll(".night-btn").forEach(function(b){b.addEventListener("click",function(){
+  var to=root.getAttribute("data-colour")==="night"?"sage":"night";
+  root.setAttribute("data-colour",to);root.setAttribute("data-theme",to==="night"?"dark":"light");put("book_colour",to);paint();});});
+paint();
+function set(a){cover.style.transform=a?"rotateY("+a+"deg)":"";$(".shade").style.opacity=a?.4*(1-a/100):0;}
+function place(from){leaves.forEach(function(l,i){l.classList.toggle("see",i===at);l.classList.toggle("enter",i===at&&from>0&&i>0);l.inert=i!==at;});set(0);if(at)$(".in",leaves[at]).scrollTop=0;wake(leaves[at]);}
+function go(to){if(moving||to<0||to>=n||to===at)return;var from=at;at=to;place(from);}
+/* a, b: angles of the cover; to: the page on top afterwards */
+function run(a,b,to){
+  function done(){moving=false;at=to;place(0);}
+  if(calm)return done();
+  var t0=performance.now(),T=Math.max(160,750*Math.abs(b-a)/100);moving=true;
+  (function f(t){var k=Math.min(1,Math.max(0,(t-t0)/T));k=1-Math.pow(1-k,2.2);set(a+(b-a)*k);if(k<1)requestAnimationFrame(f);else done();})(t0);
 }
-/* to: the page that will be on top afterwards */
-function begin(to){if(moving||to<0||to>=n||to===at)return null;
-  var fwd=to>at,l=fwd?leaves[at]:leaves[to];
-  leaves[to].classList.add("see");book.classList.add("turning");
-  if(!fwd)set(l,100);
-  /* the turning page stays above the page under it, even when several are skipped */
-  return {l:l,to:to,fwd:fwd,a:fwd?0:100};}
-function finish(g,ok){run(g.l,g.a,(g.fwd?ok:!ok)?100:0,function(){if(ok)at=g.to;place();});}
-function turn(d){var g=begin(at+d);if(g)finish(g,true);}
-function goTo(l){var g=begin(leaves.indexOf(l));if(g)finish(g,true);}
-var p=null,g=null,quiet=0;
-book.addEventListener("pointerdown",function(e){if(!e.isPrimary||moving||e.button||e.target.closest("#figOpen canvas"))return;p={x:e.clientX,y:e.clientY,t:e.timeStamp,id:e.pointerId};});
-book.addEventListener("pointermove",function(e){
+function turn(d){if(moving)return;
+  if(at===0&&d>0){leaves[1].classList.add("see");run(0,100,1);}
+  else if(at===1&&d<0){set(100);cover.classList.add("see");run(100,0,0);}
+  else if(at)go(at+d);}
+var p=null,quiet=0;
+cover.addEventListener("pointerdown",function(e){if(e.isPrimary&&!moving&&!e.button&&!at)p={x:e.clientX,y:e.clientY,t:e.timeStamp,id:e.pointerId,a:0};});
+cover.addEventListener("pointermove",function(e){
   if(!p||e.pointerId!==p.id)return;var dx=e.clientX-p.x,dy=e.clientY-p.y;
-  if(!g){if(Math.abs(dy)>14&&Math.abs(dy)>Math.abs(dx)){p=null;return;}if(Math.abs(dx)<10)return;
-    g=begin(at+(dx>0?1:-1));if(!g){p=null;return;}book.setPointerCapture(e.pointerId);}
-  var a=dx/(book.clientWidth*.75)*100;g.a=Math.min(100,Math.max(0,g.fwd?a:100+a));set(g.l,g.a);p.v=dx/Math.max(1,e.timeStamp-p.t);});
+  if(!p.on){if(Math.abs(dy)>14&&Math.abs(dy)>Math.abs(dx)||dx<-10){p=null;return;}if(dx<10)return;
+    p.on=true;leaves[1].classList.add("see");cover.setPointerCapture(e.pointerId);}
+  p.a=Math.min(100,Math.max(0,dx/(cover.clientWidth*.75)*100));p.v=dx/Math.max(1,e.timeStamp-p.t);set(p.a);});
 function up(e){if(!p||e.pointerId!==p.id)return;
-  if(g){quiet=performance.now();var part=g.fwd?g.a:100-g.a,flick=Math.abs(p.v||0)>.35&&(p.v>0)===g.fwd;finish(g,e.type==="pointerup"&&(part>30||flick&&part>4));}
-  p=g=null;}
-book.addEventListener("pointerup",up);book.addEventListener("pointercancel",up);
+  if(p.on){quiet=performance.now();var ok=e.type==="pointerup"&&(p.a>30||p.v>.35&&p.a>4);run(p.a,ok?100:0,ok?1:0);}p=null;}
+cover.addEventListener("pointerup",up);cover.addEventListener("pointercancel",up);
 /* the end of a drag is not a tap */
-book.addEventListener("click",function(e){if(performance.now()-quiet<350&&e.detail){e.preventDefault();e.stopPropagation();}},true);
+cover.addEventListener("click",function(e){if(performance.now()-quiet<350&&e.detail){e.preventDefault();e.stopPropagation();}},true);
+$(".turn").addEventListener("click",function(){turn(1);});
 document.addEventListener("keydown",function(e){if(e.target.tagName==="CANVAS")return;if(e.key==="ArrowLeft")turn(1);if(e.key==="ArrowRight")turn(-1);});
 
 /* ---------- welcome: a turning point draws the sine wave, once ---------- */
 function wave(){
-  var s=$("#wave"),tall=innerHeight>innerWidth,C=tall?1:2,R=96,cx=130,cy=130,x0=270,W=tall?300:590,T=calm?1:11000,t0=performance.now();
+  var s=$("#wave"),tall=true,C=tall?1:2,R=96,cx=130,cy=130,x0=270,W=tall?300:590,T=calm?1:11000,t0=performance.now();
   s.setAttribute("viewBox","0 0 "+(tall?600:900)+" 260");
   s.innerHTML='<path d="M10 130H'+(tall?590:890)+'M130 14V246" stroke="var(--shadow-dark)" stroke-width="2"/><circle cx="130" cy="130" r="96" stroke="var(--c1)" stroke-width="3.5"/>'+
    '<path class="r" stroke="var(--c5)" stroke-width="4"/><path class="h" stroke="var(--c3)" stroke-width="2" stroke-dasharray="6 7"/><path class="w" stroke="var(--c2)" stroke-width="5"/><circle class="p" r="8" fill="var(--c5)"/><circle class="q" r="8" fill="var(--c2)"/>';
@@ -398,16 +390,16 @@ scenes.figOpen=Scene3D("figOpen",{label:SAY[0],view:[-.35,.25],build:BUILD[1]});
 document.querySelectorAll(".chap canvas").forEach(function(c){c.tabIndex=-1;});
 /* draw, turn a little, then rest */
 function wake(l){
-  if(l.id==="welcome")wave();
+  if(l.id==="welcome"){wave();if(!calm)["integral","tangent","ellipse","pyramid"].forEach(function(k,i){setTimeout(function(){if(leaves[at]===l)play[k]();},900+i*900);});}
   l.querySelectorAll(".fig").forEach(function(h){var s=scenes[h.id];s.v=s.home.slice();s.play();if(calm||h.id==="figOpen")return;
     var t0=performance.now(),T=9000;(function f(t){if(leaves[at]!==l)return;var k=Math.min(1,Math.max(0,(t-t0)/T));k=k*k*(3-2*k);s.v=[s.home[0]+Math.sin(k*Math.PI)*.45,s.home[1]];s.draw();if(k<1)requestAnimationFrame(f);})(t0);});
 }
 
-var start={cover:0,toc:2,chapter:4}[root.dataset.start]||0;
+var start={cover:0,toc:2,chapter:3}[root.dataset.start]||0;
 if(get("pilot_back")==="1"){put("pilot_back","");if(!start)start=n-1;}
-at=start;place();
+at=start;place(0);
 /* opening the index of the book again from a lesson does not repeat the welcome */
-window.Front={turn:turn,at:function(){return at;}};
+window.Front={turn:turn,go:go,at:function(){return at;}};
 })();
 </script>
 </body>

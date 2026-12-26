@@ -1,7 +1,5 @@
 /* PILOT layer over the lesson pages: solution on the left, figure on the right after the
    last step, one colour for each kind of content. Added by tools/build-pilot.py. */
-:root,:root[data-colour]{--q:#a02c28;--sol:#161a18;--note:#24557f;--res:#23693f;--law:#7a4a9a;--res-bg:#e3f0df;--law-bg:#efe8f3;--note-bg:#e2ebf2}
-:root[data-colour="night"]{--q:#f2a79d;--sol:#f3efe6;--note:#9cc6e8;--res:#8fd0a5;--law:#cfaee6;--res-bg:#29423a;--law-bg:#39343f;--note-bg:#2a3d48}
 .example .example-problem,.qpart-card .example-problem{color:var(--q);font-weight:700;border-inline-start-color:var(--q)}
 .sol-hints .op{display:none}
 
@@ -25,7 +23,7 @@
 .sol-card .calc-flow .calc-arrow{padding-inline-start:1.2rem}
 .op{display:inline-block;direction:ltr;min-width:2.2em;margin-left:.6rem;padding:0 .55rem;text-align:center;border-radius:4px;background:var(--mark);color:#1c1408;font-weight:800}
 .step:not(.now) .op{background:none;color:inherit;border:1px solid var(--shadow-dark)}
-@container (max-width:640px){
+@container (max-width:780px){
   .sol-card .step-body:has(>.calc-flow){grid-template-columns:minmax(0,1fr)}
   .sol-card .step-body>*,.sol-card .step-body>.calc-flow{grid-column:1;grid-row:auto}
   .sol-card .step-body:has(>.calc-flow)>.calc-note{border:0;padding:0}
@@ -44,3 +42,47 @@
 .why-btn{border-color:var(--note);color:var(--note)}
 .why-btn[aria-expanded="true"]{background:var(--note);color:var(--surface)}
 .callout{background:var(--note-bg);color:var(--note)}
+
+/* ---------- the lesson as pages of cards ---------- */
+body,body:has(.book-bar){background:var(--desk);padding-bottom:62px}
+.site-header{background:linear-gradient(180deg,var(--desk),var(--leather));border-bottom:2px solid var(--gold);min-height:0;padding:.35rem 0}
+.site-header .container{max-width:800px;padding:0 .9rem}
+.site-header .brand{display:flex!important;color:var(--cream)}.site-header .header-actions{width:auto!important}
+.site-header .brand-badge{background:var(--gold);color:#24170b}
+.site-header .colour-bar,.site-header .home-link,.site-footer,.old-nav,.spare,.pg.off{display:none!important}
+.site-header .neu-icon-btn{background:var(--leather);color:var(--cream);border-color:var(--gold);box-shadow:none}
+main.container{box-sizing:border-box;max-width:800px;min-height:calc(100vh - 124px);padding:.9rem 1rem 1.6rem;background:var(--bg);border-inline:1.5px solid var(--gold)}
+.fade-up{opacity:1!important;transform:none!important}
+.pg{display:grid;gap:14px}.pg>*{margin:0!important;min-width:0}
+.pg-title{font-size:1.65rem;font-weight:900;line-height:1.5;text-align:center;color:var(--text-primary)}
+.pg-title::after{content:"";display:block;height:2px;margin-top:.2rem;background:linear-gradient(90deg,transparent,var(--gold) 30% 70%,transparent)}
+.pg .hero{padding:.7rem 1rem!important;border:1.5px solid var(--gold);text-align:start}
+.pg .hero h1{font-size:1.5rem;margin:.1rem 0;line-height:1.5}.pg .hero .lead{margin:.2rem 0;font-size:1.02rem}.pg .hero .eyebrow{border-bottom-width:1px;padding-bottom:.2rem;margin-bottom:.2rem}
+.goals summary{min-height:44px;line-height:44px;font-weight:700;color:var(--mark-text);cursor:pointer}
+.pcard{--k:var(--ink);padding:0 1rem .9rem;border:1.5px solid var(--k);border-top-width:6px;border-radius:10px;background:var(--surface)}
+.pcard.words{--k:var(--note)}.pcard.how{--k:var(--res)}.pcard.shown{--k:var(--mark)}.pcard.warn{--k:var(--q)}
+.pcard-tab{margin:.35rem 0 .4rem;font-size:1.25rem;font-weight:900;color:var(--k)}.pcard.shown .pcard-tab{color:var(--mark-text)}
+.pcard .section{margin:0 0 .7rem!important;padding:0!important}.pcard .section:last-child{margin:0!important}
+.pcard .card.neu{padding:0!important;border:0;background:none;margin:0}.pcard .card h2{font-size:1.2rem;padding-bottom:.2rem}
+.pcard.learn .grid{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.pcard.learn p{margin:.3rem 0}.pg mjx-container[display="true"]{margin:.45em 0!important}.pcard.learn .neu-inset{padding:.6rem .8rem!important;background:var(--bg);border-radius:6px}
+.pcard :is(.def-box,.rule-box){margin:.4rem 0;padding:.7rem .9rem}
+.pcard.learn .sol-split{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.words dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 1rem;margin:0;line-height:1.7}
+.words dt,.words dd{margin:0;padding:.3rem 0;border-top:1px solid var(--shadow-dark)}.words dt{font-weight:800;color:var(--note)}
+.words dt:first-of-type,.words dt:first-of-type+dd{border:0}
+.how ol{margin:0;padding:0;list-style:none;counter-reset:h;line-height:1.75}
+.how li{position:relative;counter-increment:h;padding:.25rem 2.7rem .25rem 0}
+.how li::before{content:counter(h);position:absolute;right:0;top:.38rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--res);color:var(--surface);font-weight:800;line-height:1.8rem;text-align:center}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+/* closed: a small card with the question; opened: the whole page */
+.example.mini:not(.opened){display:flex;flex-direction:column;gap:.3rem;margin:0!important;padding:.6rem .8rem;border:1.5px solid var(--shadow-dark);border-radius:8px;box-shadow:none;background:var(--bg);cursor:pointer}
+.mini:not(.opened)>:not(.example-head,.example-problem,.mini-go){display:none!important}
+.mini:not(.opened) .example-head{margin:0;padding:0}.mini:not(.opened) .example-head .neu-btn,.mini.opened .mini-go{display:none}
+.mini:not(.opened) .example-problem{flex:1;margin:0;padding:0;border:0;background:none;font-size:1rem;line-height:1.75}
+.mini-go{align-self:flex-end;font-weight:800;color:var(--mark-text)}
+.mini:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.pg.one>:not(.shown){display:none!important}.pg.one .minis{display:block}.pg.one .mini:not(.opened),.pg.one .pcard-tab{display:none}
+.pg.one .shown{padding:0;border:0;background:none}.pg.one .opened{margin:0!important;border:1.5px solid var(--gold);border-radius:10px;box-shadow:none}
+@media (max-width:480px){.minis,.pcard.learn .grid,.words dl{grid-template-columns:minmax(0,1fr)}.words dd{border:0;padding-top:0}main.container{padding-inline:.5rem}.pcard{padding-inline:.7rem}.pcard.learn .sol-split{grid-template-columns:minmax(0,1fr)}.site-header .brand span:last-child{font-size:.9rem}}
+@media print{.book-bar{display:none}.pg.off{display:grid!important}}
+body{overflow-x:clip}
