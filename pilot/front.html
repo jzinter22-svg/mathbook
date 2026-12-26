@@ -10,7 +10,7 @@
 <script src="@@UP@@assets/js/palettes.js"></script>
 <script src="@@UP@@assets/js/scene3d.js"></script>
 <style>
-/* PILOT: the front of the book. Only the cover turns like a page, around the spine on its right;
+/* PILOT: the front of the book. It fills the screen upright and on its side. Only the cover turns like a page, around the spine on its right;
    every page after it is a set of cards with a bar of buttons. */
 :root,:root[data-colour]{
   --c1:#2f5a80;--b1:#e3e8e4;--c2:#286458;--b2:#dfe9d8;--c3:#80581a;--b3:#f4e4bd;
@@ -21,8 +21,8 @@
 html,body{height:100%;margin:0;overflow:hidden}
 body{background:radial-gradient(90% 90% at 50% 40%,#2a231b,var(--desk));font-family:Cairo,sans-serif;color:var(--text-primary)}
 button{font:inherit;cursor:pointer}
-#book{position:fixed;inset:0;margin:auto;width:min(100vw,760px);perspective:3200px}
-.leaf{position:absolute;inset:0;visibility:hidden;box-sizing:border-box;overflow:hidden;background:var(--bg);border-inline:1.5px solid var(--gold)}
+#book{position:fixed;inset:0;perspective:3200px;overflow:hidden}
+.leaf{position:absolute;inset:0;visibility:hidden;box-sizing:border-box;overflow:hidden;background:var(--bg)}
 .leaf.see{visibility:visible}.leaf.enter .in{animation:enter .35s ease-out}
 @keyframes enter{from{opacity:0;transform:translateX(-26px)}}
 .in{box-sizing:border-box;height:calc(100% - 62px);padding:14px 16px 18px;overflow:auto;overscroll-behavior:contain}
@@ -30,8 +30,8 @@ button{font:inherit;cursor:pointer}
 .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:4}
 
 /* cover: black cloth, gold print and brown leather, after the picture the owner chose.
-   It is always upright; --u is one unit of it, so that it looks the same at every size. */
-#cover{container-type:size;inset:0;margin:auto;width:min(100%,72vh);max-height:calc(min(100vw,760px)*2);border:0;border-radius:6px 3px 3px 6px;transform-origin:100% 50%;backface-visibility:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:radial-gradient(120% 90% at 45% 30%,#24211c,#13110e 70%);color:var(--cream)}
+   --u is one unit of it, so that it looks the same at every size. */
+#cover{container-type:size;transform-origin:100% 50%;backface-visibility:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:radial-gradient(120% 90% at 45% 30%,#24211c,#13110e 70%);color:var(--cream)}
 #cover *{--u:min(1cqw,.575cqh)}
 .spine{position:absolute;inset:0 0 0 auto;width:calc(8*var(--u));background:linear-gradient(270deg,#1d110a,#4a2e1d 30%,#2a1910 62%,#5a3a25 78%,#170d07 92%,transparent);z-index:3}
 #cover .land{position:absolute;inset:auto 0 0;width:100%;height:calc(20.5*var(--u))}
@@ -47,6 +47,7 @@ button{font:inherit;cursor:pointer}
 #cover .shape{width:calc(23*var(--u))}#cover .s5{width:calc(40*var(--u))}
 .shape svg{display:block;width:100%;height:auto;overflow:visible}
 .shape text{font:italic 13px "Times New Roman","Noto Serif",serif;fill:currentColor;direction:ltr}
+#cover .ministry i{display:none;font-style:normal}
 .crown{height:calc(15*var(--u));width:calc(34*var(--u))}
 #cover h1{margin:0;font-weight:900;font-size:calc(17*var(--u));line-height:1.2;padding:0 .06em .12em;margin-bottom:-.12em;color:var(--gold);background:linear-gradient(180deg,#f6dfa2,#d4a24c 55%,#b98435);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 #cover .grade{font-weight:800;font-size:calc(6.3*var(--u));line-height:1.35}
@@ -96,6 +97,7 @@ h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,t
 .m{direction:ltr;unicode-bidi:isolate;font-weight:700;white-space:nowrap}
 .rows{display:grid;gap:7px}.rows>div{display:grid;grid-template-columns:6.6rem 6.2rem minmax(0,1fr);gap:10px;align-items:center;padding:.15rem .8rem;border-radius:6px;background:var(--surface)}
 .rows .m{font-size:1.15rem;color:var(--c1)}
+.side+.side{margin-top:.9rem}
 .two .box{margin:0;font-size:1.02rem;line-height:1.75}.less{margin-top:12px}
 .less a{display:flex;align-items:center;gap:.8rem;min-height:66px;padding:.3rem .8rem;border:1.5px solid var(--gold);border-radius:10px;background:var(--surface);color:var(--text-primary);text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.5}
 .less a:last-child:nth-child(odd){grid-column:1/-1}
@@ -107,6 +109,49 @@ h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,t
   .what,.life{grid-template-columns:minmax(0,1fr)}.rows>div{grid-template-columns:1fr 1fr}.rows>div>:last-child{grid-column:1/-1}
   .less{grid-template-columns:minmax(0,1fr)}.two .shape{padding:.4rem}
 }
+/* upright: the drawings share the height that is left, so nothing has to scroll */
+@media (max-aspect-ratio:11/10) and (min-width:560px){
+  #welcome .in{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) minmax(0,1.9fr) auto;gap:12px}
+  #welcome .wave{min-height:0;margin:0}#welcome .wave svg{height:100%;width:100%}
+  #welcome .two{grid-template-rows:repeat(2,minmax(0,1fr));margin:0}#welcome .two .shape svg{height:100%;max-height:none}
+}
+@media (max-aspect-ratio:11/10) and (min-width:560px) and (max-width:767px) and (max-height:1080px){
+  .chap p{font-size:.82rem;line-height:1.45}.chap h3{font-size:1.2rem}.chap .fig{min-height:74px}.chap{min-height:0}
+}
+/* the book on its side: the same pages, spread over the whole width */
+@media (min-aspect-ratio:11/10) and (min-width:640px){
+  #cover *{--u:min(.6cqw,1.04cqh)}
+  #cover .words{inset:calc(4*var(--u)) calc(12*var(--u)) calc(4*var(--u)) calc(4*var(--u))}
+  #cover .ministry{padding:0}#cover .ministry br{display:none}#cover .ministry i{display:inline}
+  #cover .row:not(.end){display:contents}.pi{display:none}
+  .crown{height:calc(9*var(--u))}#cover h1{font-size:calc(17*var(--u))}
+  #cover .who{display:grid;grid-template-columns:auto auto;gap:0 calc(3*var(--u));align-items:baseline;text-align:start;padding:calc(1*var(--u)) calc(5*var(--u))}
+  #cover :is(.s1,.s2,.s3,.s4){position:absolute;width:calc(27*var(--u))}
+  #cover .s1,#cover .s2{top:10%}#cover .s3,#cover .s4{top:39%}#cover :is(.s3,.s4){width:calc(23*var(--u))}
+  #cover :is(.s1,.s3){left:4%}#cover :is(.s2,.s4){right:4%}
+  #cover .s5{width:calc(37*var(--u))}
+  #cover .land{height:calc(22*var(--u))}
+  #cover .end{position:absolute;inset:auto 0 0;pointer-events:none}#cover .end>*{pointer-events:auto}
+  .in{padding:10px 18px 12px}h2{font-size:1.55rem}
+  #welcome .in{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1.15fr) minmax(0,1fr);gap:10px 16px}
+  #welcome .head{grid-column:1/-1;margin:0}#welcome .two{grid-row:2/4;grid-column:2;grid-template-rows:repeat(2,minmax(0,1fr));gap:12px}
+  #welcome .wave{display:flex;align-items:center}#welcome p{font-size:1.05rem}
+  .two .shape{min-height:0;display:flex;align-items:center}.two .shape svg{height:100%;max-height:none}
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(min-content,1fr);height:calc(100% - 3.1rem);min-height:0}
+  .chap{min-height:0;padding:.25rem .8rem .5rem}.chap h3{font-size:clamp(1.15rem,1.9vw,1.5rem)}.chap p{font-size:clamp(.78rem,1.1vw,1rem);line-height:1.5}.fig{min-height:60px}
+  #chapter .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto minmax(min-content,1fr);gap:0 16px}#chapter h2{grid-column:1/-1}
+  #chapter .box{margin:0;font-size:1.05rem;line-height:1.75}
+  #lessons .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.side{display:flex;flex-direction:column}.side .two{flex:1}.side+.side{margin:0}
+  .less{grid-template-columns:minmax(0,1fr);gap:8px;margin:0}.less a{min-height:52px}
+  .life .box{line-height:1.65}
+}
+/* low screens: the figure stands beside the titles */
+@media (min-aspect-ratio:11/10) and (min-width:640px) and (max-height:700px){
+  .chap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);column-gap:8px}
+  .chap .fig{grid-column:2;grid-row:1/4}.chap p{line-height:1.38;font-size:.8rem}.chap h3{font-size:1.15rem;line-height:1.3}
+}
+@media (min-aspect-ratio:11/10) and (max-width:1040px) and (max-height:640px){.chap p{font-size:.75rem;line-height:1.35}.chap h3{font-size:1.05rem}}
+@media (max-height:640px){.in{height:calc(100% - 54px)}}
 @media (prefers-reduced-motion:reduce){.turn i,.leaf.enter .in{animation:none}}
 </style>
 </head>
@@ -118,7 +163,7 @@ h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,t
     <div class="spine"></div><div class="frame"></div>
     <svg class="orn tl" aria-hidden="true"><use href="#o-corner"/></svg><svg class="orn tr" aria-hidden="true"><use href="#o-corner"/></svg>
     <div class="words">
-      <p class="ministry">جمهورية العراق · وزارة التربية<br>المديرية العامة للتعليم المهني</p>
+      <p class="ministry">جمهورية العراق · وزارة التربية<i> · </i><br>المديرية العامة للتعليم المهني</p>
       <div class="row"><button type="button" class="shape s1" data-shape="parabola" aria-label="منحنى تربيعي: المسه ليتحرك"></button><svg class="crown" viewBox="0 0 190 84" aria-hidden="true"><use href="#o-crown"/></svg><button type="button" class="shape s2" data-shape="triangle" aria-label="مبرهنة فيثاغورس: المسها لتتحرك"></button></div>
       <h1>الرياضيات</h1>
       <div class="class"><svg viewBox="0 0 65 116" aria-hidden="true"><use href="#o-laurel"/></svg><div><p class="grade">الصف الثالث المهني</p><p class="branch">الفرع الصناعي<br>فرع الحاسوب وتقنية المعلومات</p></div><svg viewBox="0 0 65 116" aria-hidden="true"><use href="#o-laurel"/></svg></div>
@@ -131,7 +176,7 @@ h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,t
 
   <section class="leaf" id="welcome" aria-label="الترحيب"><div class="in">
     <div class="head"><h2>أهلاً بك في كتابك</h2><button type="button" class="night-btn"></button></div>
-    <div class="box"><svg id="wave" viewBox="0 0 600 260" role="img" aria-label="نقطة تدور على دائرة فترسم موجة الجيب" fill="none" stroke-linecap="round"></svg></div>
+    <div class="box wave"><svg id="wave" viewBox="0 0 600 260" role="img" aria-label="نقطة تدور على دائرة فترسم موجة الجيب" fill="none" stroke-linecap="round"></svg></div>
     <div class="two">
       <button type="button" class="shape" style="--c:var(--c4);--b:var(--b4)" data-shape="integral" aria-label="التكامل: مساحة تحت المنحني تملؤها مستطيلات"></button>
       <button type="button" class="shape" style="--c:var(--c3);--b:var(--b3)" data-shape="tangent" aria-label="الدالة والمماس: ميل المماس يتغير"></button>
@@ -167,15 +212,15 @@ h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,t
   </div></section>
 
   <section class="leaf" id="lessons" aria-label="الفصل الأول: حياتنا اليومية والدروس"><div class="in">
-    <h2>أين نجده في حياتنا اليومية؟</h2>
+    <div class="side"><h2>أين نجده في حياتنا اليومية؟</h2>
     <div class="two life">
       <div class="box" style="--c:var(--c3);--b:var(--b3)"><h3>الكهرباء</h3><p>في دوائر التيار المتناوب، يجمع المهندس المقاومة وأثر الملف والمتسعة في عدد مركب واحد.</p></div>
       <div class="box" style="--c:var(--c1);--b:var(--b1)"><h3>الاتصالات</h3><p>في الواي فاي وشبكات الهاتف، تُرسل البيانات رموزاً، وكل رمز نقطة في المستوي المركب.</p></div>
       <div class="box" style="--c:var(--c5);--b:var(--b5)"><h3>الرسم بالحاسوب</h3><p>الضرب في <span class="m">i</span> يدوّر النقطة ربع دورة: <span class="m">i(3 + 2i) = −2 + 3i</span></p></div>
       <div class="box" style="--c:var(--c2);--b:var(--b2)"><h3>الصوت</h3><p>تُحلَّل الأصوات إلى نغماتها بمعادلات فيها أعداد مركبة، ومنها ما يزيل الضوضاء من التسجيل.</p></div>
     </div>
-    <h2 style="margin-top:.9rem">دروس الفصل الأول</h2>
-    <div class="two less"></div>
+    </div><div class="side"><h2>دروس الفصل الأول</h2>
+    <div class="two less"></div></div>
   </div></section>
 </main>
 <div id="say" role="status"></div>

@@ -45,10 +45,13 @@ function minis(p,list,title,kind){
 TOPICS[no].forEach(function(t,i){
   var p=pageOf(t.t),c;
   if(!i){p.insertBefore(sec[0],p.firstChild);var d=make("details","goals","",sec[0]);make("summary","","🎯 أهداف الدرس",d);d.appendChild(sec[1].querySelector(".obj-list"));}
+  var full=p,side;if(t.s.length){p=make("div","cols","",full);p.minis=full.minis;}
   if(t.s.length){c=card(p,"learn","📖 الدرس");t.s.forEach(function(k){c.appendChild(sec[k]);});}
+  side=p=make("div","side","",p);p.minis=full.minis;
   c=make("dl","",  "",card(p,"words","🔤 مفردات الدرس"));t.w.forEach(function(w){make("dt","",w[0],c);make("dd","",w[1],c);});
   c=make("ol","","",card(p,"how","🧭 كيف نتعامل معه؟"));t.h.forEach(function(h){make("li","",h,c);});
-  if(t.e)minis(p,group[t.e[0]].slice(t.e[1],t.e[2]),"✍️ الأمثلة","shown");
+  /* few examples stand beside the lesson; many take the whole width below it */
+  if(t.e)minis(t.s.length&&group[t.e[0]].slice(t.e[1],t.e[2]).length<4?side:full,group[t.e[0]].slice(t.e[1],t.e[2]),"✍️ الأمثلة","shown");
 });
 sec.forEach(function(s){
   if(s.id==="mistakes"){var p=pageOf("الأخطاء الشائعة"),c=card(p,"learn warn","⚠️ انتبه");c.appendChild(s);var h=s.querySelector("h2");if(h)h.remove();}
