@@ -218,25 +218,47 @@
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">قاعدة السلسلة: $(u^n)'=n\,u^{n-1}\cdot u'$</p>
-          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $\frac12$ وننقص منه واحداً: $\frac12-1=-\frac12$. ثم نضرب في مشتقة ما داخل القوس.</p>
+          <p class="calc-note">نسمّي ما داخل القوس $u$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( u'=\dfrac{d}{dx}(1-x^2)=0-2x=-2x \)</div>
+            <div class="calc-line">\( u=1-x^2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( F'(x)=\tfrac12(1-x^2)^{-\frac12}\cdot(-2x) \)</div>
+            <div class="calc-line">\( u'=\dfrac{d}{dx}(1-x^2) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نضرب المعاملات: $\tfrac12\times(-2x)=-x$</p>
-          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل القوس إلى المقام، والأس $\frac12$ يعود جذراً.</p>
+          <p class="calc-note">نشتق كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( u'=0-2x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( u'=-2x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نطبق قاعدة السلسلة: $(u^n)'=nu^{n-1}\cdot u'$</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $\frac12$ وننقص منه واحداً: $\frac12-1=-\frac12$. ثم نضرب في مشتقة ما داخل القوس.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( F'(x)=\tfrac12(1-x^2)^{-\frac12}\cdot(-2x) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب المعاملات: $\dfrac12\times(-2x)=-x$</p>
           <div class="calc-flow">
             <div class="calc-line">\( F'(x)=-x\,(1-x^2)^{-\frac12} \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام ونكتبه جذراً</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل القوس إلى المقام، والأس $\frac12$ يعود جذراً.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( F'(x)=\dfrac{-x}{\sqrt{1-x^2}} \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صار الشكل مثل $f(x)$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">نقارن بالمعطى</p>
           <p class="calc-why"><b>لماذا؟</b> تكون $F$ دالة مقابلة إذا كانت مشتقتها تساوي الدالة المعطاة تماماً.</p>
           <div class="calc-flow">
@@ -244,7 +266,7 @@
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> تحقق شرط الدالة المقابلة.</p>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نكتب العلاقة برمز التكامل</p>
           <p class="calc-why"><b>لماذا؟</b> التكامل هو العملية العكسية للاشتقاق، ونضيف $c$ لأن مشتقة أي ثابت صفر.</p>
           <div class="calc-flow">
@@ -297,16 +319,26 @@
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نعوض $a=5$ في $F'(x)=ax+b$ ثم $x=2$</p>
+          <p class="calc-note">نعوّض $a=5$ في $F'(x)=ax+b$</p>
           <p class="calc-why"><b>لماذا؟</b> نستعمل الشرط الثاني الآن لأن $a$ صار معلوماً.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( F'(2)=5(2)+b=7 \)</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( F'(x)=5x+b \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نستعمل الشرط $F'(2)=7$: نعوّض $x=2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 5(2)+b=7 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( 10+b=7 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي مجهول واحد هو $b$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
           <p class="calc-note">ننقل $10$ (تتغيّر الإشارة)</p>
           <p class="calc-why"><b>لماذا؟</b> نطرح $10$ من الطرفين.</p>
           <div class="calc-flow">
@@ -315,7 +347,7 @@
             <div class="calc-line calc-box">\( b=-3 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
           <p class="calc-note">تحقّق: $f(x)=5x-3 \Rightarrow F'(2)=10-3=7$ ✓، $F''(2)=5$ ✓</p>
           <p class="calc-why"><b>لماذا؟</b> نعوّض القيمتين في الشرطين الأصليين لنتأكد.</p>
           <div class="calc-flow">
