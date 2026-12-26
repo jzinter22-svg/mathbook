@@ -82,46 +82,88 @@
           <p class="calc-so"><b>بماذا يفيدنا؟</b> فيها مجهولان، ولا نستطيع الاشتقاق بعد.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">يجب أن نجعل المساحة بدلالة المتغيّرين معاً؛ محيط المستطيل $=2($الطول$+$العرض$)$</p>
-          <p class="calc-why"><b>لماذا؟</b> المحيط المعطى يربط بين البعدين. نقسم الطرفين على $2$ ثم نطرح $x$.</p>
+          <p class="calc-note">نكتب قانون المحيط ونعوّض القيمة المعطاة</p>
+          <p class="calc-why"><b>لماذا؟</b> المحيط المعطى يربط بين البعدين: $2($الطول$+$العرض$)$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$[600=2(x+y)]\div2 \Rightarrow 300=x+y$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=300-x \;\;\dots(2)$</div>
+            <div class="calc-line">\( 600=2(x+y) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 300=x+y \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">ننقل $x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=300-x \;\;\dots(2) \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع حذف $y$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
           <p class="calc-note">نعوّض معادلة (2) في (1)</p>
           <p class="calc-why"><b>لماذا؟</b> نريد دالة في متغير واحد حتى نستطيع اشتقاقها.</p>
           <div class="calc-flow">
-            <div class="calc-line">$A=x(300-x)=300x-x^2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$A'=300-2x$</div>
+            <div class="calc-line">\( A=x(300-x) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نفك القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=300x-x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A'=300(1)-2x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A'=300-2x \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صارت المساحة دالة في مجهول واحد، فنشتقها.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجعل المشتقة تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> عند القمة يتوقف الازدياد فيكون الميل صفراً. ننقل $2x$ ثم نقسم على $2$.</p>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> عند القمة يتوقف الازدياد فيكون الميل صفراً.</p>
           <div class="calc-flow">
-            <div class="calc-line">$300-2x=0 \Rightarrow 2x=300$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$x=\dfrac{300}{2}=150\,m$ &nbsp; (طول أحد الضلعين)</div>
+            <div class="calc-line">\( 300-2x=0 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">ننقل $-2x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2x=300 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">$x=\dfrac{300}{2}=150\,m$   (طول أحد الضلعين)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">$y=300-x=300-150=150\,m$ &nbsp; (طول الضلع الآخر)</p>
           <p class="calc-why"><b>لماذا؟</b> عرفنا أحد الضلعين، والمعادلة التي تربط الضلعين تعطي الآخر.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$x=y=150\,m$ — أي أن المستطيل مربّع</div></div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> بين كل المستطيلات ذات المحيط نفسه، المربع هو الأكبر مساحة.</p>
         </div></li>
-        <li class="step"><span class="step-dot">6</span><div class="step-body">
-          <p class="calc-note">وللتأكد أن قيمة $x$ هي القيمة العظمى نأخذ المشتقة الثانية ثم نعوّض قيمة $x$ المستخرجة فيها</p>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">للتأكد من نوع النهاية نشتق مرة ثانية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A'=300-2x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( A''=-2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نستنتج من الإشارة</p>
           <p class="calc-why"><b>لماذا؟</b> المشتقة الثانية السالبة تعني أن المنحني محدب، فالنقطة قمة وليست قاعاً.</p>
           <div class="calc-flow">
-            <div class="calc-line">$A'=300-2x \Rightarrow A''=-2$</div>
-            <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">وبما أن القيمة للمشتقة الثانية سالبة فتكون نهاية عظمى عند $x=150$</div>
           </div>
         </div></li>
@@ -145,40 +187,80 @@
       <div class="hidden-steps" id="steps-ex16">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض العدد الأول $x$، والعدد الثاني $y$، ونفرض دالة مجموع مربعيهما $z(x)$</p>
-          <p class="calc-why"><b>لماذا؟</b> الشرط يعطي علاقة بين العددين، والمطلوب يعطي الدالة.</p>
+          <p class="calc-note">نفرض العددين $x$ و$y$ ونكتب الشرط</p>
           <div class="calc-flow">
-            <div class="calc-line">$x+y=20 \Rightarrow y=20-x \;\;\dots(1)$</div>
-            <div class="calc-line calc-box">$z(x)=x^2+y^2 \;\;\dots(2)$</div>
+            <div class="calc-line">\( x+y=20 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">ننقل $x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=20-x \;\;\dots(1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نكتب دالة مجموع المربعين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( z(x)=x^2+y^2 \;\;\dots(2) \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع حذف $y$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
           <p class="calc-note">نعوّض معادلة (1) في (2)</p>
-          <p class="calc-why"><b>لماذا؟</b> $(20-x)^2=400-40x+x^2$، ثم نجمع حدي $x^2$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$z(x)=x^2+(20-x)^2$</div>
-            <div class="calc-line">$z(x)=x^2+400-40x+x^2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$z(x)=2x^2-40x+400$</div>
+            <div class="calc-line">\( z(x)=x^2+(20-x)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نفك مربع القوس</p>
+          <p class="calc-why"><b>لماذا؟</b> $(20-x)^2=400-40x+x^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z(x)=x^2+400-40x+x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجمع الحدود المتشابهة</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( z(x)=2x^2-40x+400 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> دالة في مجهول واحد.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نشتق ونجعل المشتقة تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم الطرفين على $4$.</p>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">$z'(x)=4x-40=0 \Rightarrow 4x=40$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$x=10$ &nbsp; (العدد الأول)</div>
+            <div class="calc-line">\( z'(x)=2(2x)-40(1)+0 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( z'(x)=4x-40 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x-40=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">ننقل $40$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x=40 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">$x=10$   (العدد الأول)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
           <p class="calc-note">$y=20-x=20-10=10$ &nbsp; (العدد الثاني)</p>
           <p class="calc-why"><b>لماذا؟</b> المشتقة الثانية الموجبة تعني أن المنحني مقعر، فالنقطة قاع.</p>
           <div class="calc-flow"><div class="calc-line calc-box">وللتأكد أن قيمة $x$ هي قيمة صغرى نستخرج المشتقة الثانية: $z''(x)=4>0$ ⇐ نهاية صغرى</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step check"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نقارن مع عددين آخرين مجموعهما $20$</p>
           <div class="calc-flow">
             <div class="calc-line">\( 10^2+10^2=200\,,\qquad 9^2+11^2=202 \)</div>
@@ -204,53 +286,123 @@
       <div class="hidden-steps" id="steps-ex17">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض نصف قطر الأسطوانة $r$، ونفرض ارتفاع الأسطوانة $2h$ (بحيث يمر مركز الكرة من منتصف الارتفاع، فيكون كل نصف $=h$)</p>
-          <p class="calc-why"><b>لماذا؟</b> المثلث القائم: من مركز الكرة إلى مركز القاعدة ($h$)، ثم إلى حافة القاعدة ($r$)، والوتر نصف قطر الكرة $6$. و$6^2=36$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">الآن وحسب مبرهنة فيثاغورس: $h^2+r^2=36$</div></div>
+          <p class="calc-note">نفرض نصف قطر الأسطوانة $r$ وارتفاعها $2h$</p>
+          <div class="calc-flow">
+            <div class="calc-line">مركز الكرة يقع في منتصف الارتفاع، فكل نصف $=h$</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعبّر عن $r^2$ بدلالة $h$، ونكتب دالة الحجم $V(h)$</p>
+          <p class="calc-note">نطبق مبرهنة فيثاغورس</p>
+          <p class="calc-why"><b>لماذا؟</b> المثلث القائم: من مركز الكرة إلى مركز القاعدة ($h$)، ثم إلى حافة القاعدة ($r$)، والوتر نصف قطر الكرة $6$. و$6^2=36$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">الآن وحسب مبرهنة فيثاغورس: $h^2+r^2=36$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">ننقل $h^2$ إلى الطرف الآخر</p>
           <p class="calc-why"><b>لماذا؟</b> نعزل $r^2$ لأن الحجم فيه $r^2$ لا $r$، فلا نحتاج إلى جذر.</p>
           <div class="calc-flow">
-            <div class="calc-line">$r^2=36-h^2 \;\;\dots(1)$</div>
-            <div class="calc-line calc-box">$V(h)=\pi r^2\cdot2h \;\;\dots(2)$</div>
+            <div class="calc-line">\( r^2=36-h^2 \;\;\dots(1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب حجم الأسطوانة: مساحة القاعدة × الارتفاع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V(h)=\pi r^2\cdot2h \;\;\dots(2) \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع حذف $r$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">بتعويض المعادلة (1) في معادلة (2) ينتج</p>
-          <p class="calc-why"><b>لماذا؟</b> $2\pi\times36=72\pi$، ومشتقة $2\pi h^3$ هي $6\pi h^2$.</p>
-          <div class="calc-flow">
-            <div class="calc-line">$V(h)=2\pi h(36-h^2)=72\pi h-2\pi h^3$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$V'(h)=72\pi-6\pi h^2$</div>
-          </div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> الحجم دالة في $h$ وحده.</p>
-        </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجعل المشتقة تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> القسمة على $6\pi$ تبسّط المعادلة: $72\div6=12$. و$\sqrt{12}=\sqrt{4\times3}=2\sqrt3$.</p>
-          <div class="calc-flow">
-            <div class="calc-line">$[72\pi-6\pi h^2=0]\div6\pi \Rightarrow 12-h^2=0$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$h^2=12 \Rightarrow h=\mp\sqrt{12}$</div>
-            <div class="calc-line calc-box">$h=\sqrt{12}$ &nbsp; (نهمل $h=-\sqrt{12}$ لأن الارتفاع موجب) &nbsp; $\Rightarrow h=2\sqrt3\,cm$</div>
-          </div>
-        </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">نستخرج نصف القطر</p>
-          <p class="calc-why"><b>لماذا؟</b> نعوّض $h^2=12$ في المعادلة (1). و$\sqrt{24}=\sqrt{4\times6}$.</p>
+          <p class="calc-note">نعوّض معادلة (1) في (2)</p>
           <div class="calc-flow">
-            <div class="calc-line">$r^2=36-12=24 \Rightarrow r=\sqrt{24}=2\sqrt6\,cm$</div>
+            <div class="calc-line">\( V(h)=2\pi h(36-h^2) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">6</span><div class="step-body">
-          <p class="calc-note">نحسب الحجم النهائي</p>
+          <p class="calc-note">نفك القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(h)=72\pi h-2\pi h^3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(h)=72\pi(1)-2\pi(3h^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(h)=72\pi-6\pi h^2 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> الحجم دالة في $h$ وحده.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( [72\pi-6\pi h^2=0]\div6\pi \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $6\pi$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $6\pi$ تبسّط المعادلة: $72\div6=12$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 12-h^2=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">ننقل $h^2$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( h^2=12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( h=\mp\sqrt{12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نختار الجذر الموجب ونبسّطه</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{12}=\sqrt{4\times3}=2\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">$h=\sqrt{12}$   (نهمل $h=-\sqrt{12}$ لأن الارتفاع موجب)   $\Rightarrow h=2\sqrt3\,cm$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نعوّض $h^2=12$ في معادلة (1)</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=36-12 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( r^2=24 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{24}=\sqrt{4\times6}=2\sqrt6$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r=\sqrt{24} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نبسّطه</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r=2\sqrt6\,cm \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">17</span><div class="step-body">
+          <p class="calc-note">نعوّض في قانون الحجم</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V=r^2\pi\times2h \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( V=24\pi\times2\times2\sqrt3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">18</span><div class="step-body">
+          <p class="calc-note">نضرب الأعداد</p>
           <p class="calc-why"><b>لماذا؟</b> $24\times2\times2=96$. وللتأكد: $V''(h)=-12\pi h$ سالبة عندما $h>0$، فالنهاية عظمى.</p>
           <div class="calc-flow">
-            <div class="calc-line">$V=r^2\pi\times2h=24\pi\times2\times2\sqrt3$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$V=96\sqrt3\,\pi\,cm^3$</div>
+            <div class="calc-line calc-box">\( V=96\sqrt3\,\pi\,cm^3 \)</div>
           </div>
         </div></li>
       </ol>
@@ -296,34 +448,67 @@
       <div class="hidden-steps" id="steps-q1">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب حاصل الضرب دالة في مجهول واحد</p>
+          <p class="calc-note">نسمّي العددين</p>
           <p class="calc-why"><b>لماذا؟</b> إذا كان الأول $x$ فالثاني هو الباقي من $24$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \text{العددان: } x\,,\;24-x \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( P=x(24-x) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( P=24x-x^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> أكبر قيمة أو أصغرها تكون حيث الميل صفر.</p>
+          <p class="calc-note">نكتب حاصل الضرب</p>
           <div class="calc-flow">
-            <div class="calc-line">\( P'=24-2x \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 24-2x=0 \Rightarrow 2x=24 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=12 \)</div>
-            <div class="calc-line">\( \text{العدد الآخر: } 24-12=12 \)</div>
+            <div class="calc-line">\( P=x(24-x) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نفك القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( P=24x-x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( P'=24(1)-2x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( P'=24-2x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> أكبر قيمة أو أصغرها تكون حيث الميل صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 24-2x=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">ننقل $-2x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2x=24 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجد العدد الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \text{العدد الآخر: } 24-12=12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note">نتأكد من نوع النهاية بالمشتقة الثانية</p>
           <p class="calc-why"><b>لماذا؟</b> المشتقة الثانية السالبة تعني قمة. و$12\times12=144$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$P''=-2<0$ ⇐ نهاية عظمى؛ العددان متساويان (12,12) وأكبر ناتج $=144$</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نقارن مع عددين آخرين مجموعهما $24$</p>
           <div class="calc-flow">
             <div class="calc-line">\( 12\times12=144\,,\qquad 11\times13=143 \)</div>
@@ -349,41 +534,83 @@
       <div class="hidden-steps" id="steps-q2">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب الدالة المطلوبة</p>
-          <p class="calc-why"><b>لماذا؟</b> الجزء الثاني هو الباقي من $60$، وهو الذي نكعّبه.</p>
+          <p class="calc-note">نسمّي الجزأين</p>
+          <p class="calc-why"><b>لماذا؟</b> الجزء الثاني هو الباقي من $60$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( \text{الجزآن: } x\,,\;60-x \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( P(x)=x(60-x)^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نشتق ثم نُخرج العامل المشترك</p>
-          <p class="calc-why"><b>لماذا؟</b> مشتقة $(60-x)^3$ هي $3(60-x)^2\times(-1)$. والعامل المشترك $(60-x)^2$.</p>
+          <p class="calc-note">نكتب حاصل ضرب الأول في مكعب الثاني</p>
           <div class="calc-flow">
-            <div class="calc-line">\( P'(x)=(60-x)^3-3x(60-x)^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( P'(x)=(60-x)^2\,[(60-x)-3x] \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( P'(x)=(60-x)^2(60-4x) \)</div>
+            <div class="calc-line calc-box">\( P(x)=x(60-x)^3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نساوي المشتقة بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> $x=60$ يجعل الجزء الثاني صفراً وحاصل الضرب صفراً، فنرفضه.</p>
+          <p class="calc-note">نشتق كل عامل وحده</p>
+          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $3$ ونضرب في مشتقة ما داخل القوس وهي $-1$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( 60-4x=0 \Rightarrow 4x=60 \)</div>
+            <div class="calc-line">\( (x)'=1 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=15 \)</div>
-            <div class="calc-line calc-box">\( 60-15=45 \)</div>
+            <div class="calc-line">\( \left((60-x)^3\right)'=3(60-x)^2(-1) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نتأكد من نوع النهاية</p>
+          <p class="calc-note">نطبق قاعدة الضرب</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة الأول × الثاني، زائد الأول × مشتقة الثاني.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( P'(x)=(60-x)^3-3x(60-x)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نُخرج $(60-x)^2$ عاملاً مشتركاً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( P'(x)=(60-x)^2\,[(60-x)-3x] \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجمع داخل القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( P'(x)=(60-x)^2(60-4x) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نساوي العامل $60-4x$ بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> $x=60$ يجعل الجزء الثاني صفراً وحاصل الضرب صفراً، فنرفضه.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 60-4x=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">ننقل $-4x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x=60 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=15 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجد الجزء الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 60-15=45 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x&lt;15$: نجرّب $x=10$</p>
           <p class="calc-why"><b>لماذا؟</b> $(60-x)^2$ موجب، فالإشارة تأتي من $60-4x$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( x=10:\; 60-40=20>0 \)</div>
-            <div class="calc-line">\( x=20:\; 60-80=-20&lt;0 \)</div>
+            <div class="calc-line">\( 60-4(10)=20>0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x>15$: نجرّب $x=20$</p>
+          <p class="calc-why"><b>لماذا؟</b> موجب ثم سالب: نهاية عظمى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 60-4(20)=-20&lt;0 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> صعود ثم نزول، فهي نهاية عظمى.</p>
         </div></li>
@@ -407,54 +634,127 @@
       <div class="hidden-steps" id="steps-q3">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نربط نصف القاعدة $b$ بالارتفاع $H$</p>
+          <p class="calc-note">نطبق مبرهنة فيثاغورس</p>
           <p class="calc-why"><b>لماذا؟</b> المثلث القائم: من المركز إلى منتصف القاعدة $(H-6)$، ثم إلى طرف القاعدة $(b)$، والوتر $6$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( b^2+(H-6)^2=36 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( b^2=36-(H^2-12H+36) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( b^2=12H-H^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نكتب مربع المساحة دالة في $H$</p>
-          <p class="calc-why"><b>لماذا؟</b> القاعدة $2b$، فالمساحة $\frac12\times2b\times H=bH$. ونربّعها لنتخلص من الجذر، لأن أكبر $A$ تعطي أكبر $A^2$.</p>
+          <p class="calc-note">نفك مربع القوس وننقله</p>
+          <p class="calc-why"><b>لماذا؟</b> $(H-6)^2=H^2-12H+36$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( A=bH \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( A^2=b^2H^2=H^2(12H-H^2) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( P(H)=12H^3-H^4 \)</div>
+            <div class="calc-line">\( b^2=36-(H^2-12H+36) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> نُخرج $4H^2$ عاملاً مشتركاً. ونرفض $H=0$ لأنه لا يعطي مثلثاً. وعند $H=8$ المشتقة موجبة وعند $H=10$ سالبة، فالنهاية عظمى.</p>
+          <p class="calc-note">نجمع الحدود المتشابهة</p>
+          <p class="calc-why"><b>لماذا؟</b> $36-36=0$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( b^2=12H-H^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب مساحة المثلث</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة $2b$ لأن $b$ نصفها.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=\dfrac12\times2b\times H \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( A=bH \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نربّع الطرفين</p>
+          <p class="calc-why"><b>لماذا؟</b> لنتخلص من الجذر. وأكبر $A$ تعطي أكبر $A^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A^2=b^2H^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض عن $b^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A^2=H^2(12H-H^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نفك القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( P(H)=12H^3-H^4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( P'(H)=12(3H^2)-4H^3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
           <div class="calc-flow">
             <div class="calc-line">\( P'(H)=36H^2-4H^3 \)</div>
-            <div class="calc-arrow">↓</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نساوي بالصفر ونُخرج $4H^2$ عاملاً مشتركاً</p>
+          <div class="calc-flow">
             <div class="calc-line">\( 4H^2(9-H)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">كل عامل يساوي صفراً</p>
+          <p class="calc-why"><b>لماذا؟</b> نرفض $H=0$ لأنه لا يعطي مثلثاً. وعند $H=8$ المشتقة موجبة وعند $H=10$ سالبة، فالنهاية عظمى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$H=0$ أو $H=9$</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( H=9\,cm \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجد القاعدة والمساحة</p>
-          <p class="calc-why"><b>لماذا؟</b> $b=\sqrt{27}=3\sqrt3$، فالقاعدة $6\sqrt3$.</p>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نعوّض $H=9$ لنجد $b^2$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( b^2=12(9)-9^2=108-81=27 \)</div>
+            <div class="calc-line">\( b^2=12(9)-9^2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( A=bH=3\sqrt3\times9 \)</div>
+            <div class="calc-line">\( b^2=108-81 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( b^2=27 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> $\sqrt{27}=\sqrt{9\times3}=3\sqrt3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( b=\sqrt{27}=3\sqrt3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نحسب المساحة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=bH \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( A=3\sqrt3\times9 \)</div>
             <div class="calc-arrow">↓</div>
             <div class="calc-line calc-box">\( A=27\sqrt3\,cm^2 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">نستنتج نوع المثلث</p>
-          <p class="calc-why"><b>لماذا؟</b> نحسب الساق بفيثاغورس من نصف القاعدة والارتفاع.</p>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نحسب الساق بمبرهنة فيثاغورس</p>
+          <p class="calc-why"><b>لماذا؟</b> الساق وتر لمثلث ضلعاه نصف القاعدة والارتفاع.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( \text{الساق}=\sqrt{27+81}=\sqrt{108}=6\sqrt3 \)</div>
+            <div class="calc-line">\( \text{الساق}=\sqrt{27+81} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \text{الساق}=\sqrt{108} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نبسّط الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> $108=36\times3$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \text{الساق}=6\sqrt3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">17</span><div class="step-body">
+          <p class="calc-note">نقارن بالقاعدة $2b=6\sqrt3$</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( \text{الساق = القاعدة، فالمثلث متساوي الأضلاع} \)</div>
           </div>
         </div></li>
@@ -478,56 +778,108 @@
       <div class="hidden-steps" id="steps-q4">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب العلاقة بين البعدين</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم المحيط على $2$.</p>
+          <p class="calc-note">نكتب قانون المحيط</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2(x+y)=40 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x+y=20 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( y=20-x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نكتب حجم الأسطوانة دالة في مجهول واحد</p>
-          <p class="calc-why"><b>لماذا؟</b> ندير اللوح حول الضلع $y$: نصف القطر $r=x$ والارتفاع $h=y$.</p>
+          <p class="calc-note">نقسم الطرفين على $2$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( V=\pi x^2y \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( V=\pi x^2(20-x) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( V=\pi(20x^2-x^3) \)</div>
+            <div class="calc-line">\( x+y=20 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> نُخرج $x$ عاملاً مشتركاً، ونرفض $x=0$ لأنه لا يعطي أسطوانة.</p>
+          <p class="calc-note">ننقل $x$ إلى الطرف الآخر</p>
           <div class="calc-flow">
-            <div class="calc-line">\( V'=\pi(40x-3x^2) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( \pi x(40-3x)=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 3x=40 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=\dfrac{40}{3}\,cm \)</div>
+            <div class="calc-line calc-box">\( y=20-x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجد البعد الآخر</p>
-          <p class="calc-why"><b>لماذا؟</b> عرفنا $x$، والعلاقة بين البعدين تعطي البعد الثاني.</p>
+          <p class="calc-note">نكتب حجم الأسطوانة</p>
+          <p class="calc-why"><b>لماذا؟</b> ندير اللوح حول الضلع $y$: نصف القطر $r=x$ والارتفاع $h=y$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( y=20-\dfrac{40}{3}=\dfrac{60-40}{3} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( y=\dfrac{20}{3}\,cm \)</div>
+            <div class="calc-line">\( V=\pi x^2y \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">5</span><div class="step-body">
-          <p class="calc-note">نتأكد من نوع النهاية بالمشتقة الثانية</p>
+          <p class="calc-note">نعوّض عن $y$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V=\pi x^2(20-x) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نفك القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( V=\pi(20x^2-x^3) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'=\pi\left(20(2x)-3x^2\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'=\pi(40x-3x^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نساوي بالصفر ونُخرج $x$ عاملاً مشتركاً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \pi x(40-3x)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نساوي القوس بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> نرفض $x=0$ لأنه لا يعطي أسطوانة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 40-3x=0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( 3x=40 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=\dfrac{40}{3}\,cm \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نعوّض $x$ لنجد البعد الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=20-\dfrac{40}{3} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نوحّد المقامات</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\dfrac{60-40}{3} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نطرح</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\dfrac{20}{3}\,cm \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نشتق مرة ثانية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V''=\pi(40(1)-3(2x)) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( V''=\pi(40-6x) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=\dfrac{40}{3}$</p>
           <p class="calc-why"><b>لماذا؟</b> السالب يعني نهاية عظمى.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( V''=\pi(40-6x) \)</div>
+            <div class="calc-line">\( V''\left(\tfrac{40}{3}\right)=\pi(40-80) \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( V''\left(\tfrac{40}{3}\right)=\pi(40-80)=-40\pi&lt;0 \)</div>
+            <div class="calc-line calc-box">\( V''\left(\tfrac{40}{3}\right)=-40\pi&lt;0 \)</div>
           </div>
         </div></li>
       </ol>
@@ -550,42 +902,85 @@
       <div class="hidden-steps" id="steps-q5">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب العلاقة بين البعدين</p>
+          <p class="calc-note">نكتب طول السياج</p>
           <p class="calc-why"><b>لماذا؟</b> ضلعان عموديان على المنزل طول كل منهما $x$، وضلع واحد موازٍ له طوله $y$.</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2x+y=20 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( y=20-2x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نكتب المساحة دالة في مجهول واحد</p>
-          <p class="calc-why"><b>لماذا؟</b> لا نستطيع الاشتقاق وفي الدالة مجهولان، فنعوض عن أحدهما من العلاقة بينهما.</p>
+          <p class="calc-note">ننقل $2x$ إلى الطرف الآخر</p>
           <div class="calc-flow">
-            <div class="calc-line">\( A=x(20-2x) \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( A=20x-2x^2 \)</div>
+            <div class="calc-line calc-box">\( y=20-2x \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر، ثم نجد $y$</p>
-          <p class="calc-why"><b>لماذا؟</b> القيمة العظمى تكون حيث الميل صفر، ثم نعوض $x$ في العلاقة لنجد $y$.</p>
+          <p class="calc-note">نعوّض عن $y$ في قانون المساحة</p>
+          <p class="calc-why"><b>لماذا؟</b> لا نستطيع الاشتقاق وفي الدالة مجهولان، فنعوض عن أحدهما من العلاقة بينهما.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( A'=20-4x=0 \)</div>
+            <div class="calc-line">\( A=x\,y \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 4x=20 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=5\,m \)</div>
-            <div class="calc-line calc-box">\( y=20-2(5)=10\,m \)</div>
+            <div class="calc-line">\( A=x(20-2x) \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نتأكد من نوع النهاية ونحسب المساحة</p>
+          <p class="calc-note">نفك القوس</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( A=20x-2x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A'=20(1)-2(2x) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A'=20-4x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> القيمة العظمى تكون حيث الميل صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 20-4x=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">ننقل $-4x$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x=20 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=5\,m \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=5$ لنجد $y$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=20-2(5) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y=10\,m \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نتأكد بالمشتقة الثانية</p>
           <p class="calc-why"><b>لماذا؟</b> المشتقة الثانية السالبة تعني نهاية عظمى.</p>
           <div class="calc-flow">
             <div class="calc-line">\( A''=-4&lt;0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نحسب المساحة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( A=5\times10 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( A=5\times10=50\,m^2 \)</div>
+            <div class="calc-line calc-box">\( A=50\,m^2 \)</div>
           </div>
         </div></li>
       </ol>
@@ -608,43 +1003,94 @@
       <div class="hidden-steps" id="steps-q6">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نكتب مربع المسافة دالة في $x$</p>
-          <p class="calc-why"><b>لماذا؟</b> النقطة على المنحني، فنستبدل $y^2$ بـ $x^2-3$.</p>
+          <p class="calc-note">نكتب مربع المسافة إلى النقطة $(4,0)$</p>
           <div class="calc-flow">
             <div class="calc-line">\( D=(x-4)^2+y^2 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( D=x^2-8x+16+x^2-3 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( D=2x^2-8x+13 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> المشتقة الثانية موجبة، فالنهاية صغرى.</p>
+          <p class="calc-note">نفك مربع القوس ونعوّض عن $y^2$</p>
+          <p class="calc-why"><b>لماذا؟</b> النقطة على المنحني، فنستبدل $y^2$ بـ $x^2-3$.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( D'=4x-8=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=2 \)</div>
-            <div class="calc-line">\( D''=4>0 \)</div>
+            <div class="calc-line">\( D=x^2-8x+16+x^2-3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد $y$ من معادلة المنحني</p>
-          <p class="calc-why"><b>لماذا؟</b> للعدد $1$ جذران، فتوجد نقطتان متناظرتان حول المحور $X$.</p>
+          <p class="calc-note">نجمع الحدود المتشابهة</p>
           <div class="calc-flow">
-            <div class="calc-line">\( y^2=2^2-3=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( y=\pm1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( (2,1)\,,\;(2,-1) \)</div>
+            <div class="calc-line calc-box">\( D=2x^2-8x+13 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نحسب أقل مسافة</p>
-          <p class="calc-why"><b>لماذا؟</b> عرفنا موقع النقطة الأقرب، فنعوض إحداثياتها في قانون المسافة.</p>
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">\( D=2(4)-8(2)+13=5 \)</div>
+            <div class="calc-line">\( D'=2(2x)-8(1)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( D'=4x-8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x-8=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">ننقل $8$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 4x=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $4$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نتأكد بالمشتقة الثانية</p>
+          <p class="calc-why"><b>لماذا؟</b> موجبة، فالنهاية صغرى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( D''=4>0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=2$ في معادلة المنحني</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y^2=2^2-3 \)</div>
             <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( y^2=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> للعدد $1$ جذران، فتوجد نقطتان متناظرتان حول المحور $X$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\pm1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نكتب النقطتين</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (2,1)\,,\;(2,-1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=2$ في مربع المسافة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( D=2(4)-8(2)+13 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( D=5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> لأن $D$ هو مربع المسافة.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">\( \text{المسافة}=\sqrt5 \)</div>
           </div>
         </div></li>
@@ -675,24 +1121,55 @@
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> $\frac1x=x^{-1}$ ومشتقتها $-x^{-2}=-\frac{1}{x^2}$. ونرفض $-1$ لأن العدد موجب.</p>
+          <p class="calc-note">نكتب الكسر بأس سالب</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى نستطيع أن نستعمل قاعدة القوة.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( f'(x)=1-\dfrac{1}{x^2}=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( \dfrac{1}{x^2}=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( x^2=1 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( x=1 \)</div>
+            <div class="calc-line">\( f(x)=x+x^{-1} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس $-1$ ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=1-x^{-2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=1-\dfrac{1}{x^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نساوي بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 1-\dfrac{1}{x^2}=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">ننقل الكسر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \dfrac{1}{x^2}=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نضرب الطرفين في $x^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر الموجب</p>
+          <p class="calc-why"><b>لماذا؟</b> نرفض $-1$ لأن العدد موجب.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
           <p class="calc-note">نتأكد من نوع النهاية ونحسب المجموع</p>
           <p class="calc-why"><b>لماذا؟</b> مشتقة $-x^{-2}$ هي $2x^{-3}$. والموجب يعني نهاية صغرى.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$f''(x)=\dfrac{2}{x^3}>0$ عند $x=1$ ⇐ نهاية صغرى؛ $f(1)=1+1=2$</div></div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step check"><span class="step-dot">10</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> نقارن مع عددين قريبين</p>
           <div class="calc-flow">
             <div class="calc-line">\( 2+\dfrac12=2.5>2\,,\qquad \dfrac12+2=2.5>2 \)</div>
@@ -718,37 +1195,80 @@
       <div class="hidden-steps" id="steps-q8">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نعزل $h$ من قانون الحجم</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم الطرفين على $\pi r^2$.</p>
+          <p class="calc-note">نكتب قانون الحجم</p>
           <div class="calc-flow">
             <div class="calc-line">\( \pi r^2h=8\pi \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( h=\dfrac{8}{r^2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نكتب المساحة دالة في $r$</p>
-          <p class="calc-why"><b>لماذا؟</b> لا نحسب الغطاء العلوي. ونختصر $r$ من البسط مع $r^2$ في المقام.</p>
+          <p class="calc-note">نقسم الطرفين على $\pi r^2$</p>
           <div class="calc-flow">
-            <div class="calc-line">\( S=\pi r^2+2\pi r\cdot\dfrac{8}{r^2} \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( S=\pi r^2+\dfrac{16\pi}{r} \)</div>
+            <div class="calc-line calc-box">\( h=\dfrac{8}{r^2} \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نشتق ونساوي بالصفر</p>
-          <p class="calc-why"><b>لماذا؟</b> مشتقة $\frac{16\pi}{r}$ هي $-\frac{16\pi}{r^2}$. ثم نضرب الطرفين في $r^2$ ونقسم على $2\pi$.</p>
+          <p class="calc-note">نكتب قانون المساحة</p>
+          <p class="calc-why"><b>لماذا؟</b> قاعدة واحدة وسطح جانبي، ولا نحسب الغطاء العلوي.</p>
           <div class="calc-flow">
-            <div class="calc-line">\( S'=2\pi r-\dfrac{16\pi}{r^2}=0 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( 2\pi r^3=16\pi \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">\( r^3=8 \)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">\( r=2\,cm \)</div>
+            <div class="calc-line">\( S=\pi r^2+2\pi r h \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نعوّض عن $h$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( S=\pi r^2+2\pi r\cdot\dfrac{8}{r^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نختصر $r$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( S=\pi r^2+\dfrac{16\pi}{r} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نكتب الكسر بأس سالب</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى نستطيع أن نستعمل قاعدة القوة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( S=\pi r^2+16\pi r^{-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( S'=\pi(2r)+16\pi(-r^{-2}) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نبسّط ونعيد الأس إلى المقام</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( S'=2\pi r-\dfrac{16\pi}{r^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نساوي بالصفر وننقل الكسر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2\pi r=\dfrac{16\pi}{r^2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نضرب الطرفين في $r^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2\pi r^3=16\pi \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2\pi$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^3=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التكعيبي</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( r=2\,cm \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
           <p class="calc-note">نجد الارتفاع</p>
           <p class="calc-why"><b>لماذا؟</b> عرفنا بعد القاعدة، والعلاقة بين البعدين تعطي الارتفاع.</p>
           <div class="calc-flow">
@@ -757,7 +1277,7 @@
             <div class="calc-line calc-box">\( h=2\,cm \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
           <p class="calc-note">نتأكد من نوع النهاية</p>
           <p class="calc-why"><b>لماذا؟</b> كل الحدود موجبة عندما $r>0$، فالنهاية صغرى.</p>
           <div class="calc-flow">
@@ -784,28 +1304,111 @@
       <div class="hidden-steps" id="steps-q9">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض ارتفاع المخروط $h$، ونصف قطر قاعدته $r$، ونصف قطر الكرة $R=3$. لأكبر مخروط ممكن، رأس المخروط ومحيط قاعدته يجب أن يلامسا سطح الكرة معاً (وإلا لأمكن تكبيره). إذا كان مركز الكرة $O$، فإن رأس المخروط يبعد $R$ عن $O$ على المحور، وقاعدة المخروط تبعد عنه بالمقدار $(h-R)$ على نفس المحور</p>
-          <p class="calc-why"><b>لماذا؟</b> $(h-3)^2=h^2-6h+9$، فيُختصر $9$ مع $9$ ويبقى $6h-h^2$.</p>
-          <div class="calc-flow"><div class="calc-line">في المثلث القائم الزاوية الواصل بين $O$ ومركز القاعدة ونقطة على محيط القاعدة: الوتر $=R$ (لأن هذه النقطة على سطح الكرة)، والضلعان القائمان $r$ <span class="ar-safe">و</span> $(h-R)$؛ وبمبرهنة فيثاغورس</div>
-          <div class="calc-line">$r^2+(h-R)^2=R^2 \Rightarrow r^2=R^2-(h-R)^2=2hR-h^2$</div>
-          <div class="calc-arrow">↓ نعوّض $R=3$</div>
-          <div class="calc-line calc-box">$r^2=h(2R-h)=6h-h^2$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع حذف $r^2$ من قانون الحجم.</p>
+          <p class="calc-note">نفرض ارتفاع المخروط $h$ ونصف قطر قاعدته $r$ ونصف قطر الكرة $R=3$</p>
+          <p class="calc-why"><b>لماذا؟</b> رأس المخروط ومحيط قاعدته يلامسان سطح الكرة، وإلا لأمكن تكبيره. والرأس يبعد $R$ عن المركز، فالباقي من الارتفاع $h-R$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">المسافة من مركز الكرة إلى القاعدة $=h-R$</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نكتب دالة الحجم بدلالة $h$ فقط، ثم نشتق</p>
-          <p class="calc-why"><b>لماذا؟</b> نعوّض $r^2=6h-h^2$ ونضرب في $h$.</p>
-          <div class="calc-flow"><div class="calc-line">$V(h)=\dfrac13\pi r^2h=\dfrac{\pi}{3}(6h^2-h^3)$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> دالة في مجهول واحد.</p>
+          <p class="calc-note">نحدد المثلث القائم</p>
+          <div class="calc-flow">
+            <div class="calc-line">في المثلث القائم الزاوية الواصل بين $O$ ومركز القاعدة ونقطة على محيط القاعدة: الوتر $=R$ (لأن هذه النقطة على سطح الكرة)، والضلعان القائمان $r$ <span class="ar-safe">و</span> $(h-R)$؛ وبمبرهنة فيثاغورس</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجعل المشتقة تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> $\frac{\pi}{3}\times3=\pi$، ونُخرج $h$ عاملاً مشتركاً. ونرفض $h=0$ لأنه لا يعطي مخروطاً. وعند $h=3$ المشتقة موجبة وعند $h=5$ سالبة، فالنهاية عظمى.</p>
+          <p class="calc-note">نطبق مبرهنة فيثاغورس</p>
           <div class="calc-flow">
-            <div class="calc-line">$V'(h)=\dfrac{\pi}{3}(12h-3h^2)=\pi h(4-h)$</div>
-            <div class="calc-line">$V'(h)=0\Rightarrow h=4$</div>
-            <div class="calc-line">$r^2=6(4)-16=8$</div>
-            <div class="calc-line calc-box">$V(4)=\dfrac13\pi(8)(4)=\dfrac{32\pi}{3}\,cm^3$</div>
+            <div class="calc-line">\( r^2+(h-R)^2=R^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">ننقل مربع القوس إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=R^2-(h-R)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نفك مربع القوس</p>
+          <p class="calc-why"><b>لماذا؟</b> $(h-R)^2=h^2-2hR+R^2$، فيُختصر $R^2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=2hR-h^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=h(2R-h) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض $R=3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=h(6-h) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( r^2=6h-h^2 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> نستطيع حذف $r^2$ من قانون الحجم.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب حجم المخروط</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(h)=\dfrac13\pi r^2h \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نعوّض عن $r^2$ ونضرب في $h$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(h)=\dfrac{\pi}{3}(6h^2-h^3) \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> دالة في مجهول واحد.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(h)=\dfrac{\pi}{3}\left(6(2h)-3h^2\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(h)=\dfrac{\pi}{3}(12h-3h^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نُخرج $3h$ عاملاً مشتركاً</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{\pi}{3}\times3=\pi$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(h)=\pi h(4-h) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(h)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نجد القيمة المقبولة</p>
+          <p class="calc-why"><b>لماذا؟</b> نرفض $h=0$ لأنه لا يعطي مخروطاً. وعند $h=3$ المشتقة موجبة وعند $h=5$ سالبة، فالنهاية عظمى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( h=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نعوّض $h=4$ لنجد $r^2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r^2=6(4)-16 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( r^2=8 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نحسب الحجم</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(4)=\dfrac13\pi(8)(4) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V(4)=\dfrac{32\pi}{3}\,cm^3 \)</div>
           </div>
         </div></li>
       </ol>
@@ -828,32 +1431,106 @@
       <div class="hidden-steps" id="steps-q10">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">قطر قاعدة المخروط $12\,cm$ فنصف قطرها $R=6$، وارتفاعه $H=20$. نفرض نصف قطر الأسطوانة $r$ وارتفاعها $h$، بحيث تقوم الأسطوانة على قاعدة المخروط ومحيط سطحها العلوي يلامس السطح الجانبي للمخروط. في المقطع المحوري (مثلث)، المثلث الصغير الواقع فوق الأسطوانة (من رأس المخروط إلى محيط سطحها العلوي) يشابه مثلث المخروط الكامل، لأن كليهما قائما الزاوية ويشتركان بزاوية الرأس نفسها</p>
-          <p class="calc-why"><b>لماذا؟</b> في المثلثين المتشابهين تتساوى نسب الأضلاع المتناظرة. نضرب الطرفين في $(20-h)$، و$\frac{6}{20}=\frac{3}{10}$.</p>
+          <p class="calc-note">نحدد أبعاد المخروط</p>
+          <p class="calc-why"><b>لماذا؟</b> القطر معطى، والقاعدة تحتاج إلى نصف القطر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( R=\dfrac{12}{2}=6\,,\quad H=20 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نفرض نصف قطر الأسطوانة $r$ وارتفاعها $h$ ونكتب التناسب</p>
+          <p class="calc-why"><b>لماذا؟</b> المثلث الصغير فوق الأسطوانة يشابه مثلث المخروط: كلاهما قائم الزاوية ويشتركان بزاوية الرأس. وفي المثلثين المتشابهين تتساوى نسب الأضلاع المتناظرة.</p>
           <div class="calc-flow">
             <div class="calc-line">ارتفاع المثلث الصغير $=H-h$، وقاعدته (نصف قطره) $=r$؛ وبتناسب المثلثين المتشابهين: $\dfrac{r}{H-h}=\dfrac{R}{H}$</div>
-            <div class="calc-arrow">↓ نعزل $r$</div>
-            <div class="calc-line calc-box">$r=R\left(1-\dfrac{h}{H}\right)=6-\dfrac{3h}{10}$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نضرب الطرفين في $(H-h)$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r=\dfrac{R}{H}(H-h) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( r=R\left(1-\dfrac{h}{H}\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نعوّض $R=6$ و$H=20$</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac{6}{20}=\dfrac{3}{10}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( r=6-\dfrac{3h}{10} \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> علاقة واحدة بين $r$ و$h$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نعزل $h$ بدلالة $r$، ونكتب دالة حجم الأسطوانة $V=\pi r^2h$ بدلالة $r$ فقط</p>
-          <p class="calc-why"><b>لماذا؟</b> من $r=6-\frac{3h}{10}$: ننقل ثم نضرب في $\frac{10}{3}$ فنجد $h$.</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">ننقل الحدود لنعزل $h$</p>
           <div class="calc-flow">
-            <div class="calc-line">$h=20-\dfrac{10}{3}r$</div>
-            <div class="calc-line">$V(r)=\pi r^2h=\pi\left(20r^2-\dfrac{10}{3}r^3\right)$</div>
+            <div class="calc-line">\( \dfrac{3h}{10}=6-r \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب الطرفين في $\dfrac{10}{3}$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( h=20-\dfrac{10}{3}r \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب حجم الأسطوانة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(r)=\pi r^2h \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض عن $h$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(r)=\pi\left(20r^2-\dfrac{10}{3}r^3\right) \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الحجم دالة في $r$ وحده.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجعل المشتقة تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> نُخرج $10r$ عاملاً مشتركاً، ونرفض $r=0$. وعند $r=3$ المشتقة موجبة وعند $r=5$ سالبة، فالنهاية عظمى. و$20-\frac{40}{3}=\frac{20}{3}$.</p>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">$V'(r)=\pi(40r-10r^2)=10\pi r(4-r)$</div>
-            <div class="calc-line">$V'(r)=0\Rightarrow r=4$</div>
-            <div class="calc-line">$h=20-\dfrac{10}{3}(4)=\dfrac{20}{3}$</div>
-            <div class="calc-line calc-box">$V(4)=\pi(16)\left(\dfrac{20}{3}\right)=\dfrac{320\pi}{3}\,cm^3$</div>
+            <div class="calc-line">\( V'(r)=\pi\left(20(2r)-\dfrac{10}{3}(3r^2)\right) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(r)=\pi(40r-10r^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نُخرج $10r$ عاملاً مشتركاً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(r)=10\pi r(4-r) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V'(r)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نجد القيمة المقبولة</p>
+          <p class="calc-why"><b>لماذا؟</b> نرفض $r=0$. وعند $r=3$ المشتقة موجبة وعند $r=5$ سالبة، فالنهاية عظمى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( r=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نعوّض $r=4$ لنجد $h$</p>
+          <p class="calc-why"><b>لماذا؟</b> $20-\dfrac{40}{3}=\dfrac{60-40}{3}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( h=20-\dfrac{10}{3}(4) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( h=\dfrac{20}{3} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نحسب الحجم</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( V(4)=\pi(16)\left(\dfrac{20}{3}\right) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( V(4)=\dfrac{320\pi}{3}\,cm^3 \)</div>
           </div>
         </div></li>
       </ol>

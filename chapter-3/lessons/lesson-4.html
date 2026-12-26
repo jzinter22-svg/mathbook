@@ -82,36 +82,89 @@
       <div class="hidden-steps" id="steps-ex9a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نجد المشتقة الأولى ونجعلها تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> القسمة على $-6$ تغيّر الإشارات ولا تغيّر الجذر.</p>
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=-6-6x$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$-6-6x=0 \;(\div(-6))\; \Rightarrow 1+x=0$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$x=-1$</div>
+            <div class="calc-line">\( f'(x)=0-6(1)-3(2x) \)</div>
           </div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> النقطة الوحيدة التي يمكن أن تكون فيها نهاية.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نختبر قيمة $x$ على خط الأعداد: إشارة $f'(x)$: &nbsp; $+\;+\;+\;(-1)\;-\;-\;-$</p>
-          <p class="calc-why"><b>لماذا؟</b> نجرّب $x=-2$: $f'(-2)=-6+12=6>0$، ونجرّب $x=0$: $f'(0)=-6&lt;0$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">الإشارة تتغيّر من $+$ إلى $-$ حول $x=-1$ ⇐ نهاية عظمى محلية</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> صعود ثم نزول، فهي قمة.</p>
+          <p class="calc-note">نضرب الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=-6-6x \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نستخرج قيمة $y$ عندما $x=-1$ بتعويض قيمة $x$ في الدالة</p>
-          <p class="calc-why"><b>لماذا؟</b> نعوّض في الدالة الأصلية لا في المشتقة، لأن الدالة هي التي تعطي ارتفاع النقطة. و$(-1)^2=1$.</p>
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=f(-1)=16-6(-1)-3(-1)^2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=16+6-3=19$</div>
+            <div class="calc-line">\( -6-6x=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">النقطة $(-1,19)$ تمثّل نهاية عظمى محلية؛ ومناطق التزايد والتناقص</p>
+          <p class="calc-note">نقسم الطرفين على $-6$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $-6$ تغيّر الإشارات ولا تغيّر الجذر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 1+x=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">ننقل $1$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=-1 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> النقطة الوحيدة التي يمكن أن تكون فيها نهاية.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x&lt;-1$: نجرّب $x=-2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(-2)=-6-6(-2)=6>0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x>-1$: نجرّب $x=0$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=-6-6(0)=-6&lt;0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نمثّل الإشارات على خط الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">$+\;+\;+\;(-1)\;-\;-\;-$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نستنتج</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">الإشارة تتغيّر من $+$ إلى $-$ حول $x=-1$ ⇐ نهاية عظمى محلية</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> صعود ثم نزول، فهي قمة.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=-1$ في الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> الدالة هي التي تعطي ارتفاع النقطة، لا المشتقة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=16-6(-1)-3(-1)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=16+6-3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=19 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نكتب النهاية ومناطق التزايد والتناقص</p>
           <p class="calc-why"><b>لماذا؟</b> الإشارة الموجبة يسار $-1$ والسالبة يمينه.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">مناطق التزايد: $\{x:x<-1,x\in\mathbb{R}\}$ &nbsp;،&nbsp; مناطق التناقص: $\{x:x>-1,x\in\mathbb{R}\}$</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">$(-1,19)$ نهاية عظمى محلية</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">مناطق التزايد: $\{x:x&lt;-1,x\in\mathbb{R}\}$  ،  مناطق التناقص: $\{x:x>-1,x\in\mathbb{R}\}$</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ نهاية عظمى محلية عند $(-1,19)$. ∎</div>
@@ -133,41 +186,125 @@
       <div class="hidden-steps" id="steps-ex9b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نستخرج المشتقة الأولى للدالة ونجعلها صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> بعد القسمة على $6$ نبحث عن عددين ضربهما $-4$ ومجموعهما $-3$: هما $-4$ و$+1$.</p>
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=6x^2-18x-24$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$6x^2-18x-24=0 \;(\div6)$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$x^2-3x-4=0 \Rightarrow (x-4)(x+1)=0$</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f'(x)=2(3x^2)-9(2x)-24(1)-0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نضرب الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=6x^2-18x-24 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 6x^2-18x-24=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $6$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-3x-4=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> نبحث عن عددين ضربهما $-4$ ومجموعهما $-3$: هما $-4$ و$+1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x-4)(x+1)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">كل عامل يساوي صفراً</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر، فأحد العاملين صفر.</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">$x=4$ <span class="ar-safe">أو</span> $x=-1$</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الجذران يقسمان خط الأعداد إلى ثلاث فترات.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نمثّل القيمتين المستخرجتين على خط الأعداد ونأخذ قيمة من كل فترة (نختار $x=-2,0,5$) ونعوّضها في المشتقة لمعرفة إشارتها فقط</p>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x&lt;-1$: نجرّب $x=-2$</p>
           <p class="calc-why"><b>لماذا؟</b> يكفي عدد واحد من كل فترة، لأن الإشارة لا تتغير داخل الفترة الواحدة.</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(-2)=6(-2)^2-18(-2)-24=+36$</div>
-            <div class="calc-line">$f'(0)=6(0)^2-18(0)-24=-24$</div>
-            <div class="calc-line">$f'(5)=6(5)^2-18(5)-24=+36$</div>
+            <div class="calc-line">\( f'(-2)=6(-2)^2-18(-2)-24 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">إشارة $f'(x)$: &nbsp; $+\;+\;+\;(-1)\;-\;-\;-\;(4)\;+\;+\;+$</div>
+            <div class="calc-line">\( f'(-2)=+36 \)</div>
           </div>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">عند $x=-1$ الإشارة تتغيّر من $+$ إلى $-$ (نهاية عظمى)؛ عند $x=4$ الإشارة تتغيّر من $-$ إلى $+$ (نهاية صغرى). نعوّض في الدالة الأصلية</p>
-          <p class="calc-why"><b>لماذا؟</b> $(-1)^3=-1$، و$-24\times(-1)=+24$. و$2\times64=128$، و$9\times16=144$، و$24\times4=96$.</p>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نختبر بين $-1$ و$4$: نجرّب $x=0$</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=f(-1)$</div>
-            <div class="calc-line">$y=2(-1)^3-9(-1)^2-24(-1)-12$</div>
+            <div class="calc-line">\( f'(0)=6(0)^2-18(0)-24 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=-2-9+24-12=1$</div>
-            <div class="calc-line">$y=f(4)=2(4)^3-9(4)^2-24(4)-12$</div>
+            <div class="calc-line">\( f'(0)=-24 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x>4$: نجرّب $x=5$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(5)=6(5)^2-18(5)-24 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=128-144-96-12=-124$</div>
+            <div class="calc-line">\( f'(5)=+36 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نمثّل الإشارات على خط الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">إشارة $f'(x)$:   $+\;+\;+\;(-1)\;-\;-\;-\;(4)\;+\;+\;+$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">عند $x=-1$ تتغير الإشارة من $+$ إلى $-$</p>
+          <p class="calc-why"><b>لماذا؟</b> صعود ثم نزول يعني قمة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">نهاية عظمى محلية</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=-1$ في الدالة الأصلية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=2(-1)^3-9(-1)^2-24(-1)-12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <p class="calc-why"><b>لماذا؟</b> $(-1)^3=-1$، و$-24\times(-1)=+24$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=-2-9+24-12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">عند $x=4$ تتغير الإشارة من $-$ إلى $+$</p>
+          <p class="calc-why"><b>لماذا؟</b> نزول ثم صعود يعني قاعاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">نهاية صغرى محلية</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=4$ في الدالة الأصلية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=2(4)^3-9(4)^2-24(4)-12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">17</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <p class="calc-why"><b>لماذا؟</b> $2\times64=128$، و$9\times16=144$، و$24\times4=96$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=128-144-96-12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">18</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=-124 \)</div>
           </div>
         </div></li>
       </ol>
@@ -190,37 +327,97 @@
       <div class="hidden-steps" id="steps-ex10">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">يكون المماس موازياً لمحور السينات عندما يكون ميل المماس صفراً، أي أن مشتقة الدالة تساوي صفراً لأن ميل المماس هو مشتقة الدالة عند تلك النقطة</p>
-          <p class="calc-why"><b>لماذا؟</b> القسمة على $6$ تبسّط المعادلة. ثم عددان ضربهما $-2$ ومجموعهما $-1$: هما $-2$ و$+1$.</p>
+          <p class="calc-note">نحدد الشرط: المماس الموازي لمحور السينات ميله صفر</p>
+          <p class="calc-why"><b>لماذا؟</b> ميل المماس هو مشتقة الدالة عند تلك النقطة.</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=6x^2-6x-12$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$f'(x)=0 \Rightarrow [6x^2-6x-12=0]\div6$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$x^2-x-2=0 \Rightarrow (x-2)(x+1)=0$</div>
+            <div class="calc-line">\( f'(x)=0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">إما &nbsp; $x-2=0 \Rightarrow x=2$ &nbsp; أو &nbsp; $x+1=0 \Rightarrow x=-1$</p>
-          <p class="calc-why"><b>لماذا؟</b> المطلوب نقطة، والنقطة لها إحداثيان، فنجد $y$ من الدالة الأصلية: $2\times8=16$ و$3\times4=12$.</p>
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">نعوّض قيمة $x=2$ في الدالة الأصلية</div>
-            <div class="calc-line">$y=f(2)=2(2)^3-3(2)^2-12(2)+2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y=16-12-24+2=-18$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">النقطة الأولى $P_1(2,-18)$</div>
+            <div class="calc-line">\( f'(x)=2(3x^2)-3(2x)-12(1)+0 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">الآن نعوّض قيمة $x=-1$ في الدالة الأصلية</p>
+          <p class="calc-note">نضرب الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=6x^2-6x-12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( [6x^2-6x-12=0]\div6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $6$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x^2-x-2=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> نبحث عن عددين ضربهما $-2$ ومجموعهما $-1$: هما $-2$ و$+1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (x-2)(x+1)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">كل عامل يساوي صفراً</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر، فأحد العاملين صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$x=2$ أو $x=-1$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=2$ في الدالة الأصلية</p>
+          <p class="calc-why"><b>لماذا؟</b> المطلوب نقطة، والنقطة لها إحداثيان، فنجد $y$ من الدالة الأصلية.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=2(2)^3-3(2)^2-12(2)+2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=16-12-24+2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=-18 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نكتب النقطة الأولى</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">النقطة الأولى $P_1(2,-18)$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=-1$ في الدالة الأصلية</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=2(-1)^3-3(-1)^2-12(-1)+2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
           <p class="calc-why"><b>لماذا؟</b> $2(-1)=-2$، و$-3(1)=-3$، و$-12(-1)=+12$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=f(-1)$</div>
-            <div class="calc-line">$y=2(-1)^3-3(-1)^2-12(-1)+2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y=-2-3+12+2=9$</div>
-            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( y=-2-3+12+2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=9 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نكتب النقطة الثانية</p>
+          <div class="calc-flow">
             <div class="calc-line calc-box">النقطة الثانية $P_2(-1,9)$</div>
           </div>
         </div></li>

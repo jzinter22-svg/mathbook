@@ -61,25 +61,65 @@
       <div class="hidden-steps" id="steps-ex6">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">أولاً: نجد مشتقة الدالة، ومن المعلوم أن هذه المشتقة تمثّل ميل المماس للمنحني في أي نقطة $x$، وأن ميل المماس يمثّل ظل الزاوية أي $m=\tan\theta$</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=2x-4$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> لدينا دالة تعطي ميل المنحني عند أي نقطة.</p>
+          <p class="calc-note">نشتق: المشتقة هي ميل المماس $m=\tan\theta$</p>
+          <p class="calc-why"><b>لماذا؟</b> مشتقة الدالة تمثّل ميل المماس للمنحني في أي نقطة $x$، وميل المماس هو ظل زاويته.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=2x-4(1)+0 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">ثانياً: نجعل مشتقة الدالة مساوية إلى الصفر أي</p>
-          <p class="calc-why"><b>لماذا؟</b> عند $f'(x)=0$ يتوقف المنحني عن الصعود أو النزول، وهناك فقط يمكن أن يتغير اتجاهه. ننقل $4$ ونقسم على $2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$f'(x)=0 \Rightarrow 2x-4=0 \Rightarrow x=2$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> انقسم المجال إلى جزأين حول $2$.</p>
+          <p class="calc-note">نكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f'(x)=2x-4 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> لدينا دالة تعطي ميل المنحني عند أي نقطة.</p>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">هذا يعني أن مماس المنحني عندما $x=2$ يكون موازياً لمحور السينات. أما جميع المماسات التي تُرسم للمنحني عندما $x>2$ (التي تصنعها مع الجزء الموجب من المحور السيني) تكون زواياها حادة، وبذلك يكون ميلها موجباً، فقيمة الدالة تكبر أو تزداد تبعاً لازدياد قيمة $x$ في هذا الجزء من مجالها — أي الدالة متزايدة</p>
-          <p class="calc-why"><b>لماذا؟</b> نجرّب عدداً أكبر من $2$ مثل $3$: $f'(3)=2(3)-4=2$ وهو موجب.</p>
-          <div class="calc-flow"><div class="calc-line">$x>2 \Rightarrow f'(x)>0 \Rightarrow$ الدالة متزايدة</div></div>
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <p class="calc-why"><b>لماذا؟</b> عند $f'(x)=0$ يتوقف المنحني عن الصعود أو النزول، وهناك فقط يمكن أن يتغير اتجاهه.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( 2x-4=0 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">أما المماسات التي تُرسم للمنحني عندما $x<2$ فتكون زوايا ميلها جميعاً منفرجة، وبذلك يكون ميلها سالباً، فقيمة الدالة تصغر أو تتناقص لازدياد قيمة $x$ — أي الدالة متناقصة</p>
-          <p class="calc-why"><b>لماذا؟</b> نجرّب عدداً أصغر من $2$ مثل $0$: $f'(0)=-4$ وهو سالب.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$x<2 \Rightarrow f'(x)<0 \Rightarrow$ الدالة متناقصة</div></div>
+          <p class="calc-note">ننقل $4$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( 2x=4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2$</p>
+          <p class="calc-why"><b>لماذا؟</b> عند هذه النقطة يكون المماس موازياً لمحور السينات.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=2 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> انقسم المجال إلى جزأين حول $2$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نختبر الإشارة عندما $x>2$: نجرّب $x=3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(3)=2(3)-4=2>0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">الميل موجب، فالدالة متزايدة</p>
+          <p class="calc-why"><b>لماذا؟</b> المماسات هنا زواياها حادة مع الاتجاه الموجب لمحور السينات، فميلها موجب، وتزداد قيمة الدالة كلما ازدادت $x$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">$x>2 \Rightarrow f'(x)>0 \Rightarrow$ الدالة متزايدة</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نختبر الإشارة عندما $x&lt;2$: نجرّب $x=0$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=2(0)-4=-4&lt;0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">الميل سالب، فالدالة متناقصة</p>
+          <p class="calc-why"><b>لماذا؟</b> المماسات هنا زواياها منفرجة، فميلها سالب، وتقل قيمة الدالة كلما ازدادت $x$.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">$x&lt;2 \Rightarrow f'(x)&lt;0 \Rightarrow$ الدالة متناقصة</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ الدالة متناقصة على $\{x:x<2\}$ ومتزايدة على $\{x:x>2\}$. ∎</div>
@@ -130,19 +170,61 @@
       <div class="hidden-steps" id="steps-ex7a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بإيجاد مشتقة الدالة، ثم نجعل المشتقة تساوي صفر</p>
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=2x-4(1)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=2x-4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
           <p class="calc-why"><b>لماذا؟</b> تتغير الدالة من تزايد إلى تناقص، أو العكس، حيث يكون الميل صفراً.</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=2x-4$</div>
+            <div class="calc-line">\( 2x-4=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( [2x-4=0]\div2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$2x-4=0 \;(\div2)\; \Rightarrow x-2=0 \Rightarrow x=2$</div>
+            <div class="calc-line calc-box">\( x-2=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">ننقل $2$ إلى الطرف الآخر</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=2 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> النقطة الفاصلة $x=2$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">$f'(x)>0 \;\forall x>2 \Rightarrow \{x:x>2,x\in\mathbb{R}\}$ مناطق التزايد؛ &nbsp; $f'(x)<0 \;\forall x<2 \Rightarrow \{x:x<2,x\in\mathbb{R}\}$ مناطق التناقص</p>
-          <p class="calc-why"><b>لماذا؟</b> عند $x=3$: $f'(3)=2>0$، وعند $x=0$: $f'(0)=-4&lt;0$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">مناطق التزايد: $\{x:x>2\}$ &nbsp;،&nbsp; مناطق التناقص: $\{x:x<2\}$</div></div>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نختبر الإشارة عندما $x>2$: نجرّب $x=3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(3)=2(3)-4=2>0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">متزايدة</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختبر الإشارة عندما $x&lt;2$: نجرّب $x=0$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=2(0)-4=-4&lt;0 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">متناقصة</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب مناطق التزايد والتناقص</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة الموجبة تعني التزايد، والسالبة تعني التناقص.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">مناطق التزايد: $\{x:x>2\}$  ،  مناطق التناقص: $\{x:x&lt;2\}$</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ مناطق التزايد $\{x:x>2\}$، ومناطق التناقص $\{x:x<2\}$. ∎</div>
@@ -164,21 +246,68 @@
       <div class="hidden-steps" id="steps-ex7b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بإيجاد مشتقة الدالة، ثم نجعل المشتقة تساوي صفر</p>
-          <p class="calc-why"><b>لماذا؟</b> القسمة على $6$ تبسّط المعادلة ولا تغيّر جذورها. ثم نبحث عن عددين ضربهما $-2$ ومجموعهما $-1$.</p>
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=6x^2-6x-12$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$[6x^2-6x-12=0]\div6 \Rightarrow x^2-x-2=0$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$(x-2)(x+1)=0 \Rightarrow x=2$ <span class="ar-safe">أو</span> $x=-1$</div>
+            <div class="calc-line">\( f'(x)=2(3x^2)-3(2x)-12(1)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نضرب الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=6x^2-6x-12 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نساوي المشتقة بالصفر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( [6x^2-6x-12=0]\div6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نقسم الطرفين على $6$</p>
+          <p class="calc-why"><b>لماذا؟</b> القسمة على $6$ تبسّط المعادلة ولا تغيّر جذورها.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x^2-x-2=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نحلل إلى عاملين</p>
+          <p class="calc-why"><b>لماذا؟</b> نبحث عن عددين ضربهما $-2$ ومجموعهما $-1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (x-2)(x+1)=0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">كل عامل يساوي صفراً</p>
+          <p class="calc-why"><b>لماذا؟</b> حاصل الضرب صفر، فأحد العاملين صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">$x=2$ أو $x=-1$</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الفترات: $x&lt;-1$ ثم $(-1,2)$ ثم $x>2$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نختبر على خط الأعداد إشارة المشتقة الأولى بالتعويض بقيم مجاورة للعددين $x=-1$ <span class="ar-safe">و</span> $x=2$</p>
-          <p class="calc-why"><b>لماذا؟</b> نعوّض في $f'(x)=6(x-2)(x+1)$: عند $x=-2$ الناتج $24$، وعند $x=0$ الناتج $-12$، وعند $x=3$ الناتج $24$.</p>
-          <div class="calc-flow"><div class="calc-line">إشارة $f'(x)$: &nbsp; $+\;+\;+\;(-1)\;-\;-\;-\;(2)\;+\;+\;+$</div></div>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x&lt;-1$: نجرّب $x=-2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(-2)=6(4)-6(-2)-12=24>0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نختبر بين $-1$ و$2$: نجرّب $x=0$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(0)=-12&lt;0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نختبر عندما $x>2$: نجرّب $x=3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(3)=6(9)-6(3)-12=24>0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نمثّل الإشارات على خط الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">إشارة $f'(x)$:   $+\;+\;+\;(-1)\;-\;-\;-\;(2)\;+\;+\;+$</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الموجب تزايد والسالب تناقص.</p>
         </div></li>
       </ol>

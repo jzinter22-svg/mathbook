@@ -82,37 +82,102 @@
       <div class="hidden-steps" id="steps-ex1a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض $y=\sqrt{x}$ ونختار قيمة قريبة من 51 يسهل استخراج جذرها: $x=49$</p>
+          <p class="calc-note">نفرض الدالة ونختار عدداً قريباً من $51$ له جذر سهل: $x=49$</p>
           <p class="calc-why"><b>لماذا؟</b> $49=7^2$ وهو أقرب مربع كامل. وكلما كان الفرق $\Delta x$ أصغر كان التقريب أدق.</p>
           <div class="calc-flow">
+            <div class="calc-line">\( y=\sqrt{x} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نحسب الفرق بين العددين</p>
+          <div class="calc-flow">
             <div class="calc-line">$\Delta x = $ القيمة الأصلية $-$ القيمة المفروضة $= 51-49=2$</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب قيمة الدالة عند $x=49$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\sqrt{49} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=\sqrt{49}=7$</div>
+            <div class="calc-line calc-box">\( y=7 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> عرفنا القيمة التي نبدأ منها: $7$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نستخرج مشتقة الدالة ونعوّض $x=49$</p>
-          <p class="calc-why"><b>لماذا؟</b> نكتب $\sqrt x=x^{\frac12}$ فتكون المشتقة $\frac12x^{-\frac12}=\frac{1}{2\sqrt x}$. ثم $1\div14=0.071$.</p>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر أساً</p>
+          <p class="calc-why"><b>لماذا؟</b> حتى نستطيع أن نستعمل قاعدة القوة.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=\sqrt{x}\Rightarrow y'=\dfrac{1}{2\sqrt{x}}$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y'=\dfrac{1}{2\sqrt{49}}=\dfrac{1}{2\times7}$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y'=\dfrac{1}{14}=0.071$</div>
+            <div class="calc-line">\( y=x^{\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{\dfrac12-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{-\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعيد الأس إلى صورة الجذر</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام: $x^{-\dfrac12}=\dfrac{1}{\sqrt x}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{2\sqrt{x}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=49$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{2\sqrt{49}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نستخرج الجذر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{2\times7} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{14} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(49)=1\div14=0.071 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $49$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد التغيّر التقريبي $\Delta y=f'(x)\cdot\Delta x$ ثم القيمة التقريبية</p>
-          <p class="calc-why"><b>لماذا؟</b> الفرق موجب لأن $51$ أكبر من $49$، فالجذر أكبر قليلاً من $7$.</p>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y = 0.071\times2 = 0.142$</div>
+            <div class="calc-line">\( \Delta y=f'(x)\cdot\Delta x \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$\sqrt{51}=7+0.142=7.142$</div>
+            <div class="calc-line">\( \Delta y=0.071\times2 \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.142 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $7$</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق موجب لأن $51$ أكبر من $49$، فالجذر أكبر قليلاً من $7$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{51}=7+0.142 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \sqrt{51}=7.142 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">15</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> مربع الناتج يجب أن يكون قريباً من $51$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (7.142)^2\approx51.008 \)</div>
@@ -138,38 +203,103 @@
       <div class="hidden-steps" id="steps-ex1b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض $y=f(x)=x^{\frac23}$ ونختار $x=8$ (لأن $8=2^3$)، مع $a=8,\,b=8.35$</p>
+          <p class="calc-note">نفرض الدالة ونختار عدداً قريباً من $8.35$ له جذر تكعيبي سهل: $x=8$</p>
+          <p class="calc-why"><b>لماذا؟</b> $8=2^3$، فجذره التكعيبي $2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=f(x)=x^{\dfrac23} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نحسب الفرق بين العددين: $a=8,\,b=8.35$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=b-a \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \Delta x=8.35-8 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \Delta x=0.35 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب قيمة الدالة: نكتب $8$ على صورة قوة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(x)=8^{\frac23} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f(x)=(2^3)^{\frac23} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نضرب الأسين</p>
           <p class="calc-why"><b>لماذا؟</b> $3\times\frac23=2$ في الأس.</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta x = b-a = 8.35-8=0.35$</div>
+            <div class="calc-line">\( f(x)=2^2 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f(x)=8^{\frac23}=(2^3)^{\frac23}=2^2=4$</div>
+            <div class="calc-line calc-box">\( f(x)=4 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $4$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نجد المشتقة ونعوّض $x=8$</p>
-          <p class="calc-why"><b>لماذا؟</b> ننزل الأس ونطرح منه واحداً. والأس السالب ينقل المقدار إلى المقام: $x^{-\frac13}=\frac{1}{\sqrt[3]{x}}$.</p>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=\dfrac23x^{\frac23-1}=\dfrac23x^{-\frac13}$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$f'(x)=\dfrac{2}{3\sqrt[3]{x}} \Rightarrow f'(8)=\dfrac{2}{3\sqrt[3]{8}}$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f'(8)=\dfrac{2}{3\times2}=\dfrac13=0.333$</div>
+            <div class="calc-line">\( f'(x)=\dfrac23x^{\frac23-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نبسّط ونكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=\dfrac23x^{-\frac13} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نحوّل الأس السالب إلى كسر</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام: $x^{-\dfrac13}=\dfrac{1}{\sqrt[3]{x}}$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=\dfrac{2}{3\sqrt[3]{x}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=8$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(8)=\dfrac{2}{3\sqrt[3]{8}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نستخرج الجذر التكعيبي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(8)=\dfrac{2}{3\times2} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نختصر الكسر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(8)=\dfrac13 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f'(8)=1\div3=0.333 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $8$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد $\Delta y$ ثم القيمة التقريبية</p>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y = 0.333\times0.35 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.11655 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $4$</p>
           <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في مقدار الزيادة، ثم نجمع مع $4$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y = 0.333\times0.35$</div>
+            <div class="calc-line">\( (8.35)^{\frac23}=4+0.11655 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$\Delta y=0.11655$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$(8.35)^{\frac23}=4+0.11655$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$(8.35)^{\frac23}=4.116$</div>
+            <div class="calc-line calc-box">\( (8.35)^{\frac23}=4.116 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> الناتج أكبر من $4$ قليلاً لأن $8.35$ أكبر من $8$.</p>
         </div></li>
@@ -198,28 +328,73 @@
           <div class="calc-flow"><div class="calc-line calc-box">$y=x^3$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نختار $x=4$ (قريب من 3.98 وسهل التكعيب)</p>
+          <p class="calc-note">نختار $x=4$: قريب من $3.98$ وسهل التكعيب</p>
           <p class="calc-why"><b>لماذا؟</b> $3.98$ أصغر من $4$ فالفرق سالب.</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta x = 3.98-4=-0.02$</div>
+            <div class="calc-line">\( \Delta x=3.98-4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب الفرق $\Delta x$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=-0.02 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب الحجم عند $x=4$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=(4)^3 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=(4)^3=64$</div>
+            <div class="calc-line calc-box">\( y=64 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $64$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد المشتقة $y'=3x^2$ ونعوّض $x=4$</p>
-          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $3$ ونطرح منه واحداً.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$y'(4)=3\times(4)^2=3\times16=48$</div></div>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=3x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=4$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(4)=3\times(4)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نربّع</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(4)=3\times16 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(4)=48 \)</div>
+          </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند الضلع $4$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجد $\Delta y$ ثم الحجم التقريبي</p>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=y'\cdot\Delta x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \Delta y=48\times(-0.02) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=-0.96 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $64$</p>
           <p class="calc-why"><b>لماذا؟</b> التغير سالب، فالحجم أصغر من $64$ قليلاً. وهذا منطقي لأن الضلع أصغر من $4$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y=y'\cdot\Delta x=48\times(-0.02)=-0.96$</div>
+            <div class="calc-line">\( y+\Delta y=64+(-0.96) \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y+\Delta y=64+(-0.96)=63.04\,cm^3$</div>
+            <div class="calc-line calc-box">\( y+\Delta y=63.04\,cm^3 \)</div>
           </div>
         </div></li>
       </ol>
@@ -242,45 +417,127 @@
       <div class="hidden-steps" id="steps-ex3">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض مساحة الدائرة $A$ ونصف قطرها $r$؛ مساحة الدائرة = النسبة الثابتة $\times$ مربّع نصف القطر</p>
-          <p class="calc-why"><b>لماذا؟</b> نأخذ الجذر الموجب فقط لأن نصف القطر طول.</p>
+          <p class="calc-note">نكتب قانون مساحة الدائرة: $A$ المساحة و$r$ نصف القطر</p>
           <div class="calc-flow">
-            <div class="calc-line">$A=\pi r^2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$35\pi=\pi r^2 \Rightarrow r^2=35$ &nbsp;(بقسمة الطرفين على $\pi$)</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$r=\sqrt{35}$</div>
+            <div class="calc-line">\( A=\pi r^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نفرض $y=\sqrt{x}$ ونختار $x=36$ (أقرب مربّع كامل)</p>
-          <p class="calc-why"><b>لماذا؟</b> $36=6^2$ أقرب مربع كامل إلى $35$. والفرق سالب لأن $35&lt;36$.</p>
+          <p class="calc-note">نعوّض المساحة المعطاة</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta x = 35-36=-1$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=f(x)=\sqrt{36}=6$</div>
+            <div class="calc-line">\( 35\pi=\pi r^2 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد المشتقة $y'=\dfrac{1}{2\sqrt{x}}$ ونعوّض $x=36$</p>
-          <p class="calc-why"><b>لماذا؟</b> $1\div12=0.083$.</p>
+          <p class="calc-note">نقسم الطرفين على $\pi$</p>
           <div class="calc-flow">
-            <div class="calc-line">$y'(36)=\dfrac{1}{2\sqrt{36}}=\dfrac{1}{2\times6}$</div>
+            <div class="calc-line">\( r^2=35 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نأخذ الجذر التربيعي</p>
+          <p class="calc-why"><b>لماذا؟</b> نأخذ الجذر الموجب فقط لأن نصف القطر طول.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( r=\sqrt{35} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نفرض الدالة ونختار أقرب مربع كامل إلى $35$ وهو $36$</p>
+          <p class="calc-why"><b>لماذا؟</b> $36=6^2$، فجذره سهل.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\sqrt{x} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نحسب الفرق بين العددين</p>
+          <p class="calc-why"><b>لماذا؟</b> الفرق سالب لأن $35&lt;36$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=35-36 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y'(36)=\dfrac{1}{12}=0.083$</div>
+            <div class="calc-line">\( \Delta x=-1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نحسب قيمة الدالة عند $x=36$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(36)=\sqrt{36} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(36)=6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر أساً كسرياً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{\dfrac12-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac22$، فيكون $\dfrac12-\dfrac22=-\dfrac12$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{-\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{2\sqrt{x}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=36$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(36)=\dfrac{1}{2\sqrt{36}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نستخرج الجذر</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(36)=\dfrac{1}{2\times6} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(36)=\dfrac{1}{12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(36)=1\div12=0.083 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $36$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">نجد $\Delta y$ (الخطأ التقريبي) ثم القيمة التقريبية لطول نصف القطر</p>
-          <p class="calc-why"><b>لماذا؟</b> التغير سالب، فنصف القطر أصغر من $6$ قليلاً.</p>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y=0.083\times(-1)=-0.083$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y+\Delta y=6+(-0.083)=5.917\,m$</div>
+            <div class="calc-line">\( \Delta y=0.083\times(-1) \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">5</span><div class="step-body">
+        <li class="step"><span class="step-dot">17</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=-0.083 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">18</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $6$</p>
+          <p class="calc-why"><b>لماذا؟</b> التغير سالب، فنصف القطر أصغر من $6$ قليلاً.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y+\Delta y=6+(-0.083) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y+\Delta y=5.917\,m \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">19</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> مربع الناتج يجب أن يكون قريباً من $35$</p>
           <div class="calc-flow">
             <div class="calc-line">\( (5.917)^2\approx35.01 \)</div>
@@ -315,24 +572,54 @@
           <div class="calc-flow"><div class="calc-line calc-box">$y=\dfrac{4\pi}{3}x^3$</div></div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نصف القطر الأصلي = القطر ÷ 2، أي $x=\dfrac{6}{2}=3\,cm$، وسمك السيراميك معطى مباشرة في السؤال</p>
-          <p class="calc-why"><b>لماذا؟</b> القاعدة فيها نصف القطر لا القطر. والسمك يضاف إلى نصف القطر من كل جهة.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$x=3\,cm \quad,\quad \Delta x=0.2$</div></div>
+          <p class="calc-note">نجد نصف القطر: القطر ÷ 2</p>
+          <p class="calc-why"><b>لماذا؟</b> القاعدة فيها نصف القطر لا القطر.</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( x=\dfrac{6}{2}=3\,cm \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد مشتقة الدالة ونعوّض $x=3$ وتربيعها</p>
-          <p class="calc-why"><b>لماذا؟</b> $\frac43\times3=4$ بعد إنزال الأس، ثم $4\times9=36$.</p>
+          <p class="calc-note">نحدد التغير: سمك السيراميك</p>
+          <p class="calc-why"><b>لماذا؟</b> السمك يضاف إلى نصف القطر من كل جهة.</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=4\pi x^2$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f'(3)=4\pi\times(3)^2=36\pi$</div>
+            <div class="calc-line">\( \Delta x=0.2\,cm \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=\dfrac{4\pi}{3}(3x^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نختصر $3$ مع $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=4\pi x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=3$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(3)=4\pi\times(3)^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نربّع ثم نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f'(3)=36\pi \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند نصف القطر $3$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">4</span><div class="step-body">
-          <p class="calc-note">حجم السيراميك (طبقة رقيقة) يساوي التغيّر التقريبي $\Delta y$ نفسه</p>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">حجم السيراميك يساوي $\Delta y$: المشتقة × السمك</p>
           <p class="calc-why"><b>لماذا؟</b> المطلوب الزيادة فقط، فلا نجمعها مع حجم الكرة الأصلي.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$\Delta y = y'\cdot\Delta x = 36\pi\times0.2=7.2\pi\,cm^3$</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=y'\cdot\Delta x \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( \Delta y=36\pi\times0.2 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \Delta y=7.2\pi\,cm^3 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ حجم السيراميك اللازم بصورة تقريبية $=7.2\pi\,cm^3$. ∎</div>
@@ -354,34 +641,88 @@
       <div class="hidden-steps" id="steps-ex5">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نختار $x=2$ (قريب من 2.003 وصحيح)</p>
+          <p class="calc-note">نختار $x=2$: قريب من $2.003$</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد الصحيح أسهل في الحساب.</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta x = 2.003-2=0.003$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y=f(2)=(2)^3+(2)^2-3(2)+4$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y=8+4-6+4=10$</div>
+            <div class="calc-line">\( \Delta x=2.003-2 \)</div>
           </div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $10$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">باشتقاق الدالة ثم بتعويض $x=2$</p>
-          <p class="calc-why"><b>لماذا؟</b> نشتق كل حد وحده، ومشتقة الثابت $4$ تساوي صفراً.</p>
+          <p class="calc-note">نحسب الفرق $\Delta x$</p>
           <div class="calc-flow">
-            <div class="calc-line">$y'=3x^2+2x-3$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y'(2)=3(2)^2+2(2)-3$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y'(2)=12+4-3=13$</div>
+            <div class="calc-line">\( \Delta x=0.003 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">نجد التغيّر التقريبي $\Delta y$ ثم القيمة التقريبية</p>
-          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في الفرق الصغير ونضيفه إلى $10$.</p>
+          <p class="calc-note">نعوّض $x=2$ في الدالة</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y=y'\cdot\Delta x=13\times0.003=0.039$</div>
+            <div class="calc-line">\( y=(2)^3+(2)^2-3(2)+4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=8+4-6+4 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=10 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $10$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <p class="calc-why"><b>لماذا؟</b> نشتق كل حد وحده، ومشتقة الثابت $4$ صفر.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=3x^2+2x-3(1)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نكتب المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=3x^2+2x-3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=2$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(2)=3(2)^2+2(2)-3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(2)=12+4-3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(2)=13 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=y'\cdot\Delta x \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f(2.003)=10+0.039=10.039$</div>
+            <div class="calc-line">\( \Delta y=13\times0.003 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.039 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $10$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(2.003)=10+0.039 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(2.003)=10.039 \)</div>
           </div>
         </div></li>
       </ol>
@@ -427,28 +768,78 @@
       <div class="hidden-steps" id="steps-pq1">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نختار $x=1$، فتكون $\Delta x=1.01-1=0.01$</p>
-          <p class="calc-why"><b>لماذا؟</b> العدد $1$ قريب من $1.01$ والحساب عنده سهل. والتغير هو الفرق بين العددين.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$f(1)=(1)^5+3(1)^{\frac13}+2=1+3+2=6$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $6$.</p>
+          <p class="calc-note">نختار $x=1$ لأنه قريب من $1.01$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $1$ سهل في الحساب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=1.01-1=0.01 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نشتق الدالة ونعوّض $x=1$</p>
-          <p class="calc-why"><b>لماذا؟</b> $3\times\frac13=1$، والأس $\frac13-1=-\frac23$.</p>
+          <p class="calc-note">نعوّض $x=1$ في الدالة</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=5x^4+x^{-\frac23}$</div>
+            <div class="calc-line">\( f(1)=(1)^5+3(1)^{\frac13}+2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب كل حد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(1)=1+3+2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f(1)=6 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $6$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=5x^4+3\left(\dfrac13x^{\dfrac13-1}\right)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $\dfrac13-\dfrac33=-\dfrac23$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=5x^4+3\left(\dfrac13x^{-\dfrac23}\right)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نختصر $3$ مع $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=5x^4+x^{-\frac23} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=1$ في المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> كل قوة للعدد $1$ تساوي $1$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(1)=5(1)+1 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f'(1)=5(1)+1=6$</div>
+            <div class="calc-line calc-box">\( f'(1)=6 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل التغير عند $1$.</p>
         </div></li>
-        <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">$\Delta y=f'(x)\Delta x$ ثم القيمة التقريبية</p>
-          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في الفرق ثم نضيفه إلى $6$.</p>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y=6\times0.01=0.06$</div>
+            <div class="calc-line">\( \Delta y=6\times0.01 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.06 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $6$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(1.01)\approx6+0.06 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f(1.01)\approx6+0.06=6.06$</div>
+            <div class="calc-line calc-box">\( f(1.01)\approx6.06 \)</div>
           </div>
         </div></li>
       </ol>
@@ -471,34 +862,76 @@
       <div class="hidden-steps" id="steps-pq2">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نختار $x=3$، فتكون $\Delta x=3.02-3=0.02$</p>
-          <p class="calc-why"><b>لماذا؟</b> العدد $3$ قريب من $3.02$ والحساب عنده سهل. والتغير هو الفرق بين العددين.</p>
+          <p class="calc-note">نختار $x=3$ لأنه قريب من $3.02$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $3$ سهل في الحساب.</p>
           <div class="calc-flow">
-            <div class="calc-line">$f(3)=3(9)+5(3)+3$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f(3)=27+15+3=45$</div>
+            <div class="calc-line">\( \Delta x=3.02-3=0.02 \)</div>
           </div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $45$.</p>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نشتق الدالة ونعوّض $x=3$</p>
-          <p class="calc-why"><b>لماذا؟</b> مشتقة $3x^2$ هي $6x$، ومشتقة $5x$ هي $5$، ومشتقة الثابت صفر.</p>
+          <p class="calc-note">نعوّض $x=3$ في الدالة</p>
           <div class="calc-flow">
-            <div class="calc-line">$f'(x)=6x+5$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f'(3)=18+5=23$</div>
+            <div class="calc-line">\( f(3)=3(3)^2+5(3)+3 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">$\Delta y=f'(x)\Delta x$ ثم القيمة التقريبية</p>
-          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في الفرق ثم نضيفه إلى $45$.</p>
+          <p class="calc-note">نحسب كل حد</p>
           <div class="calc-flow">
-            <div class="calc-line">$\Delta y=23\times0.02=0.46$</div>
+            <div class="calc-line">\( f(3)=3(9)+5(3)+3 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$f(3.02)\approx45+0.46=45.46$</div>
+            <div class="calc-line">\( f(3)=27+15+3 \)</div>
           </div>
         </div></li>
-        <li class="step check"><span class="step-dot">4</span><div class="step-body">
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نجمع</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( f(3)=45 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $45$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=3(2x)+5(1)+0 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب الأعداد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(x)=6x+5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=3$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f'(3)=6(3)+5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( f'(3)=18+5 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f'(3)=23 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=23\times0.02 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.46 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $45$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( f(3.02)\approx45+0.46 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( f(3.02)\approx45.46 \)</div>
+          </div>
+        </div></li>
+        <li class="step check"><span class="step-dot">11</span><div class="step-body">
           <p class="calc-note"><b>نتحقق:</b> التعويض المباشر يعطي ناتجاً قريباً جداً</p>
           <div class="calc-flow">
             <div class="calc-line">\( 3(3.02)^2+5(3.02)+3=45.4612 \)</div>
@@ -524,26 +957,130 @@
       <div class="hidden-steps" id="steps-pq3a">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نقرّب $\sqrt[3]{26}$: نختار $x=27$ لأن $27=3^3$، فيكون $\Delta x=26-27=-1$</p>
-          <p class="calc-why"><b>لماذا؟</b> $27^{\frac23}=(\sqrt[3]{27})^2=3^2=9$، و$1\div27=0.037$. والتغير سالب لأن $26$ أصغر من $27$.</p>
+          <p class="calc-note">نبدأ بالجذر التكعيبي: نختار $x=27$ ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $27=3^3$. والفرق سالب لأن $26$ أصغر من $27$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=x^{\frac13}\Rightarrow y'=\dfrac{1}{3x^{\frac23}}$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y'(27)=\dfrac{1}{3(9)}=0.037$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$\sqrt[3]{26}\approx3+0.037\times(-1)=2.963$</div>
+            <div class="calc-line">\( \Delta x=26-27=-1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر أساً كسرياً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\frac13} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac13x^{\dfrac13-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac33$، فيكون $\dfrac13-\dfrac33=-\dfrac23$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac13x^{-\dfrac23} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{3x^{\frac23}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=27$ في المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> $27^{\dfrac23}=(\sqrt[3]{27})^2=3^2=9$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(27)=\dfrac{1}{3(9)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(27)=1\div27=0.037 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نضرب في الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[3]{26}\approx3+0.037\times(-1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجمع مع $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[3]{26}\approx2.963 \)</div>
           </div>
           <p class="calc-so"><b>بماذا يفيدنا؟</b> بقي الجذر الثاني.</p>
         </div></li>
-        <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نقرّب $\sqrt{26}$: نختار $x=25$ لأن $25=5^2$، فيكون $\Delta x=26-25=1$، ثم نجمع</p>
-          <p class="calc-why"><b>لماذا؟</b> $1\div10=0.1$، والتغير موجب لأن $26$ أكبر من $25$.</p>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">ننتقل إلى الجذر التربيعي: نختار $x=25$ ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $25=5^2$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=\sqrt{x}\Rightarrow y'(25)=\dfrac{1}{2\sqrt{25}}=0.1$</div>
+            <div class="calc-line">\( \Delta x=26-25=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نكتب الدالة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\sqrt{x} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر أساً كسرياً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">13</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{\dfrac12-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">14</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac22$، فيكون $\dfrac12-\dfrac22=-\dfrac12$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{-\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">15</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{2\sqrt{x}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">16</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=25$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(25)=\dfrac{1}{2\sqrt{25}} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$\sqrt{26}\approx5+0.1(1)=5.1$</div>
+            <div class="calc-line">\( y'(25)=\dfrac{1}{10}=0.1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">17</span><div class="step-body">
+          <p class="calc-note">نضرب في الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{26}\approx5+0.1(1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">18</span><div class="step-body">
+          <p class="calc-note">نجمع مع $5$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{26}\approx5.1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">19</span><div class="step-body">
+          <p class="calc-note">نجمع التقريبين</p>
+          <p class="calc-why"><b>لماذا؟</b> السؤال يطلب مجموع الجذرين.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[3]{26}+\sqrt{26}\approx2.963+5.1 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$\sqrt[3]{26}+\sqrt{26}\approx2.963+5.1=8.063$</div>
+            <div class="calc-line calc-box">\( \sqrt[3]{26}+\sqrt{26}\approx8.063 \)</div>
           </div>
         </div></li>
       </ol>
@@ -566,16 +1103,77 @@
       <div class="hidden-steps" id="steps-pq3b">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">بما أن $81=3^4$ فإن $\sqrt[4]{\frac{17}{81}}=\dfrac{\sqrt[4]{17}}{3}$؛ نقرّب $\sqrt[4]{17}$ باختيار $x=16$، $\Delta x=1$</p>
-          <p class="calc-why"><b>لماذا؟</b> $16=2^4$ فجذره الرابع $2$، و$16^{\frac34}=2^3=8$. ثم نقسم الناتج على $3$ في النهاية.</p>
+          <p class="calc-note">نأخذ جذر البسط وجذر المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> $81=3^4$، فجذره الرابع $3$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=x^{\frac14}\Rightarrow y'=\dfrac{1}{4x^{\frac34}}$</div>
+            <div class="calc-line">\( \sqrt[4]{\dfrac{17}{81}}=\dfrac{\sqrt[4]{17}}{3} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نختار $x=16$ لأنه قريب من $17$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $16=2^4$، فجذره الرابع $2$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=17-16=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر أساً كسرياً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\frac14} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac14x^{\dfrac14-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac44$، فيكون $\dfrac14-\dfrac44=-\dfrac34$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac14x^{-\dfrac34} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{4x^{\frac34}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=16$ في المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> $16^{\dfrac34}=2^3=8$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(16)=\dfrac{1}{4(8)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(16)=1\div32=0.03125 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نضرب في الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[4]{17}\approx2+0.03125 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع مع $2$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[4]{17}\approx2.031 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نقسم على $3$</p>
+          <p class="calc-why"><b>لماذا؟</b> لأن المقام خرج من الجذر في الخطوة الأولى.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt[4]{\dfrac{17}{81}}\approx\dfrac{2.031}{3} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y'(16)=\dfrac{1}{4(8)}=0.03125$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line">$\sqrt[4]{17}\approx2+0.03125=2.031$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$\sqrt[4]{\dfrac{17}{81}}\approx\dfrac{2.031}{3}=0.677$</div>
+            <div class="calc-line calc-box">\( \sqrt[4]{\dfrac{17}{81}}\approx0.677 \)</div>
           </div>
         </div></li>
       </ol>
@@ -598,14 +1196,69 @@
       <div class="hidden-steps" id="steps-pq3c">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$(25)^{\frac13}$: نختار $x=27$، $\Delta x=25-27=-2$</p>
-          <p class="calc-why"><b>لماذا؟</b> مشتقة $x^{\frac13}$ هي $\frac{1}{3x^{\frac23}}$، و$27^{\frac23}=3^2=9$. والتغير سالب لأن $25&lt;27$.</p>
+          <p class="calc-note">نختار $x=27$ لأنه قريب من $25$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $27=3^3$. والفرق سالب لأن $25&lt;27$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y'(27)=\dfrac{1}{3(9)}=0.037$</div>
+            <div class="calc-line">\( \Delta x=25-27=-2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نكتب الدالة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\dfrac13} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac13x^{\dfrac13-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac33$، فيكون $\dfrac13-\dfrac33=-\dfrac23$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac13x^{-\dfrac23} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{3x^{\dfrac23}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=27$ في المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> $27^{\dfrac23}=3^2=9$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(27)=\dfrac{1}{3(9)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(27)=1\div27=0.037 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.037\times(-2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=-0.074 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (25)^{\dfrac13}\approx3-0.074 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$\Delta y=0.037\times(-2)=-0.074$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$(25)^{\frac13}\approx3-0.074=2.926$</div>
+            <div class="calc-line calc-box">\( (25)^{\dfrac13}\approx2.926 \)</div>
           </div>
         </div></li>
       </ol>
@@ -628,14 +1281,76 @@
       <div class="hidden-steps" id="steps-pq3d">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$\sqrt{36.6}$: نختار $x=36$، $\Delta x=0.6$</p>
-          <p class="calc-why"><b>لماذا؟</b> مشتقة $\sqrt x$ هي $\frac{1}{2\sqrt x}$، و$1\div12=0.083$. والتغير موجب لأن $36.6>36$.</p>
+          <p class="calc-note">نختار $x=36$ لأنه قريب من $36.6$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $36=6^2$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y'(36)=\dfrac{1}{2\sqrt{36}}=0.083$</div>
+            <div class="calc-line">\( \Delta x=36.6-36=0.6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نكتب الدالة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\sqrt{x} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نكتب الجذر أساً كسرياً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{\dfrac12-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac22$، فيكون $\dfrac12-\dfrac22=-\dfrac12$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac12x^{-\dfrac12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{2\sqrt{x}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=36$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(36)=\dfrac{1}{2\sqrt{36}} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$\Delta y=0.083\times0.6=0.05$</div>
+            <div class="calc-line">\( y'(36)=\dfrac{1}{12} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(36)=1\div12=0.083 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.083\times0.6 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.05 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نجمع التغير مع $6$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \sqrt{36.6}\approx6+0.05 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$\sqrt{36.6}\approx6+0.05=6.05$</div>
+            <div class="calc-line calc-box">\( \sqrt{36.6}\approx6.05 \)</div>
           </div>
         </div></li>
       </ol>
@@ -658,16 +1373,60 @@
       <div class="hidden-steps" id="steps-pq3e">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">$(33)^{-\frac15}$: نختار $x=32=2^5$، $\Delta x=1$</p>
-          <p class="calc-why"><b>لماذا؟</b> $32^{-\frac15}=\frac{1}{\sqrt[5]{32}}=\frac12$. والأس الجديد $-\frac15-1=-\frac65$، و$32^{\frac65}=2^6=64$. والمشتقة سالبة لأن الدالة تتناقص.</p>
+          <p class="calc-note">نختار $x=32$ لأنه قريب من $33$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $32=2^5$، فجذره الخامس $2$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y=x^{-\frac15}\Rightarrow y(32)=\dfrac12=0.5$</div>
+            <div class="calc-line">\( \Delta x=33-32=1 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">2</span><div class="step-body">
+          <p class="calc-note">نحسب قيمة الدالة عند $x=32$</p>
+          <p class="calc-why"><b>لماذا؟</b> $32^{-\dfrac15}=\dfrac{1}{\sqrt[5]{32}}=\dfrac12$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{-\frac15} \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y'=-\dfrac15x^{-\frac65}\Rightarrow y'(32)=-\dfrac15\times\dfrac{1}{64}$</div>
+            <div class="calc-line">\( y(32)=\dfrac12 \)</div>
             <div class="calc-arrow">↓</div>
-            <div class="calc-line">$y'(32)=-0.003125$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$(33)^{-\frac15}\approx0.5-0.003125=0.497$</div>
+            <div class="calc-line">\( y(32)=0.5 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=-\dfrac15x^{-\dfrac15-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $-\dfrac15-\dfrac55=-\dfrac65$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=-\dfrac15x^{-\frac65} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=32$ في المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> $32^{\dfrac65}=2^6=64$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(32)=-\dfrac15\times\dfrac{1}{64} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نضرب ونحوّل إلى عدد عشري</p>
+          <p class="calc-why"><b>لماذا؟</b> المشتقة سالبة لأن الدالة تتناقص.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(32)=-0.003125 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نضرب في الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( (33)^{-\dfrac15}\approx0.5-0.003125 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نجمع مع $0.5$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( (33)^{-\dfrac15}\approx0.497 \)</div>
           </div>
         </div></li>
       </ol>
@@ -690,20 +1449,72 @@
       <div class="hidden-steps" id="steps-pq4">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نصف القطر الخارجي $x=\dfrac{18}{2}=9\,cm$، وسمك الحديد $\Delta x=0.1\,cm$، وحجم الكرة $y=\dfrac{4\pi}{3}x^3$</p>
-          <p class="calc-why"><b>لماذا؟</b> نقسم القطر على $2$. ثم $9^2=81$ و$4\times81=324$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$y'(x)=4\pi x^2 \Rightarrow y'(9)=4\pi(81)=324\pi$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند نصف القطر $9$.</p>
+          <p class="calc-note">نجد نصف القطر الخارجي: القطر ÷ 2</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( x=\dfrac{18}{2}=9\,cm \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">حجم الحديد (الطبقة الرقيقة) يساوي التغيّر التقريبي</p>
-          <p class="calc-why"><b>لماذا؟</b> نضرب معدل التغير في السمك.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$\Delta y=324\pi\times0.1=32.4\pi\,cm^3$</div></div>
+          <p class="calc-note">نحدد التغير: سمك الحديد</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=0.1\,cm \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">وحجم الكرة نفسها (نصف قطرها 9، عدد صحيح تماماً) يُحسب مباشرة دون تقريب</p>
+          <p class="calc-note">نكتب قانون حجم الكرة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\dfrac{4\pi}{3}x^3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(x)=\dfrac{4\pi}{3}(3x^2) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نختصر $3$ مع $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(x)=4\pi x^2 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=9$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(9)=4\pi(81) \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( y'(9)=324\pi \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير الحجم عند نصف القطر $9$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">حجم الحديد يساوي $\Delta y$: المشتقة × السمك</p>
+          <p class="calc-why"><b>لماذا؟</b> الحديد طبقة رقيقة، فحجمها هو التغير في حجم الكرة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=324\pi\times0.1 \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line calc-box">\( \Delta y=32.4\pi\,cm^3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحسب حجم الكرة نفسها مباشرة</p>
+          <p class="calc-why"><b>لماذا؟</b> العدد $9$ صحيح، فلا نحتاج إلى تقريب.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\dfrac{4\pi}{3}(9)^3 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نكعّب</p>
           <p class="calc-why"><b>لماذا؟</b> $729\div3=243$ و$243\times4=972$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$y=\dfrac{4\pi}{3}(9)^3=\dfrac{4\pi}{3}(729)=972\pi\,cm^3$</div></div>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\dfrac{4\pi}{3}(729) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=972\pi\,cm^3 \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ حجم الحديد تقريباً $=32.4\pi\,cm^3$، وحجم الكرة $=972\pi\,cm^3$. ∎</div>
@@ -725,24 +1536,85 @@
       <div class="hidden-steps" id="steps-pq5">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض طول الضلع $y=x^{\frac13}$ حيث $x$ يمثّل الحجم؛ نختار $x=27$ (لأن $3^3=27$)</p>
-          <p class="calc-why"><b>لماذا؟</b> الفرق سالب لأن $26&lt;27$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$\Delta x=26-27=-1 \quad,\quad y=\sqrt[3]{27}=3$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $3$.</p>
+          <p class="calc-note">نفرض طول الضلع $y$ والحجم $x$</p>
+          <p class="calc-why"><b>لماذا؟</b> طول الضلع هو الجذر التكعيبي للحجم.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=x^{\dfrac13} \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نجد المشتقة ونعوّض $x=27$</p>
-          <p class="calc-why"><b>لماذا؟</b> $27^{\frac23}=3^2=9$، و$1\div27=0.037$.</p>
+          <p class="calc-note">نختار $x=27$ لأنه قريب من $26$، ونحسب الفرق</p>
+          <p class="calc-why"><b>لماذا؟</b> $27=3^3$. والفرق سالب لأن $26&lt;27$.</p>
           <div class="calc-flow">
-            <div class="calc-line">$y'(27)=\dfrac{1}{3(27)^{\frac23}}=\dfrac{1}{3(9)}$</div>
-            <div class="calc-arrow">↓</div>
-            <div class="calc-line calc-box">$y'(27)=0.037$</div>
+            <div class="calc-line">\( \Delta x=26-27=-1 \)</div>
           </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
-          <p class="calc-note">$\Delta y=y'\cdot\Delta x$ ثم طول الضلع التقريبي</p>
+          <p class="calc-note">نحسب قيمة الدالة عند $x=27$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y=\sqrt[3]{27}=3 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> القيمة التي نبدأ منها: $3$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac13x^{\dfrac13-1} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نحسب الأس الجديد</p>
+          <p class="calc-why"><b>لماذا؟</b> $1=\dfrac33$، فيكون $\dfrac13-\dfrac33=-\dfrac23$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac13x^{-\dfrac23} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
+          <p class="calc-note">نعيد الأس السالب إلى المقام</p>
+          <p class="calc-why"><b>لماذا؟</b> الأس السالب ينقل المقدار إلى المقام.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'=\dfrac{1}{3x^{\dfrac23}} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">7</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=27$ في المشتقة</p>
+          <p class="calc-why"><b>لماذا؟</b> $27^{\dfrac23}=3^2=9$.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y'(27)=\dfrac{1}{3(27)^{\frac23}} \)</div>
+            <div class="calc-arrow">↓</div>
+            <div class="calc-line">\( y'(27)=\dfrac{1}{3(9)} \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">8</span><div class="step-body">
+          <p class="calc-note">نحوّل الكسر إلى عدد عشري</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(27)=1\div27=0.037 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">9</span><div class="step-body">
+          <p class="calc-note">نحسب $\Delta y$: المشتقة × الفرق</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=0.037\times(-1) \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">10</span><div class="step-body">
+          <p class="calc-note">نجري الضرب</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta y=-0.037 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">11</span><div class="step-body">
+          <p class="calc-note">نضيف التغير إلى $3$</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y+\Delta y=3-0.037 \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">12</span><div class="step-body">
+          <p class="calc-note">نكتب طول الضلع التقريبي</p>
           <p class="calc-why"><b>لماذا؟</b> التغير سالب، فالضلع أصغر من $3$ قليلاً.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$\Delta y=0.037\times(-1)=-0.037 \Rightarrow$ طول الضلع $\approx3-0.037=2.963\,cm$</div></div>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y+\Delta y=2.963\,cm \)</div>
+          </div>
         </div></li>
       </ol>
       <div class="exercise-final">✓ طول ضلع المكعب تقريباً $\approx2.963\,cm$. ∎</div>
@@ -764,18 +1636,39 @@
       <div class="hidden-steps" id="steps-pq6">
       <ol class="steps">
         <li class="step"><span class="step-dot">1</span><div class="step-body">
-          <p class="calc-note">نفرض مساحة الدائرة $y=\pi x^2$، ونختار $x=10$ (نصف القطر الداخلي)</p>
+          <p class="calc-note">نفرض مساحة الدائرة دالة في نصف القطر</p>
           <p class="calc-why"><b>لماذا؟</b> الحلقة هي الزيادة في مساحة الدائرة عندما يكبر نصف القطر، فنبدأ من نصف القطر الداخلي.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$\Delta x=10.05-10=0.05$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> $\Delta x$ هو عرض الحلقة.</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( y=\pi x^2 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">2</span><div class="step-body">
-          <p class="calc-note">نجد المشتقة ونعوّض $x=10$</p>
-          <p class="calc-why"><b>لماذا؟</b> ننزل الأس $2$.</p>
-          <div class="calc-flow"><div class="calc-line calc-box">$y'(x)=2\pi x \Rightarrow y'(10)=20\pi$</div></div>
-          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير المساحة عند نصف القطر $10$.</p>
+          <p class="calc-note">نختار $x=10$: نصف القطر الداخلي</p>
+          <div class="calc-flow">
+            <div class="calc-line">\( \Delta x=10.05-10 \)</div>
+          </div>
         </div></li>
         <li class="step"><span class="step-dot">3</span><div class="step-body">
+          <p class="calc-note">نحسب الفرق $\Delta x$</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( \Delta x=0.05 \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> $\Delta x$ هو عرض الحلقة.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">4</span><div class="step-body">
+          <p class="calc-note">نشتق: ننزل الأس ونطرح منه واحداً</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(x)=2\pi x \)</div>
+          </div>
+        </div></li>
+        <li class="step"><span class="step-dot">5</span><div class="step-body">
+          <p class="calc-note">نعوّض $x=10$ في المشتقة</p>
+          <div class="calc-flow">
+            <div class="calc-line calc-box">\( y'(10)=20\pi \)</div>
+          </div>
+          <p class="calc-so"><b>بماذا يفيدنا؟</b> معدل تغير المساحة عند نصف القطر $10$.</p>
+        </div></li>
+        <li class="step"><span class="step-dot">6</span><div class="step-body">
           <p class="calc-note">مساحة الحلقة الرقيقة تساوي التغيّر التقريبي $\Delta y$</p>
           <p class="calc-why"><b>لماذا؟</b> $20\times0.05=1$، فيبقى $\pi$.</p>
           <div class="calc-flow"><div class="calc-line calc-box">$\Delta y=20\pi\times0.05=\pi\,cm^2$</div></div>
