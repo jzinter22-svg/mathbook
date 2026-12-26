@@ -1,21 +1,8 @@
-/* Site-wide home page behaviour: theme toggle and fade-up reveal.
+/* Site-wide home page behaviour: fade-up reveal.
    This is the top-level chapter-selector page, so unlike the per-chapter
    site-chN.js scripts it has no sidebar, lesson list, or progress tracker. */
 (function(){
   "use strict";
-
-  var THEME_KEY = "ch4_theme"; /* shared site-wide theme preference across chapters */
-
-  function applyTheme(){
-    var t = localStorage.getItem(THEME_KEY);
-    if(t) document.documentElement.setAttribute("data-theme", t);
-  }
-  function toggleTheme(){
-    var cur = document.documentElement.getAttribute("data-theme");
-    var next = cur === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem(THEME_KEY, next);
-  }
 
   function revealOnScroll(){
     var items = document.querySelectorAll(".fade-up");
@@ -35,10 +22,7 @@
   }
 
   function init(){
-    applyTheme();
     revealOnScroll();
-    var toggleBtn = document.getElementById("themeToggle");
-    if(toggleBtn) toggleBtn.addEventListener("click", toggleTheme);
   }
 
   if(document.readyState === "loading"){

@@ -1,4 +1,4 @@
-/* Chapter 4 — shared site behaviour: header, TOC drawer, theme toggle, progress, reveal animations */
+/* Chapter 4 — shared site behaviour: header, TOC drawer, colour bar, progress, reveal animations */
 (function(){
   "use strict";
 
@@ -14,7 +14,6 @@
   ];
 
   var STORAGE_KEY = "ch4_progress_v1";
-  var THEME_KEY = "ch4_theme";
 
   function getBase(){
     var d = document.documentElement.getAttribute("data-base");
@@ -65,17 +64,6 @@
     window.addEventListener("scroll", check, {passive:true});
   }
 
-  function applyTheme(){
-    var t = localStorage.getItem(THEME_KEY);
-    if(t) document.documentElement.setAttribute("data-theme", t);
-  }
-  function toggleTheme(){
-    var cur = document.documentElement.getAttribute("data-theme");
-    var next = cur === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem(THEME_KEY, next);
-  }
-
   function buildHeader(){
     var header = document.querySelector(".site-header");
     if(!header) return;
@@ -95,8 +83,8 @@
 
     var actions = document.createElement("div");
     actions.className = "header-actions";
-    actions.innerHTML = '<button class="neu-icon-btn" id="themeToggle" title="تبديل المظهر" aria-label="تبديل المظهر">🌓</button>';
-    actions.insertBefore(toggleBtn, actions.firstChild);
+    actions.appendChild(toggleBtn);
+    window.BookColours.mount(actions);
 
     var homeLink = document.createElement("a");
     homeLink.className = "neu-btn home-link";
@@ -111,7 +99,6 @@
     container.appendChild(actions);
     header.appendChild(container);
 
-    document.getElementById("themeToggle").addEventListener("click", toggleTheme);
     toggleBtn.addEventListener("click", toggleSidebar);
   }
 
@@ -306,7 +293,6 @@
   }
 
   function init(){
-    applyTheme();
     forceRepaintAfterFonts();
     buildMathBackground();
     buildHeader();
