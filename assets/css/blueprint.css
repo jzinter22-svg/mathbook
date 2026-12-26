@@ -222,7 +222,11 @@ main .def-box,main .callout{font-size:1.1rem;line-height:1.95}
 .sol-card .sol-tail,.sol-card .sol-bar,.sol-card .sol-mark,.sol-card .sol-rule,.sol-card .step.later,.sol-card:not(.sol-on) .steps{display:none!important}
 .sol-card.sol-done .sol-tail{display:flex!important}
 .sol-card.sol-done .sol-tail:not(.callout){display:block!important}
-.sol-card:is(.sol-on,.with-rule) .sol-rule{display:block!important}
+.sol-card.with-rule:not(.sol-on) .sol-rule,.sol-card.with-info .sol-rule{display:block!important}
+/* open solution: the question stays; the given and the rule come back with one button */
+.sol-card.sol-on:not(.with-info) .sol-info{display:none!important}
+.sol-card:not(.sol-on) .sol-facts{display:none}
+.sol-facts[aria-expanded="true"]{background:var(--ink);color:var(--on-ink)}
 .sol-card.sol-on .sol-bar{display:flex!important}
 .sol-card.sol-on .sol-bar:empty,.sol-start:empty,.sol-hints:empty{display:none!important}
 .sol-card.sol-on :is(.sol-try,.sol-hint,.sol-hints){display:none}
@@ -235,9 +239,27 @@ main .def-box,main .callout{font-size:1.1rem;line-height:1.95}
 :is(.sol-row,.sol-bar,.sol-mark,.lesson-bar) .neu-btn{min-height:46px;padding:.3rem 1.1rem;font-size:1rem;box-shadow:none}
 .sol-row .sol-open{box-shadow:none}
 .sol-card.sol-on .sol-open{background:none;color:var(--text-primary);border-color:var(--shadow-dark)}
-/* the step being read; the ones before it stay readable but step back */
+/* the step being read: a short label, a large formula, and its reason behind «لماذا؟» */
+.sol-card .step{padding:.35rem .6rem}
+.sol-card .step-body{min-width:0;padding:.3rem 0 .4rem}
+.sol-card .calc-flow{margin-bottom:.2rem}
+.sol-card .step.now{background:var(--mark-soft);border-radius:6px;padding:.8rem .6rem}
 .sol-card .step.now .step-dot{background:var(--mark);color:#1c1408}
-.sol-card .step{padding:.3rem 0}
+.sol-card .step .calc-note{display:inline;font-weight:600;font-size:1.05rem}
+.sol-card .step .calc-flow{margin-top:.5rem}
+.sol-card .step.now .calc-line{font-size:1.5rem}
+.why-btn{display:inline-block;margin-inline-start:.6rem;min-height:44px;padding:0 .9rem;border:1.5px solid var(--mark);border-radius:22px;background:none;color:var(--mark-text);font:inherit;font-size:.95rem;font-weight:700;cursor:pointer;vertical-align:middle}
+.why-btn[aria-expanded="true"]{background:var(--mark);color:#1c1408}
+.why-btn:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.why-box{display:none;margin-top:.5rem;padding:.2rem .9rem;border-inline-start:3px solid var(--mark)}
+.step.why-on .why-box{display:block}
+.why-box .calc-why>b:first-child{display:none}
+/* the steps before it stay readable but step back */
+.sol-card:not(.sol-done) .step:not(.now){color:var(--text-secondary)}
+.sol-card:not(.sol-done) .step:not(.now) :is(.calc-note,.calc-line){color:var(--text-secondary);font-weight:500}
+.sol-card:not(.sol-done) .step:not(.now) :is(.why-btn,.why-box){display:none}
+.sol-card .step:not(.now) .calc-line{font-size:1.1rem}
+.sol-card .step:not(.now) .calc-box{background:none}
 .sol-bar{position:sticky;bottom:calc(var(--lesson-bar,0px) + 6px);z-index:5;align-items:center;flex-wrap:wrap;gap:.5rem;padding:.4rem;margin:.4rem 0 .8rem;background:var(--grid-line);border-radius:4px}
 .sol-done :is(.sol-next,.sol-whole){display:none}
 .sol-count{flex:1;text-align:center;font-weight:700;white-space:nowrap}
@@ -286,15 +308,19 @@ main .section>:is(h2,h3,.lead){background:var(--bg);width:fit-content;border-rad
   .step .step-dot{width:26px;height:26px}
   .step{grid-template-columns:26px 1fr}
   .step:not(:last-child) .step-dot::after{top:26px}
-  .calc-line{font-size:.95rem}
+  .calc-line,.sol-card .step:not(.now) .calc-line{font-size:.95rem}
+  .sol-card .step.now .calc-line{font-size:1.15rem}
+  .sol-card .step,.sol-card .step.now{padding-inline:.35rem}
 }
-@media (max-width:480px){.calc-line{font-size:.8rem}}
+@media (max-width:480px){.calc-line,.sol-card .step:not(.now) .calc-line{font-size:.85rem}.sol-card .step.now .calc-line{font-size:1.05rem}}
 @media (prefers-reduced-motion:reduce){.step{animation:none;opacity:1;transform:none}}
 @media print{
   .lesson-bar,.sol-start,.sol-card .sol-bar,.sol-card .sol-mark{display:none!important}
   .by-part .off-part{display:block!important}
   .sol-card :is(.sol-rule,.sol-tail,.steps),.sol-card .step.later{display:block!important}
   .sol-card .step,.sol-card .step.later{display:grid!important;opacity:1;animation:none}
+  .sol-card .sol-info,.sol-card .step .why-box{display:block!important}.why-btn{display:none!important}
+  .why-box .calc-why>b:first-child{display:inline}
   body:has(.lesson-bar){padding-bottom:0}
 }
 /* a derivation is a section of its own: one solid card */

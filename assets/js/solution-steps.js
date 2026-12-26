@@ -4,7 +4,9 @@
    Solution: the student first sees only the question, what is required and what is given.
    «تلميح» shows the rule, then the idea of the first steps; «إظهار الحل» opens step 1, and
    the bar under the steps moves on, goes back or shows everything. The final answer waits
-   for the last step. Everything comes from the page; nothing is invented here.
+   for the last step. Only the current step is prominent. Its reason stays closed behind
+   «لماذا؟», and the given and the rule behind one button, so the student reads little at a
+   time and loses nothing. Everything comes from the page; nothing is invented here.
 
    Lesson: each group of explanations and each example or exercise is one part, so a page is
    a few screens at most. The bar at the bottom moves between parts and lists them all.
@@ -15,7 +17,7 @@ var KEY="mathbook_study_v1",store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
 function el(tag,cls,text,to){var e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;if(to)to.appendChild(e);return e;}
-function btn(text,cls,to,fn){var b=el("button","neu-btn "+cls,text,to);b.type="button";b.addEventListener("click",fn);return b;}
+function btn(text,cls,to,fn){var b=el("button",(cls==="why-btn"?"":"neu-btn ")+cls,text,to);b.type="button";b.addEventListener("click",fn);return b;}
 function all(sel,root){return [].slice.call((root||document).querySelectorAll(sel));}
 /* narrow screens: a formula wider than its line is made smaller, down to 60%, instead of scrolling sideways */
 function fit(){
@@ -29,6 +31,7 @@ function fit(){
   todo.forEach(function(t){if(!t[0].dataset.base)t[0].dataset.base=parseFloat(getComputedStyle(t[0]).fontSize)/parseFloat(getComputedStyle(t[0].parentElement).fontSize);
     t[0].dataset.fit=t[1];t[0].style.fontSize=t[0].dataset.base*t[1]*100+"%";});
 }
+function unfit(m){m.style.fontSize=m.dataset.base*100+"%";delete m.dataset.fit;}
 var fitting=0;
 function later(){cancelAnimationFrame(fitting);fitting=requestAnimationFrame(function(){fit();fit();});}
 function whenTypeset(){var M=window.MathJax;if(M&&M.startup&&M.startup.promise)M.startup.promise.then(later);else setTimeout(whenTypeset,60);}
@@ -48,6 +51,19 @@ function solution(open){
   var rules=all(".neu-inset > p",card).filter(function(p){return /^\s*(🔧|💡)/.test(p.textContent);});
   rules.forEach(function(p){p.classList.add("sol-rule");});
   var info=rules[0]?rules[0].parentNode:null;
+
+  /* while the solution is open the question stays, its given and rule wait behind a button */
+  if(info)all(":scope > p",info).forEach(function(p){p.classList.add("sol-info");});
+
+  /* the reason of a step opens on request */
+  steps.forEach(function(x){
+    var more=all(".calc-why,.calc-so",x),note=x.querySelector(".calc-note");if(!more.length||!note)return;
+    var name=x.querySelector(".calc-why")?"لماذا؟":"بماذا يفيدنا؟",
+        b=btn(name,"why-btn",null,function(){var on=x.classList.toggle("why-on");b.setAttribute("aria-expanded",on);b.textContent=on?"إخفاء":name;later();});
+    b.setAttribute("aria-expanded","false");note.parentNode.insertBefore(b,note.nextSibling);
+    var box=el("div","why-box");x.querySelector(".step-body").appendChild(box);
+    more.forEach(function(m){box.appendChild(m);});
+  });
 
   /* the final answer and the remarks after the steps wait for the last step */
   var tail=all(".exercise-final,.callout",card).filter(function(t){return list.compareDocumentPosition(t)&4;});
@@ -70,6 +86,9 @@ function solution(open){
     label();later();});
   function label(){if(!hint)return;hint.disabled=shownHints>=total;hint.textContent=shownHints?"💡 تلميح آخر ("+shownHints+" من "+total+")":"💡 تلميح";}
   label();
+  var facts=info&&btn("📋 المعطى والقاعدة","sol-facts",row,function(){
+    facts.setAttribute("aria-expanded",card.classList.toggle("with-info"));later();});
+  if(facts)facts.setAttribute("aria-expanded","false");
   row.appendChild(open);open.classList.add("sol-open","primary");
   open.setAttribute("aria-controls",id);
   var showText=(open.textContent.trim()||"إظهار الحل");
@@ -101,6 +120,8 @@ function solution(open){
     if(n>1){
       count.textContent=k===n?"اكتمل الحل":"الخطوة "+k+" من "+n;prev.disabled=k<=1;next.disabled=whole.disabled=k===n;
     }
+    /* the current step is larger than the others, so long formulas are measured again */
+    all("mjx-container[data-fit]",list).forEach(unfit);
     if(on)card.dispatchEvent(new CustomEvent("solutionstep",{detail:{k:k,n:n}}));
     later();if(move&&k)show(steps[k-1]);
   }
@@ -113,7 +134,7 @@ function solution(open){
     if(dy)scrollBy({top:dy,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
   }
   open.addEventListener("click",function(){
-    if(k){go(0);card.classList.remove("with-rule");shownHints=0;hints.textContent="";label();}
+    if(k){go(0);card.classList.remove("with-rule","with-info");if(facts)facts.setAttribute("aria-expanded","false");shownHints=0;hints.textContent="";label();}
     else go(1,true);});
   go(0);
 }
@@ -251,7 +272,7 @@ window.BookSteps={mount:function(o){
   all("[data-reveal-steps]").forEach(solution);
   if(document.getElementById("MathJax-script"))whenTypeset();
   var wide=innerWidth;addEventListener("resize",function(){if(innerWidth===wide)return;wide=innerWidth;
-    all("main mjx-container[data-fit]").forEach(function(m){m.style.fontSize=m.dataset.base*100+"%";delete m.dataset.fit;});later();});
+    all("main mjx-container[data-fit]").forEach(unfit);later();});
   if(/lesson-/.test(o.page))lesson(function(){window.Ch4.markComplete(o.page);});
 }};
 })();
