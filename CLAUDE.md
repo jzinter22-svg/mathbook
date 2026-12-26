@@ -35,7 +35,9 @@ Keep the same:
 - Layout
 - Responsive behavior
 
-The approved visual style is the "engineering drawing notebook" in `assets/css/blueprint.css`, loaded after `theme.css`. It replaces the look of Chapter 4; Chapter 4 stays the reference for structure, teaching style and interactions. It is applied to the whole book: the cover (`index.html`), `home.html` and all six chapters.
+The approved visual style is in `assets/css/blueprint.css`, loaded after `theme.css`: thin ink outlines on calm, eye-friendly paper colours. It replaces the look of Chapter 4; Chapter 4 stays the reference for structure, teaching style and interactions. It is applied to the whole book: the cover (`index.html`), `home.html` and all six chapters.
+
+The student picks one of four colours (green, sand, misty blue, night) from the bar in the header, and faint maths symbols drift very slowly behind the page; both come from `assets/js/palettes.js`, loaded in every page's `<head>` (owner's decision of 2026-12-25). Colours live only in the four palettes of `blueprint.css`; never write a colour into a page. The graph paper stays inside the figures only.
 
 Never introduce any other visual style.
 
