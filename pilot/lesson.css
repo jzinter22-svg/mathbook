@@ -51,7 +51,8 @@ body,body:has(.book-bar){background:var(--desk);padding-bottom:62px}
 .site-header .brand-badge{background:var(--gold);color:#24170b}
 .site-header .colour-bar,.site-header .home-link,.site-footer,.old-nav,.spare,.pg.off{display:none!important}
 .site-header .neu-icon-btn{background:var(--leather);color:var(--cream);border-color:var(--gold);box-shadow:none}
-main.container{box-sizing:border-box;max-width:none;min-height:calc(100vh - 124px);padding:.9rem 1rem 1.6rem;background:var(--bg)}
+body{display:flex;flex-direction:column;box-sizing:border-box;min-height:100vh;min-height:100dvh}
+main.container{box-sizing:border-box;width:100%;max-width:none;flex:1;padding:.9rem 1rem 1.6rem;background:var(--bg)}
 .fade-up{opacity:1!important;transform:none!important}
 .pg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.cols,.side{display:contents}.cols>*,.side>*{min-width:0}.pg>*{margin:0!important;min-width:0}
 .pg-title{font-size:1.65rem;font-weight:900;line-height:1.5;text-align:center;color:var(--text-primary)}
@@ -75,11 +76,11 @@ main.container{box-sizing:border-box;max-width:none;min-height:calc(100vh - 124p
 .how li::before{content:counter(h);position:absolute;right:0;top:.38rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--res);color:var(--surface);font-weight:800;line-height:1.8rem;text-align:center}
 .minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 /* closed: a small card with the question; opened: the whole page */
-.example.mini:not(.opened){display:flex;flex-direction:column;gap:.3rem;margin:0!important;padding:.6rem .8rem;border:1.5px solid var(--shadow-dark);border-radius:8px;box-shadow:none;background:var(--bg);cursor:pointer}
+.example.mini:not(.opened){display:grid;grid-template:auto 1fr/minmax(0,1fr) auto;gap:.3rem .6rem;margin:0!important;padding:.6rem .8rem;border:1.5px solid var(--shadow-dark);border-radius:8px;box-shadow:none;background:var(--bg);cursor:pointer}
 .mini:not(.opened)>:not(.example-head,.example-problem,.mini-go){display:none!important}
 .mini:not(.opened) .example-head{margin:0;padding:0}.mini:not(.opened) .example-head .neu-btn,.mini.opened .mini-go{display:none}
-.mini:not(.opened) .example-problem{flex:1;margin:0;padding:0;border:0;background:none;font-size:1rem;line-height:1.75}
-.mini-go{align-self:flex-end;font-weight:800;color:var(--mark-text)}
+.mini:not(.opened) .example-problem{grid-area:2/1/3/3;margin:0;padding:0;border:0;background:none;font-size:1rem;line-height:1.75}
+.mini-go{grid-area:1/2;white-space:nowrap;font-weight:800;color:var(--mark-text)}
 .mini:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 .pg.one :is(.hero,.pg-title,.learn,.words,.how){display:none!important}.pg.one :is(.cols,.side){display:contents!important}.pg.one .minis{display:block}.pg.one .mini:not(.opened),.pg.one .pcard-tab{display:none}
 .pg.one .shown{padding:0;border:0;background:none}.pg.one .opened{margin:0!important;border:1.5px solid var(--gold);border-radius:10px;box-shadow:none}
@@ -90,21 +91,42 @@ main.container{box-sizing:border-box;max-width:none;min-height:calc(100vh - 124p
   #sidebarOverlay{display:block}.sidebar-toggle-btn{display:flex}.sidebar-close-btn{display:block}
   .sidebar-topbar{display:flex;justify-content:flex-end}
 }
-/* the book on its side: the lesson on the right; its terms, method and examples on the left */
+/* the explanation, then the examples: one page each */
+.part{display:inline-block;margin-inline-start:.7rem;padding:0 .9rem;border-radius:20px;background:var(--leather);color:var(--cream);font-size:.62em;font-weight:700;line-height:1.9;vertical-align:middle}
+.minis-name{grid-column:1/-1;margin:.2rem 0 -.3rem;font-size:1.05rem;font-weight:900;color:var(--mark-text)}
+.mini.solo{grid-column:1/-1}
+.pg.one .minis-name{display:none}
+.mini:not(.opened) .example-badge{display:none}
+.minis.few{grid-template-columns:minmax(0,1fr)}
+.shown .mini:not(.opened) .example-head{color:var(--mark-text);font-weight:800}
+/* nothing inside a page may catch the finger: a box that scrolls by one pixel stops the page */
+.pg :is(.callout>span:last-child,.example-problem,p,.mj-scroll,.neu-inset,.def-box,.rule-box){overflow-y:hidden}
+.pg :is(.callout>span:last-child,.example-problem,p){overflow:visible}
+/* the page is opaque, so the symbols behind it would move unseen */
+.sky{display:none}
+/* the book on its side: the lesson on the right and its terms on the left; the method on the right and the examples on the left */
 @media (min-aspect-ratio:11/10) and (min-width:640px){
   main.container{padding:.6rem 1.1rem 1.2rem}
   .site-header{padding:.15rem 0}
-  .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+  .cols{display:grid;gap:14px;align-items:start}
+  /* .flow: down the right column, then down the left one */
+  .explain:not(:has(.learn)){grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  .explain:has(.learn){grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+  .explain.flow:has(.learn){display:block;columns:2;column-gap:14px}
+  .flow .learn{-webkit-box-decoration-break:clone;box-decoration-break:clone;margin-bottom:14px}
+  .flow .side{display:contents}.flow .side>.pcard{break-inside:avoid;margin-bottom:12px}
+  .flow .learn :is(.neu-inset,.def-box,.rule-box,.callout,.sol-split,li,p,mjx-container){break-inside:avoid}.flow .learn :is(h2,h3,.pcard-tab){break-after:avoid}
+  .solve{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}.solve:not(:has(.how)){grid-template-columns:minmax(0,1fr)}
   .side{display:grid;gap:14px;align-content:start}
-  .pg>.side{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
   .pg>.shown .minis{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .pg .hero .lead{font-size:.98rem;line-height:1.7}
+  .pg .hero .lead{font-size:.98rem;line-height:1.7;max-width:none}
   .warn .card,.warn .section{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}.warn .callout{margin:0}
 }
 @media (min-aspect-ratio:11/10) and (min-width:640px) and (max-height:700px){
+  .minis-name{display:none}
   .pg,.cols,.side{gap:10px}.pg-title{font-size:1.35rem;line-height:1.3}.pcard-tab{margin:.15rem 0 .25rem;font-size:1.15rem}.pcard{padding-bottom:.6rem}
   .minis{gap:9px}.example.mini:not(.opened){padding:.35rem .7rem;gap:.1rem}.mini:not(.opened) .example-problem{line-height:1.6}
-  .pg .hero{padding:.4rem 1rem!important}.pg .hero h1{font-size:1.3rem}.goals summary{min-height:44px}
+  .pg .hero{padding:.4rem 1rem!important}.pg .hero h1{font-size:1.3rem}.pg .hero{position:relative}.pg .hero .goals:not([open]){position:absolute;left:1rem;top:0}.pg .hero .lead{margin:0}.warn .callout{padding:.6rem .9rem;line-height:1.75}.goals summary{min-height:44px}
 }
 @media (max-height:640px){body,body:has(.book-bar){padding-bottom:54px}.by-part{--lesson-bar:54px}}
 @media print{.book-bar{display:none}.pg.off{display:grid!important}}

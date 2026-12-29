@@ -25,33 +25,43 @@ document.querySelectorAll(".sol-split").forEach(function(sp){
   });
 });
 
-/* ---------- the lesson as pages of cards: the lesson, its terms, how to use it, its examples ---------- */
+/* ---------- the lesson as pages of cards: for each topic a page that explains it (the lesson and
+   its terms), then a page for its examples (the method first, then the examples in the book's order) ---------- */
 var no=+document.body.dataset.page.match(/\d+/)[0],main=document.querySelector("main"),nav=document.querySelector(".lesson-nav"),
     sec=[].filter.call(main.children,function(x){return x!==nav;}),pages=[],at=0,open=null,PER=6;
 function all(q,r){return [].slice.call((r||document).querySelectorAll(q));}
 function make(t,c,x,to){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;if(to)to.appendChild(e);return e;}
 nav.className="old-nav";document.documentElement.classList.add("by-part");
 var group=sec.map(function(s){return all(".example",s);});
-function pageOf(title){var p=make("div","pg","",main);p.minis=[];make("h2","pg-title",title,p);pages.push(p);return p;}
+function pageOf(title,part){var p=make("div","pg","",main),h;p.minis=[];h=make("h2","pg-title",title,p);if(part)make("span","part",part,h);pages.push(p);return p;}
 function card(p,kind,title){var c=make("section","pcard "+kind,"",p);make("h3","pcard-tab",title,c);return c;}
 function minis(p,list,title,kind){
   if(!list.length)return;var c=make("div","minis","",card(p,kind,title));
-  list.forEach(function(x){c.appendChild(x);x.classList.add("mini");p.minis.push(x);
+  /* parts of one question stand together under its name */
+  function name(x){return x?x.querySelector(".example-head").textContent.replace(/^\s*\d+/,"").trim().split("—"):[""];}
+  c.classList.toggle("few",list.length<4);
+  var parts=list.some(function(x){return name(x).length>1;});
+  list.forEach(function(x,i){var a=name(x);
+    if(a.length>1&&a[0]!==name(list[i-1])[0])make("h4","minis-name",a[0].trim(),c);
+    if(a.length<2&&(parts||i===list.length-1&&i%2===0))x.classList.add("solo");
+    c.appendChild(x);x.classList.add("mini");p.minis.push(x);
     x.tabIndex=0;x.setAttribute("role","button");
     make("span","mini-go","افتح الحل ←",x);
     x.addEventListener("click",function(e){if(open!==x&&!e.target.closest(".sol-split"))show(x);});
     x.addEventListener("keydown",function(e){if(open!==x&&e.target===x&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(x);}});});
 }
+function words(t,p){var c=make("dl","","",card(p,"words","🔤 مفردات الدرس"));t.w.forEach(function(w){make("dt","",w[0],c);make("dd","",w[1],c);});}
+function how(t,p,name){var c=make("ol","","",card(p,"how",name));t.h.forEach(function(h){make("li","",h,c);});}
 TOPICS[no].forEach(function(t,i){
-  var p=pageOf(t.t),c;
+  var p=pageOf(t.t,t.e?"الشرح":""),q=make("div","cols explain","",p),c;
   if(!i){p.insertBefore(sec[0],p.firstChild);var d=make("details","goals","",sec[0]);make("summary","","🎯 أهداف الدرس",d);d.appendChild(sec[1].querySelector(".obj-list"));}
-  var full=p,side;if(t.s.length){p=make("div","cols","",full);p.minis=full.minis;}
-  if(t.s.length){c=card(p,"learn","📖 الدرس");t.s.forEach(function(k){c.appendChild(sec[k]);});}
-  side=p=make("div","side","",p);p.minis=full.minis;
-  c=make("dl","",  "",card(p,"words","🔤 مفردات الدرس"));t.w.forEach(function(w){make("dt","",w[0],c);make("dd","",w[1],c);});
-  c=make("ol","","",card(p,"how","🧭 كيف نتعامل معه؟"));t.h.forEach(function(h){make("li","",h,c);});
-  /* few examples stand beside the lesson; many take the whole width below it */
-  if(t.e)minis(t.s.length&&group[t.e[0]].slice(t.e[1],t.e[2]).length<4?side:full,group[t.e[0]].slice(t.e[1],t.e[2]),"✍️ الأمثلة","shown");
+  if(t.s.length){c=card(q,"learn","📖 الدرس");t.s.forEach(function(k){c.appendChild(sec[k]);});}
+  var side=make("div","side","",q);words(t,side);
+  if(!t.e||!t.s.length)how(t,t.s.length?side:q,"🧭 كيف نتعامل معه؟");
+  if(!t.e)return;
+  p=pageOf(t.t,"الأمثلة");q=make("div","cols solve","",p);q.minis=p.minis;
+  if(t.s.length)how(t,q,"🧭 طريقة الحل");
+  minis(q,group[t.e[0]].slice(t.e[1],t.e[2]),"✍️ الأمثلة","shown");
 });
 sec.forEach(function(s){
   if(s.id==="mistakes"){var p=pageOf("الأخطاء الشائعة"),c=card(p,"learn warn","⚠️ انتبه");c.appendChild(s);var h=s.querySelector("h2");if(h)h.remove();}
@@ -71,15 +81,19 @@ next.addEventListener("click",function(){var p=pages[at],i=p.minis.indexOf(open)
 index.addEventListener("click",function(e){if(open){e.preventDefault();show(null);}});
 
 /* a formula wider than its card is made smaller, as solution-steps.js does inside a solution */
-function fit(){all("mjx-container",pages[at]).forEach(function(m){
+var ready=false;
+function fit(){var L=[];all("mjx-container",pages[at]).forEach(function(m){
   if(!m.offsetParent)return;var b=m.parentElement;while(b&&/^inline/.test(getComputedStyle(b).display)&&!b.matches(".calc-box"))b=b.parentElement;
   if(b.closest(".steps"))return;
   var c=getComputedStyle(b),room=b.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight),now=parseFloat(m.dataset.fit||1),w=(m.getAttribute("display")&&m.firstElementChild||m).getBoundingClientRect().width;
   if(w<=room+1||room<=0)return;
-  if(!m.dataset.base)m.dataset.base=parseFloat(getComputedStyle(m).fontSize)/parseFloat(getComputedStyle(m.parentElement).fontSize);
-  m.dataset.fit=Math.max(.6,now*room/w*.985);m.style.fontSize=m.dataset.base*m.dataset.fit*100+"%";});}
-function later(){requestAnimationFrame(function(){fit();fit();});}
-(function ready(){var M=window.MathJax;if(M&&M.startup&&M.startup.promise)M.startup.promise.then(later);else setTimeout(ready,60);})();
+  L.push([m,m.dataset.base||parseFloat(getComputedStyle(m).fontSize)/parseFloat(getComputedStyle(m.parentElement).fontSize),Math.max(.6,now*room/w*.985)]);});
+  L.forEach(function(x){x[0].dataset.base=x[1];x[0].dataset.fit=x[2];x[0].style.fontSize=x[1]*x[2]*100+"%";});return L.length;}
+/* on its side a short explanation runs over two columns; a long one does not, or the reader would scroll down and up again */
+function flow(){var x=pages[at].querySelector(".explain");if(!x||open)return;x.classList.add("flow");
+  if(document.documentElement.scrollHeight-innerHeight>60)x.classList.remove("flow");}
+function later(){flow();if(ready&&fit())fit();}
+(function wait(){var M=window.MathJax;if(M&&M.startup&&M.startup.promise)M.startup.promise.then(function(){ready=true;later();});else setTimeout(wait,60);})();
 var width=innerWidth;addEventListener("resize",function(){if(innerWidth===width)return;width=innerWidth;all(".pg mjx-container[data-fit]").forEach(function(m){if(m.closest(".steps"))return;m.style.fontSize=m.dataset.base*100+"%";delete m.dataset.fit;});later();});
 
 function marks(){var m={};try{m=(JSON.parse(localStorage.getItem("mathbook_study_v1"))||{})["ch1/"+no].marks||{};}catch(e){}
